@@ -27,6 +27,7 @@ const FRESH_META_PATHS = new Set([
   "/robots.txt",
   "/feed.xml",
   "/manifest.webmanifest",
+  "/.well-known/assetlinks.json",
 ]);
 
 function cleanTrailingSlashes(pathname) {
@@ -88,6 +89,7 @@ const worker = {
       if (path === "/feed.xml") headers.set("Content-Type", "application/rss+xml; charset=utf-8");
       else if (path === "/sitemap.xml") headers.set("Content-Type", "application/xml; charset=utf-8");
       else if (path === "/robots.txt") headers.set("Content-Type", "text/plain; charset=utf-8");
+      else if (path === "/.well-known/assetlinks.json") headers.set("Content-Type", "application/json; charset=utf-8");
       return new Response(res.body, {
         status: res.status,
         statusText: res.statusText,

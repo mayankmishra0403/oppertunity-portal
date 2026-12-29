@@ -1,0 +1,14 @@
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "xyz.oppertunity.app",
+      "sha256_cert_fingerprints": [
+        "AF:2C:2D:F1:FE:C0:CE:2F:6E:B0:EC:FA:9F:17:92:16:3C:42:62:2F:D3:80:1F:A3:0A:9D:D0:AA:EE:BD:4A:21"
+      ]
+    }
+  }
+]
