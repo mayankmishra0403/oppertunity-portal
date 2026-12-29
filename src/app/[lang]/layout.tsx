@@ -1,6 +1,5 @@
 import type { Metadata } from "next";
 import { Noto_Sans, Noto_Sans_Devanagari } from "next/font/google";
-import Script from "next/script";
 import { notFound } from "next/navigation";
 import "../globals.css";
 import type { Lang } from "@/lib/types";
@@ -101,20 +100,20 @@ export default async function LangLayout({
   const { lang: raw } = await params;
   if (raw !== "en" && raw !== "hi") notFound();
   const lang: Lang = raw;
-  const adsenseClient = process.env.NEXT_PUBLIC_ADSENSE_CLIENT;
+  const adsenseClient = process.env.NEXT_PUBLIC_ADSENSE_CLIENT || "ca-pub-1350030335514411";
 
   return (
     <html lang={lang} data-scroll-behavior="smooth" className={`${notoSans.variable} ${notoDevanagari.variable}`}>
-      <body className={`${lang === "hi" ? "lang-hi" : ""} flex min-h-screen flex-col antialiased`}>
+      <head>
         {adsenseClient && (
-          <Script
-            id="adsense-loader"
+          <script
             async
             src={`https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=${adsenseClient}`}
             crossOrigin="anonymous"
-            strategy="afterInteractive"
           />
         )}
+      </head>
+      <body className={`${lang === "hi" ? "lang-hi" : ""} flex min-h-screen flex-col antialiased`}>
         <SearchProvider lang={lang}>
           <SiteHeader lang={lang} />
           <main className="flex-1">{children}</main>

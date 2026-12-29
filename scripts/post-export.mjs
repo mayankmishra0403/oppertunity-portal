@@ -32,6 +32,7 @@ function redirectHtml(suffix, labelEn, labelHi) {
     <title>Opportunity — Redirecting</title>
     <link rel="canonical" href="https://oppertunity.xyz${enHref}" />
     <link rel="alternate" hreflang="hi" href="https://oppertunity.xyz${hiHref}" />
+    <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1350030335514411" crossorigin="anonymous"></script>
     <noscript><meta http-equiv="refresh" content="0; url=${enHref}" /></noscript>
     <style>
       body{margin:0;min-height:100vh;display:flex;align-items:center;justify-content:center;background:#0f172a;color:#f8fafc;font-family:system-ui,sans-serif;text-align:center;padding:24px}

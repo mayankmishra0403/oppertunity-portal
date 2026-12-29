@@ -33,6 +33,7 @@ A bilingual (**Hindi** `/hi` + **English** `/en`) government information portal 
 The site uses **Next.js static export** (`output: "export"` in `next.config.ts`) into `./out`, deployed as a **pure static-assets Worker** (`wrangler.toml` — `name = "oppertunity"`):
 
 - Static HTML/CSS/JS/images are served directly from Cloudflare's global CDN edge — **no SSR runtime, no cold starts, unlimited free static asset requests**.
+- A tiny `worker/index.js` wrapper (`main`, `[assets] binding = "ASSETS"`, `run_worker_first = true`) serves static files directly while sending `Cloudflare-CDN-Cache-Control: no-store` on HTML pages — so new 30-minute deployments and AdSense verification crawlers always get fresh HTML immediately, never stale edge-cache copies.
 - Routing uses Worker Routes `oppertunity.xyz/*` and `www.oppertunity.xyz/*` on the existing Cloudflare-proxied zone, so SSL and DNS work automatically without deleting external DNS records.
 - `public/index.html` handles `/` → `/en` or `/hi` based on the `opp_lang` cookie (or browser language), and persists `opp_lang` for a year.
 - `scripts/post-export.mjs` adds static redirect pages for non-locale links (`/jobs` → `/en/jobs` or `/hi/jobs`).
@@ -114,8 +115,13 @@ launchctl bootstrap gui/$(id -u) ~/Library/LaunchAgents/xyz.oppertunity.autoinge
 
 ## Monetization — Google AdSense Setup
 
+**Ownership verification & publisher script are already live:**
+- Publisher ID **`ca-pub-1350030335514411`** loader script is rendered directly inside `<head>` of every page (root `/`, `/en`, `/hi`, categories, detail pages, policy pages).
+- `https://oppertunity.xyz/ads.txt` is live with `google.com, pub-1350030335514411, DIRECT, f08c47fec0942fa0`.
+- Only clean placeholders are shown until an Ad Slot ID is configured — so after AdSense approves the site and gives you a Slot ID, add just `NEXT_PUBLIC_ADSENSE_SLOT` (the Publisher ID is already the default in `layout.tsx` and `ad-slot.tsx`).
+
 1. Apply for AdSense using your live domain `https://oppertunity.xyz` (About, Contact, Privacy, Disclaimer, and Editorial Policy pages are all live and linked in the footer — good for review).
-2. Once approved, get your Publisher ID (`ca-pub-XXXXXXXXXXXXXXXX`) and create a Display Ad Unit to get a Slot ID.
+2. Once approved, get a Slot ID by creating a Display Ad Unit in AdSense.
 3. Because pages are **prebuilt static HTML**, AdSense variables are read **at build time**:
    - **Local Mac auto-updates:** create `.env.local` in the scheduler mirror project (or in the Desktop project and run `bash scripts/sync-auto-mirror.sh` to copy it over):
      ```bash

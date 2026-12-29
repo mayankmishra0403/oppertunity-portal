@@ -29,7 +29,7 @@ export function AdSlot({
   minHeight = 90,
   label = "Advertisement",
 }: AdSlotProps) {
-  const client = process.env.NEXT_PUBLIC_ADSENSE_CLIENT;
+  const client = process.env.NEXT_PUBLIC_ADSENSE_CLIENT || "ca-pub-1350030335514411";
   const fallbackSlot = process.env.NEXT_PUBLIC_ADSENSE_SLOT;
   const slotId = slot || fallbackSlot;
 
