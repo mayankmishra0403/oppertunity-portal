@@ -295,6 +295,16 @@ export function buildFaqs(item: UpdateItem, domain: string): ItemFaq[] {
   const cleanDomain = domain || "official website";
 
   if (item.isGuide) {
+    if (item.customFaqs && item.customFaqs.length > 0) {
+      for (const f of item.customFaqs) faqs.push({ ...f });
+      faqs.push({
+        qEn: "Is oppertunity.xyz the official website of this scheme?",
+        qHi: "क्या oppertunity.xyz इस योजना की आधिकारिक वेबसाइट है?",
+        aEn: `No. oppertunity.xyz is an independent information guide that explains official rules in simple language. Applications, document uploads and verification happen only on the official government portal (${cleanDomain}).`,
+        aHi: `नहीं। oppertunity.xyz एक स्वतंत्र जानकारी पोर्टल है, जो आधिकारिक नियमों को सरल भाषा में समझाता है। आवेदन, दस्तावेज़ अपलोड और सत्यापन केवल सरकार की आधिकारिक वेबसाइट (${cleanDomain}) पर ही होते हैं।`,
+      });
+      return faqs;
+    }
     faqs.push({
       qEn: `How do I apply or check ${item.titleEn.split("—")[0].split("(")[0].trim()} on the official portal?`,
       qHi: `आधिकारिक पोर्टल पर आवेदन / जांच कैसे करें?`,

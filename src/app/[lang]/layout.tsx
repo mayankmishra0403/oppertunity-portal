@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import { Suspense } from "react";
-import { Noto_Sans, Noto_Sans_Devanagari } from "next/font/google";
+import { Noto_Sans, Noto_Sans_Devanagari, Noto_Serif, Tiro_Devanagari_Hindi } from "next/font/google";
 import { notFound } from "next/navigation";
 import "../globals.css";
 import type { Lang } from "@/lib/types";
@@ -20,6 +20,20 @@ const notoSans = Noto_Sans({
 const notoDevanagari = Noto_Sans_Devanagari({
   subsets: ["devanagari"],
   variable: "--font-noto-devanagari",
+  display: "swap",
+});
+
+const notoSerif = Noto_Serif({
+  subsets: ["latin"],
+  variable: "--font-noto-serif",
+  display: "swap",
+});
+
+const tiroDevanagari = Tiro_Devanagari_Hindi({
+  weight: "400",
+  style: ["normal", "italic"],
+  subsets: ["devanagari"],
+  variable: "--font-tiro-devanagari",
   display: "swap",
 });
 
@@ -170,7 +184,11 @@ export default async function LangLayout({
   };
 
   return (
-    <html lang={lang} data-scroll-behavior="smooth" className={`${notoSans.variable} ${notoDevanagari.variable}`}>
+    <html
+      lang={lang}
+      data-scroll-behavior="smooth"
+      className={`${notoSans.variable} ${notoDevanagari.variable} ${notoSerif.variable} ${tiroDevanagari.variable}`}
+    >
       <head>
         {adsenseClient && (
           <script

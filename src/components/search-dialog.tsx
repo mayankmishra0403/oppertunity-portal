@@ -12,7 +12,7 @@ import {
 } from "react";
 import Link from "next/link";
 import { useRouter } from "next/navigation";
-import { Search, X, ArrowRight, ExternalLink, Sparkles } from "lucide-react";
+import { Search, X, ArrowRight, ExternalLink } from "lucide-react";
 import type { Lang } from "@/lib/types";
 import { getCategoryById, catShort } from "@/lib/categories";
 import { searchItems } from "@/lib/data";
@@ -115,8 +115,7 @@ export function SearchProvider({ lang, children }: { lang: Lang; children: React
 
             <div className="max-h-[60vh] overflow-y-auto custom-scrollbar">
               <div className="px-4 pt-3 pb-2 flex flex-wrap items-center gap-2 border-b border-slate-100 bg-slate-50/60">
-                <span className="text-xs text-slate-500 font-medium mr-1 flex items-center gap-1">
-                  <Sparkles className="w-3.5 h-3.5 text-amber-500" />
+                <span className="text-xs text-slate-500 font-medium mr-1">
                   {lang === "hi" ? "लोकप्रिय:" : "Popular:"}
                 </span>
                 {(lang === "hi" ? POPULAR_HI : POPULAR_EN).map((chip) => (

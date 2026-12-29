@@ -8,6 +8,16 @@ export interface CuratedGuideFacts {
   eligibilityHi: string[];
   documentsEn: string[];
   documentsHi: string[];
+  overviewContextHi?: string;
+  overviewContextEn?: string;
+  eligibilityGeneralHi?: string[];
+  eligibilityGeneralEn?: string[];
+  documentsGeneralHi?: string[];
+  documentsGeneralEn?: string[];
+  stagesFlowHi?: string[];
+  stagesFlowEn?: string[];
+  stagesNoteHi?: string;
+  stagesNoteEn?: string;
 }
 
 /**
@@ -16,6 +26,123 @@ export interface CuratedGuideFacts {
  * - verifiedDirect: false -> standard published scheme/portal rules; confirm latest cut-off dates & rules on official portal
  */
 export const GUIDE_CURATED: Record<string, CuratedGuideFacts> = {
+  "mukhyamantri-kanya-sumangala-yojana-guide": {
+    verifiedDirect: true,
+    eligibilityHi: [
+      "निवास: लाभार्थी का परिवार उत्तर प्रदेश का निवासी होना चाहिए और स्थायी निवास/पता प्रमाण पत्र होना चाहिए — राशन कार्ड, आधार कार्ड, वोटर पहचान पत्र, विद्युत (बिजली) बिल या टेलीफोन बिल मान्य हैं।",
+      "पारिवारिक वार्षिक आय: परिवार की वार्षिक आय अधिकतम ₹3.00 लाख होनी चाहिए (पंजीकरण फॉर्म की आय घोषणा में 'परिवार की वार्षिक आय 3 लाख रुपये से कम है' लिखा है)। अब स्व-घोषणा के बजाय e-District से सत्यापित आय प्रमाण पत्र अनिवार्य है।",
+      "आय प्रमाण पत्र का नाम: पोर्टल के Income Certificate मैनुअल के अनुसार केवल माता या पिता के नाम पर जारी आय प्रमाण पत्र स्वीकार होते हैं; प्रमाण पत्र की वैधता (जारी तिथि/समाप्ति तिथि) के भीतर होना चाहिए।",
+      "बच्चों की संख्या की सीमा: परिवार में अधिकतम दो बच्चे हों और एक परिवार की अधिकतम दो बालिकाओं को योजना का लाभ मिले।",
+      "जुड़वां बालिकाओं का अपवाद: यदि महिला की पहली डिलीवरी से बेटी हुई हो और दूसरी गर्भावस्था में जुड़वां बेटियाँ पैदा हों, तो केवल इस स्थिति में तीनों बेटियाँ लाभ की पात्र होंगी।",
+      "गोद लिए जाने वाले बच्चे: यदि परिवार ने विधिक रूप से किसी अनाथ बालिका को गोद लिया है, तो जैविक संतानों और गोद ली गई संतानों को मिलाकर अधिकतम दो बालिकाएँ ही लाभार्थी होंगी।",
+      "आवेदक कौन होगा: सामान्यतः माता या पिता (मोबाइल OTP और आधार प्रमाणीकरण से); अभिभावक तभी जब माता और पिता दोनों का देहांत हो चुका हो (मृत्यु प्रमाण-पत्र की प्रमाणीकरण/अपलोड शर्त लागू)। श्रेणी 6 की बालिग बालिका केवल स्वयं (Self) आवेदन करती है।",
+      "श्रेणी 1 (जन्म पर) पात्रता: Citizen Process दस्तावेज़ के अनुसार जन्म 01/04/2019 या उसके बाद का होना चाहिए; पोर्टल पर फॉर्म के लिए आयु सीमा 16 दिसंबर 2025 GO से '01 वर्ष के भीतर' है। जन्म प्रमाण-पत्र की संख्या CRS से सत्यापित होती है।",
+      "श्रेणी 2 (पूर्ण टीकाकरण) पात्रता: बालिका का पूर्ण टीकाकरण हो चुका हो और जन्म 01/04/2018 से पहले नहीं हुआ हो; पोर्टल फॉर्म आयु सीमा '01 से 02 वर्ष तक'। इस श्रेणी में दोहराव रोकने के लिए जन्म प्रमाण-पत्र संख्या विशिष्ट संख्या के रूप में प्रयोग होती है।",
+      "श्रेणी 3, 4 और 5 (कक्षा 1, 6 और 9) पात्रता: चालू शैक्षणिक वर्ष में संबंधित कक्षा (कक्षा 1 / कक्षा 6 / कक्षा 9) में प्रवेश (नामांकन) लिया होना चाहिए। आयु सीमा क्रमशः: कक्षा 1 के लिए 05 से 08 वर्ष तक; कक्षा 6 के लिए 10 से 13 वर्ष तक; कक्षा 9 के लिए 14 से 15 वर्ष 364 दिन तक। स्कूल UDISE और बालिका Unique ID अनिवार्य हैं।",
+      "श्रेणी 6 (उच्च शिक्षा) पात्रता: कक्षा 10 या 12 उत्तीर्ण कर चालू शैक्षणिक वर्ष में स्नातक (बैचलर डिग्री) अथवा कम-से-कम 2 वर्ष अवधि के प्रमाणित डिप्लोमा कोर्स में प्रवेश लिया होना चाहिए। आयु सीमा — कक्षा 10 पास कर डिप्लोमा मार्ग: 16 वर्ष अर्थात् 15 वर्ष 365 दिन से 17 वर्ष तक; कक्षा 12 पास कर स्नातक मार्ग: 18 से 20 वर्ष तक।",
+      "फॉर्म सक्रिय होने का आधार (16 दिसंबर 2025 GO): पोर्टल पर बालिका की जन्म तिथि — जन्म प्रमाण-पत्र, आधार या बेसिक शिक्षा विभाग की यूनिक आईडी से प्राप्त — के अनुसार उस श्रेणी की निर्धारित आयु पूर्ण करने के बाद ही उस श्रेणी का फॉर्म इनेबिल (सक्रिय) होता है।",
+    ],
+    eligibilityEn: [
+      "Residence: The beneficiary's family must be resident of Uttar Pradesh with proof of residence — Ration Card, Aadhaar Card, Voter ID, electricity bill or telephone bill are valid.",
+      "Annual family income: Maximum ₹3.00 lakh per annum (the registration form's income checkbox text reads 'Annual income of family is below Rs 3 lacs'). An Income Certificate verified via e-District is now mandatory instead of income self-declaration.",
+      "Income Certificate name: Per the portal's Income Certificate manual, only certificates issued in the name of the mother or father are accepted; the certificate must be within its validity period (issue date and expiry date are checked).",
+      "Number of children cap: The family must have a maximum of 2 children and a maximum of 2 girls per family benefit.",
+      "Twin girls exception: If a woman had a girl child in her first delivery and twin girls in her second delivery, then only in this condition all three girls are eligible for benefit.",
+      "Adopted children: If a family has legally adopted an orphan girl, a maximum of two girls in total (biological and legally adopted children combined) benefit under the scheme.",
+      "Who may apply: Normally the mother or father (with their mobile OTP and Aadhaar authentication). A guardian can apply only if both parents are deceased (death certificate verification/upload rule applies). An adult girl in Stage 6 applies only by herself ('Self').",
+      "Stage 1 (Birth) eligibility: Per the Citizen Process document, born on or after 01/04/2019; per the GO dated 16 December 2025, the portal form age window is 'within 01 year'. Birth Registration Certificate number is verified through CRS.",
+      "Stage 2 (Full Immunization) eligibility: Must have received full immunization and not been born before 01/04/2018; portal form age window is '01 to 02 years'. The birth certificate number is used as the unique number to prevent duplicate applications.",
+      "Stages 3, 4 and 5 (Class 1, 6 and 9) eligibility: Enrolled in the respective class (Class 1 / Class 6 / Class 9) in the current academic year. Respective portal age windows: Class 1 — 05 to 08 years; Class 6 — 10 to 13 years; Class 9 — 14 to 15 years 364 days. School UDISE and girl's Unique ID are mandatory.",
+      "Stage 6 (Higher Education) eligibility: Passed Class 10 or Class 12 and enrolled in the current academic year in a bachelor's degree course or a certified diploma course of at least 2 years duration. Age windows — Diploma route (Class 10 pass): 16 years i.e. 15 years 365 days to 17 years; Degree route (Class 12 pass): 18 to 20 years.",
+      "Basis for form enabling (16 Dec 2025 GO): On the portal, a category form is enabled only after the girl completes the prescribed age for that category as per her date of birth obtained from the Birth Certificate, Aadhaar or Basic Shiksha Department Unique ID.",
+    ],
+    documentsHi: [
+      "रजिस्ट्रेशन के समय तैयार जानकारी: आवेदक का मोबाइल नंबर (SMS OTP सत्यापन हेतु), आवेदक और पिता/पति का नाम, परिवार में कुल बच्चों की संख्या, लड़कियों व लड़कों की संख्या और दूसरी गर्भावस्था जुड़वां है या नहीं (Yes/No) की जानकारी।",
+      "पता प्रमाण: राशन कार्ड / आधार कार्ड / वोटर ID / बिजली बिल / टेलीफोन बिल में से कोई (रजिस्ट्रेशन में चुने गए जिला, तहसील, ब्लॉक, ग्राम पंचायत/वार्ड, गाँव भौतिक सत्यापन के लिए दर्ज होता है)।",
+      "अनिवार्य ID नंबर: परिवार आईडी (Parivaar ID — 24-08-2022 से अनिवार्य), CRS जन्म पंजीकरण संख्या (08-09-2022 से अनिवार्य) और आवेदक, पिता, माता व बालिका का आधार नंबर (10-10-2022 से अनिवार्य)।",
+      "आय प्रमाण पत्र की दो संख्याएँ: आय प्रमाण पत्र का Application No और Certificate ID (आय प्रमाण पत्र माता या पिता के नाम का हो — MKSY पोर्टल पर स्कैन/फोटो अपलोड नहीं करना है, केवल ऑनलाइन Verify + Confirm करना है)।",
+      "बैंक खाता विवरण (ABPS): भुगतान हेतु निर्धारित खाते का बैंक पासबुक/विवरण (खाता संख्या व IFSC) — पहले माता का Aadhaar-NPCI मैप खाता, न होने पर पिता का; बालिग बालिका श्रेणी 6 में अपना खाता। बैंक के प्रकार: राष्ट्रीयकृत बैंक, क्षेत्रीय ग्रामीण बैंक (RRB) या भारतीय पोस्टल बैंक (IPPB)।",
+      "यदि माता या पिता में से किसी का निधन हो गया है: जीवित/मृत्यु स्थिति के अनुसार आवेदक को पोर्टल पर पिता व माता की स्थिति अपडेट करनी होती है; माता-पिता दोनों के निधन पर अभिभावक द्वारा आवेदन में मृत्यु प्रमाण-पत्र संबंधी सत्यापन/अपलोड (CRS API एकीकरण होने तक मृत्यु प्रमाण-पत्र की प्रति) आवश्यक है।",
+      "सभी श्रेणियों के लिए साझा: बालिका का नवीनतम पासपोर्ट साइज़ फोटो (श्रेणीवार अपलोड सूची में सभी श्रेणियों में नवीनतम फोटो निर्धारित है)।",
+      "श्रेणी 1 (जन्म पर) के अपलोड/सत्यापन: बालिका की नवीनतम फोटो। जन्म प्रमाण-पत्र अपलोड करने की ज़रूरत नहीं है — जन्म प्रमाण-पत्र संख्या और जन्म स्थान से CRS API द्वारा ऑनलाइन सत्यापन होता है।",
+      "श्रेणी 2 (टीकाकरण) के दस्तावेज़: बालिका की नवीनतम फोटो और टीकाकरण कार्ड (Immunization Card — पूर्ण टीकाकरण सिद्ध करने के लिए)।",
+      "श्रेणी 3 और 4 (कक्षा 1 और कक्षा 6) के दस्तावेज़: बालिका की नवीनतम फोटो। प्रवेश प्रमाण-पत्र केवल उन बालिकाओं का अपलोड करना होता है जो बेसिक शिक्षा परिषद से बाहर के स्कूलों (निजी/अन्य स्कूल) में पढ़ रही हैं — बेसिक शिक्षा परिषद के स्कूलों में छात्र की जानकारी Unique ID से ऑनलाइन सत्यापित हो जाती है।",
+      "श्रेणी 3 से 6 के लिए अतिरिक्त अनिवार्य जानकारी: स्कूल का UDISE (यू-डायस) नंबर और बालिका का यूनिक ID (बेसिक शिक्षा विभाग से) अनिवार्य है; APAAR ID देना वैकल्पिक (ऐच्छिक) है।",
+      "श्रेणी 5 (कक्षा 9) के दस्तावेज़: बालिका की नवीनतम फोटो और कक्षा 9 में प्रवेश/नामांकन प्रमाण-पत्र (Class 9 admission certificate)।",
+      "श्रेणी 6 (स्नातक/डिप्लोमा) के दस्तावेज़: बालिका की नवीनतम फोटो, कक्षा 10 या 12 की अंकतालिका (marksheet — जिसमें उत्तीर्ण सिद्ध हो), संस्था की आईडी (Institution ID) और डिग्री/डिप्लोमा कोर्स में प्रवेश शुल्क जमा करने की रसीद (Admission fee receipt)।",
+      "सबमिट करते समय घोषणा: स्कैन किए गए घोषणा-पत्र की जगह फॉर्म में दिए गए 6 बिंदुओं (जैसे आय, बच्चों की संख्या, बालिका की जन्म तिथि आदि) पर ऑनलाइन टिक (चेक) करके डिजिटल सबमिट करना है।",
+      "ये दस्तावेज़ अब नहीं माँगे जाते (15.02.2024 GO): बालिका व आवेदक की संयुक्त फोटो, ₹10 के स्टाम्प पर शपथपत्र/हस्ताक्षरित घोषणा-पत्र की अपलोड प्रति, आवेदक या बालिका का अलग पहचान पत्र की हार्ड कॉपी अपलोड, और हर चरण में अलग Kanya Sumangala ID/पावती अपलोड (एक Login ID सभी चरणों के लिए है)।",
+    ],
+    documentsEn: [
+      "Details needed at registration: Applicant's mobile number (for SMS OTP), applicant's name and father/husband name, total number of children in family, number of girls and boys, and whether the 2nd pregnancy was twins (Yes/No).",
+      "Address proof: Ration Card / Aadhaar Card / Voter ID / electricity bill / telephone bill (the District, Tehsil, Block, Grampanchayat/Ward and Village selected in registration are used for physical verification).",
+      "Mandatory ID numbers: Parivaar ID (mandatory from 24-08-2022), CRS Birth Registration Number (mandatory from 08-09-2022), and Aadhaar number of applicant, father, mother and girl (mandatory from 10-10-2022).",
+      "Two numbers of the Income Certificate: The Income Certificate's Application No and Certificate ID (certificate must be in mother or father's name — no scan/photo is uploaded on the MKSY portal, only online Verify + Confirm).",
+      "Bank account details (ABPS): Bank passbook/details (account number and IFSC) of the designated account — first mother's Aadhaar-NPCI mapped account, else father's; adult girl's own account in Stage 6. Permitted bank types: nationalized banks, Regional Rural Banks (RRBs) or India Post Payments Bank (IPPB).",
+      "If either parent is deceased: Applicant must update the living status of father and mother on the portal; when both parents are deceased and a guardian applies, death certificate verification/upload (copy of death certificate until CRS API integration is active) is required.",
+      "Common to all stages: Latest photograph of the girl (all six stages prescribe uploading her latest photo).",
+      "Stage 1 (Birth) documents/verification: Latest photo of the girl. No birth certificate upload is needed — online verification is done via CRS API using the birth certificate number and place of birth.",
+      "Stage 2 (Immunization) documents: Latest photo of the girl and Immunization Card (to show full immunization).",
+      "Stages 3 and 4 (Class 1 and Class 6) documents: Latest photo of the girl. Admission certificate upload is only for girls studying in schools other than Basic Shiksha Parishad schools (private/other schools) — for Basic Shiksha Parishad schools student details are verified online via Unique ID.",
+      "Additional mandatory info for Stages 3 to 6: School's UDISE number and the girl's Unique ID (from Basic Shiksha Department) are mandatory; APAAR ID is optional.",
+      "Stage 5 (Class 9) documents: Latest photo of the girl and Class 9 admission/enrolment certificate.",
+      "Stage 6 (Degree/Diploma) documents: Latest photo of the girl, Class 10 or Class 12 marksheet (showing pass result), Institution ID (संस्था की आईडी) and fee receipt for admission to the degree/diploma course.",
+      "Declaration at submission: Instead of uploading a scanned declaration, tick the 6 prescribed points in the form (such as income, number of children, girl's date of birth, etc.) and submit digitally.",
+      "Documents NO LONGER required (15.02.2024 GO): Joint photo of girl with applicant, scanned/hard-copy affidavit on ₹10 stamp paper or signed declaration, separate hard-copy upload of identity card of applicant/girl, and separate upload of Kanya Sumangala ID/receipt per stage (one Login ID is used for all stages).",
+    ],
+    overviewContextHi:
+      "इस गाइड के तथ्य उत्तर प्रदेश महिला एवं बाल विकास विभाग के आधिकारिक पोर्टल mksy.up.gov.in (मुखपृष्ठ की पात्रता सूची, लॉगिन पेज सूचना पट्ट, Citizen Process दस्तावेज़, नागरिक रजिस्ट्रेशन मार्गदर्शिका और Income Certificate यूज़र मैनुअल) तथा 15 फरवरी 2024, 20 अगस्त 2022, 16 दिसंबर 2025, 23 फरवरी 2026 और 06 जुलाई 2024 के आधिकारिक आदेश/पत्रों से सीधे जाँचकर लिए गए हैं। आधिकारिक स्रोत ही अंतिम मान्य है — शासनादेश पढ़ते समय PDF के भीतर अंकित दिनांक व विषय देखें, क्योंकि पोर्टल की gov_orders.php सूची में कुछ पंक्तियों में अपलोड की तारीख या दोबारा लगा PDF दिखाई दे सकता है।",
+    overviewContextEn:
+      "Facts in this guide are taken directly from the official portal of the Uttar Pradesh Department of Women & Child Development, mksy.up.gov.in (homepage eligibility rules, login page notice board, Citizen Process document, citizen registration guide and Income Certificate user manual) and official orders/letters dated 15 Feb 2024, 20 Aug 2022, 16 Dec 2025, 23 Feb 2026 and 06 Jul 2024. The official source is final — when reading a GO PDF check the letter date and subject inside the PDF, because gov_orders.php lists some rows with an upload date or a duplicate PDF link.",
+    eligibilityGeneralHi: [
+      "आयु गणना का तरीका: किसी श्रेणी के लिए उम्र आज की तारीख में बालिका के जन्म दिनांक से जोड़कर निकालें — जैसे 1 साल पूरा होने का मतलब जन्म-तारीख वाले दिन पूरा होना है। पोर्टल खुद जन्म-तिथि से हिसाब लगाता है, इसलिए फॉर्म खुलने से पहले केवल अनुमान पर दूसरी श्रेणी में न आवेदन करें।",
+      "घर बैठे खुद से पहले मिलान करें: आय प्रमाण पत्र में जो माता या पिता का नाम है, उसकी स्पेलिंग और आधार कार्ड/पोर्टल में डाले जाने वाले नाम से मेल खाता है या नहीं, यह पहले जांच लें — इसी से Name Mismatch की समस्या टलती है।",
+      "पता सत्यापन से जुड़ी सलाह: जिला, तहसील, ब्लॉक/परगना और ग्राम पंचायत/वार्ड वही दर्ज करें जहाँ परिवार वास्तव में रहता है, क्योंकि सत्यापन इसी पते पर खण्ड विकास अधिकारी या उप जिलाधिकारी के माध्यम से होता है।",
+      "दो बच्चों की शर्त में सुधार का ध्यान रखें: परिवार में कुल बच्चों की गिनती और लड़कियों की संख्या भरते समय दूसरी गर्भावस्था वाले जुड़वां अपवाद की ही शर्त लागू करें — सामान्य स्थिति में 2 से अधिक बच्चों या 2 से अधिक बेटियों पर योजना नियम लागू होता है।",
+      "संबंध (Relation) गलत न चुनें: घर से माँ या पिता आवेदन कर रहे हैं तो Father/Mother चुनें; केवल 18 वर्ष या अधिक की बेटी स्वयं अपने श्रेणी 6 फॉर्म के लिए Self चुने।",
+    ],
+    eligibilityGeneralEn: [
+      "How to count age: Calculate age from the girl's date of birth — e.g., completing 1 year means reaching the exact birthday. The portal computes this from date of birth itself, so do not apply in a second category on guesswork while another category's form is open.",
+      "Match names at home first: Compare the spelling of the mother/father's name on the Income Certificate with Aadhaar/portal records before filling — this prevents the common Name Mismatch error.",
+      "Address for field verification: Enter the District, Tehsil, Block/Pargana and Grampanchayat/Ward where the family actually lives, because physical verification is conducted by BDO or SDM for that area.",
+      "Check the 2-child rule carefully: Count total children and girls accurately — apply the twin exception only if your family genuinely meets the prescribed first-delivery girl + second-delivery twin girls condition.",
+      "Choose Relation correctly: Mother or father applying from home should select Father or Mother; only a girl aged 18 or above applying for her own Stage 6 selects 'Self'.",
+    ],
+    documentsGeneralHi: [
+      "आय प्रमाण पत्र पहले बनवा लें: यदि माता या पिता के नाम का आय प्रमाण पत्र नहीं है, तो उत्तर प्रदेश e-District पोर्टल (edistrict.up.gov.in) या CSC/Jan Seva Kendra से पहले प्रमाण पत्र बनवाना समय बचाता है — तभी आपको Application No और Certificate ID मिलेंगे।",
+      "परिवार ID और जन्म प्रमाण-पत्र हाथ में रखें: राशन कार्ड/परिवार ID और CRS वाला जन्म प्रमाण-पत्र (जिस पर जन्म पंजीकरण संख्या हो) सामने रखकर ही रजिस्ट्रेशन शुरू करें ताकि संख्या गलत न लिखें।",
+      "बैंक खाते की जांच बैंक शाखा में करवा लें: बैंक खाता सक्रिय हो और उसमें Aadhaar-NPCI मैपिंग (ABPS के लिए) होने की पुष्टि अपनी बैंक शाखा से करवा लें। यदि खाता पासबुक से खुला नाम मेल खाए तो भुगतान में दिक्कत नहीं आती।",
+      "स्कूल से UDISE और Unique ID पूछ लें: श्रेणी 3 से 6 में आवेदन करने से पहले स्कूल के प्रधानाचार्य/शिक्षक से स्कूल का UDISE कोड और बालिका का बेसिक शिक्षा Unique ID पूछकर लिख लें (APAAR ID भी हो तो साथ रखें)।",
+      "फोटो और शुल्क रसीद साफ रखें: श्रेणी 6 के लिए संस्था की ID (संस्था से पूछें) और प्रवेश शुल्क की असली रसीद अलग से सुरक्षित रखें; सबसे स्पष्ट नवीनतम फोटो का JPG/PNG या PDF चयन पोर्टल पर दिखाए गए साइज़ सीमा के अनुसार रखें।",
+    ],
+    documentsGeneralEn: [
+      "Get the Income Certificate ready first: If the family does not already have an income certificate in the mother's or father's name, apply first via the UP e-District portal (edistrict.up.gov.in) or a CSC/Jan Seva Kendra — you will need its Application No and Certificate ID.",
+      "Keep Parivar ID and birth certificate handy: Keep the Ration Card / Parivar ID and CRS Birth Certificate (with birth registration number) open in front of you while registering so numbers are typed without mistakes.",
+      "Confirm bank account readiness at your branch: Ask your bank branch to confirm the account is active and Aadhaar-NPCI mapped (ABPS) for Direct Benefit Transfer. Make sure the passbook name details match.",
+      "Ask school for UDISE and Unique ID: Before applying in Stages 3 to 6, note down the school's UDISE code and the girl's Basic Shiksha Unique ID from the school teacher/principal (also keep APAAR ID if allotted).",
+      "Keep photo and fee receipt clean: For Stage 6, get the Institution ID from the institution and keep the original admission fee receipt safe; choose a clear latest photograph within the file-size/format limit shown on the portal.",
+    ],
+    stagesFlowHi: [
+      "पंजीकरण व Login ID प्राप्त करें",
+      "लॉगिन → आधार व आय प्रमाण पत्र सत्यापन",
+      "श्रेणी चुनें व फॉर्म डिजिटल सबमिट करें",
+      "BDO/SDM भौतिक सत्यापन (30 दिन)",
+      "DPO समीक्षा (पुनः सत्यापन में +45 दिन)",
+      "DM समिति स्वीकृति → ABPS DBT भुगतान",
+    ],
+    stagesFlowEn: [
+      "Register & Get Login ID",
+      "Login → Verify Aadhaar & Income Certificate",
+      "Select Category & Submit Digitally",
+      "BDO/SDM Field Verification (30 Days)",
+      "DPO Scrutiny (+45 Days if Re-verification)",
+      "DM Committee Sanction → ABPS DBT Payment",
+    ],
+    stagesNoteHi:
+      "ये चरण आधिकारिक प्रक्रिया व सत्यापन शृंखला दिखाते हैं — निर्धारित 30 दिन (और चयनित पुनः सत्यापन में 45 दिन अतिरिक्त) प्रशासनिक कार्रवाई की समय-सीमा हैं; अंतिम भुगतान सत्यापन सफल होने और जिला समिति की स्वीकृति मिलने के बाद ही होता है।",
+    stagesNoteEn:
+      "These steps show the official process and verification chain — the prescribed 30 days (and 45 additional days for selected re-verification) are administrative timelines; final payment happens only after successful verification and district committee sanction.",
+  },
   "cm-kamal-yojana-apply-status-guide": {
     verifiedDirect: true,
     eligibilityHi: [
@@ -469,8 +596,8 @@ export function buildDetailContent(item: UpdateItem, lang: Lang): DetailContent 
   const eligibilityOfficialSource = curated
     ? curated.verifiedDirect
       ? hi
-        ? "सीधे आधिकारिक पोर्टल फॉर्म / PIB विज्ञप्ति से सत्यापित शर्तें"
-        : "Verified directly from the official portal form / PIB releases"
+        ? "सीधे आधिकारिक पोर्टल, शासनादेश और सरकारी विज्ञप्तियों से सत्यापित शर्तें"
+        : "Verified directly from official portal, government orders and official releases"
       : hi
         ? "योजना/पोर्टल के प्रकाशित नियमों के अनुसार मुख्य पात्रता बिंदु (नवीनतम सूचना से पुष्टि करें)"
         : "Key eligibility points under published scheme/portal rules (confirm latest cut-offs on official notice)"
@@ -484,7 +611,11 @@ export function buildDetailContent(item: UpdateItem, lang: Lang): DetailContent 
       : curated.documentsEn
     : pdfDocs;
   const documentsOfficialNote = curated
-    ? undefined
+    ? curated.verifiedDirect
+      ? hi
+        ? "सीधे आधिकारिक पोर्टल, शासनादेश और मैनुअल से सत्यापित दस्तावेज़ सूची"
+        : "Document checklist verified directly from the official portal, government orders and manuals"
+      : undefined
     : pdfDocs.length
       ? hi
         ? "ऊपर की पंक्तियाँ आधिकारिक PDF से मूल अंग्रेज़ी में हैं — दस्तावेज़ के सटीक प्रारूप व साइज़ के लिए संबंधित PDF पढ़ें।"
@@ -887,9 +1018,23 @@ export function buildDetailContent(item: UpdateItem, lang: Lang): DetailContent 
       ? "सामान्य प्रक्रिया प्रवाह — सटीक चयन चरण और नियम किसी भी अंतिम स्थिति के लिए आधिकारिक विज्ञप्ति में दिए गए नियमावली नियमों के अधीन हैं।"
       : "General process flow — exact stages and rules are governed by the recruitment/exam rules in the official notification.";
 
+  const pickOverride = (
+    h?: string | string[],
+    e?: string | string[]
+  ): string | string[] | undefined => {
+    const val = hi ? h : e;
+    return val !== undefined && (typeof val === "string" ? val.length > 0 : val.length > 0) ? val : undefined;
+  };
+
+  const overviewContextOverride = pickOverride(curated?.overviewContextHi, curated?.overviewContextEn);
+  const eligibilityGeneralOverride = pickOverride(curated?.eligibilityGeneralHi, curated?.eligibilityGeneralEn);
+  const documentsGeneralOverride = pickOverride(curated?.documentsGeneralHi, curated?.documentsGeneralEn);
+  const stagesFlowOverride = pickOverride(curated?.stagesFlowHi, curated?.stagesFlowEn);
+  const stagesNoteOverride = pickOverride(curated?.stagesNoteHi, curated?.stagesNoteEn);
+
   return {
     lang,
-    overviewContext: hi ? overviewContextHiMap[item.category] : overviewContextEnMap[item.category],
+    overviewContext: (overviewContextOverride as string) || (hi ? overviewContextHiMap[item.category] : overviewContextEnMap[item.category]),
     overviewExtra: dedupeStrings(overviewExtra),
     officialBodyParagraphs,
     officialBodyNote:
@@ -900,24 +1045,32 @@ export function buildDetailContent(item: UpdateItem, lang: Lang): DetailContent 
         : undefined,
     eligibilityOfficial,
     eligibilityOfficialSource,
-    eligibilityGeneral: hi ? eligibilityGeneralHi[item.category] : eligibilityGeneralEn[item.category],
-    eligibilityGeneralNote: hi
-      ? "यह सामान्य मार्गदर्शन है ताकि आप समझें किन बिंदुओं पर पात्रता तय होती है — सटीक आयु, प्रतिशत, आय सीमा और योग्यता के लिए ऊपर दिया गया आधिकारिक PDF/पोर्टल ही मान्य है।"
-      : "This is general guidance on how eligibility is determined — exact age, marks, income ceilings and qualifications are governed only by the official PDF/portal linked above.",
+    eligibilityGeneral: (eligibilityGeneralOverride as string[]) || (hi ? eligibilityGeneralHi[item.category] : eligibilityGeneralEn[item.category]),
+    eligibilityGeneralNote: curated?.eligibilityGeneralHi || curated?.eligibilityGeneralEn
+      ? hi
+        ? "यह भाग सामान्य मार्गदर्शन और व्यावहारिक सलाह है (आधिकारिक नियम ऊपर हैं) — आवेदन से पहले मूल शासनादेश/पोर्टल से पुष्टि करें।"
+        : "This section is general guidance and practical tips (official rules are listed above) — verify on the official GO/portal before applying."
+      : hi
+        ? "यह सामान्य मार्गदर्शन है ताकि आप समझें किन बिंदुओं पर पात्रता तय होती है — सटीक आयु, प्रतिशत, आय सीमा और योग्यता के लिए ऊपर दिया गया आधिकारिक PDF/पोर्टल ही मान्य है।"
+        : "This is general guidance on how eligibility is determined — exact age, marks, income ceilings and qualifications are governed only by the official PDF/portal linked above.",
     documentsOfficial,
     documentsOfficialNote,
-    documentsGeneral: hi ? documentsGeneralHi[item.category] : documentsGeneralEn[item.category],
-    documentsGeneralNote: hi
-      ? "यह सामान्य दस्तावेज़ चेकलिस्ट है — आधिकारिक विज्ञप्ति में विशेष दस्तावेज़, प्रारूप या प्रमाण पत्र जारी करने की अंतिम तिथि अलग से बताई जा सकती है।"
-      : "This is a general document checklist — the official notification may prescribe specific formats, certificates or issue dates.",
+    documentsGeneral: (documentsGeneralOverride as string[]) || (hi ? documentsGeneralHi[item.category] : documentsGeneralEn[item.category]),
+    documentsGeneralNote: curated?.documentsGeneralHi || curated?.documentsGeneralEn
+      ? hi
+        ? "यह भाग सामान्य तैयारी की सलाह है (आधिकारिक दस्तावेज़ सूची ऊपर है) — अपलोड के प्रारूप व साइज़ की सीमा पोर्टल पर दिखाई जाने वाली सूचना के अनुसार रखें।"
+        : "This section is general preparation advice (the official document checklist is above) — keep file formats and size limits as shown on the portal during upload."
+      : hi
+        ? "यह सामान्य दस्तावेज़ चेकलिस्ट है — आधिकारिक विज्ञप्ति में विशेष दस्तावेज़, प्रारूप या प्रमाण पत्र जारी करने की अंतिम तिथि अलग से बताई जा सकती है।"
+        : "This is a general document checklist — the official notification may prescribe specific formats, certificates or issue dates.",
     processSteps,
     processIsGeneral,
     processNotes: hi ? processNotesHi : processNotesEn,
     pdfProcessAndHelp,
     datesRows,
     feeLines,
-    stagesFlow: hi ? stagesFlowMapHi[item.category] : stagesFlowMapEn[item.category],
-    stagesNote,
+    stagesFlow: (stagesFlowOverride as string[]) || (hi ? stagesFlowMapHi[item.category] : stagesFlowMapEn[item.category]),
+    stagesNote: (stagesNoteOverride as string) || stagesNote,
     connectedGuides: pickedGuides,
   };
 }

@@ -43,6 +43,8 @@ export function AdSlot({
     }
   }, [client, slotId]);
 
+  if (!client || !slotId) return null;
+
   return (
     <div className={`w-full ${className}`} aria-label={label}>
       <div className="text-[10px] uppercase tracking-widest text-slate-400 text-center mb-1 font-medium">

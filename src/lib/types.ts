@@ -82,6 +82,21 @@ export interface UpdateItem {
   urgentDate?: { iso: string; labelEn: string; labelHi: string };
   tags?: string[];
   lastVerifiedLabel?: string;
+  /** Curated item-specific FAQs used for both visible FAQ list and FAQPage JSON-LD (guides only) */
+  customFaqs?: { qEn: string; qHi: string; aEn: string; aHi: string }[];
+  /** Optional verified structured table (e.g. stage-wise scheme amounts & age limits) shown on detail page */
+  stageTable?: {
+    titleHi: string;
+    titleEn: string;
+    noteHi?: string;
+    noteEn?: string;
+    headersHi: string[];
+    headersEn: string[];
+    rowsHi: string[][];
+    rowsEn: string[][];
+    footerHi?: string;
+    footerEn?: string;
+  };
 }
 
 export interface TrendItem {

@@ -27,12 +27,12 @@ export function HeroSearch({ lang }: { lang: Lang }) {
   }
 
   return (
-    <div className="relative w-full max-w-2xl">
+    <div className="relative w-full max-w-3xl">
       <form
         onSubmit={handleSubmit}
-        className="flex items-center bg-white rounded-2xl shadow-xl shadow-slate-950/20 p-1.5 ring-1 ring-white/20 focus-within:ring-4 focus-within:ring-blue-400/40 transition"
+        className="flex items-stretch bg-white rounded-[3px] border-2 border-[#17191C] p-1.5 focus-within:border-[#12315B] transition"
       >
-        <div className="pl-3.5 pr-2 text-blue-600">
+        <div className="pl-3 pr-2 flex items-center text-[#12315B]">
           <Search className="w-5 h-5" />
         </div>
         <input
@@ -44,34 +44,38 @@ export function HeroSearch({ lang }: { lang: Lang }) {
             setQuery(e.target.value);
             setOpen(true);
           }}
-          placeholder={lang === "hi" ? "SSC, NTA, UPSC, बैंक भर्ती, रिजल्ट, योजना खोजें…" : "Search SSC, NTA, UPSC, Bank Jobs, Result, Yojana…"}
-          aria-label={lang === "hi" ? "सरकारी अपडेट खोजें" : "Search sarkari updates"}
-          className="flex-1 bg-transparent outline-none text-slate-900 placeholder:text-slate-400 text-[15px] py-2.5 min-w-0"
+          placeholder={
+            lang === "hi"
+              ? "योजना या भर्ती लिखें — जैसे कन्या सुमंगला, SSC, रिजल्ट…"
+              : "Type a scheme or exam — e.g. Kanya Sumangala, SSC, result…"
+          }
+          aria-label={lang === "hi" ? "सरकारी जानकारी खोजें" : "Search government information"}
+          className="flex-1 bg-transparent outline-none text-[#17191C] placeholder:text-[#7A756B] text-sm sm:text-base py-2.5 min-w-0"
         />
         <button
           type="submit"
-          className="shrink-0 rounded-xl bg-blue-700 hover:bg-blue-800 text-white font-semibold text-sm px-5 py-3 transition shadow-sm"
+          className="shrink-0 rounded-[2px] bg-[#12315B] hover:bg-[#0C2342] text-white font-semibold text-sm px-5 sm:px-7 py-3 transition"
         >
           {lang === "hi" ? "खोजें" : "Search"}
         </button>
       </form>
 
       {open && trimmed.length >= 2 && (
-        <div className="absolute left-0 right-0 top-full mt-2 bg-white rounded-2xl shadow-2xl border border-slate-200 overflow-hidden z-50 text-left">
+        <div className="absolute left-0 right-0 top-full mt-1.5 bg-white rounded-[3px] border-2 border-[#17191C] overflow-hidden z-50 text-left">
           {visibleResults.length > 0 ? (
-            <div className="py-2 max-h-80 overflow-y-auto">
+            <div className="py-1 max-h-80 overflow-y-auto">
               {visibleResults.map((item) => {
                 const cat = getCategoryById(item.category);
                 return (
                   <Link
                     key={item.slug}
                     href={`/${lang}/${item.category}/${item.slug}`}
-                    className="block px-4 py-2.5 hover:bg-blue-50 transition border-b border-slate-50 last:border-0"
+                    className="block px-4 py-2.5 hover:bg-[#F2EFE8] border-b border-[#ECE8DF] last:border-0"
                   >
-                    <span className={`inline-block text-[10px] font-semibold px-2 py-0.5 rounded-full ring-1 ring-inset ${cat.badgeClass} mr-2`}>
-                      {catShort(cat, lang)}
+                    <span className="text-[11px] font-semibold text-[#12315B] mr-2">
+                      [{catShort(cat, lang)}]
                     </span>
-                    <span className="text-sm text-slate-800 font-medium line-clamp-1 inline">
+                    <span className="text-sm text-[#17191C] font-medium line-clamp-1 inline">
                       {lang === "hi" ? item.titleHi || item.originalTitle : item.originalTitle || item.titleEn}
                     </span>
                   </Link>
@@ -80,15 +84,15 @@ export function HeroSearch({ lang }: { lang: Lang }) {
               <button
                 type="button"
                 onMouseDown={() => handleSubmit()}
-                className="w-full text-left px-4 py-2.5 bg-slate-50 text-xs font-semibold text-blue-700 hover:bg-blue-50 flex items-center justify-between"
+                className="w-full text-left px-4 py-2.5 bg-[#F7F5F0] text-xs font-semibold text-[#12315B] hover:bg-[#EFECE5] flex items-center justify-between border-t border-[#DCD7CC]"
               >
-                <span>{lang === "hi" ? "सभी परिणाम देखें" : "See all search results"}</span>
+                <span>{lang === "hi" ? "सभी खोज परिणाम देखें" : "See all search results"}</span>
                 <ArrowRight className="w-3.5 h-3.5" />
               </button>
             </div>
           ) : (
-            <div className="px-4 py-4 text-sm text-slate-500">
-              {lang === "hi" ? "कोई परिणाम नहीं मिला — Enter दबाकर सभी श्रेणियां देखें।" : "No instant match — press Enter to search all pages."}
+            <div className="px-4 py-4 text-sm text-[#57534A]">
+              {lang === "hi" ? "कोई परिणाम नहीं मिला — Enter दबाकर सभी श्रेणियाँ देखें।" : "No instant match — press Enter to search all pages."}
             </div>
           )}
         </div>

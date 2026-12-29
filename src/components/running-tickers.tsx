@@ -1,5 +1,4 @@
 import Link from "next/link";
-import { BellRing, AlarmClock, ArrowUpRight } from "lucide-react";
 import { ALL_ITEMS } from "@/lib/data";
 import { getCategoryById, catShort } from "@/lib/categories";
 import { formatDate } from "@/lib/i18n";
@@ -9,11 +8,10 @@ import type { Lang, UpdateItem } from "@/lib/types";
 interface TickerEntry {
   key: string;
   href: string;
-  catBadge: string;
-  badgeClass: string;
+  catLabel: string;
   title: string;
   tagLabel: string;
-  pillText: string;
+  dateText: string;
   urgentLevel: "today" | "soon" | "normal";
 }
 
@@ -62,67 +60,52 @@ function buildHalf(entries: TickerEntry[]) {
   return out;
 }
 
-function renderTrack(half: { entry: TickerEntry; cloneOfEntry: boolean; key: string }[], idPrefix: string) {
+function renderHalf(
+  half: { entry: TickerEntry; cloneOfEntry: boolean; key: string }[],
+  idPrefix: string,
+  hidden: boolean
+) {
+  return (
+    <div className="ticker-half" aria-hidden={hidden ? "true" : undefined}>
+      {half.map(({ entry, cloneOfEntry, key }) => (
+        <Link
+          key={`${idPrefix}-${hidden ? "b" : "a"}-${key}`}
+          href={entry.href}
+          tabIndex={cloneOfEntry || hidden ? -1 : undefined}
+          className="inline-flex h-11 items-center gap-2.5 border-r border-[#E3DFD5] px-4 text-xs hover:bg-[#F2EFE8] transition whitespace-nowrap"
+        >
+          <span className="text-[11px] font-semibold text-[#12315B]">[{entry.catLabel}]</span>
+          <span className="max-w-[200px] sm:max-w-[320px] truncate font-medium text-[#17191C]">
+            {entry.title}
+          </span>
+          {entry.tagLabel && (
+            <span className="hidden md:inline text-[11px] text-[#6B665D]">{entry.tagLabel}</span>
+          )}
+          <span
+            className={`text-[11px] tabular-nums ${
+              entry.urgentLevel === "today"
+                ? "font-bold text-[#B4341B]"
+                : entry.urgentLevel === "soon"
+                  ? "font-semibold text-[#B4341B]"
+                  : "text-[#57534A]"
+            }`}
+          >
+            {entry.dateText}
+          </span>
+        </Link>
+      ))}
+    </div>
+  );
+}
+
+function renderTrack(
+  half: { entry: TickerEntry; cloneOfEntry: boolean; key: string }[],
+  idPrefix: string
+) {
   return (
     <div className="ticker-track">
-      <div className="ticker-half">
-        {half.map(({ entry, cloneOfEntry, key }) => (
-          <Link
-            key={`${idPrefix}-a-${key}`}
-            href={entry.href}
-            tabIndex={cloneOfEntry ? -1 : undefined}
-            className="mx-1.5 inline-flex h-8 items-center gap-2 rounded-full border border-slate-200 bg-white hover:border-blue-400 hover:bg-blue-50/70 px-3 text-xs shadow-2xs transition whitespace-nowrap"
-          >
-            <span className={`text-[10px] font-bold px-2 py-0.5 rounded-full ring-1 ring-inset ${entry.badgeClass}`}>
-              {entry.catBadge}
-            </span>
-            <span className="max-w-[220px] sm:max-w-[320px] truncate font-medium text-slate-800">{entry.title}</span>
-            {entry.tagLabel && (
-              <span className="hidden md:inline text-[10px] font-medium text-slate-500">{entry.tagLabel}</span>
-            )}
-            <span
-              className={`inline-flex items-center rounded-full px-2 py-0.5 text-[10px] font-bold ${
-                entry.urgentLevel === "today"
-                  ? "bg-red-100 text-red-700"
-                  : entry.urgentLevel === "soon"
-                    ? "bg-amber-100 text-amber-800"
-                    : "bg-blue-50 text-blue-700"
-              }`}
-            >
-              {entry.pillText}
-            </span>
-          </Link>
-        ))}
-      </div>
-      <div className="ticker-half" aria-hidden="true">
-        {half.map(({ entry, key }) => (
-          <Link
-            key={`${idPrefix}-b-${key}`}
-            href={entry.href}
-            tabIndex={-1}
-            className="mx-1.5 inline-flex h-8 items-center gap-2 rounded-full border border-slate-200 bg-white hover:border-blue-400 hover:bg-blue-50/70 px-3 text-xs shadow-2xs transition whitespace-nowrap"
-          >
-            <span className={`text-[10px] font-bold px-2 py-0.5 rounded-full ring-1 ring-inset ${entry.badgeClass}`}>
-              {entry.catBadge}
-            </span>
-            <span className="max-w-[220px] sm:max-w-[320px] truncate font-medium text-slate-800">{entry.title}</span>
-            {entry.tagLabel && (
-              <span className="hidden md:inline text-[10px] font-medium text-slate-500">{entry.tagLabel}</span>
-            )}
-            <span
-              className={`inline-flex items-center rounded-full px-2 py-0.5 text-[10px] font-bold ${
-                entry.urgentLevel === "today"
-                  ? "bg-red-100 text-red-700"
-                  : entry.urgentLevel === "soon"
-                    ? "bg-amber-100 text-amber-800"
-                    : "bg-blue-50 text-blue-700"
-              }`}
-            >
-              {entry.pillText}
-            </span>
-          </Link>
-        ))}
-      </div>
+      {renderHalf(half, idPrefix, false)}
+      {renderHalf(half, idPrefix, true)}
     </div>
   );
 }
@@ -139,33 +122,16 @@ export function RunningTickers({ lang }: { lang: Lang }) {
 
   const live = ALL_ITEMS.filter((i) => !i.isGuide);
 
-  // 1) Latest published items
   const byNewest = [...live].sort((a, b) => {
     const ta = Date.parse(a.publishedAt || a.fetchedAt || "") || 0;
     const tb = Date.parse(b.publishedAt || b.fetchedAt || "") || 0;
     return tb - ta;
   });
 
-  const latestEntries: TickerEntry[] = [];
-  const seenLatest = new Set<string>();
-  for (const item of byNewest) {
-    if (latestEntries.length >= 14) break;
-    if (seenLatest.has(item.slug)) continue;
-    seenLatest.add(item.slug);
-    const cat = getCategoryById(item.category);
-    latestEntries.push({
-      key: `l-${item.slug}`,
-      href: `/${lang}/${item.category}/${item.slug}`,
-      catBadge: catShort(cat, lang),
-      badgeClass: cat.badgeClass,
-      title: cleanItemTitle(item, lang),
-      tagLabel: "",
-      pillText: item.publishedAt ? formatDate(item.publishedAt, lang) : hi ? "नया अपडेट" : "New update",
-      urgentLevel: "normal",
-    });
-  }
+  const combined: TickerEntry[] = [];
+  const seen = new Set<string>();
 
-  // 2) Closing-soon (last date / urgent correction window) + upcoming exam dates
+  // First a handful of genuinely closing-soon items (strictly parsed dates only), then latest published
   interface ClosingCandidate {
     item: UpdateItem;
     iso: string;
@@ -175,11 +141,9 @@ export function RunningTickers({ lang }: { lang: Lang }) {
     customLabelHi?: string;
   }
   const closingCandidates: ClosingCandidate[] = [];
-  const seenClosing = new Set<string>();
 
   for (const item of live) {
     let picked: Omit<ClosingCandidate, "item"> | null = null;
-
     const lastIso = item.deadlineIso || parseExplicitIso(item.lastDate);
     if (lastIso && lastIso >= istToday) {
       picked = { iso: lastIso, daysLeft: daysBetween(istToday, lastIso), kind: "last" };
@@ -199,122 +163,78 @@ export function RunningTickers({ lang }: { lang: Lang }) {
         picked = { iso: examIso, daysLeft: daysBetween(istToday, examIso), kind: "exam" };
       }
     }
-
-    if (!picked || seenClosing.has(item.slug)) continue;
-    seenClosing.add(item.slug);
+    if (!picked || seen.has(item.slug)) continue;
+    seen.add(item.slug);
     closingCandidates.push({ item, ...picked });
   }
 
   closingCandidates.sort((a, b) => a.daysLeft - b.daysLeft || a.iso.localeCompare(b.iso));
 
-  const closingEntries: TickerEntry[] = closingCandidates.slice(0, 14).map((c) => {
+  for (const c of closingCandidates.slice(0, 5)) {
     const cat = getCategoryById(c.item.category);
-    let tagLabel = "";
-    let pillText = "";
-    let urgentLevel: TickerEntry["urgentLevel"] = "normal";
-
-    if (c.kind === "exam") {
-      tagLabel = hi ? "परीक्षा:" : "Exam:";
-      pillText = `${formatDate(c.iso, lang)} • ${
-        hi ? `${c.daysLeft} दिन` : `${c.daysLeft}d`
-      }`;
-      urgentLevel = c.daysLeft <= 5 ? "soon" : "normal";
-    } else {
-      tagLabel =
-        c.kind === "urgent"
+    const tagLabel =
+      c.kind === "exam"
+        ? hi
+          ? "परीक्षा"
+          : "Exam"
+        : c.kind === "urgent"
           ? hi
-            ? c.customLabelHi || "सुधार अंतिम तिथि:"
-            : c.customLabelEn || "Window closes:"
+            ? c.customLabelHi || "समय सीमा"
+            : c.customLabelEn || "Window closes"
           : hi
-            ? "अंतिम तिथि:"
-            : "Last date:";
-      if (c.daysLeft === 0) {
-        pillText = hi ? "आज अंतिम दिन" : "Closes Today";
-        urgentLevel = "today";
-      } else if (c.daysLeft === 1) {
-        pillText = hi ? "कल अंतिम दिन" : "1 Day Left";
-        urgentLevel = "today";
-      } else {
-        pillText = hi
-          ? `${formatDate(c.iso, lang)} • ${c.daysLeft} दिन बाकी`
-          : `${formatDate(c.iso, lang)} • ${c.daysLeft} days left`;
-        urgentLevel = c.daysLeft <= 7 ? "soon" : "normal";
-      }
-    }
-
-    return {
-      key: `c-${c.item.slug}-${c.iso}`,
+            ? "अंतिम तिथि"
+            : "Last date";
+    const dateText =
+      c.daysLeft === 0
+        ? hi
+          ? "आज अंतिम दिन"
+          : "Closes today"
+        : hi
+          ? `${formatDate(c.iso, lang)} (${c.daysLeft} दिन)`
+          : `${formatDate(c.iso, lang)} (${c.daysLeft}d)`;
+    combined.push({
+      key: `c-${c.item.slug}`,
       href: `/${lang}/${c.item.category}/${c.item.slug}`,
-      catBadge: catShort(cat, lang),
-      badgeClass: cat.badgeClass,
+      catLabel: catShort(cat, lang),
       title: cleanItemTitle(c.item, lang),
       tagLabel,
-      pillText,
-      urgentLevel,
-    };
-  });
+      dateText,
+      urgentLevel: c.daysLeft <= 2 ? "today" : "soon",
+    });
+  }
 
-  const latestHalf = buildHalf(latestEntries);
-  const closingHalf = buildHalf(closingEntries);
+  for (const item of byNewest) {
+    if (combined.length >= 16) break;
+    if (seen.has(item.slug)) continue;
+    seen.add(item.slug);
+    const cat = getCategoryById(item.category);
+    combined.push({
+      key: `l-${item.slug}`,
+      href: `/${lang}/${item.category}/${item.slug}`,
+      catLabel: catShort(cat, lang),
+      title: cleanItemTitle(item, lang),
+      tagLabel: "",
+      dateText: item.publishedAt ? formatDate(item.publishedAt, lang) : hi ? "नया" : "New",
+      urgentLevel: "normal",
+    });
+  }
+
+  const half = buildHalf(combined);
+  if (half.length === 0) return null;
 
   return (
-    <div className="space-y-3">
-      {/* Banner 1: Latest updates — moves left */}
-      {latestHalf.length > 0 && (
-        <div className="flex items-stretch h-12 rounded-2xl bg-white border border-blue-200 shadow-sm overflow-hidden">
-          <div className="shrink-0 flex items-center gap-2 bg-gradient-to-r from-[#0c1f4a] to-blue-700 text-white px-3 sm:px-4 z-10">
-            <BellRing className="w-4 h-4 text-amber-300 shrink-0" />
-            <div className="leading-tight">
-              <div className="text-xs font-bold whitespace-nowrap">
-                {hi ? "नवीनतम अपडेट" : "Latest Updates"}
-              </div>
-              <div className="hidden sm:block text-[9px] text-blue-100/80 whitespace-nowrap">
-                {hi ? "रुकने के लिए होवर करें" : "Hover to pause"}
-              </div>
-            </div>
-          </div>
-          <section aria-label={hi ? "नवीनतम सरकारी अपडेट रनिंग बैनर" : "Latest official updates running banner"} className="ticker-viewport bg-gradient-to-r from-blue-50/40 to-white">
-            {renderTrack(latestHalf, "latest")}
-          </section>
-        </div>
-      )}
-
-      {/* Banner 2: Last date / exam soon — moves right */}
-      {closingHalf.length > 0 && (
-        <div className="flex items-stretch h-12 rounded-2xl bg-white border border-amber-200 shadow-sm overflow-hidden">
-          <div className="shrink-0 flex items-center gap-2 bg-gradient-to-r from-red-600 to-amber-600 text-white px-3 sm:px-4 z-10">
-            <AlarmClock className="w-4 h-4 text-white shrink-0" />
-            <div className="leading-tight">
-              <div className="text-xs font-bold whitespace-nowrap">
-                {hi ? "अंतिम तिथि पास है" : "Closing Soon"}
-              </div>
-              <div className="hidden sm:block text-[9px] text-amber-50/90 whitespace-nowrap">
-                {hi ? "आवेदन / परीक्षा समय सीमा" : "Last date & exam dates"}
-              </div>
-            </div>
-          </div>
-          <section aria-label={hi ? "अंतिम तिथि पास अपडेट रनिंग बैनर" : "Closing soon deadlines running banner"} className="ticker-viewport ticker-reverse bg-gradient-to-r from-amber-50/50 to-white">
-            {renderTrack(closingHalf, "closing")}
-          </section>
-        </div>
-      )}
-
-      <div className="flex flex-wrap items-center justify-between gap-2 text-[11px] text-slate-500 px-1">
-        <span>
-          {hi
-            ? "पट्टी को रोकने के लिए उस पर माउस रखें या टैप/फोकस करें • सभी लिंक सीधे पूरी जानकारी वाले पेज पर जाते हैं"
-            : "Hover, focus or touch a banner to pause • Every link opens the full detail page"}
-        </span>
-        <span className="inline-flex items-center gap-2">
-          <Link href={`/${lang}/jobs`} className="inline-flex items-center gap-0.5 text-blue-700 hover:underline font-medium">
-            {hi ? "भर्ती" : "Jobs"} <ArrowUpRight className="w-3 h-3" />
-          </Link>
-          <span>•</span>
-          <Link href={`/${lang}/admit-cards`} className="inline-flex items-center gap-0.5 text-blue-700 hover:underline font-medium">
-            {hi ? "प्रवेश पत्र" : "Admit Cards"} <ArrowUpRight className="w-3 h-3" />
-          </Link>
+    <div className="flex items-stretch h-11 rounded-[3px] bg-white border border-[#C9C3B8] overflow-hidden">
+      <div className="shrink-0 flex items-center bg-[#12315B] text-white px-3 sm:px-4 z-10">
+        <span className="text-xs font-semibold whitespace-nowrap">
+          {hi ? "ताज़ा सूची" : "Live Feed"}
         </span>
       </div>
+      <section
+        aria-label={hi ? "नवीनतम सरकारी अपडेट सूची" : "Latest official updates feed"}
+        className="ticker-viewport !h-11 bg-white"
+      >
+        {renderTrack(half, "desk")}
+      </section>
     </div>
   );
 }

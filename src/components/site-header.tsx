@@ -3,10 +3,9 @@
 import { useState } from "react";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
-import { Search, Menu, X, ShieldCheck, Languages, Database } from "lucide-react";
-import { CATEGORIES, catShort } from "@/lib/categories";
+import { Search, Menu, X } from "lucide-react";
 import { INGEST_META } from "@/lib/data";
-import { formatDateTime, ui } from "@/lib/i18n";
+import { formatDateTime } from "@/lib/i18n";
 import type { Lang } from "@/lib/types";
 import { Logo } from "./logo";
 import { useSearchDialog } from "./search-dialog";
@@ -15,47 +14,42 @@ export function SiteHeader({ lang }: { lang: Lang }) {
   const pathname = usePathname() || `/${lang}`;
   const [mobileOpen, setMobileOpen] = useState(false);
   const { open } = useSearchDialog();
-  const t = ui(lang);
+  const hi = lang === "hi";
   const otherLang: Lang = lang === "en" ? "hi" : "en";
   const altPath = pathname.replace(/^\/(en|hi)/, `/${otherLang}`);
 
   const navItems = [
-    { href: `/${lang}`, label: t.home, exact: true },
-    ...CATEGORIES.slice(0, 5).map((c) => ({
-      href: `/${lang}/${c.slug}`,
-      label: catShort(c, lang),
-      exact: false,
-    })),
-    {
-      href: `/${lang}/notifications`,
-      label: lang === "hi" ? "सूचनाएं" : "Notifications",
-      exact: false,
-    },
+    { href: `/${lang}`, label: hi ? "होम" : "Home", exact: true },
+    { href: `/${lang}/jobs`, label: hi ? "नौकरी भर्ती" : "Jobs", exact: false },
+    { href: `/${lang}/results`, label: hi ? "रिजल्ट" : "Results", exact: false },
+    { href: `/${lang}/admit-cards`, label: hi ? "एडमिट कार्ड" : "Admit Cards", exact: false },
+    { href: `/${lang}/schemes`, label: hi ? "योजनाएँ" : "Schemes", exact: false },
+    { href: `/${lang}/exams`, label: hi ? "परीक्षा तिथि" : "Exams", exact: false },
+    { href: `/${lang}/notifications`, label: hi ? "सूचनाएँ" : "Notices", exact: false },
   ];
 
   return (
-    <header className="sticky top-0 z-40 bg-white/95 backdrop-blur-md shadow-sm">
-      <div className="tricolor-line" />
-      {/* Utility bar */}
-      <div className="bg-slate-950 text-slate-200 text-[11px] sm:text-xs">
+    <header className="sticky top-0 z-40 bg-[#F7F5F0] border-b-2 border-[#17191C]">
+      <div className="h-[3px] bg-[#12315B]" />
+      {/* Utility strip */}
+      <div className="bg-[#EFECE5] border-b border-[#DDD8CE] text-[#3F3B34] text-[11px] sm:text-xs">
         <div className="max-w-7xl mx-auto px-4 py-1.5 flex items-center justify-between gap-3">
-          <div className="flex items-center gap-2 min-w-0">
-            <span className="inline-flex items-center gap-1 text-amber-300 font-medium shrink-0">
-              <ShieldCheck className="w-3.5 h-3.5" />
-              {t.notGovt}
+          <p className="min-w-0 truncate">
+            <span className="inline-block w-1.5 h-1.5 bg-[#B4341B] mr-2 align-middle" aria-hidden="true" />
+            <strong className="font-semibold text-[#17191C]">
+              {hi ? "यह सरकारी वेबसाइट नहीं है — स्वतंत्र जानकारी पोर्टल" : "Not an official govt website — independent info portal"}
+            </strong>
+            <span className="hidden md:inline text-[#57534A]">
+              {hi ? " • जानकारी केवल आधिकारिक सरकारी स्रोतों से" : " • Sourced only from official government portals"}
             </span>
-            <span className="hidden md:inline text-slate-400 truncate">
-              • {lang === "hi" ? "जानकारी केवल आधिकारिक स्रोतों से" : "Data sourced directly from official portals only"}
-            </span>
-          </div>
+          </p>
           <div className="flex items-center gap-3 shrink-0">
             <Link
               href={`/${lang}/sources`}
-              className="hidden sm:inline-flex items-center gap-1.5 text-emerald-300 hover:text-emerald-200 transition"
+              className="hidden sm:inline text-[#57534A] hover:text-[#12315B] tabular-nums"
             >
-              <Database className="w-3.5 h-3.5" />
-              <span>{t.checkAgain}</span>
-              <span>{formatDateTime(INGEST_META.lastRunAt, lang)}</span>
+              {hi ? "अंतिम सिंक: " : "Last sync: "}
+              {formatDateTime(INGEST_META.lastRunAt, lang)}
             </Link>
             <Link
               href={altPath}
@@ -68,33 +62,30 @@ export function SiteHeader({ lang }: { lang: Lang }) {
                   // ignore cookie errors in restricted contexts
                 }
               }}
-              className="inline-flex items-center gap-1 px-2 py-0.5 rounded bg-white/10 hover:bg-white/20 text-white font-semibold transition"
+              className="inline-flex items-center px-2.5 py-0.5 rounded-[3px] bg-white border border-[#12315B]/40 text-[#12315B] font-semibold text-xs hover:bg-[#12315B] hover:text-white transition"
             >
-              <Languages className="w-3.5 h-3.5" />
               {otherLang === "hi" ? "हिन्दी" : "English"}
             </Link>
           </div>
         </div>
       </div>
 
-      {/* Main nav */}
+      {/* Masthead + nav */}
       <div className="max-w-7xl mx-auto px-4">
-        <div className="flex items-center justify-between h-16 gap-4">
+        <div className="flex items-center justify-between min-h-[76px] py-2 gap-4">
           <Logo lang={lang} />
 
-          <nav className="hidden lg:flex items-center gap-1" aria-label="Main categories">
+          <nav className="hidden lg:flex items-stretch self-stretch gap-0.5" aria-label={hi ? "मुख्य श्रेणियाँ" : "Main categories"}>
             {navItems.map((item) => {
-              const active = item.exact
-                ? pathname === item.href
-                : pathname.startsWith(item.href);
+              const active = item.exact ? pathname === item.href : pathname.startsWith(item.href);
               return (
                 <Link
                   key={item.href}
                   href={item.href}
-                  className={`px-3 py-2 rounded-lg text-sm font-semibold transition ${
+                  className={`flex items-center px-3 text-[14px] font-semibold border-b-[3px] transition ${
                     active
-                      ? "bg-blue-50 text-blue-700"
-                      : "text-slate-700 hover:bg-slate-100 hover:text-blue-700"
+                      ? "border-[#12315B] text-[#12315B]"
+                      : "border-transparent text-[#17191C] hover:text-[#12315B] hover:border-[#12315B]/40"
                   }`}
                 >
                   {item.label}
@@ -103,50 +94,55 @@ export function SiteHeader({ lang }: { lang: Lang }) {
             })}
           </nav>
 
-          <div className="flex items-center gap-2">
+          <div className="flex items-center gap-2 shrink-0">
             <button
               type="button"
               onClick={() => open()}
-              className="flex items-center gap-2 px-3 py-2 rounded-xl bg-slate-100 hover:bg-slate-200 text-slate-700 text-sm font-medium transition"
-              aria-label={lang === "hi" ? "खोज खोलें" : "Open search"}
+              className="flex items-center gap-2 px-3 py-2 rounded-[3px] bg-white hover:bg-[#EFECE5] border border-[#C9C3B8] text-[#17191C] text-sm font-medium transition"
+              aria-label={hi ? "खोज खोलें" : "Open search"}
             >
-              <Search className="w-4 h-4" />
-              <span className="hidden sm:inline">{lang === "hi" ? "खोजें" : "Search"}</span>
-              <kbd className="hidden xl:inline-block text-[10px] px-1.5 py-0.5 rounded bg-white border border-slate-300 text-slate-500 font-mono">
+              <Search className="w-4 h-4 text-[#12315B]" />
+              <span className="hidden sm:inline">{hi ? "खोजें" : "Search"}</span>
+              <kbd className="hidden xl:inline-block text-[10px] px-1.5 py-0.5 rounded-[2px] bg-[#F7F5F0] border border-[#DCD7CC] text-[#57534A] font-mono">
                 ⌘K
               </kbd>
             </button>
             <button
               type="button"
               onClick={() => setMobileOpen((v) => !v)}
-              className="lg:hidden p-2 rounded-xl text-slate-700 hover:bg-slate-100"
-              aria-label="Toggle menu"
+              className="lg:hidden p-2 rounded-[3px] border border-[#C9C3B8] bg-white text-[#17191C] hover:bg-[#EFECE5]"
+              aria-label={hi ? "मेन्यू खोलें या बंद करें" : "Toggle menu"}
               aria-expanded={mobileOpen}
             >
-              {mobileOpen ? <X className="w-6 h-6" /> : <Menu className="w-6 h-6" />}
+              {mobileOpen ? <X className="w-5 h-5" /> : <Menu className="w-5 h-5" />}
             </button>
           </div>
         </div>
       </div>
 
       {mobileOpen && (
-        <div className="lg:hidden border-t border-slate-200 bg-white px-4 py-3 space-y-1 shadow-lg">
-          {navItems.map((item) => (
-            <Link
-              key={item.href}
-              href={item.href}
-              onClick={() => setMobileOpen(false)}
-              className="block px-3 py-2.5 rounded-xl text-sm font-semibold text-slate-800 hover:bg-blue-50 hover:text-blue-700"
-            >
-              {item.label}
+        <div className="lg:hidden border-t border-[#DCD7CC] bg-[#F7F5F0]">
+          <nav className="max-w-7xl mx-auto px-4 py-2 grid grid-cols-2 gap-0" aria-label="Mobile categories">
+            {navItems.map((item) => (
+              <Link
+                key={item.href}
+                href={item.href}
+                onClick={() => setMobileOpen(false)}
+                className="block px-3 py-3 text-sm font-semibold text-[#17191C] border-b border-[#E7E2D8] hover:text-[#12315B]"
+              >
+                {item.label}
+              </Link>
+            ))}
+          </nav>
+          <div className="max-w-7xl mx-auto px-4 pb-3 pt-1 flex flex-wrap gap-x-5 gap-y-2 text-xs text-[#57534A]">
+            <Link href={`/${lang}/sources`} onClick={() => setMobileOpen(false)} className="underline">
+              {hi ? "स्रोतों की स्थिति" : "Source status"}
             </Link>
-          ))}
-          <div className="pt-2 border-t border-slate-100 flex flex-wrap gap-2 text-xs text-slate-600">
-            <Link href={`/${lang}/notifications`} onClick={() => setMobileOpen(false)} className="px-3 py-2 rounded-lg bg-slate-50">
-              {lang === "hi" ? "सरकारी सूचनाएं" : "Govt Notifications"}
+            <Link href={`/${lang}/about`} onClick={() => setMobileOpen(false)} className="underline">
+              {hi ? "हमारे बारे में" : "About us"}
             </Link>
-            <Link href={`/${lang}/sources`} onClick={() => setMobileOpen(false)} className="px-3 py-2 rounded-lg bg-slate-50">
-              {t.sourcesStatus}
+            <Link href={`/${lang}/disclaimer`} onClick={() => setMobileOpen(false)} className="underline">
+              {hi ? "अस्वीकरण" : "Disclaimer"}
             </Link>
           </div>
         </div>

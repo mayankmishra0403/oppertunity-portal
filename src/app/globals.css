@@ -1,15 +1,20 @@
 @import "tailwindcss";
 
 :root {
-  --brand-navy: #0c1f4a;
+  --brand-navy: #12315b;
   --brand-blue: #1d4ed8;
   --brand-indigo: #3730a3;
-  --surface-bg: #f4f6fb;
+  --surface-bg: #f7f5f0;
+  --rule: #dcd7cc;
+  --ink: #17191c;
+  --ink-muted: #57534a;
+  --vermilion: #b4341b;
+  --official-green: #1b6b43;
 }
 
 @theme inline {
   --color-background: var(--surface-bg);
-  --color-foreground: #0f172a;
+  --color-foreground: #17191c;
   --color-brand-navy: var(--brand-navy);
   --color-brand-blue: var(--brand-blue);
   --font-sans: var(--font-noto-sans), var(--font-noto-devanagari), ui-sans-serif, system-ui, sans-serif;
@@ -22,7 +27,7 @@ html {
 
 body {
   background-color: var(--surface-bg);
-  color: #0f172a;
+  color: #17191c;
   font-family: var(--font-noto-sans), var(--font-noto-devanagari), ui-sans-serif, system-ui, -apple-system, sans-serif;
 }
 
@@ -30,41 +35,29 @@ body {
   font-family: var(--font-noto-devanagari), var(--font-noto-sans), sans-serif;
 }
 
-.tricolor-line {
-  height: 4px;
-  background: linear-gradient(
-    90deg,
-    #f97316 0%,
-    #fb923c 30%,
-    #f8fafc 48%,
-    #e2e8f0 52%,
-    #16a34a 70%,
-    #15803d 100%
-  );
+/* Editorial serif headings: Tiro Devanagari (true 400, no synthetic bold) on Hindi, Noto Serif on English */
+.serif-latin {
+  font-family: var(--font-noto-serif), Georgia, "Times New Roman", serif;
 }
 
-.hero-pattern {
-  background-image:
-    radial-gradient(circle at 15% 20%, rgba(59, 130, 246, 0.28) 0%, transparent 45%),
-    radial-gradient(circle at 85% 80%, rgba(249, 115, 22, 0.18) 0%, transparent 45%),
-    radial-gradient(circle at 60% 10%, rgba(99, 102, 241, 0.2) 0%, transparent 40%);
+.serif-heading {
+  font-synthesis: none;
+}
+
+html[lang="hi"] .serif-heading {
+  font-family: var(--font-tiro-devanagari), var(--font-noto-devanagari), Georgia, serif;
+  font-weight: 400;
+}
+
+html[lang="en"] .serif-heading {
+  font-family: var(--font-noto-serif), Georgia, "Times New Roman", serif;
+  font-weight: 600;
 }
 
 .custom-scrollbar::-webkit-scrollbar {
   width: 6px;
   height: 6px;
 }
-.custom-scrollbar::-webkit-scrollbar-track {
-  background: transparent;
-}
-.custom-scrollbar::-webkit-scrollbar-thumb {
-  background: #cbd5e1;
-  border-radius: 999px;
-}
-.custom-scrollbar::-webkit-scrollbar-thumb:hover {
-  background: #94a3b8;
-}
-
 @keyframes badgePulse {
   0%, 100% { opacity: 1; }
   50% { opacity: 0.72; }
@@ -73,11 +66,22 @@ body {
   animation: badgePulse 2s ease-in-out infinite;
 }
 
-/* Running marquee banners — server-rendered links, zero client JS required */
+.custom-scrollbar::-webkit-scrollbar-track {
+  background: transparent;
+}
+.custom-scrollbar::-webkit-scrollbar-thumb {
+  background: #c9c3b8;
+  border-radius: 3px;
+}
+.custom-scrollbar::-webkit-scrollbar-thumb:hover {
+  background: #a39c8f;
+}
+
+/* Running marquee banner — server-rendered links, zero client JS required */
 .ticker-viewport {
   position: relative;
   overflow: hidden;
-  height: 3rem; /* fixed reserved height -> zero CLS */
+  height: 2.75rem; /* fixed reserved height -> zero CLS */
   flex: 1 1 0%;
   min-width: 0;
 }
@@ -87,7 +91,7 @@ body {
   align-items: center;
   height: 100%;
   will-change: transform;
-  animation: ticker-left 68s linear infinite;
+  animation: ticker-left 72s linear infinite;
 }
 .ticker-half {
   display: flex;

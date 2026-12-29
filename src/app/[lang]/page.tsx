@@ -1,40 +1,13 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import {
-  ArrowRight,
-  ArrowUpRight,
-  Database,
-  Globe,
-  Layers,
-  RefreshCw,
-  ShieldCheck,
-  ExternalLink,
-  Sparkles,
-  Flame,
-  BellRing,
-  Users,
-  FileCheck2,
-  CalendarClock,
-  BookOpenCheck,
-  ShieldAlert,
-} from "lucide-react";
-import { CATEGORIES, catDesc, catName, catShort } from "@/lib/categories";
-import {
-  ALL_ITEMS,
-  INGEST_META,
-  getCategoryCount,
-  getItemsByCategory,
-} from "@/lib/data";
+import { ArrowRight, ExternalLink } from "lucide-react";
+import { INGEST_META, getItemsByCategory } from "@/lib/data";
 import { GUIDES, OFFICIAL_PORTAL_LINKS } from "@/lib/guides";
-import { SITE_URL, formatDateTime, ui } from "@/lib/i18n";
-import { buildPageMetadata } from "@/lib/seo";
-import type { Lang } from "@/lib/types";
-import { CategoryIcon } from "@/components/category-icon";
+import { SITE_URL, formatDate, ui } from "@/lib/i18n";
+import { buildPageMetadata, cleanItemTitle } from "@/lib/seo";
+import type { CategoryId, Lang } from "@/lib/types";
 import { HeroSearch } from "@/components/hero-search";
-import { BoardColumn } from "@/components/board-grid";
-import { UpdateCard } from "@/components/update-row";
 import { AdSlot } from "@/components/ad-slot";
-import { TrendingCard, OfficialPortalsCard, TrustCard } from "@/components/sidebar-widgets";
 import { RunningTickers } from "@/components/running-tickers";
 import { OfficialSocialVideos } from "@/components/official-social-videos";
 
@@ -61,60 +34,388 @@ export async function generateMetadata({
   });
 }
 
+const MONTH_SHORT: Record<string, string> = {
+  jan: "01", feb: "02", mar: "03", apr: "04", may: "05", jun: "06",
+  jul: "07", aug: "08", sep: "09", oct: "10", nov: "11", dec: "12",
+};
+
+/** Strict date parsing only — never guess a deadline from vague text. */
+function parseExplicitIso(raw?: string): string | null {
+  if (!raw) return null;
+  const s = raw.trim();
+  const iso = s.match(/^(\d{4})-(\d{2})-(\d{2})$/);
+  if (iso) return `${iso[1]}-${iso[2]}-${iso[3]}`;
+  const isoInText = s.match(/\b(20\d{2})-(\d{2})-(\d{2})\b/);
+  if (isoInText) return `${isoInText[1]}-${isoInText[2]}-${isoInText[3]}`;
+  const dmy = s.match(/\b(\d{1,2})[./-](\d{1,2})[./-](20\d{2})\b/);
+  if (dmy) {
+    const dd = Number(dmy[1]);
+    const mm = Number(dmy[2]);
+    if (dd >= 1 && dd <= 31 && mm >= 1 && mm <= 12) {
+      return `${dmy[3]}-${dmy[2].padStart(2, "0")}-${dmy[1].padStart(2, "0")}`;
+    }
+  }
+  const dMon = s.match(/\b(\d{1,2})\s*[-/\s]\s*([A-Za-z]{3})[a-z]*\s*[-/\s]\s*(20\d{2})\b/);
+  if (dMon) {
+    const mm = MONTH_SHORT[dMon[2].slice(0, 3).toLowerCase()];
+    if (mm) return `${dMon[3]}-${mm}-${dMon[1].padStart(2, "0")}`;
+  }
+  return null;
+}
+
+function daysBetween(fromIso: string, toIso: string): number {
+  return Math.round(
+    (Date.parse(`${toIso}T00:00:00Z`) - Date.parse(`${fromIso}T00:00:00Z`)) / 86400000
+  );
+}
+
+function sourceDomain(url: string): string {
+  try {
+    return new URL(url).hostname.replace(/^www\./, "");
+  } catch {
+    return url;
+  }
+}
+
 export default async function HomePage({ params }: { params: Promise<{ lang: string }> }) {
   const { lang: raw } = await params;
   const lang: Lang = raw === "hi" ? "hi" : "en";
   const hi = lang === "hi";
   const t = ui(lang);
 
-  const liveCount = ALL_ITEMS.filter((i) => !i.isGuide).length;
-  const okFeeds = INGEST_META.sources.filter((s) => s.status === "ok").length;
-  const jobs = getItemsByCategory("jobs", { includeGuides: false });
-  const results = getItemsByCategory("results", { includeGuides: false });
-  const admitCards = getItemsByCategory("admit-cards", { includeGuides: false });
-  const schemes = getItemsByCategory("schemes", { includeGuides: false });
-  const exams = getItemsByCategory("exams", { includeGuides: false });
-  const notifications = getItemsByCategory("notifications", { includeGuides: false });
-  const latestFeed = getItemsByCategory("all", { includeGuides: false, limit: 8 });
+  const istToday = new Intl.DateTimeFormat("en-CA", {
+    timeZone: "Asia/Kolkata",
+    year: "numeric",
+    month: "2-digit",
+    day: "2-digit",
+  }).format(new Date());
 
-  const FEATURED_SLUGS = [
-    "cm-kamal-yojana-apply-status-guide",
-    "ayushman-card-drive-vay-vandana-50-crore",
-    "ayushman-bharat-pmjay-card-guide",
-  ];
-  const otherSchemeGuides = GUIDES.filter((g) => g.category === "schemes" && !FEATURED_SLUGS.includes(g.slug)).slice(0, 4);
-
-  // Point popular links to real, indexable landing pages / evergreen guides (not noindex search URLs)
-  const guideLink = (slug: string, fallbackCat: string) => {
+  const guideHref = (slug: string, fallback: CategoryId = "schemes"): string => {
     const g = GUIDES.find((x) => x.slug === slug);
-    return g ? `/${lang}/${g.category}/${g.slug}` : `/${lang}/${fallbackCat}`;
+    return g ? `/${lang}/${g.category}/${g.slug}` : `/${lang}/${fallback}`;
   };
-  const popularHi = [
-    { label: "CM कमल योजना", href: guideLink("cm-kamal-yojana-apply-status-guide", "schemes") },
-    { label: "आयुष्मान कार्ड मुहिम", href: guideLink("ayushman-card-drive-vay-vandana-50-crore", "schemes") },
-    { label: "NTA प्रवेश पत्र", href: `/${lang}/admit-cards` },
-    { label: "UPSC परिणाम", href: `/${lang}/results` },
-    { label: "SBI भर्ती", href: `/${lang}/jobs` },
-    { label: "उत्तर कुंजी", href: `/${lang}/exams` },
-  ];
-  const popularEn = [
-    { label: "CM Kamal Yojana", href: guideLink("cm-kamal-yojana-apply-status-guide", "schemes") },
-    { label: "Ayushman Card Drive", href: guideLink("ayushman-card-drive-vay-vandana-50-crore", "schemes") },
-    { label: "NTA Admit Card", href: `/${lang}/admit-cards` },
-    { label: "UPSC Result", href: `/${lang}/results` },
-    { label: "SBI Jobs", href: `/${lang}/jobs` },
-    { label: "Answer Key", href: `/${lang}/exams` },
-  ];
-  const popular = lang === "hi" ? popularHi : popularEn;
 
-  const jumpLinks = [
-    { href: "#live-banners", label: hi ? "लाइव रनिंग बैनर" : "Live Banners", icon: <BellRing className="w-3.5 h-3.5" /> },
-    { href: "#trending-yojana", label: hi ? "ट्रेंडिंग योजनाएं" : "Trending Schemes", icon: <Flame className="w-3.5 h-3.5" /> },
-    { href: "#categories", label: hi ? "6 श्रेणियाँ" : "6 Categories", icon: <Layers className="w-3.5 h-3.5" /> },
-    { href: "#board", label: hi ? "सरकारी बोर्ड" : "Sarkari Board", icon: <Sparkles className="w-3.5 h-3.5" /> },
-    { href: "#video-social", label: hi ? "वीडियो, न्यूज़ और सोशल" : "Videos, News & Social", icon: <Globe className="w-3.5 h-3.5" /> },
-    { href: "#latest-updates", label: hi ? "नवीनतम अपडेट" : "Latest Updates", icon: <RefreshCw className="w-3.5 h-3.5" /> },
-    { href: "#portals", label: hi ? "आधिकारिक पोर्टल" : "Official Portals", icon: <ShieldCheck className="w-3.5 h-3.5" /> },
+  const kanyaGuide = GUIDES.find((g) => g.slug === "mukhyamantri-kanya-sumangala-yojana-guide");
+  const kanyaTable = kanyaGuide?.stageTable;
+
+  const jobs = getItemsByCategory("jobs", { includeGuides: false, limit: 3 });
+  const results = getItemsByCategory("results", { includeGuides: false, limit: 3 });
+  const admitCards = getItemsByCategory("admit-cards", { includeGuides: false, limit: 3 });
+  const exams = getItemsByCategory("exams", { includeGuides: false, limit: 3 });
+  const notifications = getItemsByCategory("notifications", { includeGuides: false, limit: 3 });
+
+  const latestLedger = getItemsByCategory("all", { includeGuides: false })
+    .sort((a, b) => {
+      const ta = Date.parse(a.publishedAt || a.fetchedAt || "") || 0;
+      const tb = Date.parse(b.publishedAt || b.fetchedAt || "") || 0;
+      return tb - ta;
+    })
+    .slice(0, 10);
+
+  const closingSoon = getItemsByCategory("all", { includeGuides: false })
+    .map((item) => {
+      const rawIso = item.deadlineIso || parseExplicitIso(item.lastDate);
+      const iso = rawIso && /^\d{4}-\d{2}-\d{2}$/.test(rawIso) ? rawIso : null;
+      if (!iso || iso < istToday) return null;
+      return { item, iso, daysLeft: daysBetween(istToday, iso) };
+    })
+    .filter((x): x is { item: (typeof latestLedger)[number]; iso: string; daysLeft: number } => x !== null)
+    .sort((a, b) => a.daysLeft - b.daysLeft || a.iso.localeCompare(b.iso))
+    .filter(
+      (entry, idx, arr) =>
+        arr.findIndex((other) => other.item.slug === entry.item.slug) === idx
+    )
+    .slice(0, 7);
+
+  const CAT_LABEL: Record<CategoryId, { hi: string; en: string }> = {
+    jobs: { hi: "नौकरी", en: "Job" },
+    results: { hi: "रिजल्ट", en: "Result" },
+    "admit-cards": { hi: "एडमिट कार्ड", en: "Admit Card" },
+    schemes: { hi: "योजना", en: "Scheme" },
+    exams: { hi: "परीक्षा", en: "Exam" },
+    notifications: { hi: "विज्ञप्ति", en: "Notice" },
+  };
+
+  const popularLinks = [
+    {
+      label: hi ? "कन्या सुमंगला ₹25,000 नियम" : "Kanya Sumangala ₹25,000 rules",
+      href: guideHref("mukhyamantri-kanya-sumangala-yojana-guide"),
+    },
+    {
+      label: hi ? "CM कमल योजना (UP)" : "CM Kamal Yojana (UP)",
+      href: guideHref("cm-kamal-yojana-apply-status-guide"),
+    },
+    {
+      label: hi ? "आयुष्मान कार्ड कैसे बनवाएँ" : "How to get Ayushman Card",
+      href: guideHref("ayushman-card-drive-vay-vandana-50-crore"),
+    },
+    {
+      label: hi ? "प्रवेश पत्र (एडमिट कार्ड)" : "Admit cards",
+      href: `/${lang}/admit-cards`,
+    },
+    {
+      label: hi ? "सरकारी रिजल्ट" : "Sarkari results",
+      href: `/${lang}/results`,
+    },
+    {
+      label: hi ? "नई भर्तियाँ" : "Latest jobs",
+      href: `/${lang}/jobs`,
+    },
+  ];
+
+  const directPortals = [
+    {
+      label: hi ? "कन्या सुमंगला पोर्टल (UP)" : "Kanya Sumangala Portal (UP)",
+      domain: "mksy.up.gov.in",
+      url: "https://mksy.up.gov.in/women_welfare/",
+    },
+    {
+      label: hi ? "CM कमल योजना (UP)" : "CM Kamal Portal (UP)",
+      domain: "cmkamal.up.gov.in",
+      url: "https://cmkamal.up.gov.in/",
+    },
+    {
+      label: hi ? "आयुष्मान कार्ड बनवाएँ" : "Ayushman Card Portal",
+      domain: "beneficiary.nha.gov.in",
+      url: "https://beneficiary.nha.gov.in/",
+    },
+    {
+      label: hi ? "SSC भर्ती पोर्टल" : "SSC Recruitment Portal",
+      domain: "ssc.gov.in",
+      url: "https://ssc.gov.in/",
+    },
+    {
+      label: hi ? "UPSC परीक्षा पोर्टल" : "UPSC Exam Portal",
+      domain: "upsc.gov.in",
+      url: "https://upsc.gov.in/",
+    },
+    {
+      label: hi ? "NTA परीक्षा पोर्टल" : "NTA Exam Portal",
+      domain: "nta.ac.in",
+      url: "https://nta.ac.in/",
+    },
+  ];
+
+  const taskBlocks: {
+    num: string;
+    titleHi: string;
+    titleEn: string;
+    descHi: string;
+    descEn: string;
+    links: { label: string; href: string }[];
+    moreLabelHi: string;
+    moreLabelEn: string;
+    moreHref: string;
+  }[] = [
+    {
+      num: "01",
+      titleHi: "नौकरी के लिए आवेदन करना है",
+      titleEn: "I want to apply for a job",
+      descHi: "नई सरकारी भर्ती की सूचना, अंतिम तारीख और फॉर्म भरने का तरीका देखें।",
+      descEn: "See latest vacancies, closing dates and how to apply.",
+      links: [
+        ...jobs.map((i) => ({
+          label: cleanItemTitle(i, lang),
+          href: `/${lang}/${i.category}/${i.slug}`,
+        })),
+        {
+          label: hi ? "UPSC आवेदन पोर्टल गाइड" : "UPSC Application Portal Guide",
+          href: guideHref("upsc-official-application-portal-guide", "jobs"),
+        },
+      ],
+      moreLabelHi: "सभी सरकारी भर्तियाँ",
+      moreLabelEn: "All government jobs",
+      moreHref: `/${lang}/jobs`,
+    },
+    {
+      num: "02",
+      titleHi: "परीक्षा का रिजल्ट देखना है",
+      titleEn: "I want to check my exam result",
+      descHi: "परीक्षा परिणाम, मेरिट लिस्ट और स्कोरकार्ड के आधिकारिक लिंक यहाँ हैं।",
+      descEn: "Official result, merit list and scorecard links.",
+      links: [
+        ...results.map((i) => ({
+          label: cleanItemTitle(i, lang),
+          href: `/${lang}/${i.category}/${i.slug}`,
+        })),
+        {
+          label: hi ? "NTA रिजल्ट कहाँ देखें — गाइड" : "Where to check NTA results — guide",
+          href: guideHref("nta-official-results-guide", "results"),
+        },
+      ],
+      moreLabelHi: "सभी सरकारी रिजल्ट",
+      moreLabelEn: "All exam results",
+      moreHref: `/${lang}/results`,
+    },
+    {
+      num: "03",
+      titleHi: "एडमिट कार्ड डाउनलोड करना है",
+      titleEn: "I want to download an admit card",
+      descHi: "प्रवेश पत्र, हॉल टिकट और परीक्षा शहर सूचना के लिंक।",
+      descEn: "Hall tickets, admit cards and exam city intimation links.",
+      links: [
+        ...admitCards.map((i) => ({
+          label: cleanItemTitle(i, lang),
+          href: `/${lang}/${i.category}/${i.slug}`,
+        })),
+        {
+          label: hi ? "NTA एडमिट कार्ड डाउनलोड करने का तरीका" : "How to download NTA admit card",
+          href: guideHref("how-to-download-nta-admit-card", "admit-cards"),
+        },
+      ],
+      moreLabelHi: "सभी प्रवेश पत्र",
+      moreLabelEn: "All admit cards",
+      moreHref: `/${lang}/admit-cards`,
+    },
+    {
+      num: "04",
+      titleHi: "किसी योजना का पैसा या कार्ड चाहिए",
+      titleEn: "I need a government scheme benefit",
+      descHi: "पात्रता, कितना पैसा मिलेगा और कहाँ आवेदन करना है — सरल भाषा में गाइड।",
+      descEn: "Eligibility, benefit amount and official application steps.",
+      links: [
+        {
+          label: hi ? "कन्या सुमंगला योजना — ₹25,000 के 6 चरण" : "Kanya Sumangala — 6 stages of ₹25,000",
+          href: guideHref("mukhyamantri-kanya-sumangala-yojana-guide"),
+        },
+        {
+          label: hi ? "CM कमल योजना — आवेदन व स्टेटस" : "CM Kamal Yojana — apply & status",
+          href: guideHref("cm-kamal-yojana-apply-status-guide"),
+        },
+        {
+          label: hi ? "PM किसान — किस्त, eKYC और पंजीकरण" : "PM-Kisan — instalment, eKYC & registration",
+          href: guideHref("pm-kisan-samman-nidhi-guide"),
+        },
+        {
+          label: hi ? "आयुष्मान कार्ड — पात्रता और मुफ़्त कार्ड" : "Ayushman Card — eligibility & free card",
+          href: guideHref("ayushman-bharat-pmjay-card-guide"),
+        },
+      ],
+      moreLabelHi: "सभी सरकारी योजनाएँ",
+      moreLabelEn: "All government schemes",
+      moreHref: `/${lang}/schemes`,
+    },
+    {
+      num: "05",
+      titleHi: "परीक्षा की तारीख या उत्तर कुंजी चाहिए",
+      titleEn: "I need exam dates or answer keys",
+      descHi: "परीक्षा कार्यक्रम, आवेदन करेक्शन विंडो और उत्तर कुंजी की सूचनाएँ।",
+      descEn: "Exam schedules, correction windows and answer key notices.",
+      links: [
+        ...exams.map((i) => ({
+          label: cleanItemTitle(i, lang),
+          href: `/${lang}/${i.category}/${i.slug}`,
+        })),
+        {
+          label: hi ? "IBPS बैंक भर्ती पोर्टल गाइड" : "IBPS Bank Recruitment Guide",
+          href: guideHref("ibps-official-recruitment-guide", "jobs"),
+        },
+      ],
+      moreLabelHi: "सभी परीक्षा सूचनाएँ",
+      moreLabelEn: "All exam notices",
+      moreHref: `/${lang}/exams`,
+    },
+    {
+      num: "06",
+      titleHi: "सरकारी विज्ञप्ति और नियम पढ़ने हैं",
+      titleEn: "I want official notices and rules",
+      descHi: "मंत्रालयों और सरकार की आधिकारिक विज्ञप्तियाँ, शासनादेश और घोषणाएँ।",
+      descEn: "Ministry press releases, government orders and circulars.",
+      links: [
+        ...notifications.map((i) => ({
+          label: cleanItemTitle(i, lang),
+          href: `/${lang}/${i.category}/${i.slug}`,
+        })),
+        {
+          label: hi ? "myScheme से अपनी योजना खोजें — गाइड" : "Find schemes on myScheme — guide",
+          href: guideHref("myscheme-official-portal-guide", "schemes"),
+        },
+      ],
+      moreLabelHi: "सभी सरकारी सूचनाएँ",
+      moreLabelEn: "All official notifications",
+      moreHref: `/${lang}/notifications`,
+    },
+  ];
+
+  const schemeGuideIndex = [
+    {
+      slug: "mukhyamantri-kanya-sumangala-yojana-guide",
+      hi: "कन्या सुमंगला योजना — ₹25,000 नियम, आयु व आय प्रमाण पत्र",
+      en: "Kanya Sumangala Yojana — ₹25,000 rules, age & income certificate",
+    },
+    {
+      slug: "cm-kamal-yojana-apply-status-guide",
+      hi: "CM कमल योजना — आवेदन, पात्रता और स्टेटस",
+      en: "CM Kamal Yojana — apply, eligibility and status",
+    },
+    {
+      slug: "ayushman-card-drive-vay-vandana-50-crore",
+      hi: "आयुष्मान कार्ड मुहिम और वाय वंदना योजना",
+      en: "Ayushman Card Drive and Vay Vandana scheme",
+    },
+    {
+      slug: "ayushman-bharat-pmjay-card-guide",
+      hi: "आयुष्मान भारत (PMJAY) कार्ड कैसे बनवाएँ",
+      en: "How to get an Ayushman Bharat (PMJAY) card",
+    },
+    {
+      slug: "pm-kisan-samman-nidhi-guide",
+      hi: "PM किसान सम्मान निधि — किस्त और eKYC",
+      en: "PM-Kisan Samman Nidhi — instalments and eKYC",
+    },
+    {
+      slug: "pm-awas-yojana-urban-guide",
+      hi: "प्रधानमंत्री आवास योजना (शहरी)",
+      en: "Pradhan Mantri Awas Yojana (Urban)",
+    },
+    {
+      slug: "pm-ujjwala-yojana-guide",
+      hi: "उज्ज्वला गैस कनेक्शन योजना",
+      en: "PM Ujjwala Yojana (LPG connection)",
+    },
+    {
+      slug: "national-scholarship-portal-guide",
+      hi: "राष्ट्रीय छात्रवृत्ति पोर्टल (NSP) — आवेदन व OTR",
+      en: "National Scholarship Portal (NSP) — apply & OTR",
+    },
+    {
+      slug: "e-shram-card-registration-guide",
+      hi: "ई-श्रम कार्ड रजिस्ट्रेशन (असंगठित मजदूर)",
+      en: "e-Shram Card Registration (unorganised workers)",
+    },
+    {
+      slug: "mgnrega-job-card-guide",
+      hi: "मनरेगा जॉब कार्ड — काम और भुगतान की जानकारी",
+      en: "MGNREGA Job Card — work and wage info",
+    },
+    {
+      slug: "atal-pension-yojana-guide",
+      hi: "अटल पेंशन योजना — नियमित पेंशन खाता",
+      en: "Atal Pension Yojana — guaranteed pension account",
+    },
+    {
+      slug: "myscheme-official-portal-guide",
+      hi: "myScheme — राज्य और श्रेणी से योजना खोजें",
+      en: "myScheme — find schemes by state and category",
+    },
+  ];
+
+  const portalGroups = [
+    {
+      titleHi: "भर्ती और परीक्षा की सरकारी वेबसाइटें",
+      titleEn: "Recruitment & exam portals",
+      domains: ["ssc.gov.in", "upsc.gov.in", "nta.ac.in", "www.ibps.in", "www.rrbapply.gov.in", "www.sbi.co.in", "www.ncs.gov.in"],
+    },
+    {
+      titleHi: "योजना, छात्रवृत्ति और स्वास्थ्य पोर्टल",
+      titleEn: "Schemes, scholarship & health portals",
+      domains: ["mksy.up.gov.in", "cmkamal.up.gov.in", "beneficiary.nha.gov.in", "www.myscheme.gov.in", "scholarships.gov.in"],
+    },
+    {
+      titleHi: "सरकारी प्रेस विज्ञप्तियाँ",
+      titleEn: "Official press releases",
+      domains: ["www.pib.gov.in"],
+    },
   ];
 
   const pageLd = {
@@ -131,510 +432,545 @@ export default async function HomePage({ params }: { params: Promise<{ lang: str
 
   return (
     <div>
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(pageLd).replace(/</g, "\\u003c") }} />
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(pageLd).replace(/</g, "\\u003c") }}
+      />
 
-      {/* HERO */}
-      <section className="relative bg-gradient-to-br from-[#0c1f4a] via-[#122c66] to-[#1d4ed8] text-white overflow-hidden">
-        <div className="absolute inset-0 hero-pattern pointer-events-none" />
-        <div className="relative max-w-7xl mx-auto px-4 pt-10 pb-12 sm:pt-14 sm:pb-14">
-          <div className="flex flex-col items-center text-center">
-            <div className="inline-flex items-center gap-2 rounded-full bg-white/10 border border-white/20 backdrop-blur px-3.5 py-1.5 text-xs font-medium text-blue-100 mb-5">
-              <span className="w-2 h-2 rounded-full bg-emerald-400 animate-pulse" />
-              {lang === "hi"
-                ? `${okFeeds} सक्रिय स्रोत • हर 30 मिनट में ऑटो-अपडेट`
-                : `${okFeeds} active sources • Auto-synced every 30 minutes`}
+      {/* 1. HERO — Civic Help Desk */}
+      <section className="border-b border-[#DCD7CC] bg-[#F7F5F0]">
+        <div className="max-w-7xl mx-auto px-4 pt-8 sm:pt-11 pb-9">
+          <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10 items-start">
+            <div className="lg:col-span-8">
+              <div className="flex items-center gap-3 text-xs font-semibold text-[#12315B] pb-3 border-b border-[#CFC9BE]">
+                <span>{hi ? "सरकारी काम की जानकारी, सीधी भाषा में" : "Government information, explained plainly"}</span>
+                <span className="text-[#A39C8F]" aria-hidden="true">|</span>
+                <span className="font-medium text-[#57534A]">
+                  {hi ? "भर्ती • रिजल्ट • प्रवेश पत्र • योजनाएँ" : "Jobs • Results • Admit Cards • Schemes"}
+                </span>
+              </div>
+
+              <h1 className="serif-heading mt-5 text-[31px] sm:text-[42px] lg:text-[48px] leading-[1.2] text-[#17191C] max-w-3xl">
+                {hi
+                  ? "आपको सरकारी काम में क्या चाहिए?"
+                  : "What government work do you want to get done?"}
+              </h1>
+
+              <div className="mt-4 space-y-2 max-w-2xl text-[15px] sm:text-[16px] leading-relaxed text-[#3F3B34]">
+                <p>
+                  {hi
+                    ? "फॉर्म कहाँ भरना है, कितना पैसा या लाभ मिलेगा और किस तारीख तक करना है — हम यह सब आधिकारिक सरकारी स्रोत पढ़कर सरल भाषा में समझाते हैं।"
+                    : "Where to fill the form, how much benefit you get and the last date to do it — we read official sources and explain it in plain language."}
+                </p>
+                <p className="text-[#17191C] font-medium">
+                  {hi
+                    ? "हम कोई सरकारी वेबसाइट नहीं हैं। यहाँ से नियम समझें, और फॉर्म भरने या पैसा जमा करने के लिए सीधे सरकार की असली वेबसाइट पर जाएँ।"
+                    : "We are not a government website. Understand the rules here, then go straight to the official government website to apply or pay."}
+                </p>
+              </div>
+
+              <div className="mt-6">
+                <HeroSearch lang={lang} />
+              </div>
+
+              <div className="mt-4 flex flex-wrap items-center gap-x-3 gap-y-2 text-xs sm:text-[13px]">
+                <span className="font-semibold text-[#57534A]">
+                  {hi ? "अक्सर खोजे जाने वाले:" : "Most searched:"}
+                </span>
+                {popularLinks.map((p, idx) => (
+                  <span key={p.href} className="inline-flex items-center gap-3">
+                    <Link
+                      href={p.href}
+                      className="font-semibold text-[#12315B] underline decoration-[#12315B]/40 underline-offset-4 hover:decoration-[#12315B]"
+                    >
+                      {p.label}
+                    </Link>
+                    {idx < popularLinks.length - 1 && (
+                      <span className="text-[#B9B2A5]" aria-hidden="true">·</span>
+                    )}
+                  </span>
+                ))}
+              </div>
             </div>
-            <h1 className="text-3xl sm:text-4xl lg:text-5xl font-extrabold tracking-tight leading-[1.15] max-w-4xl">
-              {t.heroTitle}
-            </h1>
-            <p className="mt-4 text-sm sm:text-base lg:text-lg text-blue-100/90 max-w-2xl leading-relaxed">
-              {t.heroSubtitle}
-            </p>
 
-            <div className="mt-7 w-full flex justify-center">
-              <HeroSearch lang={lang} />
-            </div>
-
-            <div className="mt-4 flex flex-wrap items-center justify-center gap-2 text-xs">
-              <span className="text-blue-200/80 font-medium">{t.popularSearches}</span>
-              {popular.map((p) => (
-                <Link
-                  key={p.href + p.label}
-                  href={p.href}
-                  className="px-3 py-1 rounded-full bg-white/10 hover:bg-white/20 border border-white/15 text-white transition"
-                >
-                  {p.label}
-                </Link>
-              ))}
-            </div>
-
-            {/* Stats row */}
-            <div className="mt-9 grid grid-cols-2 sm:grid-cols-4 gap-3 w-full max-w-4xl">
-              {[
-                {
-                  icon: <Database className="w-4 h-4 text-emerald-300" />,
-                  value: `${liveCount}+`,
-                  label: t.liveFromSources,
-                },
-                {
-                  icon: <Layers className="w-4 h-4 text-amber-300" />,
-                  value: "6",
-                  label: t.browseByCategory,
-                },
-                {
-                  icon: <Globe className="w-4 h-4 text-sky-300" />,
-                  value: t.languages,
-                  label: "Bilingual Interface",
-                },
-                {
-                  icon: <RefreshCw className="w-4 h-4 text-violet-300" />,
-                  value: `${INGEST_META.sources.length}`,
-                  label: t.officialSources,
-                },
-              ].map((s, i) => (
-                <div
-                  key={i}
-                  className="rounded-2xl bg-white/10 border border-white/15 backdrop-blur px-4 py-3 flex flex-col items-center justify-center text-center"
-                >
-                  <div className="flex items-center gap-1.5 text-white font-bold text-base sm:text-lg">
-                    {s.icon}
-                    <span>{s.value}</span>
-                  </div>
-                  <div className="text-[11px] text-blue-100/80 mt-0.5">{s.label}</div>
-                </div>
-              ))}
+            {/* Direct official portals — no middleman confusion */}
+            <div className="lg:col-span-4 bg-white border border-[#C9C3B8] rounded-[3px]">
+              <div className="bg-[#12315B] text-white px-4 py-3">
+                <h2 className="text-sm font-semibold">
+                  {hi ? "सीधे सरकारी वेबसाइट खोलनी हैं?" : "Want to open the official site directly?"}
+                </h2>
+                <p className="text-[11px] text-[#D5E0F0] mt-0.5">
+                  {hi
+                    ? "नीचे के लिंक आपको बाहर सरकार के पोर्टल पर ले जाएँगे"
+                    : "These links take you directly to external govt portals"}
+                </p>
+              </div>
+              <ul className="divide-y divide-[#E7E2D8]">
+                {directPortals.map((p) => (
+                  <li key={p.url}>
+                    <a
+                      href={p.url}
+                      target="_blank"
+                      rel="noopener noreferrer nofollow"
+                      className="flex items-center justify-between gap-3 px-4 py-3 hover:bg-[#F5F2EB] transition group"
+                    >
+                      <div className="min-w-0">
+                        <div className="text-sm font-semibold text-[#17191C] group-hover:text-[#12315B]">
+                          {p.label}
+                        </div>
+                        <div className="text-xs font-mono text-[#57534A] mt-0.5">{p.domain}</div>
+                      </div>
+                      <ExternalLink className="w-4 h-4 text-[#12315B] shrink-0" aria-hidden="true" />
+                    </a>
+                  </li>
+                ))}
+              </ul>
             </div>
           </div>
         </div>
       </section>
 
-      <div className="max-w-7xl mx-auto px-4">
-        {/* Section Jump Bar — connects all homepage sections cleanly */}
-        <nav aria-label={hi ? "होमपेज अनुभाग" : "Homepage sections"} className="pt-5 pb-1">
-          <div className="flex items-center gap-2 overflow-x-auto pb-2 no-scrollbar">
-            <span className="text-[11px] font-bold text-slate-500 shrink-0 mr-1">
-              {hi ? "सीधे जाएं:" : "Jump to:"}
-            </span>
-            {jumpLinks.map((j) => (
-              <a
-                key={j.href}
-                href={j.href}
-                className="inline-flex items-center gap-1.5 text-xs font-semibold bg-white border border-slate-200 hover:border-blue-300 hover:text-blue-700 text-slate-700 px-3 py-1.5 rounded-full whitespace-nowrap shadow-2xs transition"
-              >
-                <span className="text-blue-600">{j.icon}</span>
-                {j.label}
-              </a>
-            ))}
-          </div>
-        </nav>
-
-        {/* 1) MOVING RUNNING BANNERS */}
-        <section id="live-banners" className="scroll-mt-32 pt-5 pb-6">
-          <div className="flex items-center justify-between mb-3.5">
-            <div>
-              <h2 className="text-lg sm:text-xl font-extrabold text-slate-900 tracking-tight flex items-center gap-2">
-                <BellRing className="w-5 h-5 text-blue-600" />
-                {hi ? "लाइव रनिंग बैनर — नवीनतम अपडेट और अंतिम तिथि पास" : "Live Running Banners — Latest & Closing Soon"}
-              </h2>
-              <p className="text-xs text-slate-500 mt-0.5">
-                {hi
-                  ? "पहली पट्टी में नवीनतम अपडेट, दूसरी में आवेदन की आखिरी तारीख, सुधार विंडो और आगामी परीक्षा तिथियां (IST)"
-                  : "Top strip shows latest notices; bottom strip shows upcoming application deadlines, correction windows & exam dates (IST)"}
-              </p>
-            </div>
-          </div>
-          <RunningTickers lang={lang} />
-        </section>
-
-        {/* 2) TRENDING SPOTLIGHT — CM Kamal + Ayushman Drive + 4 More Scheme Guides */}
-        <section id="trending-yojana" className="scroll-mt-32 py-6">
-          <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-3 mb-5">
-            <div>
-              <span className="inline-flex items-center gap-1.5 text-[11px] font-bold uppercase tracking-wider text-orange-700 bg-orange-50 border border-orange-100 px-2.5 py-1 rounded-full">
-                <Flame className="w-3 h-3" />
-                {hi ? "इस समय सबसे ज्यादा खोजी जा रही योजनाएं" : "Most Searched Government Schemes Right Now"}
-              </span>
-              <h2 className="mt-2 text-xl sm:text-2xl font-extrabold text-slate-900 tracking-tight">
-                {hi ? "ट्रेंडिंग योजनाएं और शोध-आधारित गाइड" : "Trending Scheme Spotlights & Researched Guides"}
-              </h2>
-              <p className="text-xs sm:text-sm text-slate-500 mt-1">
-                {hi
-                  ? "सरकारी पोर्टल के फॉर्म, स्व-घोषणाओं और PIB रिलीज़ से सत्यापित तथ्य — पूरी पात्रता, दस्तावेज़ और प्रक्रिया"
-                  : "Facts verified from official portals, form declarations & PIB releases — full eligibility, documents & process"}
-              </p>
-            </div>
-            <Link href={`/${lang}/schemes`} className="text-xs font-semibold text-blue-700 hover:underline flex items-center gap-1 shrink-0">
-              {hi ? "सभी योजनाएं देखें" : "All schemes"} <ArrowRight className="w-3.5 h-3.5" />
-            </Link>
-          </div>
-
-          <div className="grid grid-cols-1 lg:grid-cols-2 gap-5 mb-5">
-            {/* CM Kamal Yojana — Uttar Pradesh */}
-            <div className="relative rounded-3xl bg-gradient-to-br from-purple-700 via-fuchsia-700 to-rose-600 text-white p-6 sm:p-7 shadow-lg shadow-purple-900/10 overflow-hidden flex flex-col">
-              <div className="flex flex-wrap items-center gap-2 mb-4">
-                <span className="inline-flex items-center gap-1 text-[11px] font-bold bg-white/20 backdrop-blur px-2.5 py-1 rounded-full">
-                  <Flame className="w-3 h-3 text-amber-300" /> {hi ? "ट्रेंडिंग #1 • उत्तर प्रदेश" : "Trending #1 • Uttar Pradesh"}
-                </span>
-                <span className="text-[11px] font-semibold bg-emerald-400/25 border border-emerald-300/40 text-emerald-50 px-2.5 py-1 rounded-full">
-                  {hi ? "₹0 निःशुल्क आवेदन" : "₹0 Application Fee"}
-                </span>
-              </div>
-              <h3 className="text-xl sm:text-2xl font-extrabold leading-tight">
-                <Link href={guideLink("cm-kamal-yojana-apply-status-guide", "schemes")} className="hover:underline decoration-white/60 underline-offset-4">
-                  {hi ? "CM कमल योजना (मुख्यमंत्री कर्मशील आत्मनिर्भर महिला लाभ योजना)" : "CM Kamal Yojana (UP Self-Reliant Women Scheme)"}
-                </Link>
-              </h3>
-              <p className="mt-2 text-xs sm:text-sm text-purple-50/95 leading-relaxed">
-                {hi
-                  ? "उत्तर प्रदेश की महिलाओं के लिए ₹20,000 सहायता (2 किस्तों में DBT), निःशुल्क कौशल प्रशिक्षण और ब्याजमुक्त, गारंटी-रहित बैंक ऋण की पूरी प्रक्रिया।"
-                  : "₹20,000 assistance in 2 DBT instalments, free skill training and interest-free, collateral-free bank loan support for eligible women of Uttar Pradesh."}
-              </p>
-
-              <div className="mt-5 grid grid-cols-2 gap-2.5">
-                {[
-                  { big: "₹20,000", sub: hi ? "₹10,000 + ₹10,000 (2 किस्तें, DBT)" : "₹10,000 + ₹10,000 in 2 DBT instalments" },
-                  { big: hi ? "15 दिसंबर 2026" : "15 Dec 2026", sub: hi ? "पंजीकरण शुरू (पूर्वाह्न 11:30)" : "Registration started (11:30 AM IST)" },
-                  { big: "Aadhaar + Voter", sub: hi ? "eKYC वोटर ID / फॉर्म-6 विकल्प के साथ" : "eKYC with EPIC or Form-6 options" },
-                  { big: hi ? "अंतिम तिथि नहीं" : "No Last Date Yet", sub: hi ? "पोर्टल पर कोई अंतिम तिथि घोषित नहीं" : "No official closing date announced" },
-                ].map((s, i) => (
-                  <div key={i} className="rounded-2xl bg-white/12 border border-white/15 px-3.5 py-3">
-                    <div className="text-sm sm:text-base font-extrabold text-white">{s.big}</div>
-                    <div className="text-[11px] text-purple-50/90 mt-0.5 leading-snug">{s.sub}</div>
-                  </div>
-                ))}
-              </div>
-
-              <ul className="mt-4 space-y-1.5 text-xs text-purple-50/95">
-                {(hi
-                  ? [
-                      "UP निवासी और UP विधानसभा मतदाता सूची में नाम होना आवश्यक",
-                      "फॉर्म की 4 स्व-घोषणाएं: स्वयं/पति आयकर दाता नहीं, परिवार में नियमित सरकारी सेवा नहीं, संविदा/मानदेय पर सरकारी काम नहीं",
-                      "5 चरण: वोटर ID → Aadhaar eKYC → फैमिली ID → पता → eSign",
-                      "सहायता के लिए: पंचायत सहायक, CSC केंद्र या पोर्टल का 'अन्य के माध्यम से' आवेदन",
-                    ]
-                  : [
-                      "Must be a UP resident with name on UP Assembly voter list",
-                      "4 portal self-declarations: no income-tax payer self/husband, no regular govt job in family, no govt contract/honorarium work",
-                      "5 steps: Voter ID → Aadhaar eKYC → Family ID → Address → eSign",
-                      "Assisted apply: Gram Sachivalaya Sahayak, CSC operator or portal assisted mode",
-                    ]
-                ).map((line) => (
-                  <li key={line} className="flex items-start gap-2">
-                    <FileCheck2 className="w-3.5 h-3.5 text-amber-300 shrink-0 mt-0.5" />
-                    <span>{line}</span>
-                  </li>
-                ))}
-              </ul>
-
-              <div className="mt-6 pt-4 border-t border-white/15 flex flex-wrap items-center gap-2.5 mt-auto">
-                <Link
-                  href={guideLink("cm-kamal-yojana-apply-status-guide", "schemes")}
-                  className="inline-flex items-center gap-1.5 bg-white text-purple-800 font-bold text-xs sm:text-sm px-4 py-2.5 rounded-xl hover:bg-purple-50 transition"
-                >
-                  {hi ? "पूरी जानकारी और Status चेक गाइड" : "Full Guide & Status Check"} <ArrowRight className="w-4 h-4" />
-                </Link>
-                <a
-                  href="https://cmkamal.up.gov.in/"
-                  target="_blank"
-                  rel="noopener noreferrer nofollow"
-                  className="inline-flex items-center gap-1.5 bg-white/15 border border-white/25 text-white font-semibold text-xs px-3.5 py-2.5 rounded-xl hover:bg-white/25 transition"
-                >
-                  cmkamal.up.gov.in <ArrowUpRight className="w-3.5 h-3.5" />
-                </a>
-              </div>
-            </div>
-
-            {/* Ayushman Card Drive — 50 Crore & 70+ Vay Vandana */}
-            <div className="relative rounded-3xl bg-gradient-to-br from-emerald-700 via-teal-700 to-cyan-700 text-white p-6 sm:p-7 shadow-lg shadow-emerald-900/10 overflow-hidden flex flex-col">
-              <div className="flex flex-wrap items-center gap-2 mb-4">
-                <span className="inline-flex items-center gap-1 text-[11px] font-bold bg-white/20 backdrop-blur px-2.5 py-1 rounded-full">
-                  <Flame className="w-3 h-3 text-amber-300" /> {hi ? "सरकारी आयुष्मान कार्ड मुहिम" : "Govt Ayushman Card Drive"}
-                </span>
-                <span className="text-[11px] font-semibold bg-amber-300/20 border border-amber-200/40 text-amber-50 px-2.5 py-1 rounded-full">
-                  {hi ? "₹5 लाख कैशलेस कवर / वर्ष" : "₹5 Lakh Cashless Cover / Year"}
-                </span>
-              </div>
-              <h3 className="text-xl sm:text-2xl font-extrabold leading-tight">
-                <Link href={guideLink("ayushman-card-drive-vay-vandana-50-crore", "schemes")} className="hover:underline decoration-white/60 underline-offset-4">
-                  {hi ? "आयुष्मान कार्ड अभियान: 50 करोड़ कार्ड और 70+ वरिष्ठ नागरिकों के लिए Vay Vandana" : "Ayushman Card Drive: 50 Crore Milestone & 70+ Vay Vandana Cover"}
-                </Link>
-              </h3>
-              <p className="mt-2 text-xs sm:text-sm text-emerald-50/95 leading-relaxed">
-                {hi
-                  ? "देश में 50 करोड़ से अधिक आयुष्मान कार्ड बन चुके हैं। 70 वर्ष से अधिक उम्र के सभी वरिष्ठ नागरिक (परिवार की आय से बेफ़िक्र) Ayushman Vay Vandana के तहत कवरेज पा सकते हैं।"
-                  : "Over 50 crore Ayushman cards created nationwide. All citizens aged 70+ are eligible under Ayushman Vay Vandana regardless of socio-economic status."}
-              </p>
-
-              <div className="mt-5 grid grid-cols-2 gap-2.5">
-                {[
-                  { big: hi ? "50 करोड़+" : "50 Crore+", sub: hi ? "बनाए गए आयुष्मान कार्ड (PIB 6 दिसंबर)" : "Ayushman cards created (PIB, 6 Dec)" },
-                  { big: hi ? "1.41 करोड़" : "1.41 Crore", sub: hi ? "Vay Vandana कार्ड (30 नवंबर 2026 तक)" : "Vay Vandana cards (as of 30 Nov 2026)" },
-                  { big: "₹5,881.43 Cr", sub: hi ? "70+ के 25.61 लाख कैशलेस इलाज (राशि)" : "Treatment value for 25.61 lakh 70+ admissions" },
-                  { big: "14555", sub: hi ? "आयुष्मान टोल-फ्री हेल्पलाइन" : "Ayushman toll-free helpline" },
-                ].map((s, i) => (
-                  <div key={i} className="rounded-2xl bg-white/12 border border-white/15 px-3.5 py-3">
-                    <div className="text-sm sm:text-base font-extrabold text-white">{s.big}</div>
-                    <div className="text-[11px] text-emerald-50/90 mt-0.5 leading-snug">{s.sub}</div>
-                  </div>
-                ))}
-              </div>
-
-              <ul className="mt-4 space-y-1.5 text-xs text-emerald-50/95">
-                {(hi
-                  ? [
-                      "पहले से PM-JAY परिवार में शामिल 70+ बुजुर्गों को अतिरिक्त ₹5 लाख/वर्ष टॉप-अप कवर (बाकी परिवार की सीमा समाप्त होने पर भी उपलब्ध)",
-                      "कार्ड बनाने के दो आधिकारिक रास्ते: Ayushman App (सेल्फ-वेरिफिकेशन) और beneficiary.nha.gov.in का Vay Vandana सेक्शन",
-                      "1,900+ उपचार पैकेज (27 विशेषज्ञता क्षेत्र), सूचीबद्ध पैकेज में 3 दिन पहले व 15 दिन बाद के खर्च",
-                      "सहायता: 14555 कॉल, Ayushman Sarathi WhatsApp बॉट, अस्पताल में Pradhan Mantri Arogya Mitra",
-                    ]
-                  : [
-                      "70+ seniors in existing PM-JAY families get an additional shared ₹5 lakh/year top-up, usable even if base wallet is exhausted",
-                      "Two official card routes: Ayushman App self-verification and Vay Vandana workflow on beneficiary.nha.gov.in",
-                      "1,900+ treatment packages across 27 specialties; 3 days pre & 15 days post hospitalisation in listed packages",
-                      "Help: call 14555, Ayushman Sarathi WhatsApp bot, or Pradhan Mantri Arogya Mitra at empanelled hospitals",
-                    ]
-                ).map((line) => (
-                  <li key={line} className="flex items-start gap-2">
-                    <ShieldCheck className="w-3.5 h-3.5 text-amber-300 shrink-0 mt-0.5" />
-                    <span>{line}</span>
-                  </li>
-                ))}
-              </ul>
-
-              <div className="mt-6 pt-4 border-t border-white/15 flex flex-wrap items-center gap-2.5 mt-auto">
-                <Link
-                  href={guideLink("ayushman-card-drive-vay-vandana-50-crore", "schemes")}
-                  className="inline-flex items-center gap-1.5 bg-white text-emerald-800 font-bold text-xs sm:text-sm px-4 py-2.5 rounded-xl hover:bg-emerald-50 transition"
-                >
-                  {hi ? "पूरी प्रक्रिया और पात्रता गाइड" : "Full Eligibility & Process Guide"} <ArrowRight className="w-4 h-4" />
-                </Link>
-                <a
-                  href="https://beneficiary.nha.gov.in/"
-                  target="_blank"
-                  rel="noopener noreferrer nofollow"
-                  className="inline-flex items-center gap-1.5 bg-white/15 border border-white/25 text-white font-semibold text-xs px-3.5 py-2.5 rounded-xl hover:bg-white/25 transition"
-                >
-                  beneficiary.nha.gov.in <ArrowUpRight className="w-3.5 h-3.5" />
-                </a>
-              </div>
-            </div>
-          </div>
-
-          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
-            {otherSchemeGuides.map((g) => (
-              <Link
-                key={g.slug}
-                href={`/${lang}/schemes/${g.slug}`}
-                className="bg-white rounded-2xl p-5 border border-indigo-100 hover:border-indigo-300 hover:shadow-md transition flex flex-col group"
-              >
-                <span className="inline-flex items-center gap-1 text-[11px] font-semibold text-indigo-700 mb-2">
-                  <BookOpenCheck className="w-3.5 h-3.5" />
-                  {hi ? "योजना गाइड" : "Scheme Guide"}
-                </span>
-                <h3 className="text-sm font-bold text-slate-900 group-hover:text-indigo-700 leading-snug">
-                  {lang === "hi" ? g.titleHi : g.titleEn}
-                </h3>
-                <p className="mt-2 text-xs text-slate-500 line-clamp-3 leading-relaxed">
-                  {lang === "hi" ? g.summaryHi : g.summaryEn}
-                </p>
-                <span className="mt-3 inline-flex items-center gap-1 text-xs font-semibold text-indigo-600 mt-auto pt-2">
-                  {lang === "hi" ? "पूरी जानकारी पढ़ें" : "Read guide"} <ArrowRight className="w-3.5 h-3.5" />
-                </span>
-              </Link>
-            ))}
-          </div>
-
-          <div className="mt-4 flex items-center gap-2 text-[11px] text-slate-500 px-1">
-            <ShieldAlert className="w-3.5 h-3.5 text-amber-600 shrink-0" />
-            <span>
-              {hi
-                ? "ठगी से सावधान: योजनाओं का आवेदन केवल आधिकारिक सरकारी पोर्टल या सरकार द्वारा नियुक्त केंद्रों से करें। किसी बिचौलिए को कमीशन न दें।"
-                : "Beware of fraud: apply only through official government portals or authorised government centres. Never pay middlemen."}
-            </span>
-          </div>
-        </section>
-
-        {/* 3) CATEGORY TILES */}
-        <section id="categories" className="scroll-mt-32 py-8 border-t border-slate-200/80">
-          <div className="flex items-end justify-between mb-5">
-            <div>
-              <h2 className="text-xl sm:text-2xl font-extrabold text-slate-900 tracking-tight">
-                {t.browseByCategory}
-              </h2>
-              <p className="text-xs sm:text-sm text-slate-500 mt-1">
-                {lang === "hi"
-                  ? "हर श्रेणी सीधे सरकारी व संगठनात्मक वेबसाइटों से लाइव ली गई है — अपनी ज़रूरत की श्रेणी चुनें"
-                  : "Every category fetched directly from government and recruiting organization websites — pick your category"}
-              </p>
-            </div>
-            <span className="hidden sm:inline-flex items-center gap-1 text-xs text-slate-500">
-              <RefreshCw className="w-3.5 h-3.5" />
-              {t.checkAgain} {formatDateTime(INGEST_META.lastRunAt, lang)}
-            </span>
-          </div>
-
-          <div className="grid grid-cols-2 lg:grid-cols-3 gap-3.5 sm:gap-4">
-            {CATEGORIES.map((c) => (
-              <Link
-                key={c.id}
-                href={`/${lang}/${c.slug}`}
-                className="group relative bg-white rounded-2xl border border-slate-200 p-4 sm:p-5 hover:border-blue-300 hover:shadow-xl hover:shadow-blue-500/5 hover:-translate-y-0.5 transition-all overflow-hidden"
-              >
-                <div className={`absolute top-0 left-0 right-0 h-1 bg-gradient-to-r ${c.accentBg}`} />
-                <div className="flex items-start justify-between gap-2">
-                  <div className={`w-11 h-11 rounded-xl bg-gradient-to-br ${c.accentBg} text-white flex items-center justify-center shadow-sm`}>
-                    <CategoryIcon name={c.icon} className="w-5 h-5" />
-                  </div>
-                  <span className={`text-[11px] font-bold px-2.5 py-1 rounded-full ring-1 ring-inset ${c.badgeClass}`}>
-                    {getCategoryCount(c.id)} {lang === "hi" ? "लाइव" : "Live"}
-                  </span>
-                </div>
-                <h3 className="mt-3.5 text-sm sm:text-base font-bold text-slate-900 group-hover:text-blue-700">
-                  {catName(c, lang)}
-                </h3>
-                <p className="mt-1.5 text-xs text-slate-500 line-clamp-2 leading-relaxed">{catDesc(c, lang)}</p>
-              </Link>
-            ))}
-          </div>
-        </section>
-
-        <AdSlot className="my-8" minHeight={90} />
-
-        {/* 4) SARKARI BOARD — 4 Columns + Exams/Notifications grouped in one section */}
-        <section id="board" className="scroll-mt-32 mb-12 space-y-4">
-          <div className="flex items-end justify-between">
-            <div>
-              <h2 className="text-xl sm:text-2xl font-extrabold text-slate-900 tracking-tight flex items-center gap-2">
-                <Sparkles className="w-5 h-5 text-amber-500" />
-                {t.latestBoardTitle}
-              </h2>
-              <p className="text-xs sm:text-sm text-slate-500 mt-1">
-                {hi
-                  ? "भर्ती, परिणाम, प्रवेश पत्र, योजनाएं, परीक्षा और सूचनाएं — अलग-अलग कॉलम में ताकि तुरंत मिले"
-                  : "Jobs, results, admit cards, schemes, exams & notices arranged in dedicated columns"}
-              </p>
-            </div>
-          </div>
-          <div className="grid grid-cols-1 sm:grid-cols-2 xl:grid-cols-4 gap-4">
-            <BoardColumn categoryId="jobs" items={jobs} lang={lang} maxItems={10} />
-            <BoardColumn categoryId="results" items={results} lang={lang} maxItems={10} />
-            <BoardColumn categoryId="admit-cards" items={admitCards} lang={lang} maxItems={10} />
-            <BoardColumn categoryId="schemes" items={schemes} lang={lang} maxItems={10} />
-          </div>
-          <div className="grid grid-cols-1 lg:grid-cols-2 gap-4 pt-2">
-            <BoardColumn categoryId="exams" items={exams} lang={lang} maxItems={7} />
-            <BoardColumn categoryId="notifications" items={notifications} lang={lang} maxItems={7} />
-          </div>
-        </section>
-
-        {/* 5) VIDEO, NEWS & VERIFIED SOCIAL */}
-        <section id="video-social" className="scroll-mt-32 py-8 border-t border-slate-200/80">
-          <div className="mb-5">
-            <h2 className="text-xl sm:text-2xl font-extrabold text-slate-900 tracking-tight">
-              {hi ? "आधिकारिक वीडियो, समाचार-ब्लॉग और सरकारी सोशल हैंडल" : "Official Videos, News & Government Social Handles"}
+      {/* 2. TASK BLOCKS 01–06 */}
+      <section id="tasks" className="max-w-7xl mx-auto px-4 pt-10 sm:pt-12">
+        <div className="flex flex-wrap items-end justify-between gap-3 pb-4 border-b-2 border-[#17191C]">
+          <div>
+            <h2 className="serif-heading text-2xl sm:text-[30px] text-[#17191C]">
+              {hi ? "आप क्या करना चाहते हैं?" : "What do you want to do?"}
             </h2>
-            <p className="text-xs sm:text-sm text-slate-500 mt-1">
+            <p className="text-sm text-[#57534A] mt-1">
               {hi
-                ? "PIB की वीडियो ब्रीफ़िंग, Prasar Bharati (News On AIR) समाचार और सरकारी संस्थाओं के सत्यापित X / Instagram / YouTube अकाउंट — सब एक जगह"
-                : "PIB video briefings, Prasar Bharati (News On AIR) reports and verified X / Instagram / YouTube accounts of government bodies in one place"}
+                ? "अपना काम चुनें — नीचे उसी काम से जुड़े ताज़ा लिंक और पूरी गाइड हैं।"
+                : "Choose your task — below are fresh links and full guides for that exact task."}
             </p>
           </div>
-          <OfficialSocialVideos lang={lang} />
-          <AdSlot className="mt-8" minHeight={90} />
-        </section>
+        </div>
 
-        {/* 6) LATEST UPDATES FEED + SIDEBAR */}
-        <section id="latest-updates" className="scroll-mt-32 py-8 border-t border-slate-200/80">
-          <div className="grid grid-cols-1 lg:grid-cols-[1fr_330px] gap-8 items-start">
-            <div className="space-y-4">
-              <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-3">
-                <div>
-                  <h2 className="text-xl sm:text-2xl font-extrabold text-slate-900 tracking-tight flex items-center gap-2">
-                    <CalendarClock className="w-5 h-5 text-blue-600" />
-                    {t.latestUpdates}
-                  </h2>
-                  <p className="text-xs text-slate-500 mt-1">
-                    {hi ? "नीचे दी गई श्रेणियों पर क्लिक करके पूरी सूची देखें" : "Open a category below for its complete live list"}
-                  </p>
-                </div>
-                <Link href={`/${lang}/search`} className="text-xs font-semibold text-blue-700 hover:underline flex items-center gap-1 shrink-0">
-                  {hi ? "खोज करें" : "Search all"} <ArrowRight className="w-3.5 h-3.5" />
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 border-l border-[#C9C3B8]">
+          {taskBlocks.map((block) => (
+            <div
+              key={block.num}
+              className="flex flex-col bg-white border-r border-b border-[#C9C3B8] p-5 sm:p-6"
+            >
+              <div className="flex items-baseline gap-3">
+                <span className="serif-latin text-2xl font-bold text-[#B4341B] leading-none">
+                  {block.num}
+                </span>
+                <h3 className="text-[17px] sm:text-lg font-bold text-[#17191C] leading-snug">
+                  {hi ? block.titleHi : block.titleEn}
+                </h3>
+              </div>
+              <p className="mt-2.5 text-xs sm:text-[13px] text-[#57534A] leading-relaxed">
+                {hi ? block.descHi : block.descEn}
+              </p>
+              <ul className="mt-4 space-y-2.5 flex-1">
+                {block.links.slice(0, 4).map((l, idx) => (
+                  <li key={`${block.num}-${idx}`} className="flex items-start gap-2">
+                    <span className="text-[#12315B] mt-0.5 text-xs" aria-hidden="true">▸</span>
+                    <Link
+                      href={l.href}
+                      className="text-[13px] leading-snug text-[#17191C] hover:text-[#12315B] hover:underline line-clamp-2"
+                    >
+                      {l.label}
+                    </Link>
+                  </li>
+                ))}
+              </ul>
+              <div className="mt-5 pt-3 border-t border-[#E7E2D8]">
+                <Link
+                  href={block.moreHref}
+                  className="inline-flex items-center gap-1.5 text-xs font-bold text-[#12315B] hover:underline"
+                >
+                  {hi ? block.moreLabelHi : block.moreLabelEn}
+                  <ArrowRight className="w-3.5 h-3.5" />
                 </Link>
               </div>
+            </div>
+          ))}
+        </div>
+      </section>
 
-              <div className="flex flex-wrap gap-2">
-                {CATEGORIES.map((c) => (
-                  <Link
-                    key={c.id}
-                    href={`/${lang}/${c.slug}`}
-                    className={`inline-flex items-center gap-1.5 text-xs font-semibold px-3 py-1.5 rounded-full ring-1 ring-inset hover:opacity-90 transition ${c.badgeClass}`}
-                  >
-                    {catShort(c, lang)}
-                    <span className="text-[10px] opacity-75">{getCategoryCount(c.id)}</span>
-                  </Link>
-                ))}
-              </div>
+      {/* 3. KANYA SUMANGALA SPOTLIGHT + SCHEME GUIDE INDEX */}
+      <section id="kanya-sumangala" className="max-w-7xl mx-auto px-4 pt-12">
+        <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+          <div className="lg:col-span-7 bg-white border border-[#C9C3B8] border-t-4 border-t-[#12315B] rounded-[3px] p-5 sm:p-7">
+            <p className="text-xs font-bold text-[#12315B] uppercase tracking-wide">
+              {hi ? "विशेष गाइड • उत्तर प्रदेश सरकार की बेटी योजना" : "Featured guide • Uttar Pradesh girls' welfare scheme"}
+            </p>
+            <h2 className="serif-heading mt-2 text-2xl sm:text-[30px] leading-snug text-[#17191C]">
+              {hi
+                ? "मुख्यमंत्री कन्या सुमंगला योजना: अब कुल ₹25,000, नई उम्र और आय प्रमाण पत्र नियम"
+                : "Mukhyamantri Kanya Sumangala Yojana: ₹25,000 total, new age windows & income certificate rules"}
+            </h2>
+            <p className="mt-3 text-sm sm:text-[15px] text-[#3F3B34] leading-relaxed">
+              {hi
+                ? "कई पुराने वीडियो और पोस्ट में अभी भी ₹15,000 और पुरानी तारीखें बताई जा रही हैं। हमने mksy.up.gov.in पर लगे नवीनतम शासनादेश (15 फरवरी 2024, 16 दिसंबर 2025 और 23 फरवरी 2026) और आय प्रमाण पत्र मैनुअल पढ़कर सही नियम एक जगह रखे हैं।"
+                : "Many old videos and posts still mention ₹15,000 and outdated cutoffs. We read the latest GOs on mksy.up.gov.in (15 Feb 2024, 16 Dec 2025 and 23 Feb 2026) and the Income Certificate manual to put the correct rules in one place."}
+            </p>
 
-              {latestFeed.map((item, idx) => (
-                <div key={item.slug} className="space-y-4">
-                  <UpdateCard item={item} lang={lang} />
-                  {idx === 3 && <AdSlot minHeight={90} />}
+            {kanyaTable && (
+              <div className="mt-5 border border-[#DCD7CC] rounded-[3px] overflow-hidden">
+                <div className="overflow-x-auto">
+                  <table className="w-full text-left text-xs sm:text-sm border-collapse min-w-[520px]">
+                    <thead>
+                      <tr className="bg-[#EFECE5] text-[#17191C]">
+                        <th scope="col" className="px-3 py-2.5 font-bold border-b border-[#C9C3B8]">
+                          {hi ? "चरण" : "Stage"}
+                        </th>
+                        <th scope="col" className="px-3 py-2.5 font-bold border-b border-[#C9C3B8]">
+                          {hi ? "फॉर्म खुलने की आयु सीमा" : "Age window for form"}
+                        </th>
+                        <th scope="col" className="px-3 py-2.5 font-bold border-b border-[#C9C3B8] text-right whitespace-nowrap">
+                          {hi ? "राशि" : "Amount"}
+                        </th>
+                      </tr>
+                    </thead>
+                    <tbody>
+                      {(hi ? kanyaTable.rowsHi : kanyaTable.rowsEn).map((row, i) => (
+                        <tr key={i} className={i % 2 === 1 ? "bg-[#FAF9F6]" : "bg-white"}>
+                          <td className="px-3 py-2 font-semibold text-[#17191C] border-b border-[#ECE8DF] whitespace-nowrap">
+                            {row[0]}
+                          </td>
+                          <td className="px-3 py-2 text-[#3F3B34] border-b border-[#ECE8DF]">
+                            {row[2]}
+                          </td>
+                          <td className="px-3 py-2 text-right font-bold text-[#12315B] tabular-nums border-b border-[#ECE8DF] whitespace-nowrap">
+                            {row[3]}
+                          </td>
+                        </tr>
+                      ))}
+                    </tbody>
+                    {(hi ? kanyaTable.footerHi : kanyaTable.footerEn) && (
+                      <tfoot>
+                        <tr className="bg-[#EFECE5]">
+                          <td colSpan={3} className="px-3 py-2.5 text-xs font-bold text-[#17191C] border-t border-[#C9C3B8]">
+                            {hi ? kanyaTable.footerHi : kanyaTable.footerEn}
+                          </td>
+                        </tr>
+                      </tfoot>
+                    )}
+                  </table>
                 </div>
-              ))}
-            </div>
-
-            <aside className="space-y-5 lg:sticky lg:top-32">
-              <TrendingCard lang={lang} />
-              <AdSlot minHeight={250} />
-              <OfficialPortalsCard lang={lang} />
-              <TrustCard lang={lang} />
-            </aside>
-          </div>
-        </section>
-
-        {/* 7) OFFICIAL PORTALS DIRECTORY */}
-        <section id="portals" className="scroll-mt-32 py-10 border-t border-slate-200/80">
-          <div className="bg-slate-50 rounded-3xl border border-slate-200 p-6 sm:p-8">
-            <div className="flex items-start gap-3 mb-4">
-              <div className="w-10 h-10 rounded-xl bg-emerald-100 text-emerald-700 flex items-center justify-center shrink-0">
-                <ShieldCheck className="w-5 h-5" />
               </div>
-              <div>
-                <h2 className="text-base sm:text-lg font-extrabold text-slate-900">
-                  {hi ? "प्रमुख सरकारी पोर्टल — सीधे आधिकारिक लिंक" : "Official Government Portals — Direct Verified Links"}
-                </h2>
-                <p className="text-xs text-slate-500 mt-1">
-                  {hi
-                    ? "किसी भी आवेदन, कार्ड या स्थिति की जांच के लिए केवल आधिकारिक डोमेन (.gov.in / .nic.in / आधिकारिक संगठन डोमेन) का उपयोग करें। नीचे दिए लिंक नई टैब में आधिकारिक वेबसाइट खोलते हैं।"
-                    : "For any application, card or status check, use official domains (.gov.in / .nic.in / official recruiting bodies). Links below open official sites in a new tab."}
-                </p>
-              </div>
+            )}
+
+            <div className="mt-5 flex flex-wrap items-center gap-3">
+              <Link
+                href={guideHref("mukhyamantri-kanya-sumangala-yojana-guide")}
+                className="inline-flex items-center gap-2 rounded-[3px] bg-[#12315B] hover:bg-[#0C2342] text-white text-sm font-semibold px-4 py-2.5 transition"
+              >
+                {hi ? "पूरी गाइड और आवेदन चरण पढ़ें" : "Read full guide & application steps"}
+                <ArrowRight className="w-4 h-4" />
+              </Link>
+              <a
+                href="https://mksy.up.gov.in/women_welfare/citizen/guest_login.php"
+                target="_blank"
+                rel="noopener noreferrer nofollow"
+                className="inline-flex items-center gap-2 rounded-[3px] bg-white border border-[#17191C] text-[#17191C] hover:bg-[#EFECE5] text-sm font-semibold px-4 py-2.5 transition"
+              >
+                {hi ? "सरकारी फॉर्म पोर्टल (mksy.up.gov.in)" : "Official form portal (mksy.up.gov.in)"}
+                <ExternalLink className="w-3.5 h-3.5" />
+              </a>
             </div>
-            <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-2.5">
-              {OFFICIAL_PORTAL_LINKS.map((p) => (
-                <a
-                  key={p.url}
-                  href={p.url}
-                  target="_blank"
-                  rel="noopener noreferrer nofollow"
-                  className="inline-flex items-center justify-between gap-2 text-xs font-medium bg-white border border-slate-200 hover:border-emerald-300 hover:text-emerald-700 text-slate-700 px-3.5 py-2.5 rounded-xl transition"
-                >
-                  <span className="truncate">{lang === "hi" ? p.nameHi : p.name.split(" (")[0]}</span>
-                  <ExternalLink className="w-3 h-3 text-slate-400 shrink-0" />
-                </a>
-              ))}
-            </div>
-            <div className="mt-5 flex items-center gap-2 text-[11px] text-slate-500">
-              <Users className="w-3.5 h-3.5 text-slate-400 shrink-0" />
-              <span>
-                {hi
-                  ? "Opportunity एक स्वतंत्र सूचना पोर्टल है, सरकारी वेबसाइट नहीं। आखिरी निर्णय से पहले मूल आधिकारिक सूचना पढ़ना आवश्यक है।"
-                  : "Opportunity is an independent information portal, not a government website. Always read the original official notice before applying."}
-              </span>
-            </div>
+            <p className="mt-3 text-[11px] text-[#57534A]">
+              {hi
+                ? "पोर्टल पर नाम मिलाने के लिए: आय प्रमाण पत्र माता या पिता के नाम का होना चाहिए और खाता Aadhaar-NPCI मैप (ABPS) होना चाहिए।"
+                : "Important rules: Income Certificate must be in mother's or father's name, and bank account must be Aadhaar-NPCI mapped (ABPS)."}
+            </p>
           </div>
-        </section>
+
+          <div className="lg:col-span-5 bg-white border border-[#C9C3B8] rounded-[3px] p-5 sm:p-6">
+            <div className="flex items-baseline justify-between gap-2 pb-3 border-b-2 border-[#17191C]">
+              <h2 className="text-base sm:text-lg font-bold text-[#17191C]">
+                {hi ? "सरकारी योजनाओं की सीधी गाइडें" : "Plain guides to govt schemes"}
+              </h2>
+              <Link href={`/${lang}/schemes`} className="text-xs font-semibold text-[#12315B] hover:underline">
+                {hi ? "सभी देखें" : "View all"}
+              </Link>
+            </div>
+            <ul className="divide-y divide-[#E7E2D8]">
+              {schemeGuideIndex.map((g) => (
+                <li key={g.slug}>
+                  <Link
+                    href={guideHref(g.slug)}
+                    className="flex items-start justify-between gap-3 py-2.5 text-[13px] font-medium text-[#17191C] hover:text-[#12315B] group"
+                  >
+                    <span className="group-hover:underline leading-snug">{hi ? g.hi : g.en}</span>
+                    <ArrowRight className="w-3.5 h-3.5 mt-0.5 shrink-0 text-[#8A8478] group-hover:text-[#12315B]" />
+                  </Link>
+                </li>
+              ))}
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <div className="max-w-7xl mx-auto px-4">
+        <AdSlot format="auto" minHeight={90} className="mt-10" />
       </div>
+
+      {/* 4. LATEST UPDATES LEDGER + CLOSING SOON + ONE SLIM TICKER */}
+      <section id="latest-updates" className="max-w-7xl mx-auto px-4 pt-10">
+        <div className="flex flex-wrap items-end justify-between gap-3 pb-3 border-b-2 border-[#17191C] mb-4">
+          <h2 className="serif-heading text-2xl sm:text-[28px] text-[#17191C]">
+            {hi ? "ताज़ा सरकारी अपडेट" : "Latest Government Updates"}
+          </h2>
+          <p className="text-xs text-[#57534A] tabular-nums">
+            {hi ? "स्रोत जांच का अंतिम समय: " : "Last source sync: "}
+            {formatDate(INGEST_META.lastRunAt, lang)}
+          </p>
+        </div>
+
+        {/* One slim clean RunningTickers strip */}
+        <RunningTickers lang={lang} />
+
+        <div className="mt-6 grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+          <div className="lg:col-span-8 bg-white border border-[#C9C3B8] rounded-[3px]">
+            <div className="px-4 py-3 bg-[#EFECE5] border-b border-[#C9C3B8] flex items-center justify-between">
+              <h3 className="text-sm font-bold text-[#17191C]">
+                {hi ? "नवीनतम सूचनाएँ (आधिकारिक स्रोत के साथ)" : "Newest notices (with official source)"}
+              </h3>
+              <Link href={`/${lang}/notifications`} className="text-xs font-semibold text-[#12315B] hover:underline">
+                {hi ? "सभी विज्ञप्तियाँ" : "All notices"}
+              </Link>
+            </div>
+            <ul className="divide-y divide-[#E7E2D8]">
+              {latestLedger.map((item) => (
+                <li key={item.slug}>
+                  <Link
+                    href={`/${lang}/${item.category}/${item.slug}`}
+                    className="flex flex-col sm:flex-row sm:items-baseline gap-1.5 sm:gap-4 px-4 py-3.5 hover:bg-[#FAF8F3] transition group"
+                  >
+                    <span className="text-xs text-[#6B665D] tabular-nums sm:w-24 shrink-0">
+                      {item.publishedAt ? formatDate(item.publishedAt, lang) : hi ? "हालिया" : "Recent"}
+                    </span>
+                    <span className="text-xs font-semibold text-[#12315B] shrink-0 sm:w-20">
+                      [{CAT_LABEL[item.category][hi ? "hi" : "en"]}]
+                    </span>
+                    <span className="flex-1 min-w-0">
+                      <span className="block text-sm font-medium text-[#17191C] group-hover:text-[#12315B] group-hover:underline leading-snug">
+                        {cleanItemTitle(item, lang)}
+                      </span>
+                      <span className="block text-[11px] font-mono text-[#7A756B] mt-1">
+                        {sourceDomain(item.sourceUrl)}
+                      </span>
+                    </span>
+                  </Link>
+                </li>
+              ))}
+            </ul>
+            <div className="px-4 py-3 bg-[#FAF8F3] border-t border-[#E7E2D8] flex flex-wrap gap-x-4 gap-y-2 text-xs">
+              <Link href={`/${lang}/jobs`} className="font-semibold text-[#12315B] hover:underline">
+                {hi ? "भर्ती →" : "Jobs →"}
+              </Link>
+              <Link href={`/${lang}/results`} className="font-semibold text-[#12315B] hover:underline">
+                {hi ? "रिजल्ट →" : "Results →"}
+              </Link>
+              <Link href={`/${lang}/admit-cards`} className="font-semibold text-[#12315B] hover:underline">
+                {hi ? "एडमिट कार्ड →" : "Admit cards →"}
+              </Link>
+              <Link href={`/${lang}/exams`} className="font-semibold text-[#12315B] hover:underline">
+                {hi ? "परीक्षा →" : "Exams →"}
+              </Link>
+            </div>
+          </div>
+
+          {/* Closing soon box */}
+          <aside className="lg:col-span-4 bg-white border border-[#C9C3B8] rounded-[3px]">
+            <div className="px-4 py-3 bg-[#12315B] text-white">
+              <h3 className="text-sm font-bold">
+                {hi ? "आख़िरी तारीख नज़दीक है" : "Closing dates coming up"}
+              </h3>
+              <p className="text-[11px] text-[#D5E0F0] mt-0.5">
+                {hi
+                  ? "केवल स्पष्ट तारीख वाली सूचनाएँ — क्रम सबसे कम बचे दिनों का"
+                  : "Explicit dates only — ordered by fewest days remaining"}
+              </p>
+            </div>
+            {closingSoon.length > 0 ? (
+              <ul className="divide-y divide-[#E7E2D8]">
+                {closingSoon.map(({ item, iso, daysLeft }) => (
+                  <li key={item.slug}>
+                    <Link
+                      href={`/${lang}/${item.category}/${item.slug}`}
+                      className="block px-4 py-3 hover:bg-[#FAF8F3] group"
+                    >
+                      <span className="block text-xs text-[#6B665D] mb-1">
+                        {CAT_LABEL[item.category][hi ? "hi" : "en"]}
+                        {" • "}
+                        <span
+                          className={`tabular-nums font-semibold ${
+                            daysLeft <= 3 ? "text-[#B4341B]" : "text-[#17191C]"
+                          }`}
+                        >
+                          {formatDate(iso, lang)}
+                        </span>
+                        {daysLeft === 0
+                          ? hi
+                            ? " (आज अंतिम दिन)"
+                            : " (closes today)"
+                          : hi
+                            ? ` (${daysLeft} दिन बाकी)`
+                            : ` (${daysLeft}d left)`}
+                      </span>
+                      <span className="block text-[13px] font-medium text-[#17191C] group-hover:text-[#12315B] group-hover:underline leading-snug line-clamp-2">
+                        {cleanItemTitle(item, lang)}
+                      </span>
+                    </Link>
+                  </li>
+                ))}
+              </ul>
+            ) : (
+              <p className="px-4 py-5 text-xs text-[#57534A] leading-relaxed">
+                {hi
+                  ? "आज के हिसाब से आने वाली स्पष्ट अंतिम तिथि वाली सूचनाएँ फिलहाल सूची में नहीं हैं। सबसे नई भर्तियाँ देखें।"
+                  : "No upcoming items with explicit future closing dates are listed right now. Check the latest job notifications."}
+              </p>
+            )}
+            <div className="px-4 py-3 border-t border-[#E7E2D8] bg-[#FAF8F3] text-[11px] text-[#57534A] leading-relaxed">
+              {hi
+                ? "नोट: अंतिम तारीख भरने से पहले संबंधित पेज पर लगे मूल सरकारी नोटिस PDF में एक बार अवश्य मिलान करें।"
+                : "Always cross-check the closing date in the original official notice PDF linked on the detail page."}
+            </div>
+          </aside>
+        </div>
+      </section>
+
+      {/* 5. OFFICIAL PORTALS DIRECTORY — grouped, visible real domains */}
+      <section id="official-portals" className="max-w-7xl mx-auto px-4 pt-12">
+        <div className="pb-3 border-b-2 border-[#17191C] mb-5">
+          <h2 className="serif-heading text-2xl sm:text-[28px] text-[#17191C]">
+            {hi ? "सीधे सरकारी वेबसाइटें — असली पता (Domain) के साथ" : "Official Government Websites — With Their Real Domains"}
+          </h2>
+          <p className="text-sm text-[#57534A] mt-1">
+            {hi
+              ? "हमारी वेबसाइट छोड़ने से पहले नीचे लिखे डोमेन पते (जैसे ssc.gov.in या mksy.up.gov.in) मिला लें — यही आपकी पहचान है।"
+              : "Before you leave our site, match the printed domain below (like ssc.gov.in or mksy.up.gov.in) so you land on the real portal."}
+          </p>
+        </div>
+
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+          {portalGroups.map((group) => {
+            const portals = group.domains
+              .map((d) => OFFICIAL_PORTAL_LINKS.find((p) => p.domain === d))
+              .filter((p): p is (typeof OFFICIAL_PORTAL_LINKS)[number] => Boolean(p));
+            return (
+              <div key={group.titleEn} className="bg-white border border-[#C9C3B8] rounded-[3px]">
+                <div className="px-4 py-3 bg-[#EFECE5] border-b border-[#C9C3B8]">
+                  <h3 className="text-sm font-bold text-[#17191C]">
+                    {hi ? group.titleHi : group.titleEn}
+                  </h3>
+                </div>
+                <ul className="divide-y divide-[#E7E2D8]">
+                  {portals.map((p) => (
+                    <li key={p.url}>
+                      <a
+                        href={p.url}
+                        target="_blank"
+                        rel="noopener noreferrer nofollow"
+                        className="flex items-center justify-between gap-3 px-4 py-3 hover:bg-[#FAF8F3] group"
+                      >
+                        <span className="min-w-0">
+                          <span className="block text-[13px] font-semibold text-[#17191C] group-hover:text-[#12315B] group-hover:underline leading-snug">
+                            {hi ? p.nameHi : p.name}
+                          </span>
+                          <span className="block text-xs font-mono text-[#1B6B43] mt-0.5">
+                            {p.domain}
+                          </span>
+                        </span>
+                        <ExternalLink className="w-3.5 h-3.5 text-[#57534A] shrink-0" aria-hidden="true" />
+                      </a>
+                    </li>
+                  ))}
+                </ul>
+              </div>
+            );
+          })}
+
+          <div className="bg-[#FFFFFF] border border-[#B4341B]/40 border-l-4 border-l-[#B4341B] rounded-[3px] p-5 self-start">
+            <h3 className="text-sm font-bold text-[#17191C]">
+              {hi ? "अपनी जेब और OTP की सुरक्षा करें" : "Protect your money and OTP"}
+            </h3>
+            <ul className="mt-3 space-y-2.5 text-xs leading-relaxed text-[#3F3B34] list-disc pl-4">
+              <li>
+                {hi
+                  ? "कोई भी सच्चा सरकारी पोर्टल WhatsApp या व्यक्तिगत नंबर पर SMS OTP माँगकर आवेदन नहीं करता।"
+                  : "No genuine government portal asks for your SMS OTP over WhatsApp or personal phone calls to apply for you."}
+              </li>
+              <li>
+                {hi
+                  ? "योजना की सहायता राशि सीधे बैंक खाते में DBT से आती है — 'पक्का पास कराने' के नाम पर अगर कोई पैसे माँगे तो धोखा है।"
+                  : "Scheme money is credited directly by DBT — anyone demanding cash to 'guarantee approval' is misleading you."}
+              </li>
+              <li>
+                {hi
+                  ? "Oppertunity (oppertunity.xyz) किसी भी यूज़र से आवेदन शुल्क या बैंक जानकारी नहीं लेता।"
+                  : "Oppertunity (oppertunity.xyz) never collects application fees or bank credentials from users."}
+              </li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <div className="max-w-7xl mx-auto px-4">
+        <AdSlot format="auto" minHeight={90} className="mt-10" />
+      </div>
+
+      {/* 6. OFFICIAL VIDEOS (lower on page) */}
+      <section id="official-videos" className="max-w-7xl mx-auto px-4 pt-10">
+        <OfficialSocialVideos lang={lang} />
+      </section>
+
+      {/* 7. HOW WE WORK — honest, plain editorial colophon */}
+      <section id="how-we-work" className="max-w-7xl mx-auto px-4 pt-10 pb-4">
+        <div className="bg-[#EFECE5] border border-[#C9C3B8] rounded-[3px] p-5 sm:p-7">
+          <div className="pb-3 border-b border-[#CFC9BE]">
+            <h2 className="serif-heading text-xl sm:text-2xl text-[#17191C]">
+              {hi ? "यह पोर्टल जानकारी कैसे इकट्ठा करता है?" : "How does this portal collect its information?"}
+            </h2>
+          </div>
+          <div className="mt-5 grid grid-cols-1 md:grid-cols-3 gap-6 text-[13px] leading-relaxed text-[#3F3B34]">
+            <div>
+              <h3 className="font-bold text-[#17191C] mb-1.5">
+                1. {hi ? "स्रोत सिर्फ सरकारी" : "Only official sources"}
+              </h3>
+              <p>
+                {hi
+                  ? "हम PIB (प्रेस सूचना ब्यूरो), SSC, UPSC, NTA, राज्य सरकारी विभागों और आधिकारिक शासनादेशों से सूचना लेते हैं। किसी दूसरी जॉब वेबसाइट से कॉपी नहीं करते और कोई आँकड़ा, तारीख या आयु सीमा अपनी तरफ से नहीं बनाते।"
+                  : "We pull from PIB, SSC, UPSC, NTA, state department portals and official government orders. We do not copy from other job portals or invent dates, figures or age limits."}
+              </p>
+            </div>
+            <div>
+              <h3 className="font-bold text-[#17191C] mb-1.5">
+                2. {hi ? "हर 30 मिनट में स्वचालित जांच" : "Automatic check every 30 minutes"}
+              </h3>
+              <p>
+                {hi
+                  ? "हमारी प्रणाली हर 30 मिनट में स्रोतों को जांचती है, इसलिए आपके Mac या मोबाइल बंद होने पर भी पोर्टल अपडेट रहता है। पेज पर लिखा 'सिंक समय' वह समय है जब हमने स्रोत जांचा — यह सरकारी सूचना जारी करने की तारीख नहीं है।"
+                  : "Our system checks sources every 30 minutes in the cloud, so updates continue even when your phone or computer is off. 'Sync time' is when we checked the source — not when the government issued the notice."}
+              </p>
+            </div>
+            <div>
+              <h3 className="font-bold text-[#17191C] mb-1.5">
+                3. {hi ? "तथ्य और सलाह का साफ अंतर" : "Clear line between fact and guidance"}
+              </h3>
+              <p>
+                {hi
+                  ? "हम पात्रता, तारीख और दस्तावेज़ों के आधिकारिक तथ्यों को सामान्य मार्गदर्शन और सलाह से अलग दिखाते हैं। अंतिम और मान्य नियम हमेशा सरकार का मूल नोटिस PDF या शासनादेश ही होता है — हर पेज पर उसका सीधा लिंक दिया है।"
+                  : "We separate official facts on eligibility, dates and documents from general guidance. The original government notice PDF or order is always final — every page links straight to it."}
+              </p>
+            </div>
+          </div>
+
+          <div className="mt-6 pt-4 border-t border-[#CFC9BE] flex flex-wrap gap-x-5 gap-y-2 text-xs font-semibold">
+            <Link href={`/${lang}/about`} className="text-[#12315B] hover:underline">{t.about}</Link>
+            <Link href={`/${lang}/editorial-policy`} className="text-[#12315B] hover:underline">{t.editorialPolicy}</Link>
+            <Link href={`/${lang}/sources`} className="text-[#12315B] hover:underline">{t.sourcesStatus}</Link>
+            <Link href={`/${lang}/disclaimer`} className="text-[#12315B] hover:underline">{t.disclaimer}</Link>
+            <Link href={`/${lang}/privacy`} className="text-[#12315B] hover:underline">{t.privacy}</Link>
+            <Link href={`/${lang}/contact`} className="text-[#12315B] hover:underline">{t.contact}</Link>
+          </div>
+        </div>
+      </section>
     </div>
   );
 }

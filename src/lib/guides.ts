@@ -21,6 +21,8 @@ interface GuideInput {
   publishedAt?: string;
   resourceLinks?: ResourceLink[];
   tags: string[];
+  customFaqs?: UpdateItem["customFaqs"];
+  stageTable?: UpdateItem["stageTable"];
 }
 
 function guide(g: GuideInput): UpdateItem {
@@ -36,6 +38,373 @@ function guide(g: GuideInput): UpdateItem {
 }
 
 export const GUIDES: UpdateItem[] = [
+  guide({
+    slug: "mukhyamantri-kanya-sumangala-yojana-guide",
+    category: "schemes",
+    organization: "महिला एवं बाल विकास विभाग, उत्तर प्रदेश शासन (Women & Child Development Department, Government of UP)",
+    sourceName: "mksy.up.gov.in — मुख्यमंत्री कन्या सुमंगला योजना आधिकारिक पोर्टल",
+    titleHi:
+      "मुख्यमंत्री कन्या सुमंगला योजना (UP) — ₹25,000 किस्तें, आयु सीमा, आय प्रमाण पत्र नियम और आवेदन प्रक्रिया",
+    titleEn:
+      "Mukhyamantri Kanya Sumangala Yojana (UP) — ₹25,000 in 6 Stages, Age Limits, Income Certificate Rule & How to Apply",
+    summaryHi:
+      "उत्तर प्रदेश की बेटियों के जन्म से शिक्षा और उच्च शिक्षा तक कुल ₹25,000 की सहायता — 6 चरणों में (1 अप्रैल 2024 से बढ़ी हुई दर; पहले कुल ₹15,000)। पारिवारिक वार्षिक आय सीमा अधिकतम ₹3.00 लाख और परिवार में अधिकतम 2 बेटियों की शर्त है (जुड़वां व गोद लेने की विशेष शर्तें लागू)। अब सभी श्रेणियों के लिए माता या पिता के नाम का आय प्रमाण पत्र अनिवार्य है, जिसे Application No और Certificate ID से ऑनलाइन सत्यापित किया जाता है। नीचे 15 फरवरी 2024, 16 दिसंबर 2025 और 23 फरवरी 2026 के शासनादेशों तथा आधिकारिक मैनुअलों के आधार पर सटीक नियम दिए गए हैं।",
+    summaryEn:
+      "Uttar Pradesh's Mukhyamantri Kanya Sumangala Yojana provides ₹25,000 per eligible girl across 6 stages (enhanced rates effective 1 April 2024, earlier total ₹15,000). Annual family income ceiling is ₹3.00 lakh with a maximum of 2 girls per family (special rules for twin births and legal adoption). An Income Certificate in the mother's or father's name is now mandatory for all categories and is verified online via Application No + Certificate ID. Rules below are verified from GOs dated 15 Feb 2024, 16 Dec 2025 and 23 Feb 2026 and official portal manuals.",
+    importantInfo: [
+      {
+        labelEn: "Total Assistance (6 Stages)",
+        labelHi: "कुल सहायता (6 चरण मिलाकर)",
+        value: "₹25,000 (वित्तीय वर्ष 2024-25 / 01-04-2024 से; पहले ₹15,000)",
+      },
+      {
+        labelEn: "Annual Family Income Limit",
+        labelHi: "पारिवारिक वार्षिक आय सीमा",
+        value: "अधिकतम ₹3.00 लाख प्रति वर्ष (घोषणा बॉक्स में '3 लाख से कम' लिखा है)",
+      },
+      {
+        labelEn: "Current Last Date Status",
+        labelHi: "आवेदन अंतिम तिथि स्थिति",
+        value: "कोई अलग अंतिम तिथि घोषित नहीं — जन्म तिथि के अनुसार आयु पूर्ण होते ही श्रेणी फॉर्म खुलता है",
+      },
+      {
+        labelEn: "Income Certificate Requirement",
+        labelHi: "आय प्रमाण पत्र का नियम",
+        value: "माता या पिता के नाम का अनिवार्य; Application No + Certificate ID से e-District सत्यापन",
+      },
+      {
+        labelEn: "Bank Account Rule (ABPS)",
+        labelHi: "पैसा किस खाते में आएगा",
+        value: "पहले माता का खाता, न होने पर पिता का (Aadhaar-NPCI मैप); बालिग बालिका स्टेज 6 में अपना खाता",
+      },
+      {
+        labelEn: "Application Fee & Assisted Charges",
+        labelHi: "आवेदन शुल्क और सेवा शुल्क",
+        value: "स्वयं पोर्टल पर आवेदन में कोई शुल्क नहीं; CSC/e-District सहायता से आवेदन पर ₹30 यूज़र चार्ज",
+      },
+    ],
+    stageTable: {
+      titleHi: "चरणवार राशि और वर्तमान आयु सीमा एक नज़र में",
+      titleEn: "Stage-wise Amounts and Current Age Windows at a Glance",
+      noteHi:
+        "दोनों स्तंभ अलग-अलग आधिकारिक दस्तावेज़ों से हैं: Citizen Process दस्तावेज़ जन्म-तिथि कटऑफ बताता है, जबकि 16 दिसंबर 2025 के शासनादेश के अनुसार पोर्टल पर बालिका की जन्म तिथि (जन्म प्रमाण-पत्र/आधार/बेसिक शिक्षा यूनिक आईडी से) के आधार पर उस श्रेणी की निर्धारित आयु पूर्ण होने पर ही उसका फॉर्म सक्रिय (इनेबिल) होता है।",
+      noteEn:
+        "Two columns come from two official documents: the Citizen Process document lists birth-date cutoffs, whereas under the GO dated 16 December 2025 the portal enables a category form based on the girl's date of birth (from birth certificate / Aadhaar / Basic Shiksha Unique ID) once she completes the prescribed age for that category.",
+      headersHi: [
+        "श्रेणी (चरण)",
+        "लाभ का आधार (Citizen Process)",
+        "फॉर्म खुलने की आयु सीमा (16.12.2025 GO)",
+        "नई राशि (01.04.2024 से)",
+        "पुरानी राशि",
+      ],
+      headersEn: [
+        "Stage (Category)",
+        "Benefit Basis (Citizen Process)",
+        "Age Window for Form (16 Dec 2025 GO)",
+        "Revised Amount (from 01.04.2024)",
+        "Earlier Amount",
+      ],
+      rowsHi: [
+        [
+          "श्रेणी 1 — जन्म पर",
+          "जन्म 01/04/2019 या उसके बाद का होना चाहिए",
+          "01 वर्ष के भीतर (जन्म से 1 साल पूरा होने तक)",
+          "₹5,000",
+          "₹2,000",
+        ],
+        [
+          "श्रेणी 2 — पूर्ण टीकाकरण",
+          "पूर्ण टीकाकरण; जन्म 01/04/2018 से पहले नहीं",
+          "01 से 02 वर्ष तक (1 साल पूरा होने के बाद से 2 साल तक)",
+          "₹2,000",
+          "₹1,000",
+        ],
+        [
+          "श्रेणी 3 — कक्षा 1",
+          "चालू शैक्षणिक वर्ष में कक्षा 1 में प्रवेश",
+          "05 से 08 वर्ष तक",
+          "₹3,000",
+          "₹2,000",
+        ],
+        [
+          "श्रेणी 4 — कक्षा 6",
+          "चालू शैक्षणिक वर्ष में कक्षा 6 में प्रवेश",
+          "10 से 13 वर्ष तक",
+          "₹3,000",
+          "₹2,000",
+        ],
+        [
+          "श्रेणी 5 — कक्षा 9",
+          "चालू शैक्षणिक वर्ष में कक्षा 9 में प्रवेश",
+          "14 से 15 वर्ष 364 दिन तक",
+          "₹5,000",
+          "₹3,000",
+        ],
+        [
+          "श्रेणी 6 — स्नातक / डिप्लोमा",
+          "कक्षा 10/12 उत्तीर्ण कर स्नातक या 2 वर्ष या अधिक अवधि के प्रमाणित डिप्लोमा कोर्स में प्रवेश (चालू शैक्षणिक वर्ष)",
+          "डिप्लोमा मार्ग: 16 वर्ष अर्थात् 15 वर्ष 365 दिन से 17 वर्ष तक; स्नातक मार्ग: 18 से 20 वर्ष तक",
+          "₹7,000",
+          "₹5,000",
+        ],
+      ],
+      rowsEn: [
+        [
+          "Stage 1 — Birth",
+          "Born on or after 01/04/2019",
+          "Within 01 year (from birth until 1st birthday)",
+          "₹5,000",
+          "₹2,000",
+        ],
+        [
+          "Stage 2 — Full Immunization",
+          "Fully immunized; not born before 01/04/2018",
+          "01 to 02 years (after completing 1 year until completing 2 years)",
+          "₹2,000",
+          "₹1,000",
+        ],
+        [
+          "Stage 3 — Class 1",
+          "Enrolled in Class 1 in the current academic year",
+          "05 to 08 years",
+          "₹3,000",
+          "₹2,000",
+        ],
+        [
+          "Stage 4 — Class 6",
+          "Enrolled in Class 6 in the current academic year",
+          "10 to 13 years",
+          "₹3,000",
+          "₹2,000",
+        ],
+        [
+          "Stage 5 — Class 9",
+          "Enrolled in Class 9 in the current academic year",
+          "14 to 15 years 364 days",
+          "₹5,000",
+          "₹3,000",
+        ],
+        [
+          "Stage 6 — Degree / Diploma",
+          "Passed Class 10/12 and enrolled in a bachelor's degree or certified diploma of 2 years or more in current academic year",
+          "Diploma route: 16 years i.e. 15 years 365 days to 17 years; Degree route: 18 to 20 years",
+          "₹7,000",
+          "₹5,000",
+        ],
+      ],
+      footerHi: "कुल सहायता: ₹25,000 (पहले ₹15,000) — 6 चरणों का कुल योग",
+      footerEn: "Total assistance: ₹25,000 (earlier ₹15,000) — sum of all 6 stages",
+    },
+    bodyHi: [
+      "यह योजना क्या है और कितना पैसा मिलता है — मुख्यमंत्री कन्या सुमंगला योजना उत्तर प्रदेश सरकार की बालिका कल्याण योजना है, जिसे महिला एवं बाल विकास विभाग चलाता है। 15 फरवरी 2024 के शासनादेश और पोर्टल के Citizen Process दस्तावेज़ के अनुसार 1 अप्रैल 2024 (वित्तीय वर्ष 2024-25) से सभी छह चरणों की राशि बढ़ाकर कुल ₹25,000 कर दी गई है (पहले कुल ₹15,000 था)। राशि सीधे लाभार्थी के Aadhaar-NPCI मैप किए हुए बैंक खाते (ABPS) में DBT के माध्यम से भेजी जाती है, उससे पहले जिला स्तरीय स्वीकृति व निगरानी समिति की स्वीकृति आवश्यक है।",
+      "6 चरणों का क्रम — श्रेणी 1 जन्म पर (₹5,000), श्रेणी 2 पूर्ण टीकाकरण पर (₹2,000), श्रेणी 3 कक्षा 1 प्रवेश पर (₹3,000), श्रेणी 4 कक्षा 6 प्रवेश पर (₹3,000), श्रेणी 5 कक्षा 9 प्रवेश पर (₹5,000) और श्रेणी 6 कक्षा 10/12 पास कर स्नातक या कम-से-कम 2 वर्षीय प्रमाणित डिप्लोमा में प्रवेश पर (₹7,000)। ऊपर दी गई तालिका में हर चरण की नई और पुरानी राशि, जन्म-तिथि शर्त और वर्तमान आयु सीमा साथ-साथ दी गई है।",
+      "उम्र और जन्म-तिथि की शर्त कैसे समझें — दिसंबर 2025 से पहले कई श्रेणियों की आयु-सीमा में ओवरलैप (आपस में मिलान) था, जिससे एक बालिका एक ही समय दो श्रेणियों में आवेदन कर सकती थी। 16 दिसंबर 2025 के शासनादेश (PDF के भीतर दिनांक 16 दिसंबर 2025; पोर्टल की gov_orders.php सूची में यह 16-01-2026 के अपलोड विवरण के साथ दिखाई देता है) से आयु-सीमाएँ अलग कर दी गई हैं। अब पोर्टल पर जन्म प्रमाण-पत्र, आधार या बेसिक शिक्षा विभाग की यूनिक आईडी से मिली जन्म तिथि के आधार पर ही तब तक श्रेणी का फॉर्म खुलता है जब तक बालिका उस श्रेणी की निर्धारित आयु पूरी न कर ले। 20 अगस्त 2022 के सरलीकरण आदेश के अनुसार पहली बार स्वीकृति के बाद आगामी श्रेणियों हेतु फॉर्म सिस्टम से अग्रसारित किया जाता है और पंजीकृत मोबाइल पर SMS आता है — लेकिन आयु-आधारित नियम लागू रहता है।",
+      "पात्रता की 6 मुख्य शर्तें (आधिकारिक पोर्टल के अनुसार) — (1) परिवार उत्तर प्रदेश का निवासी हो और स्थायी निवास/पता प्रमाण हो (राशन कार्ड, आधार कार्ड, वोटर पहचान पत्र, बिजली या टेलीफोन बिल मान्य हैं); (2) पारिवारिक वार्षिक आय अधिकतम ₹3.00 लाख हो; (3) एक परिवार की अधिकतम दो बालिकाओं को लाभ मिले; (4) परिवार में अधिकतम दो बच्चे हों; (5) विशेष अपवाद — यदि किसी महिला की पहली डिलीवरी में बेटी हुई हो और दूसरी गर्भावस्था में जुड़वां बेटियाँ पैदा हों, तो तीनों बेटियों को लाभ मिलने की शर्त पोर्टल पर स्पष्ट लिखी है; (6) यदि परिवार ने विधिक रूप से किसी अनाथ बालिका को गोद लिया है, तो जैविक और गोद ली गई संतानों को मिलाकर अधिकतम दो बालिकाएँ ही योजना की लाभार्थी होंगी। ध्यान दें: पोर्टल के रजिस्ट्रेशन फॉर्म में पारिवारिक आय की घोषणा वाले चेकबॉक्स पर 'परिवार की वार्षिक आय 3 लाख रुपये से कम है' अंकित है — इसलिए आय का हिसाब अपने आय प्रमाण पत्र के अनुसार ही सही रखें।",
+      "सबसे ज़रूरी नया नियम — आय प्रमाण पत्र (23 फरवरी 2026 का शासनादेश) — पहले आय के बारे में स्व-घोषणा चलती थी, पर अब सभी छह श्रेणियों के लिए आय प्रमाण पत्र अनिवार्य कर दिया गया है। MKSY पोर्टल पर आय प्रमाण पत्र का स्कैन या फोटो अपलोड करने की ज़रूरत नहीं है — उत्तर प्रदेश e-District पोर्टल की API से सीधे सत्यापन होता है। पोर्टल के आधिकारिक 'User Manual — Income Certificate' में स्पष्ट किया गया है कि केवल माता या पिता के नाम पर जारी आय प्रमाण पत्र स्वीकार किए जाएँगे। सत्यापन का क्रम यह है: आय प्रमाण पत्र का Application No और Certificate ID डालें → 'Verify Certificate' पर क्लिक करें → पोर्टल e-District से माता/पिता का नाम, प्रमाण पत्र की जारी तिथि (जारी तिथि) और समाप्ति तिथि (मान्यता की अवधि) तथा वार्षिक आय (वार्षिक आय) दिखाता है → सब सही होने पर 'Confirm Submission (पुष्टि करें)' दबाएँ। नाम न मिलने पर स्क्रीन पर 'नाम मिलान असफल / Name Mismatch' आता है और आय प्रमाण पत्र सत्यापित होने के बाद ही डैशबोर्ड पर श्रेणी टैब (जैसे Girl Child-I / Girl Child-II) खुलते हैं।",
+      "कौन आवेदन कर सकता है — सामान्यतः बालिका की माता या पिता स्वयं आवेदन करेंगे (उनके मोबाइल पर OTP और आधार प्रमाणीकरण से)। यदि माता और पिता दोनों का देहांत हो चुका हो तो अभिभावक (गार्डियन) आवेदन कर सकते हैं — जिसके लिए CRS से मृत्यु प्रमाण-पत्र सत्यापन (API एकीकरण होने पर) या तब तक मृत्यु प्रमाण-पत्र की प्रति अपलोड की व्यवस्था शासनादेश में बताई गई है। श्रेणी 6 में जो बालिका बालिग (18 वर्ष या अधिक) है, वह केवल स्वयं (Self) अपना आवेदन करती है। पोर्टल के लॉगिन पेज पर सूचना पट्ट में आवेदक को पिता और माता की जीवित स्थिति अद्यतन करने का संदेश भी दिखाया जाता है।",
+      "पैसा किस बैंक खाते में आएगा (ABPS नियम) — 16 दिसंबर 2025 के शासनादेश के अनुसार भुगतान के लिए प्राथमिकता क्रम यह है: सबसे पहले माता का Aadhaar-NPCI मैप वाला बैंक खाता; यदि माता का खाता मैप नहीं है तो पिता का खाता; यदि दोनों में से कोई खाता ABPS के लिए तैयार नहीं है तो माता को अपने बैंक से Aadhaar-NPCI मैपिंग करवानी होगी। बालिग बालिका के श्रेणी 6 आवेदन में उसके स्वयं के ABPS खाते में राशि जाती है। किन बैंकों के खाते मान्य हैं — 20 अगस्त 2022 के शासनादेश (R-426.pdf) के अनुसार राष्ट्रीयकृत बैंक, क्षेत्रीय ग्रामीण बैंक (RRB) और भारतीय पोस्टल बैंक (IPPB) के खाते अनुमत हैं। पोर्टल की प्रक्रिया-सूची के अनुसार PFMS द्वारा रिजेक्ट हुए पुराने बैंक खातों के केस में पुनर्विचार बंद किया गया है — ऐसे में सही बैंक खाते के विवरण के साथ नया आवेदन करना होता है।",
+      "कौन-सी ID अनिवार्य है — लॉगिन पेज के आधिकारिक सूचना पट्ट के अनुसार: परिवार आईडी (Parivaar ID) 24-अगस्त-2022 से अनिवार्य है; CRS से जुड़ी जन्म पंजीकरण संख्या (Birth Registration Number with CRS integration) 08-सितंबर-2022 से अनिवार्य है; और आवेदक, पिता, माता तथा लाभार्थी बालिका का आधार 10-अक्टूबर-2022 से अनिवार्य है। श्रेणी 2 में दोहराव (एक ही बालिका का दोबारा फॉर्म) रोकने के लिए जन्म प्रमाण-पत्र की संख्या को विशिष्ट संख्या बनाया गया है। श्रेणी 3, 4, 5 और 6 में स्कूल का UDISE (यू-डायस) नंबर और बालिका का यूनिक ID (बेसिक शिक्षा विभाग) अनिवार्य रूप से देना होता है; APAAR ID देना वैकल्पिक (ऐच्छिक) है।",
+      "आधार प्रमाणीकरण (Aadhaar Authentication) किसका लगेगा — श्रेणी 1 और 2 में माता या पिता के आधार प्रमाणीकरण की व्यवस्था है (आरंभिक चरणों में बालिका का आधार प्रमाणीकरण अनिवार्य नहीं है, भले ही ऊपर बताए गए सूचना पट्ट नियम के अनुसार पोर्टल पर आधार नंबर मांगा जाता हो)। श्रेणी 3 से 6 के आवेदनों में माता, पिता और बालिका तीनों की जनसांख्यिकीय (Demographic) आधार प्रमाणीकरण की व्यवस्था शासनादेश में की गई है।",
+      "दस्तावेज़ में हालिया छूट क्या मिली (15 फरवरी 2024 GO) — अब बालिका और आवेदक की संयुक्त फोटो अपलोड नहीं करनी पड़ती; ₹10 के स्टाम्प पर शपथपत्र या हस्ताक्षर किए हुए घोषणा-पत्र की हार्ड कॉपी अपलोड करने के स्थान पर फॉर्म में दिए गए 6 बिंदुओं पर ऑनलाइन टिक (चेक) करके डिजिटल रूप से सबमिट करना है; आवेदक/बालिका का अलग पहचान पत्र हार्ड कॉपी अपलोड नहीं करना पड़ता (क्योंकि आधार प्रमाणीकरण होता है); और हर चरण के लिए अलग MKSY रजिस्ट्रेशन नंबर/पावती अपलोड नहीं करनी पड़ती — एक ही Registration No / Login ID से सभी छह श्रेणियों में काम होता है। इसके अलावा श्रेणी 1 में जन्म प्रमाण-पत्र अपलोड करने की ज़रूरत नहीं है, उसकी जांच जन्म प्रमाण-पत्र संख्या से CRS API के माध्यम से ऑनलाइन होती है।",
+      "स्कूलों में प्रवेश के प्रमाण कब अपलोड करने हैं — Citizen Process दस्तावेज़ के अनुसार श्रेणी 3 और 4 में बेसिक शिक्षा परिषद के स्कूलों में पढ़ने वाली बालिकाओं की प्रवेश जानकारी बेसिक शिक्षा विभाग के पोर्टल से Unique ID के माध्यम से ऑनलाइन सत्यापित हो जाती है (उन्हें अलग प्रवेश प्रमाण-पत्र अपलोड करने की छूट है)। जबकि बेसिक शिक्षा परिषद से बाहर के (निजी/अन्य) स्कूलों में पढ़ने वाली बालिकाओं को संबंधित कक्षा (कक्षा 1 या कक्षा 6) का नामांकन/प्रवेश प्रमाण-पत्र अपलोड करना होता है। श्रेणी 5 में Citizen Process दस्तावेज़ कक्षा 9 का प्रवेश/नामांकन प्रमाण-पत्र (Class 9 admission certificate) मांगता है।",
+      "फॉर्म जमा करने के बाद सत्यापन में कितना समय लगता है — सत्यापन की व्यवस्था 20 अगस्त 2022 के सरलीकरण आदेश (BEO/DIOS की जगह BDO और उप जिलाधिकारी) और 16 दिसंबर 2025 के निर्देशों के अनुसार चलती है: ग्रामीण क्षेत्र में खण्ड विकास अधिकारी (BDO) और शहरी क्षेत्र में उप जिलाधिकारी (SDM) भौतिक/स्थलीय सत्यापन करते हैं, जिसके लिए 30 दिन का समय निर्धारित है। इसके बाद आवेदन जिला कार्यक्रम पदाधिकारी (DPO) के पास समीक्षा हेतु जाता है — अधूरे या पात्रता न पूरा करने वाले फॉर्म रिजेक्ट किए जा सकते हैं और यादृच्छिक रूप से चुने गए आवेदनों के पुनः सत्यापन व प्रमाण-पत्र अपलोड हेतु अतिरिक्त 45 दिन की अवधि शासनादेश में दी गई है। अंतिम स्वीकृति जिला स्तरीय स्वीकृति व निगरानी समिति (अध्यक्ष: जिलाधिकारी) करती है, जिसके बाद ABPS खाते में भुगतान जारी होता है।",
+      "आंगनवाड़ी और CSC के माध्यम से आवेदन — 15 फरवरी 2024 के शासनादेश के अनुसार आंगनवाड़ी कार्यकत्री अपने कार्यक्षेत्र/ग्राम पंचायत में सर्वेक्षण कर योजना के लिए पात्र लाभार्थियों का आवेदन पोर्टल पर भरने में मदद करती हैं। पंजीकृत रजिस्ट्रेशन में पूछा जाता है कि क्या रजिस्ट्रेशन आंगनवाड़ी सेन्टर के द्वारा किया जा रहा है — आंगनवाड़ी सेंटर से ही हाँ चुनना है, घर से स्वयं करने पर 'No / नहीं' चुनें। जिस आवेदन को क्षेत्रीय सत्यापन में पात्र पाया जाकर जिला समिति द्वारा स्वीकृत किया जाता है, उसके लिए आंगनवाड़ी कार्यकत्री को ₹50 प्रति आवेदन प्रोत्साहन धनराशि मिलती है — यह राशि योजना के 3% प्रशासनिक व्यय (लागत) से भरती है और लाभार्थी बालिका की किस्त में से कुछ नहीं कटता। दूसरा मार्ग CSC / जन सेवा केंद्र है: 06-07-2024 के पत्र से MKSY योजना उत्तर प्रदेश के e-District पोर्टल (edistrict.up.gov.in) के साथ जुड़ी है। वहां आवेदक के अनुरोध पर संचालक (CSC ऑपरेटर) सेवा देने के बदले पत्र में संदर्भित निर्धारित दर (विभागीय गजट आदेश 22.01.2020) के अनुसार ₹30 यूज़र चार्ज ले सकता है; आवेदन की प्रोसेसिंग MKSY पोर्टल जैसी ही होती है।",
+      "सामान्य परेशानियों का सीधा समाधान — Login ID भूल जाएँ तो पोर्टल के 'Find Login ID' पेज (mksy.up.gov.in/women_welfare/find_loginid.php) का उपयोग करें; पासवर्ड भूलने पर Forgot Password पेज खोलें। Citizen Dashboard खोलते समय पोर्टल मैनुअल के अनुसार Login ID और पासवर्ड के बाद OTP लगता है (मैनुअल में OTP की वैधता 5 मिनट लिखी है)। Login ID और पासवर्ड से प्रवेश के बाद ही आधार अपडेट/सत्यापन और आय प्रमाण पत्र सत्यापन के चरण आते हैं। ध्यान रखें कि पोर्टल की 'gov_orders.php' सूची में कुछ पंक्तियों में एक ही PDF दो बार या भिन्न अपलोड तिथि के साथ दिखाई देता है — इसलिए किसी आदेश की असली तिथि व विषय जानने के लिए PDF खोलकर उसके भीतर दिया दिनांक और 'विषय' देखें। यह गाइड भी उसी PDF के भीतर के दिनांक से बनाई गई है।",
+      "सावधानी (सामान्य सुरक्षा सलाह) — आवेदन केवल आधिकारिक डोमेन mksy.up.gov.in (और e-District सेवा के लिए edistrict.up.gov.in) पर करें। योजना में 'पक्का स्वीकृति' देने का वादा कोई व्यक्ति नहीं कर सकता, क्योंकि स्वीकृति सत्यापन और जिला समिति के निर्णय पर ही निर्भर है। किसी दलाल या अजनबी को SMS OTP, Aadhaar OTP या बैंक पासवर्ड कभी न बताएँ। यह पेज स्वतंत्र जानकारी गाइड है — इसे पढ़कर समझ लें, आवेदन हमेशा सरकार की मूल वेबसाइट पर ही करें।",
+    ],
+    bodyEn: [
+      "What the scheme gives — Mukhyamantri Kanya Sumangala Yojana is run by the Department of Women & Child Development, Government of Uttar Pradesh. Under the GO dated 15 February 2024 and the portal's Citizen Process document, the assistance was raised to a total of ₹25,000 across six stages effective 1 April 2024 (financial year 2024-25), up from ₹15,000 earlier. Funds are transferred via Direct Benefit Transfer (DBT) into an Aadhaar-NPCI mapped bank account (ABPS) only after sanction by the district-level sanction and monitoring committee.",
+      "The six stages — Stage 1 on birth (₹5,000), Stage 2 on full immunization (₹2,000), Stage 3 on enrolment in Class 1 (₹3,000), Stage 4 on enrolment in Class 6 (₹3,000), Stage 5 on enrolment in Class 9 (₹5,000), and Stage 6 on passing Class 10/12 and enrolling in a bachelor's degree or a certified diploma course of at least 2 years duration (₹7,000). The table above lists the revised amount, earlier amount, birth-date rule and current age window side by side.",
+      "How age and birth-date rules work together — Earlier, age ranges for some categories overlapped, allowing an applicant to apply under two categories at the same time. The GO dated 16 December 2025 (letter date inside the PDF; listed with portal upload details such as 16-01-2026 on gov_orders.php) removed this overlap with non-overlapping age windows. Based on the girl's date of birth from her birth certificate, Aadhaar or Basic Shiksha Unique ID, the portal now enables a category form only after she completes the prescribed age for that category. Under the 20 August 2022 simplification order, after the first approval subsequent category forms are forwarded by the system and an SMS is sent to the registered mobile number, subject to the age-based enabling rule.",
+      "Six main eligibility conditions (from the official homepage) — (1) The beneficiary's family must be a resident of Uttar Pradesh with valid proof of residence (Ration Card, Aadhaar Card, Voter ID, electricity bill or telephone bill are accepted). (2) Annual family income must be a maximum of ₹3.00 lakh per annum. (3) A maximum of two girls in one family can benefit. (4) The family must have a maximum of two children. (5) Twin exception — if a woman's first delivery produced a girl child and her second delivery produces twin girls, all three girls are eligible for benefit under the condition explicitly published on the portal. (6) If a family has legally adopted an orphan girl, a maximum of two girls in total (biological plus legally adopted children) benefit. Note: on the portal's registration form, the income declaration checkbox text reads 'Annual income of family is below Rs 3 lacs / परिवार की वार्षिक आय 3 लाख रुपये से कम है', so enter income strictly matching your Income Certificate.",
+      "The most important new rule — Income Certificate (GO dated 23 February 2026) — Income self-declaration has been replaced by a mandatory Income Certificate for all six categories. You do not upload a scanned copy or photo of the income certificate on the MKSY portal; it is verified directly through the Uttar Pradesh e-District API. The official 'User Manual — Income Certificate' on the portal explicitly states that only income certificates issued in the name of the mother or father are accepted. The verification flow is: enter the certificate's Application No and Certificate ID → click 'Verify Certificate' → the portal displays from e-District the mother/father name, issue date and expiry/validity date ('जारी तिथि' / 'समाप्ति तिथि') and annual income ('वार्षिक आय') → once verified as correct click 'Confirm Submission (पुष्टि करें)'. If the name does not match, 'नाम मिलान असफल / Name Mismatch' is shown. Category tabs (such as Girl Child-I / Girl Child-II) unlock on the dashboard only after Aadhaar and Income Certificate verification.",
+      "Who can apply — Normally the girl's mother or father applies using their own mobile OTP and Aadhaar authentication. A guardian can apply only when both parents are deceased (per the GO, CRS death-certificate verification once integrated, and until then upload of a copy of the death certificate). In Stage 6, an adult girl ('बालिग') applies only by herself ('Self'). The portal's login page notice board also reminds applicants to update the living status of father and mother.",
+      "Which bank account receives the money (ABPS rules) — Per the GO dated 16 December 2025, the order of preference is: first the mother's Aadhaar-NPCI mapped bank account; if the mother does not have one mapped, the father's account; if neither is ABPS-ready, the mother must get Aadhaar-NPCI mapping done at her bank. For an adult girl applying in Stage 6, payment goes to her own ABPS account. Under the GO dated 20 August 2022 (R-426.pdf), accounts in nationalized banks, Regional Rural Banks (RRBs) and India Post Payments Bank ('भारतीय पोस्टल बैंक') are permitted. Per portal process notices, reconsideration of old bank cases rejected by PFMS has been stopped — affected beneficiaries must file a fresh application with correct bank account details.",
+      "Mandatory ID numbers — According to the official notice board on the login page: Parivaar (Family) ID is mandatory from 24-Aug-2022; Birth Registration Number with CRS integration from 08-Sep-2022; and Aadhaar of the applicant, father, mother and beneficiary girl from 10-Oct-2022. For duplicate checking in Stage 2, the Birth Registration Certificate number is used as the unique number. For categories 03, 04, 05 and 06, the school's UDISE number and the girl's Unique ID (Basic Shiksha) are mandatory; APAAR ID is optional.",
+      "Aadhaar authentication by category — In Stages 1 and 2, authentication is done through the mother's or father's Aadhaar (the girl's Aadhaar authentication is not mandatory at these initial stages, even though Aadhaar numbers are collected on the portal). In Stages 3 to 6, demographic Aadhaar authentication of mother, father and girl is prescribed in the GO.",
+      "Documents reduced under the 15 February 2024 GO — Four common relaxations apply: (a) the joint photograph of the girl with the applicant is no longer uploaded; (b) instead of uploading a signed 6-point declaration or ₹10 stamp affidavit, the applicant ticks the prescribed 6 points online and submits digitally; (c) a separate hard-copy/scanned identity document of the applicant/girl is not uploaded because Aadhaar authentication covers identity; and (d) separate upload of the MKSY registration number/receipt for each stage is removed — one Registration No / Login ID is used across all six categories. Also, for Stage 1 the birth certificate itself is not uploaded; it is verified online via the CRS API using the birth certificate number and birth details.",
+      "When school admission certificates are needed — Per the Citizen Process document and 15 February 2024 GO, for Stages 3 and 4 the admission details of girls studying in Basic Shiksha Parishad schools are verified online through the Basic Education Department portal using the Unique ID, so they do not upload the admission certificate. Girls studying in schools other than Basic Shiksha Parishad (e.g., private/other schools) must upload the admission/enrolment certificate for the relevant class (Class 1 or Class 6). For Stage 5, the Citizen Process document lists the Class 9 admission certificate.",
+      "Verification and sanction timeline after submission — Following the 20 August 2022 simplification order (which replaced BEO/DIOS inspection with BDO and SDM) and the 16 December 2025 directions: Block Development Officer (BDO) in rural areas and Sub-Divisional Magistrate (SDM / उप जिलाधिकारी) in urban areas carry out field/physical verification, for which 30 days are prescribed. The application then goes to the District Programme Officer (DPO) for review — incomplete or ineligible forms can be rejected, and for applications selected for random re-verification an additional 45 days are provided for re-verification and uploading of the certificate. Final sanction is by the district-level sanction and monitoring committee chaired by the District Magistrate (DM), after which DBT is credited to the ABPS account.",
+      "Applying through Anganwadi workers and CSCs — Under the GO dated 15 February 2024, Anganwadi workers survey their area/Gram Panchayat and help eligible beneficiaries fill online applications on the scheme portal. The registration page asks whether registration is being done through an Anganwadi Centre — only Anganwadi workers select 'Yes'; citizens applying from home select 'No / नहीं'. For each application verified eligible in field verification and sanctioned by the district committee, the Anganwadi worker receives a ₹50 incentive per application, paid from 3% of the scheme earmarked for administrative expenses — nothing is deducted from the girl's benefit amount. The second assisted route is CSC / Jan Seva Kendra: under the letter dated 06-07-2024, the scheme is integrated with UP's e-District portal (edistrict.up.gov.in), with Women & Child Development Department service 'मुख्यमंत्री कन्या सुमंगला योजना' listed in the service table. At the applicant's request, the CSC operator provides the service and charges a user fee of ₹30 as per the rate referenced in that letter (IT & Electronics Department GO dated 22.01.2020). Processing follows the same MKSY portal workflow.",
+      "Quick solutions to common problems — If you forget your Login ID, use the 'Find Login ID' page (mksy.up.gov.in/women_welfare/find_loginid.php); if you forget your password, use the Forgot Password page. Per the portal manual, logging into the Citizen Dashboard with Login ID and password requires an OTP ('OTP is valid for 5 minutes' in the manual). Only after logging in can you update/verify Aadhaar and verify the Income Certificate. Note that on gov_orders.php some rows link the same PDF twice or show a portal upload/display date different from the letter date inside the PDF — always open the PDF and read the date and 'विषय' (subject) on its first page. This guide cites orders by the date written inside each PDF.",
+      "Safety advice (general guidance) — Apply only on the official domain mksy.up.gov.in (and edistrict.up.gov.in for e-District services). Nobody can guarantee approval; sanction depends on field verification and the district committee's decision. Never share SMS OTPs, Aadhaar OTPs or bank passwords with agents or strangers. This page is an independent information guide — use it to understand the rules, and submit your application only on the official government website.",
+    ],
+    stepsHi: [
+      "यह लिंक खोलें: https://mksy.up.gov.in/women_welfare/citizen/guest_login.php (या होमपेज mksy.up.gov.in/women_welfare/ से Citizen Login चुनें)। यदि घर से खुद आवेदन कर रहे हैं तो पहली स्क्रीन के पॉप-अप 'क्या आवेदक का पंजीकरण आंगनवाड़ी सेन्टर के द्वारा किया जा रहा है?' में 'No / नहीं' चुनें।",
+      "अपना मोबाइल नंबर डालें और SMS से आए OTP से सत्यापित करें — OTP सही होने पर रजिस्ट्रेशन फॉर्म खुल जाता है।",
+      "रजिस्ट्रेशन फॉर्म सावधानी से भरें: बालिका के साथ आवेदक का संबंध चुनें (Father / Mother / Self — 'Self' केवल श्रेणी 6 के लिए आवेदन करने वाली बालिग बालिका स्वयं चुनती है), आवेदक का नाम, पिता/पति का नाम, परिवार में कुल बच्चों की संख्या, 'यदि दूसरी गर्भावस्था जुड़वां है' (Yes/No), लड़कियों और लड़कों की संख्या और अपना पता भरें (Rural/Urban चुनने पर जिला → तहसील → ब्लॉक/परगना/नगर → वार्ड, ग्राम पंचायत, गाँव के ड्रॉपडाउन क्रम से खुलते हैं)।",
+      "पासवर्ड बनाएँ और Confirm Password में दोबारा डालें (पोर्टल की जांच के अनुसार पासवर्ड में अक्षर और अंक दोनों होने चाहिए)। 'मैं उत्तर प्रदेश का रहने वाला हूँ' और वार्षिक आय संबंधी घोषणा चेकबॉक्स पर टिक करें, कैप्चा भरें, Continue → 'I agree' करके फॉर्म सबमिट करें और मोबाइल पर आए OTP से सत्यापन पूरा करें। मिलने वाला Registration No / Login ID और पासवर्ड कहीं सुरक्षित लिख लें — सभी छह श्रेणियों में यही Login ID काम आएगा।",
+      "Citizen Login पर Username (Login ID), Password और कैप्चा डालकर लॉगिन करें और मोबाइल पर आए OTP से प्रवेश पूरा करें। अब Citizen Dashboard खुलेगा — सूचना के अनुसार पिता और माता की जीवित स्थिति अपडेट करें।",
+      "डैशबोर्ड पर पूछे जाने पर Aadhaar सत्यापन (Aadhaar update / OTP या आधार प्रमाणीकरण) पूरा करें।",
+      "आय प्रमाण पत्र सत्यापन करें: Income Certificate का Application No और Certificate ID डालकर 'Verify Certificate' बटन दबाएँ। स्क्रीन पर दिखने वाले माता/पिता के नाम, जारी व समाप्ति तिथि और वार्षिक आय की जांच करें — सब सही हो तो 'Confirm Submission (पुष्टि करें)' दबाएँ। 'Name Mismatch' आए तो पहले सही Application No / Certificate ID या सही नाम का प्रमाण पत्र सुनिश्चित करें।",
+      "सत्यापन पूरा होने पर डैशबोर्ड के श्रेणी टैब (जैसे Girl Child-I / Girl Child-II) सक्रिय हो जाएँगे। वह श्रेणी चुनें जिसके लिए बालिका ने जन्म-तिथि के अनुसार निर्धारित आयु पूरी कर ली हो और पोर्टल पर उस श्रेणी का फॉर्म खुला हो।",
+      "फॉर्म में जन्म-तिथि/जन्म प्रमाण-पत्र संख्या, श्रेणी 3–6 के लिए स्कूल UDISE और बालिका Unique ID, तथा ABPS बैंक खाते का विवरण (खाता संख्या, IFSC, पासबुक जानकारी) भरें। केवल उस श्रेणी के लिए मांगे गए दस्तावेज़ अपलोड करें — जैसे नवीनतम फोटो, श्रेणी 2 में टीकाकरण कार्ड, निजी/अन्य स्कूल के लिए कक्षा 1/6 प्रवेश प्रमाण-पत्र, श्रेणी 5 में कक्षा 9 प्रवेश प्रमाण-पत्र, और श्रेणी 6 में कक्षा 10/12 मार्कशीट + संस्था की ID (Institution ID) + प्रवेश शुल्क रसीद।",
+      "घोषणा के 6 बिंदुओं पर टिक करें और ऑनलाइन डिजिटल सबमिट करें — कोई हस्ताक्षर किया हुआ घोषणा-पत्र स्कैन करके अपलोड करने की ज़रूरत नहीं है। जमा होने के बाद Application Number / स्क्रीनशॉट सुरक्षित रख लें और पंजीकृत मोबाइल पर SMS देखें।",
+      "स्टेटस देखने के लिए दोबारा Citizen Dashboard पर लॉगिन करें। जमा होने के बाद क्रम शुरू होता है: BDO (ग्रामीण)/SDM (शहरी) द्वारा 30 दिन में भौतिक सत्यापन → DPO समीक्षा (यादृच्छिक पुनः सत्यापन चुना जाने पर अतिरिक्त 45 दिन) → जिलाधिकारी अध्यक्षित जिला समिति की स्वीकृति → ABPS खाते में DBT भुगतान।",
+    ],
+    stepsEn: [
+      "Open https://mksy.up.gov.in/women_welfare/citizen/guest_login.php (or choose Citizen Login from mksy.up.gov.in/women_welfare/). If applying by yourself at home, select 'No / नहीं' on the first popup asking whether registration is through an Anganwadi Centre.",
+      "Enter your mobile number and verify the SMS OTP — the registration form unlocks after OTP verification.",
+      "Fill the registration form carefully: select applicant's relation with girl child (Father / Mother / Self — 'Self' is only for an adult girl applying herself for Stage 6), applicant name, father/husband name, total number of children in family, 'If the 2nd pregnancy is twin' (Yes/No), number of girls and boys, and your address (after choosing Rural/Urban, the District → Tehsil → Block/Pargana/Town → Ward, Grampanchayat, Village dropdowns open in sequence).",
+      "Create a password and re-enter it in Confirm Password (portal validation requires both letters and numbers). Tick the declarations ('I am a resident of Uttar Pradesh' and the family income declaration), enter captcha, click Continue → 'I agree' to submit, and complete mobile OTP verification. Save the Registration No / Login ID and password safely — the same Login ID works for all six categories.",
+      "Log in on Citizen Login with Username (Login ID), Password and captcha, and complete mobile OTP verification. On the Citizen Dashboard, update the living status of father and mother as prompted by portal notices.",
+      "Complete Aadhaar verification / update as prompted on the dashboard.",
+      "Verify the Income Certificate: enter the Application No and Certificate ID and click 'Verify Certificate'. Check the mother/father name, issue and expiry dates, and annual income displayed on screen — if correct, click 'Confirm Submission (पुष्टि करें)'. If 'Name Mismatch' appears, first verify you entered the right Application No / Certificate ID or obtain a correctly named certificate.",
+      "After verification completes, the category tabs (such as Girl Child-I / Girl Child-II) on the dashboard become active. Choose the category for which the girl has completed the prescribed age per her date of birth and whose form is enabled on the portal.",
+      "Fill in date of birth / birth certificate number, school UDISE and girl's Unique ID (for Stages 3–6), and ABPS bank account details (account number, IFSC, passbook details). Upload only the documents prescribed for that stage — e.g., latest photograph, immunization card for Stage 2, Class 1/6 admission certificate for non-Basic Shiksha Parishad schools, Class 9 admission certificate for Stage 5, and Class 10/12 marksheet + Institution ID + admission fee receipt for Stage 6.",
+      "Tick the 6 declaration points and submit digitally online — there is no need to scan and upload a signed hard-copy declaration. Keep the Application Number / screenshot safe and watch for SMS on your registered mobile.",
+      "To track status, log back into the Citizen Dashboard. After submission the pipeline runs: field verification by BDO (rural) / SDM (urban) within 30 days → DPO scrutiny (additional 45 days if selected for random re-verification) → sanction by the district committee chaired by the DM → DBT credit into the ABPS account.",
+    ],
+    customFaqs: [
+      {
+        qHi: "कन्या सुमंगला योजना में अब कुल कितने रुपये मिलते हैं और किस चरण में कितने?",
+        qEn: "How much total money is given in Kanya Sumangala Yojana now, and stage by stage?",
+        aHi: "1 अप्रैल 2024 (वित्तीय वर्ष 2024-25) से 15 फरवरी 2024 के शासनादेश के अनुसार कुल ₹25,000 मिलते हैं: श्रेणी 1 (जन्म पर) ₹5,000 (पहले ₹2,000), श्रेणी 2 (पूर्ण टीकाकरण) ₹2,000 (पहले ₹1,000), श्रेणी 3 (कक्षा 1) ₹3,000 (पहले ₹2,000), श्रेणी 4 (कक्षा 6) ₹3,000 (पहले ₹2,000), श्रेणी 5 (कक्षा 9) ₹5,000 (पहले ₹3,000) और श्रेणी 6 (स्नातक/डिप्लोमा प्रवेश) ₹7,000 (पहले ₹5,000)। राशि DBT के माध्यम से सीधे ABPS बैंक खाते में जाती है।",
+        aEn: "Effective 1 April 2024 (FY 2024-25) under the GO dated 15 February 2024, the total is ₹25,000: Stage 1 (birth) ₹5,000 (earlier ₹2,000), Stage 2 (full immunization) ₹2,000 (earlier ₹1,000), Stage 3 (Class 1) ₹3,000 (earlier ₹2,000), Stage 4 (Class 6) ₹3,000 (earlier ₹2,000), Stage 5 (Class 9) ₹5,000 (earlier ₹3,000), and Stage 6 (degree/diploma enrolment) ₹7,000 (earlier ₹5,000). Amounts are paid directly into an ABPS bank account via DBT.",
+      },
+      {
+        qHi: "हर श्रेणी के लिए पोर्टल पर आवेदन करने की आयु सीमा क्या है?",
+        qEn: "What is the age limit on the portal for applying in each category?",
+        aHi: "16 दिसंबर 2025 के शासनादेश से आयु-सीमाएँ (अब ओवरलैप नहीं है): श्रेणी 1 — 01 वर्ष के भीतर; श्रेणी 2 — 01 से 02 वर्ष तक (पूर्ण टीकाकरण के साथ); श्रेणी 3 — 05 से 08 वर्ष तक; श्रेणी 4 — 10 से 13 वर्ष तक; श्रेणी 5 — 14 से 15 वर्ष 364 दिन तक; श्रेणी 6 में डिप्लोमा मार्ग (कक्षा 10 उत्तीर्ण, 2 वर्ष या अधिक का डिप्लोमा) — 16 वर्ष अर्थात् 15 वर्ष 365 दिन से 17 वर्ष तक, और स्नातक मार्ग (कक्षा 12 उत्तीर्ण) — 18 से 20 वर्ष तक। पोर्टल बालिका की जन्म तिथि (जन्म प्रमाण-पत्र/आधार/बेसिक शिक्षा यूनिक आईडी से) के आधार पर आयु पूर्ण होने पर ही श्रेणी का फॉर्म खोलता है। Citizen Process दस्तावेज़ में श्रेणी 1 के लिए जन्म 01/04/2019 या उसके बाद और श्रेणी 2 के लिए जन्म 01/04/2018 से पहले नहीं होने की शर्त भी अलग से अंकित है।",
+        aEn: "Under the GO dated 16 December 2025, the non-overlapping age windows are: Stage 1 — within 01 year; Stage 2 — 01 to 02 years (with full immunization); Stage 3 — 05 to 08 years; Stage 4 — 10 to 13 years; Stage 5 — 14 to 15 years 364 days; Stage 6 diploma route (Class 10 pass, diploma of 2 years or more) — 16 years i.e. 15 years 365 days to 17 years, and Stage 6 degree route (Class 12 pass) — 18 to 20 years. The portal enables a category form only after the girl completes the prescribed age based on her date of birth from birth certificate/Aadhaar/Basic Shiksha Unique ID. The Citizen Process document separately lists birth-date cutoffs: born on or after 01/04/2019 for Stage 1 and not born before 01/04/2018 for Stage 2.",
+      },
+      {
+        qHi: "आय प्रमाण पत्र किसके नाम का होना चाहिए और MKSY पोर्टल पर कैसे लगाएँ? अपलोड करना पड़ेगा क्या?",
+        qEn: "In whose name must the Income Certificate be, and how do we submit it on the MKSY portal? Do we upload it?",
+        aHi: "पोर्टल के आधिकारिक 'User Manual — Income Certificate' के अनुसार केवल माता या पिता के नाम पर जारी आय प्रमाण पत्र स्वीकार किए जाते हैं। 23 फरवरी 2026 के शासनादेश से यह सभी छह श्रेणियों के लिए अनिवार्य है। MKSY पोर्टल पर प्रमाण पत्र की फोटो/स्कैन अपलोड नहीं करनी होती — डैशबोर्ड पर Application No और Certificate ID डालकर 'Verify Certificate' क्लिक करें, e-District से आने वाले नाम, जारी/समाप्ति तिथि और वार्षिक आय देखकर 'Confirm Submission (पुष्टि करें)' दबाएँ। यदि माता/पिता का नाम e-District रिकॉर्ड से नहीं मिलता तो 'Name Mismatch (नाम मिलान असफल)' आता है। प्रमाण पत्र मान्य अवधि (समाप्ति तिथि से पहले) का होना चाहिए और पारिवारिक वार्षिक आय सीमा के भीतर दिखनी चाहिए।",
+        aEn: "Per the portal's official 'User Manual — Income Certificate', only income certificates issued in the name of the mother or father are accepted. Under the GO dated 23 February 2026 it is mandatory for all six categories. You do not upload a photo/scan on the MKSY portal — on the dashboard enter Application No and Certificate ID, click 'Verify Certificate', check the name, issue/expiry dates and annual income pulled from e-District, and click 'Confirm Submission (पुष्टि करें)'. If the name doesn't match e-District records, 'Name Mismatch (नाम मिलान असफल)' is shown. The certificate must be within its validity period (before its expiry date) and show income within the family income limit.",
+      },
+      {
+        qHi: "परिवार में अधिकतम कितनी बेटियों को लाभ मिल सकता है? जुड़वां बच्चियों और गोद लिए बच्चे का क्या नियम है?",
+        qEn: "What is the maximum number of girls per family? What are the rules for twins and adopted children?",
+        aHi: "सामान्य नियम: परिवार में अधिकतम 2 बच्चे और अधिकतम 2 बालिकाएँ ही लाभ ले सकती हैं। लेकिन आधिकारिक पोर्टल की शर्त नंबर 5 के अनुसार विशेष अपवाद है: यदि महिला की पहली डिलीवरी में एक बेटी हुई हो और दूसरी गर्भावस्था में जुड़वां बेटियाँ पैदा हों, तो केवल इस स्थिति में तीनों बेटियाँ लाभ की पात्र होंगी। पंजीकरण फॉर्म में भी कुल बच्चों की संख्या में 3 चुनने का विकल्प और 'दूसरी गर्भावस्था जुड़वां है' (Yes/No) सवाल इसी लिए है। विधिक रूप से गोद ली गई अनाथ बालिका की स्थिति में भी जैविक और गोद लिए बच्चों को मिलाकर कुल अधिकतम 2 बालिकाएँ ही लाभार्थी होंगी।",
+        aEn: "General rule: a maximum of 2 children per family and a maximum of 2 girls can benefit. However, special exception under condition 5 on the official portal: if a woman's first delivery produced one girl and her second delivery produces twin girls, then only in this condition all three girls are eligible. This is why the registration form offers 3 under total number of children and asks 'Is the 2nd pregnancy twin?' (Yes/No). For a legally adopted orphan girl, biological and adopted girls together still cap at a maximum of 2 beneficiary girls.",
+      },
+      {
+        qHi: "पैसा किसके बैंक खाते में आएगा? किस प्रकार के बैंक खाते चलते हैं और PFMS रिजेक्ट होने पर क्या करें?",
+        qEn: "Whose bank account gets the money, which types of bank accounts are allowed, and what if PFMS rejects it?",
+        aHi: "ABPS नियम (16 दिसंबर 2025 GO) के अनुसार पहले माता का Aadhaar-NPCI मैप खाता, यदि वह नहीं है तो पिता का खाता; दोनों उपलब्ध न हों तो माता को अपने बैंक से Aadhaar-NPCI मैपिंग करवानी होगी। श्रेणी 6 में बालिग बालिका के आवेदन में उसके अपने ABPS खाते में भुगतान होता है। 20 अगस्त 2022 के शासनादेश के अनुसार राष्ट्रीयकृत बैंक, क्षेत्रीय ग्रामीण बैंक (RRB) और भारतीय पोस्टल बैंक (IPPB) के खाते मान्य हैं। PFMS द्वारा रिजेक्ट हुए पुराने बैंक खातों के लिए पोर्टल पर पुनर्विचार का विकल्प बंद किया गया है — ऐसे में सही बैंक खाता विवरण के साथ नया आवेदन करना होता है।",
+        aEn: "Under the ABPS rules (16 December 2025 GO), first the mother's Aadhaar-NPCI mapped account, else the father's; if neither is mapped, the mother must get Aadhaar-NPCI mapping done at her bank. For an adult girl in Stage 6, payment goes to her own ABPS account. Under the 20 August 2022 GO, accounts at nationalized banks, Regional Rural Banks (RRBs) and India Post Payments Bank (IPPB) are permitted. Reconsideration of old bank cases rejected by PFMS has been stopped on the portal — file a fresh application with correct bank account details.",
+      },
+      {
+        qHi: "आवेदन जमा करने के बाद पैसा आने में कितना समय लगता है और स्टेटस कहाँ देखें?",
+        qEn: "How long does payment take after submitting the application, and where do we check status?",
+        aHi: "तय प्रक्रिया के अनुसार BDO (ग्रामीण) या SDM/उप जिलाधिकारी (शहरी) को भौतिक सत्यापन के लिए 30 दिन का समय मिलता है। उसके बाद DPO समीक्षा करता है — अधूरा/पात्रता-रहित फॉर्म रिजेक्ट हो सकता है, और यादृच्छिक रूप से चुने गए फॉर्म के पुनः सत्यापन के लिए अतिरिक्त 45 दिन का प्रावधान है। इसके बाद जिलाधिकारी (DM) के नेतृत्व वाली जिला स्वीकृति व निगरानी समिति राशि स्वीकृत करती है और तभी DBT भुगतान जाता है। पंजीकृत मोबाइल पर SMS आते हैं और सटीक स्थिति के लिए पोर्टल पर Login ID + पासवर्ड + OTP से Citizen Dashboard खोलकर देखें।",
+        aEn: "Under the prescribed workflow, BDO (rural) or SDM / Sub-Divisional Magistrate (urban) has 30 days for field verification. The application then goes to DPO review — incomplete/ineligible forms can be rejected, and forms selected for random re-verification have an additional 45-day provision. Final sanction is given by the district sanction and monitoring committee under the District Magistrate (DM), after which DBT payment is released. SMS messages are sent to the registered mobile; for exact status log into Citizen Dashboard on the portal with Login ID + password + OTP.",
+      },
+      {
+        qHi: "आवेदन कराने में कितना पैसा खर्च होता है? आंगनवाड़ी या CSC से करवाने पर कितना देना पड़ता है?",
+        qEn: "Does applying cost money? How much do we pay at an Anganwadi Centre or CSC?",
+        aHi: "यदि आप स्वयं ऑनलाइन पोर्टल (mksy.up.gov.in) पर आवेदन करते हैं तो आधिकारिक प्रक्रिया दस्तावेज़ों में कोई आवेदन शुल्क का चरण नहीं है (इंटरनेट कैफे/सहायता शुल्क अलग बात है — केवल सरकारी यूज़र चार्ज नीचे देखें)। CSC / जन सेवा केंद्र से e-District पोर्टल पर करवाने पर 06-07-2024 के पत्र के अनुसार निर्धारित दर के तहत ₹30 यूज़र चार्ज देना पड़ सकता है। आंगनवाड़ी कार्यकत्री के माध्यम से पंजीकरण/फॉर्म भरने की व्यवस्था में आंगनवाड़ी कार्यकत्री को सरकार की ओर से योजना के 3% प्रशासनिक व्यय से ₹50 प्रति स्वीकृत आवेदन प्रोत्साहन मिलता है — लाभार्थी की राशि में से ₹50 नहीं कटते।",
+        aEn: "If you apply online yourself on the portal (mksy.up.gov.in), official process documents contain no application fee step (a private cyber-cafe's own service charge, if any, is separate — only the official user charge is given below). At a CSC / Jan Seva Kendra through the e-District portal, a ₹30 user charge may be collected as per the prescribed rate cited in the letter dated 06-07-2024. For registration through an Anganwadi worker, the worker receives a ₹50 incentive per sanctioned application from the government's 3% administrative expense allocation — nothing is deducted from the beneficiary's amount.",
+      },
+      {
+        qHi: "क्या कन्या सुमंगला योजना का 2026-27 के लिए कोई अंतिम तिथि (Last Date) घोषित है?",
+        qEn: "Is there an application last date announced for Kanya Sumangala Yojana for 2026-27?",
+        aHi: "आधिकारिक पोर्टल mksy.up.gov.in पर इस योजना के सामान्य पंजीकरण के लिए 2026-27 के लिए कोई अलग अंतिम तिथि घोषित नहीं की गई है — इसलिए हमने इस पेज पर कोई अंतिम तिथि नहीं लिखी है। यहाँ समय की सीमा आयोग/अभ्यर्थी-आधारित नहीं बल्कि बालिका की आयु पर टिकी है: जब बालिका अपनी जन्म तिथि के अनुसार किसी श्रेणी की निर्धारित आयु पूरी कर लेती है, पोर्टल पर उस श्रेणी का फॉर्म खुलता है। इसलिए आयु पूर्ण होते ही और दस्तावेज़/आय प्रमाण पत्र तैयार होते ही आवेदन करना सबसे सुरक्षित रहता है, और किसी भी नई आधिकारिक सूचना के लिए सीधे mksy.up.gov.in देखें।",
+        aEn: "On the official portal mksy.up.gov.in, no separate application last date for 2026-27 has been announced for general enrolment in this scheme — which is why we have not listed a last date on this page. Here timing depends on the girl's age rather than an exam-style application window: as the girl completes the prescribed age for a category according to her date of birth, that category's form becomes available on the portal. Therefore, applying as soon as the age window is reached and documents/Income Certificate are ready is the safest approach, and check mksy.up.gov.in directly for any new official notice.",
+      },
+    ],
+    sourceUrl: "https://mksy.up.gov.in/women_welfare/",
+    applyUrl: "https://mksy.up.gov.in/women_welfare/citizen/guest_login.php",
+    resourceLinks: [
+      {
+        labelEn: "New Citizen Registration Guide (PDF)",
+        labelHi: "नए नागरिक पंजीकरण हेतु मार्गदर्शिका (PDF)",
+        url: "https://mksy.up.gov.in/women_welfare/pdf/citizen_services_portal.pdf",
+      },
+      {
+        labelEn: "Online Application Process & Stage Rules (Citizen Process PDF)",
+        labelHi: "ऑनलाइन आवेदन प्रक्रिया और चरणवार नियम (Citizen Process PDF)",
+        url: "https://mksy.up.gov.in/women_welfare/pdf/MKSY-Citizen-Process.pdf",
+      },
+      {
+        labelEn: "Income Certificate Verification User Manual (PDF)",
+        labelHi: "आय प्रमाण पत्र सत्यापन यूज़र मैनुअल (PDF)",
+        url: "https://mksy.up.gov.in/women_welfare/pdf/User-manual-Income-Certificate.pdf",
+      },
+      {
+        labelEn: "Income Certificate GO — letter date 23.02.2026 (PDF)",
+        labelHi: "आय प्रमाण पत्र शासनादेश — पत्र दिनांक 23.02.2026 (PDF)",
+        url: "https://mksy.up.gov.in/women_welfare/pdf/income-certificate-letter.pdf",
+      },
+      {
+        labelEn: "Age Limits & Operation Directions GO — letter date 16.12.2025 (PDF)",
+        labelHi: "आयु सीमा व दिशा-निर्देश शासनादेश — पत्र दिनांक 16.12.2025 (PDF)",
+        url: "https://mksy.up.gov.in/women_welfare/pdf/E3799577.pdf",
+      },
+      {
+        labelEn: "₹25,000 Amount & Reduced Documents GO — 15.02.2024 (PDF)",
+        labelHi: "₹25,000 राशि व दस्तावेज़ कम करने का शासनादेश — 15.02.2024 (PDF)",
+        url: "https://mksy.up.gov.in/women_welfare/pdf/aanganwadi_short_docs_scheme_amt.pdf",
+      },
+      {
+        labelEn: "Scheme Simplification GO (Bank Accounts & Auto-forwarding) — 20.08.2022 (PDF)",
+        labelHi: "योजना सरलीकरण शासनादेश (बैंक खाते व अग्रसारण नियम) — 20.08.2022 (PDF)",
+        url: "https://mksy.up.gov.in/women_welfare/pdf/R-426.pdf",
+      },
+      {
+        labelEn: "e-District / CSC Registration Letter — 06.07.2024 (PDF)",
+        labelHi: "e-District / CSC से पंजीकरण संबंधी पत्र — 06.07.2024 (PDF)",
+        url: "https://mksy.up.gov.in/women_welfare/pdf/eDistrict_Portal_integration.pdf",
+      },
+      {
+        labelEn: "Parivar ID Mandatory Circular (PDF)",
+        labelHi: "परिवार आईडी अनिवार्यता परिपत्र (PDF)",
+        url: "https://mksy.up.gov.in/women_welfare/pdf/parivar_id_doc.pdf",
+      },
+      {
+        labelEn: "CRS Birth Registration Number Circular (PDF)",
+        labelHi: "CRS जन्म पंजीकरण संख्या परिपत्र (PDF)",
+        url: "https://mksy.up.gov.in/women_welfare/pdf/crs_circular.pdf",
+      },
+      {
+        labelEn: "Aadhaar Integration Manual (PDF)",
+        labelHi: "आधार एकीकरण मैनुअल (PDF)",
+        url: "https://mksy.up.gov.in/women_welfare/pdf/aadhar_integration_manual.pdf",
+      },
+      {
+        labelEn: "Find Forgotten Login ID (Official Page)",
+        labelHi: "भूला हुआ Login ID खोजें (आधिकारिक पेज)",
+        url: "https://mksy.up.gov.in/women_welfare/find_loginid.php",
+      },
+      {
+        labelEn: "Forgot Password / Reset Password (Official Page)",
+        labelHi: "पासवर्ड भूलने पर रीसेट करें (आधिकारिक पेज)",
+        url: "https://mksy.up.gov.in/women_welfare/citizen/forgot_password.php",
+      },
+      {
+        labelEn: "All Government Orders List (gov_orders.php)",
+        labelHi: "सभी शासनादेशों की पूरी सूची (gov_orders.php)",
+        url: "https://mksy.up.gov.in/women_welfare/gov_orders.php",
+      },
+      {
+        labelEn: "District Office Addresses — DPO/DCPO Directory (Contact_Details.pdf)",
+        labelHi: "जिला कार्यालय पते व संपर्क सूची — DPO/DCPO निर्देशिका (Contact_Details.pdf)",
+        url: "https://mksy.up.gov.in/women_welfare/pdf/Contact_Details.pdf",
+      },
+      {
+        labelEn: "UP e-District Portal (Income Certificate & Assisted Services)",
+        labelHi: "उत्तर प्रदेश e-District पोर्टल (आय प्रमाण पत्र व सहायता सेवाएँ)",
+        url: "https://edistrict.up.gov.in/",
+      },
+    ],
+    tags: [
+      "कन्या सुमंगला",
+      "मुख्यमंत्री कन्या सुमंगला योजना",
+      "Kanya Sumangala",
+      "Mukhyamantri Kanya Sumangala Yojana",
+      "MKSY",
+      "कन्या सुमंगला योजना आवेदन",
+      "कन्या सुमंगला 25000",
+      "कन्या सुमंगला स्टेटस",
+      "mksy.up.gov.in",
+      "UP",
+      "उत्तर प्रदेश",
+      "योजना",
+      "scheme",
+    ],
+  }),
   guide({
     slug: "cm-kamal-yojana-apply-status-guide",
     category: "schemes",
@@ -1016,6 +1385,12 @@ export const OFFICIAL_PORTAL_LINKS = [
     nameHi: "CM Kamal योजना पोर्टल (उत्तर प्रदेश)",
     url: "https://cmkamal.up.gov.in/",
     domain: "cmkamal.up.gov.in",
+  },
+  {
+    name: "Mukhyamantri Kanya Sumangala Yojana Portal (UP)",
+    nameHi: "कन्या सुमंगला योजना पोर्टल (उत्तर प्रदेश)",
+    url: "https://mksy.up.gov.in/women_welfare/",
+    domain: "mksy.up.gov.in",
   },
   {
     name: "Ayushman Beneficiary Portal (PM-JAY)",

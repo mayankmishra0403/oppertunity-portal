@@ -20,7 +20,7 @@ import {
   BookOpenCheck,
 } from "lucide-react";
 import { CATEGORIES, getCategoryBySlug, catName, catShort } from "@/lib/categories";
-import { ALL_ITEMS, buildFaqs, getItemBySlug, getItemsByCategory, getRelatedItems } from "@/lib/data";
+import { ALL_ITEMS, INGEST_META, buildFaqs, getItemBySlug, getItemsByCategory, getRelatedItems } from "@/lib/data";
 import { buildDetailContent } from "@/lib/detail-content";
 import { SITE_NAME, SITE_URL, formatDate, formatDateTime, ui } from "@/lib/i18n";
 import {
@@ -107,7 +107,7 @@ export async function generateMetadata({
     description,
     ogType: "article",
     publishedTime: toIsoWithTz(item.publishedAt),
-    modifiedTime: toIsoWithTz(item.fetchedAt) || toIsoWithTz(item.publishedAt),
+    modifiedTime: toIsoWithTz(item.fetchedAt || INGEST_META.lastRunAt) || toIsoWithTz(item.publishedAt),
     ...(primaryCat ? { section: catName(primaryCat, lang) } : {}),
   });
 }
@@ -166,7 +166,9 @@ export default async function DetailPage({
   const nextItem = siblingIdx >= 0 && siblingIdx < siblings.length - 1 ? siblings[siblingIdx + 1] : undefined;
 
   const datePublished = toIsoWithTz(item.publishedAt);
-  const dateModified = toIsoWithTz(item.fetchedAt) || datePublished;
+  const syncTime = item.fetchedAt || INGEST_META.lastRunAt;
+  const stageTable = item.stageTable;
+  const dateModified = toIsoWithTz(item.fetchedAt || INGEST_META.lastRunAt) || datePublished;
 
   const articleLd: Record<string, unknown> = {
     "@context": "https://schema.org",
@@ -326,11 +328,20 @@ export default async function DetailPage({
                     </div>
                   </div>
                 )}
-                {item.fetchedAt && (
+                {syncTime && (
                   <div className="flex items-start gap-2 sm:col-span-2 pt-2 border-t border-slate-200/70 text-[11px] text-slate-500">
                     <Database className="w-3.5 h-3.5 text-slate-400 mt-0.5 shrink-0" />
                     <span>
-                      {t.fetchedFrom} <strong>{item.sourceName}</strong> • {t.lastChecked}: {formatDateTime(item.fetchedAt, lang)}
+                      {hi ? "आधिकारिक स्रोत:" : "Official source:"}{" "}
+                      <a
+                        href={item.sourceUrl}
+                        target="_blank"
+                        rel="nofollow noopener noreferrer"
+                        className="font-semibold text-blue-700 underline break-all"
+                      >
+                        {item.sourceUrl}
+                      </a>{" "}
+                      • {hi ? "सिंक समय" : "Sync time"} ({t.lastChecked}): {formatDateTime(syncTime, lang)}
                     </span>
                   </div>
                 )}
@@ -454,8 +465,75 @@ export default async function DetailPage({
                   title={hi ? "पूरा विवरण और सारांश (Overview)" : "Complete Overview & Summary"}
                   icon={<FileText className="w-4 h-4 text-slate-400" />}
                 />
-                <div className="space-y-3 text-sm sm:text-[15px] text-slate-700 leading-relaxed">
+                <div className="text-sm sm:text-[15px] text-slate-700 leading-relaxed">
                   {summary && <p className="font-medium text-slate-800">{summary}</p>}
+                </div>
+                {stageTable && (
+                  <div className="my-5 rounded-xl border border-slate-200 bg-white overflow-hidden">
+                    <div className="px-4 py-3 bg-slate-50 border-b border-slate-200">
+                      <h3 className="text-sm sm:text-base font-bold text-slate-900">
+                        {hi ? stageTable.titleHi : stageTable.titleEn}
+                      </h3>
+                    </div>
+                    <div className="overflow-x-auto">
+                      <table className="w-full text-left text-xs sm:text-sm border-collapse min-w-[660px]">
+                        <thead>
+                          <tr className="bg-slate-100/80 text-slate-800">
+                            {(hi ? stageTable.headersHi : stageTable.headersEn).map((h, i) => (
+                              <th
+                                key={i}
+                                scope="col"
+                                className={`px-3 py-2.5 font-bold border-b border-slate-200 ${
+                                  i >= 3 ? "text-right whitespace-nowrap" : ""
+                                }`}
+                              >
+                                {h}
+                              </th>
+                            ))}
+                          </tr>
+                        </thead>
+                        <tbody>
+                          {(hi ? stageTable.rowsHi : stageTable.rowsEn).map((row, ri) => (
+                            <tr key={ri} className={ri % 2 === 1 ? "bg-slate-50/60" : "bg-white"}>
+                              {row.map((cell, ci) => (
+                                <td
+                                  key={ci}
+                                  className={`px-3 py-2.5 align-top border-b border-slate-100 ${
+                                    ci === 0
+                                      ? "font-semibold text-slate-900 whitespace-nowrap"
+                                      : ci >= 3
+                                        ? `${ci === 3 ? "font-bold text-emerald-800" : "text-slate-500"} text-right whitespace-nowrap tabular-nums`
+                                        : "text-slate-700"
+                                  }`}
+                                >
+                                  {cell}
+                                </td>
+                              ))}
+                            </tr>
+                          ))}
+                        </tbody>
+                        {(hi ? stageTable.footerHi : stageTable.footerEn) && (
+                          <tfoot>
+                            <tr className="bg-emerald-50/80">
+                              <td
+                                colSpan={stageTable.headersHi.length}
+                                className="px-3 py-2.5 text-xs sm:text-sm font-bold text-emerald-900 border-t border-emerald-200"
+                              >
+                                {hi ? stageTable.footerHi : stageTable.footerEn}
+                              </td>
+                            </tr>
+                          </tfoot>
+                        )}
+                      </table>
+                    </div>
+                    {(hi ? stageTable.noteHi : stageTable.noteEn) && (
+                      <p className="px-4 py-2.5 text-[11px] sm:text-xs text-slate-500 leading-relaxed bg-white border-t border-slate-100">
+                        {hi ? stageTable.noteHi : stageTable.noteEn}
+                      </p>
+                    )}
+                  </div>
+                )}
+                <div className="space-y-3 text-sm sm:text-[15px] text-slate-700 leading-relaxed">
                   {body && body.map((p, idx) => <p key={`b-${idx}`}>{p}</p>)}
                   <p className="text-slate-600">{content.overviewContext}</p>
                 </div>
@@ -833,12 +911,12 @@ export default async function DetailPage({
                     )}
                   </div>
 
-                  {item.fetchedAt && (
+                  {syncTime && (
                     <p className="text-[11px] text-slate-500 flex items-center gap-1.5">
                       <Database className="w-3 h-3 text-slate-400 shrink-0" />
                       {hi
-                        ? `नोट: ${formatDateTime(item.fetchedAt, lang)} केवल हमारे सर्वर द्वारा स्रोत जांच (sync check) का समय है — यह सरकारी सूचना की जारी तिथि नहीं है।`
-                        : `Note: ${formatDateTime(item.fetchedAt, lang)} is our sync-check timestamp, not an official government issue date.`}
+                        ? `नोट: ${formatDateTime(syncTime, lang)} केवल हमारे सर्वर द्वारा स्रोत जांच (sync check) का समय है — यह सरकारी सूचना की जारी तिथि नहीं है।`
+                        : `Note: ${formatDateTime(syncTime, lang)} is our sync-check timestamp, not an official government issue date.`}
                     </p>
                   )}
                 </div>
