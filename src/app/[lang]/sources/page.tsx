@@ -8,8 +8,6 @@ import type { Lang } from "@/lib/types";
 import { Breadcrumbs } from "@/components/breadcrumbs";
 import { OFFICIAL_PORTAL_LINKS } from "@/lib/guides";
 
-export const revalidate = 1800;
-
 export async function generateMetadata({
   params,
 }: {

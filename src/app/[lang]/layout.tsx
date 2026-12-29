@@ -22,8 +22,6 @@ const notoDevanagari = Noto_Sans_Devanagari({
 });
 
 export const dynamicParams = false;
-export const revalidate = 1800;
-
 export function generateStaticParams(): { lang: Lang }[] {
   return [{ lang: "en" }, { lang: "hi" }];
 }
@@ -77,11 +75,13 @@ export async function generateMetadata({
       title: lang === "hi" ? "Opportunity — सरकारी अपडेट हिन्दी में" : "Opportunity — Sarkari Updates, Directly from Official Sources",
       description: t.heroSubtitle,
       url: `/${lang}`,
+      images: [{ url: "/og-image.png", width: 1200, height: 630, alt: SITE_NAME }],
     },
     twitter: {
       card: "summary_large_image",
       title: "Opportunity — Sarkari Jobs, Results, Admit Cards & Schemes",
       description: t.heroSubtitle,
+      images: ["/og-image.png"],
     },
     robots: {
       index: true,
@@ -104,7 +104,7 @@ export default async function LangLayout({
   const adsenseClient = process.env.NEXT_PUBLIC_ADSENSE_CLIENT;
 
   return (
-    <html lang={lang} className={`${notoSans.variable} ${notoDevanagari.variable}`}>
+    <html lang={lang} data-scroll-behavior="smooth" className={`${notoSans.variable} ${notoDevanagari.variable}`}>
       <body className={`${lang === "hi" ? "lang-hi" : ""} flex min-h-screen flex-col antialiased`}>
         {adsenseClient && (
           <Script

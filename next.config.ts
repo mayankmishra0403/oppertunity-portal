@@ -1,8 +1,9 @@
 import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
-  experimental: {
-    globalNotFound: true,
+  output: "export",
+  images: {
+    unoptimized: true,
   },
   turbopack: {
     root: process.cwd(),

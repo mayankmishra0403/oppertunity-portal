@@ -23,8 +23,6 @@ import { CategoryIcon } from "@/components/category-icon";
 import { AdSlot } from "@/components/ad-slot";
 import { OfficialPortalsCard } from "@/components/sidebar-widgets";
 
-export const revalidate = 1800;
-
 export function generateStaticParams(): { category: string; slug: string }[] {
   return ALL_ITEMS.map((item) => ({ category: item.category, slug: item.slug }));
 }

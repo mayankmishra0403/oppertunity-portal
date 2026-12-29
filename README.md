@@ -1,111 +1,139 @@
 # Opportunity — oppertunity.xyz
 
-A bilingual (**Hindi** `/hi` + **English** `/en`) government information portal inspired by Sarkari Result's category-board UX, built with **Next.js 16 (App Router)**, **Tailwind CSS 4**, and **TypeScript**.
+A bilingual (**Hindi** `/hi` + **English** `/en`) government information portal inspired by Sarkari Result's category-board UX, built with **Next.js 16 (App Router, static export)**, **Tailwind CSS 4**, and **TypeScript**, hosted on **Cloudflare Workers Static Assets**.
+
+🌐 **Live:** <https://oppertunity.xyz> and <https://www.oppertunity.xyz> (also <https://oppertunity.mayankmishra7296.workers.dev>)
+
+> **Brand spelling:** domain is `oppertunity.xyz` (double `p`), brand text is **Opportunity**.
 
 **Every live update comes directly from official sources — never scraped or copied from `sarkariresult.com`.**
 
 ## Features
 
-- **6 familiar categories:** Jobs (`/jobs`), Results (`/results`), Admit Cards (`/admit-cards`), Schemes (`/schemes`), Exams (`/exams`), Notifications (`/notifications`).
+- **6 categories:** Jobs (`/en/jobs`), Results (`/en/results`), Admit Cards (`/en/admit-cards`), Schemes (`/en/schemes`), Exams (`/en/exams`), Notifications (`/en/notifications`), all in Hindi (`/hi/...`) and English (`/en/...`).
 - **Sarkari 4-column board** on the homepage (Latest Jobs | Results | Admit Cards | Schemes), plus Exams & Notifications boards.
-- **Automatic data ingestion** (`scripts/ingest.mjs`) from 8 verified official feeds + Google Trends India:
-  - UPSC Active Examinations (`upsc.gov.in`)
-  - UPSC Recruitment Results (`upsc.gov.in`)
-  - NTA Latest Notices & PDFs (`nta.ac.in`)
+- **Automatic data ingestion** (`scripts/ingest.mjs`) from 8 official feeds + Google Trends India:
+  - UPSC Active Examinations & Results (`upsc.gov.in`)
+  - NTA Latest Notices, Admit Cards, Answer Keys & Results (`nta.ac.in`)
   - IBPS Official Recruitment / CRP updates (`ibps.in`)
-  - SBI Careers Current Openings (`sbi.co.in`)
-  - SBI Recruitment Results Archive (`sbi.co.in`)
-  - PIB Press Releases — English (`pib.gov.in`, `reg=3&lang=1`)
-  - PIB Press Releases — Hindi (`pib.gov.in`, `reg=48&lang=2`)
-  - Google Trends India RSS (`trends.google.com`) — used **only** for trend discovery and trending widget, never as a factual source.
-- **Outage protection:** if a source fails or times out during a run, its previously verified items are preserved so categories never go blank.
-- **18 curated evergreen official guides** (PM-KISAN, Ayushman Bharat PM-JAY, PMAY, PM Ujjwala, Atal Pension, MUDRA, NSP Scholarships, e-Shram, MGNREGA, PM Surya Ghar, PM Vishwakarma, PMJDY, myScheme, Sukanya Samriddhi, UPSC/NTA/IBPS/NCS official how-to guides) clearly badged as **Official Guide** and separated from live listings.
-- **Instant search** (⌘K / Ctrl+K modal, hero live-suggestion dropdown, `/[lang]/search` page, and `/api/search` JSON endpoint) in English and Hindi.
-- **SEO:** `sitemap.xml` with hreflang alternates, `robots.txt`, canonical URLs, Open Graph image, JSON-LD (`WebSite` + `SearchAction`, `BreadcrumbList`, `NewsArticle`/`Article`, `FAQPage`).
-- **AdSense-ready** `AdSlot` component — ads are clearly labelled and never placed inside or styled like official Apply/Download buttons.
-- **Live transparency page:** `/[lang]/sources` shows per-source last fetch status, timings, item counts and errors.
-- **Trust & compliance pages:** About, Disclaimer ("Not a government website"), Privacy, Contact, and Editorial Policy in both languages.
+  - SBI Careers Current Openings & Results Archive (`sbi.co.in`)
+  - PIB Press Releases — English & हिन्दी (`pib.gov.in`)
+  - Google Trends India RSS (`trends.google.com`) — **topic discovery & trending widget only**, never a factual source.
+- **Outage & dedupe protection:** items are deduplicated by `sourceUrl` + title and tagged with connector `feedId`; if a specific feed fails during a run, only that feed's previously verified items are preserved.
+- **19 curated evergreen official guides** (PM-KISAN, Ayushman Bharat PM-JAY, PMAY, PM Ujjwala, Atal Pension, MUDRA, NSP Scholarships, e-Shram, MGNREGA, PM Surya Ghar, PM Vishwakarma, PMJDY, myScheme, Sukanya Samriddhi, UPSC/NTA/IBPS/NCS how-to guides) clearly badged as **Official Guide** and never mixed into live counters.
+- **Instant client-side search** (⌘K / Ctrl+K modal, hero suggestions, `/[lang]/search` page) in Hindi & English — runs locally in the browser over verified official items, with zero server dependency.
+- **SEO:** `sitemap.xml` with hreflang alternates, `robots.txt`, canonical URLs, custom PNG Open Graph image, JSON-LD (`WebSite`, `BreadcrumbList`, `NewsArticle`/`Article`, `FAQPage`).
+- **AdSense-ready** `AdSlot` component — ads are clearly labelled and never placed deceptively near Apply/Download buttons.
+- **Transparency & trust pages:** `/[lang]/sources` (per-source fetch status), About, Disclaimer ("NOT an official government website"), Privacy, Contact, Editorial Policy.
 
 ---
 
-## Local Development
+## Hosting Architecture (Cloudflare)
 
-Requirements: Node.js 20+ (built and tested on Node 22).
+The site uses **Next.js static export** (`output: "export"` in `next.config.ts`) into `./out`, deployed as a **pure static-assets Worker** (`wrangler.toml` — `name = "oppertunity"`):
+
+- Static HTML/CSS/JS/images are served directly from Cloudflare's global CDN edge — **no SSR runtime, no cold starts, unlimited free static asset requests**.
+- Routing uses Worker Routes `oppertunity.xyz/*` and `www.oppertunity.xyz/*` on the existing Cloudflare-proxied zone, so SSL and DNS work automatically without deleting external DNS records.
+- `public/index.html` handles `/` → `/en` or `/hi` based on the `opp_lang` cookie (or browser language), and persists `opp_lang` for a year.
+- `scripts/post-export.mjs` adds static redirect pages for non-locale links (`/jobs` → `/en/jobs` or `/hi/jobs`).
+- `src/app/[lang]/` is the root layout; unmatched URLs serve a localized 404 (`out/404.html`) with HTTP 404 status via `not_found_handling = "404-page"`.
+
+---
+
+## Local Development & Manual Deploy
+
+Requirements: Node 22, Wrangler CLI (`wrangler login` with your Cloudflare account).
 
 ```bash
 npm install
 npm run ingest      # fetch fresh official data into src/data/*.json
-npm run dev         # start dev server (http://localhost:3000 → redirects to /en or /hi)
-```
+npm run dev         # Next dev server (component development)
 
-Build and start production:
+# Production-like local check (exact static output):
+npm run build       # next build -> out/ + post-export redirect pages
+npm start           # serves ./out on http://localhost:3000
 
-```bash
-npm run build
-npm start
+# Build fresh + deploy straight to Cloudflare:
+npm run deploy:cf
 ```
 
 ---
 
 ## How Auto-Updates Work (Zero Manual Daily Posting)
 
-Serverless hosting (like Vercel) has a read-only filesystem at runtime, so data files must be committed into the repo.
+### 1) Active right now on this Mac (LaunchAgent)
 
-1. `scripts/ingest.mjs` fetches all whitelisted official sources concurrently, cleans HTML with `cheerio`, extracts dates/links/PDFs, fetches PIB release excerpts, builds bilingual titles & summaries without inventing facts, deduplicates by slug, and writes:
-   - `src/data/updates.json` (live items)
-   - `src/data/trends.json` (Google Trends India)
-   - `src/data/meta.json` (per-source fetch status for `/sources` dashboard)
-2. The site statically imports these JSON files and uses ISR (`revalidate = 1800`, 30 minutes).
-3. **`.github/workflows/auto-ingest.yml`** runs every **30 minutes** on GitHub Actions:
-   - runs `npm ci` and `node scripts/ingest.mjs`
-   - commits and pushes `src/data/*.json` **only if data changed**
-   - pushing to your default branch automatically triggers a new **Vercel** deployment.
+A macOS LaunchAgent **`xyz.oppertunity.autoingest`** runs **every 30 minutes** (`StartInterval = 1800`) and has been verified end-to-end (ingest → build → deploy, exit code 0).
 
-### To enable on GitHub + Vercel
+Because macOS TCC blocks background `launchd` agents from accessing `~/Desktop`, the scheduler runs from a self-contained mirror **outside Desktop** at `~/.local/share/oppertunity-auto/project` via `~/.local/share/oppertunity-auto/run.sh`:
+1. `npm run ingest` — fetches official sources (or preserves cached items for any failing feed).
+2. `npm run build` — builds fresh static HTML from the updated JSON.
+3. `wrangler deploy` — publishes to Cloudflare Workers on `oppertunity.xyz` and `www.oppertunity.xyz`.
 
-1. Create a GitHub repo and push this project (`git push -u origin main`).
-2. In GitHub → **Settings → Actions → General → Workflow permissions**, ensure **Read and write permissions** is selected.
-3. Import the GitHub repo into Vercel (`vercel.com/new`). Vercel automatically redeploys whenever the Action pushes new JSON data.
-4. You can also trigger a fetch anytime from GitHub → **Actions → Auto-sync Official Sources → Run workflow**, or locally with `npm run ingest && git add src/data && git commit -m "data update" && git push`.
+- Uses your saved Wrangler OAuth login in `~/.wrangler/config/default.toml` — no extra credentials needed.
+- Log file: `~/.local/share/oppertunity-auto/logs/auto-update.log`.
+- Data updates happen automatically every 30 min. **Only if you edit site code/templates** in the Desktop project, sync code into the scheduler mirror with:
+  ```bash
+  bash scripts/sync-auto-mirror.sh
+  ```
+
+Useful commands:
+```bash
+# Run an update immediately:
+launchctl kickstart gui/$(id -u)/xyz.oppertunity.autoingest
+
+# Temporarily pause auto-updates:
+launchctl bootout gui/$(id -u)/xyz.oppertunity.autoingest
+
+# Re-enable auto-updates:
+launchctl bootstrap gui/$(id -u) ~/Library/LaunchAgents/xyz.oppertunity.autoingest.plist
+```
+
+> Note: local `launchd` runs only while this Mac is powered on (missed intervals run when it wakes). For true 24/7 cloud-side scheduling even when your Mac is off, use GitHub Actions below (both can coexist safely — deploys are atomic and overlapping local runs are lock-protected).
+
+### 2) Optional 24/7 cloud-side automation via GitHub Actions
+
+`.github/workflows/auto-ingest.yml` runs every **30 minutes** (`*/30 * * * *`) on GitHub Actions: it ingests, builds, deploys to Cloudflare first, and commits a data snapshot back to the repo as non-blocking backup.
+
+1. Push this repo to GitHub (`git remote add origin ... && git push -u origin main`).
+2. Create a Cloudflare API token at <https://dash.cloudflare.com/profile/api-tokens> with permissions **Account → Workers Scripts: Edit** and **Account → Workers Routes / Zone: Read** (template "Edit Cloudflare Workers" works for Workers Static Assets deploys).
+3. In GitHub repo → **Settings → Secrets and variables → Actions → New repository secret**, add:
+   - `CLOUDFLARE_API_TOKEN`
+   - `CLOUDFLARE_ACCOUNT_ID` = `0d94e3a4450b6285ae0f5841fbc2938a`
+4. **Settings → Actions → General → Workflow permissions**: enable **Read and write permissions** (needed for the optional backup commit).
 
 ---
 
-## Connecting Domain `oppertunity.xyz`
+## Domain & Google Search Console
 
-> Note the exact spelling: **`oppertunity.xyz`** (double `p`), brand name shown as **Opportunity**.
-
-1. In **Vercel Dashboard → your project → Settings → Domains**, add:
-   - `oppertunity.xyz`
-   - `www.oppertunity.xyz`
-2. Vercel will show the DNS records to add at your domain registrar (where you bought `oppertunity.xyz`):
-   - Typically an **A record** for `@` pointing to Vercel's IP (shown in Vercel), and a **CNAME record** for `www` pointing to `cname.vercel-dns.com`.
-3. Set the primary domain and enable the redirect from `www` (or non-www) as preferred in Vercel.
-4. Canonical URLs, sitemap and `SITE_URL` in `src/lib/i18n.ts` are already set to `https://oppertunity.xyz`.
-5. Once live, submit `https://oppertunity.xyz/sitemap.xml` in **Google Search Console**.
+- Both `https://oppertunity.xyz` and `https://www.oppertunity.xyz` are attached and serving HTTPS on Cloudflare.
+- Canonical URLs in metadata point to `https://oppertunity.xyz` (`SITE_URL` in `src/lib/i18n.ts`).
+- Submit `https://oppertunity.xyz/sitemap.xml` in **Google Search Console** (property `https://oppertunity.xyz` — verify via Cloudflare DNS TXT record or HTML tag/file).
 
 ---
 
 ## Monetization — Google AdSense Setup
 
-1. Apply for AdSense using your live domain `https://oppertunity.xyz`. (Make sure all policy pages — About, Contact, Privacy, Disclaimer, Editorial Policy — are indexed and reachable; they are linked in the footer.)
+1. Apply for AdSense using your live domain `https://oppertunity.xyz` (About, Contact, Privacy, Disclaimer, and Editorial Policy pages are all live and linked in the footer — good for review).
 2. Once approved, get your Publisher ID (`ca-pub-XXXXXXXXXXXXXXXX`) and create a Display Ad Unit to get a Slot ID.
-3. In **Vercel → Settings → Environment Variables**, add:
-   - `NEXT_PUBLIC_ADSENSE_CLIENT` = `ca-pub-XXXXXXXXXXXXXXXX`
-   - `NEXT_PUBLIC_ADSENSE_SLOT` = `1234567890`
-4. Redeploy from Vercel. Once both env vars are set:
-   - the AdSense loader script is injected automatically in `[lang]/layout.tsx`
-   - all `AdSlot` components render live `<ins class="adsbygoogle">` units.
-5. When unset (e.g. locally), clean non-clickable dashed placeholders labelled **Advertisement** render so layout never shifts.
+3. Because pages are **prebuilt static HTML**, AdSense variables are read **at build time**:
+   - **Local Mac auto-updates:** create `.env.local` in the scheduler mirror project (or in the Desktop project and run `bash scripts/sync-auto-mirror.sh` to copy it over):
+     ```bash
+     # ~/.local/share/oppertunity-auto/project/.env.local
+     NEXT_PUBLIC_ADSENSE_CLIENT=ca-pub-XXXXXXXXXXXXXXXX
+     NEXT_PUBLIC_ADSENSE_SLOT=1234567890
+     ```
+     The next scheduled run (or `npm run deploy:cf` for Desktop `.env.local`) builds live `<ins class="adsbygoogle">` units into every page.
+   - **GitHub Actions:** add `NEXT_PUBLIC_ADSENSE_CLIENT` and `NEXT_PUBLIC_ADSENSE_SLOT` under **Settings → Secrets and variables → Actions → Variables** — already wired into the workflow's `npm run build` step.
+4. Until set, clean non-clickable dashed placeholders labelled **Advertisement** render so layout never shifts.
 
 ---
 
 ## Adding More Official Sources Later
 
-To add a new official source (for example a specific state PSC or PSU):
-
 1. Open `scripts/ingest.mjs` and write a small connector function that fetches the official listing page using `fetchText(url)` and parses rows/cards with `cheerio`.
-2. Return `makeBaseItem({...})` objects with the real `sourceUrl`, `originalTitle`, `organization` and only extracted dates/numbers.
-3. Add the connector to `connectors` array (and mark `official: true`).
-4. Run `npm run ingest` to verify before pushing.
+2. Return `makeBaseItem({...})` objects with the real `sourceUrl`, `originalTitle`, `organization` and only extracted dates/numbers (items automatically get tagged with the connector `feedId`).
+3. Add the connector to the `CONNECTORS` array with a unique `id`, `name`, `url` and `categoryHint`.
+4. Run `npm run ingest` to verify counts before deploying with `npm run deploy:cf`.
 
 > Keep the whitelist strict: only official `.gov.in`, `.nic.in`, or verified PSU/regulator domains. Never add third-party aggregators.

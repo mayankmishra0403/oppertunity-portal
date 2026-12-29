@@ -57,8 +57,41 @@ function shortHash(input) {
   return createHash("sha1").update(input).digest("hex").slice(0, 6);
 }
 
+const DEVANAGARI_ROMAN = {
+  "क": "k", "ख": "kh", "ग": "g", "घ": "gh", "ङ": "n",
+  "च": "ch", "छ": "chh", "ज": "j", "झ": "jh", "ञ": "n",
+  "ट": "t", "ठ": "th", "ड": "d", "ढ": "dh", "ण": "n",
+  "त": "t", "थ": "th", "द": "d", "ध": "dh", "न": "n",
+  "प": "p", "फ": "ph", "ब": "b", "भ": "bh", "म": "m",
+  "य": "y", "र": "r", "ल": "l", "व": "v", "श": "sh",
+  "ष": "sh", "स": "s", "ह": "h", "क्ष": "ksh",
+  "अ": "a", "आ": "a", "इ": "i", "ई": "ee", "उ": "u", "ऊ": "oo",
+  "ए": "e", "ऐ": "ai", "ओ": "o", "औ": "au", "ऋ": "ri",
+  "ा": "a", "ि": "i", "ी": "i", "ु": "u", "ू": "u", "े": "e", "ै": "ai", "ो": "o", "ौ": "au", "ृ": "ri",
+  "ं": "n", "ँ": "n", "ः": "h", "्": "",
+};
+
+function romanizeDevanagari(str) {
+  let out = "";
+  for (const ch of str) {
+    out += Object.prototype.hasOwnProperty.call(DEVANAGARI_ROMAN, ch) ? DEVANAGARI_ROMAN[ch] : ch;
+  }
+  return out;
+}
+
 function slugify(input) {
-  const base = input
+  const raw = String(input || "");
+  const asciiBase = raw
+    .toLowerCase()
+    .replace(/[^a-z0-9\s-]/g, " ")
+    .replace(/\s+/g, "-")
+    .replace(/-+/g, "-")
+    .replace(/^-|-$/g, "");
+
+  if (asciiBase.length >= 8) return asciiBase.slice(0, 68).replace(/-$/, "");
+
+  // Hindi / Devanagari titles: transliterate so URLs stay descriptive instead of "sarkari-update"
+  const roman = romanizeDevanagari(raw)
     .toLowerCase()
     .replace(/[^a-z0-9\s-]/g, " ")
     .replace(/\s+/g, "-")
@@ -66,7 +99,8 @@ function slugify(input) {
     .replace(/^-|-$/g, "")
     .slice(0, 68)
     .replace(/-$/, "");
-  return base.length >= 8 ? base : `sarkari-update-${base}`.replace(/-$/, "");
+
+  return roman.length >= 8 ? roman : `govt-update${asciiBase ? "-" + asciiBase : ""}`;
 }
 
 async function fetchText(url, timeoutMs = 18000) {
@@ -933,11 +967,15 @@ async function main() {
       fetchedAt: new Date().toISOString(),
       error: null,
     });
-    allItems.push(...r.items);
+    for (const it of r.items) {
+      it.feedId = r.c.id;
+      allItems.push(it);
+    }
   }
 
-  // Dedupe by slug AND near-identical normalized title within category
+  // Dedupe by stable identity (sourceUrl + original title) and slug
   const bySlug = new Map();
+  const slugOwners = new Set();
   const normSeen = new Set();
   for (const item of allItems) {
     const normKey = `${item.category}:${item.originalTitle.toLowerCase().replace(/[^a-z0-9\u0900-\u097f]+/g, "").slice(0, 80)}`;
@@ -946,23 +984,40 @@ async function main() {
       if (normKey.length > 30) continue;
     }
     normSeen.add(normKey);
-    if (!bySlug.has(item.slug)) bySlug.set(item.slug, item);
+    const idKey = `${item.sourceUrl}|${String(item.originalTitle || "").slice(0, 90)}`;
+    if (slugOwners.has(item.slug) || bySlug.has(idKey)) continue;
+    slugOwners.add(item.slug);
+    bySlug.set(idKey, item);
   }
 
   const deduped = Array.from(bySlug.values());
 
-  // Preserve previous fetch data ONLY if a source failed entirely this run (resilience)
+  // Preserve previous fetch data ONLY for feeds that failed entirely this run (matched by connector feedId)
+  const LEGACY_SOURCE_FEEDS = {
+    "UPSC (Official)": ["upsc-exams", "upsc-results"],
+    "NTA (Official)": ["nta-notices"],
+    "IBPS (Official)": ["ibps-official"],
+    "SBI Careers (Official)": ["sbi-jobs", "sbi-results"],
+    "PIB (English, Official)": ["pib-en"],
+    "PIB (हिन्दी, Official)": ["pib-hi"],
+  };
+  const identityOf = (item) => `${item.sourceUrl}|${String(item.originalTitle || "").slice(0, 90)}`;
   let finalItems = deduped;
   const updatesPath = path.join(OUT_DIR, "updates.json");
   if (existsSync(updatesPath)) {
     try {
       const prev = JSON.parse(readFileSync(updatesPath, "utf8"));
       if (Array.isArray(prev)) {
-        const okSourceNames = new Set(sourceReports.filter((s) => s.status === "ok").map((s) => s.name));
-        const prevKept = prev.filter((p) => !okSourceNames.has(p.sourceName));
+        const okFeedIds = new Set(sourceReports.filter((s) => s.status === "ok").map((s) => s.id));
+        const existingIdentities = new Set(finalItems.map(identityOf));
         const existingSlugs = new Set(finalItems.map((x) => x.slug));
-        for (const p of prevKept) {
-          if (!existingSlugs.has(p.slug)) finalItems.push(p);
+        for (const p of prev) {
+          const feeds = p.feedId ? [p.feedId] : (LEGACY_SOURCE_FEEDS[p.sourceName] || null);
+          if (!feeds || feeds.some((f) => okFeedIds.has(f))) continue;
+          if (existingIdentities.has(identityOf(p)) || existingSlugs.has(p.slug)) continue;
+          existingIdentities.add(identityOf(p));
+          existingSlugs.add(p.slug);
+          finalItems.push({ ...p, feedId: feeds[0] });
         }
       }
     } catch {

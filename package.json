@@ -4,8 +4,10 @@
   "private": true,
   "scripts": {
     "dev": "next dev",
-    "build": "next build",
-    "start": "next start",
+    "build": "next build && node scripts/post-export.mjs",
+    "start": "node scripts/serve-static.mjs",
+    "preview:cf": "wrangler dev",
+    "deploy:cf": "npm run ingest && npm run build && wrangler deploy",
     "lint": "eslint",
     "ingest": "node scripts/ingest.mjs"
   },

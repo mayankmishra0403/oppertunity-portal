@@ -18,8 +18,6 @@ import { UpdateCard } from "@/components/update-row";
 import { AdSlot } from "@/components/ad-slot";
 import { TrendingCard, OfficialPortalsCard, TrustCard } from "@/components/sidebar-widgets";
 
-export const revalidate = 1800;
-
 export async function generateMetadata({
   params,
 }: {

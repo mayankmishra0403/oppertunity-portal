@@ -1,46 +1,24 @@
 "use client";
 
-import { useEffect, useState } from "react";
+import { useMemo, useState } from "react";
 import Link from "next/link";
 import { useRouter } from "next/navigation";
-import { Search, Loader2, ArrowRight } from "lucide-react";
-import type { Lang, UpdateItem } from "@/lib/types";
+import { Search, ArrowRight } from "lucide-react";
+import type { Lang } from "@/lib/types";
 import { getCategoryById, catShort } from "@/lib/categories";
+import { searchItems } from "@/lib/data";
 
 export function HeroSearch({ lang }: { lang: Lang }) {
   const [query, setQuery] = useState("");
   const [open, setOpen] = useState(false);
-  const [results, setResults] = useState<UpdateItem[]>([]);
-  const [loadedFor, setLoadedFor] = useState<string | null>(null);
   const router = useRouter();
 
   const trimmed = query.trim();
 
-  useEffect(() => {
-    if (trimmed.length < 2) return;
-    const controller = new AbortController();
-    const timer = setTimeout(async () => {
-      try {
-        const res = await fetch(`/api/search?q=${encodeURIComponent(trimmed)}&lang=${lang}&limit=6`, {
-          signal: controller.signal,
-        });
-        const data = await res.json();
-        if (Array.isArray(data.results)) {
-          setResults(data.results);
-          setLoadedFor(trimmed);
-        }
-      } catch {
-        // ignore abort / network error
-      }
-    }, 200);
-    return () => {
-      controller.abort();
-      clearTimeout(timer);
-    };
-  }, [trimmed, lang]);
-
-  const loading = trimmed.length >= 2 && loadedFor !== trimmed;
-  const visibleResults = loadedFor === trimmed ? results : [];
+  const visibleResults = useMemo(
+    () => (trimmed.length >= 2 ? searchItems(trimmed).slice(0, 6) : []),
+    [trimmed]
+  );
 
   function handleSubmit(e?: React.FormEvent) {
     e?.preventDefault();
@@ -78,13 +56,9 @@ export function HeroSearch({ lang }: { lang: Lang }) {
         </button>
       </form>
 
-      {open && query.trim().length >= 2 && (
+      {open && trimmed.length >= 2 && (
         <div className="absolute left-0 right-0 top-full mt-2 bg-white rounded-2xl shadow-2xl border border-slate-200 overflow-hidden z-50 text-left">
-          {loading ? (
-            <div className="px-4 py-4 flex items-center gap-2 text-sm text-slate-500">
-              <Loader2 className="w-4 h-4 animate-spin" /> Searching official updates…
-            </div>
-          ) : visibleResults.length > 0 ? (
+          {visibleResults.length > 0 ? (
             <div className="py-2 max-h-80 overflow-y-auto">
               {visibleResults.map((item) => {
                 const cat = getCategoryById(item.category);

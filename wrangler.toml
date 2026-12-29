@@ -1,0 +1,20 @@
+name = "oppertunity"
+account_id = "0d94e3a4450b6285ae0f5841fbc2938a"
+compatibility_date = "2026-12-29"
+workers_dev = true
+preview_urls = false
+
+# Static assets served straight from Cloudflare's edge (unlimited free static requests).
+[assets]
+directory = "./out"
+html_handling = "auto-trailing-slash"
+not_found_handling = "404-page"
+
+# Classic Worker routes on the Cloudflare-proxied zone.
+[[routes]]
+pattern = "oppertunity.xyz/*"
+zone_id = "af302c174f26304ae1b0fc1ba31bec15"
+
+[[routes]]
+pattern = "www.oppertunity.xyz/*"
+zone_id = "af302c174f26304ae1b0fc1ba31bec15"

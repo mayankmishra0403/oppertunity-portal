@@ -3,6 +3,8 @@ import { ALL_ITEMS } from "@/lib/data";
 import { CATEGORIES } from "@/lib/categories";
 import { SITE_URL } from "@/lib/i18n";
 
+export const dynamic = "force-static";
+
 const STATIC_PATHS = ["about", "disclaimer", "privacy", "contact", "editorial-policy", "sources"];
 
 export default function sitemap(): MetadataRoute.Sitemap {

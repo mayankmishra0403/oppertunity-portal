@@ -60,6 +60,13 @@ export function SiteHeader({ lang }: { lang: Lang }) {
             <Link
               href={altPath}
               hrefLang={otherLang}
+              onClick={() => {
+                try {
+                  document.cookie = `opp_lang=${otherLang};path=/;max-age=31536000;SameSite=Lax`;
+                } catch {
+                  // ignore cookie errors in restricted contexts
+                }
+              }}
               className="inline-flex items-center gap-1 px-2 py-0.5 rounded bg-white/10 hover:bg-white/20 text-white font-semibold transition"
             >
               <Languages className="w-3.5 h-3.5" />

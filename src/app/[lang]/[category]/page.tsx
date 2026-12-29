@@ -12,8 +12,6 @@ import { CategoryBrowser } from "@/components/category-browser";
 import { AdSlot } from "@/components/ad-slot";
 import { TrendingCard, OfficialPortalsCard, TrustCard } from "@/components/sidebar-widgets";
 
-export const revalidate = 1800;
-
 export function generateStaticParams(): { category: string }[] {
   return CATEGORIES.map((c) => ({ category: c.slug }));
 }

@@ -5,15 +5,17 @@ import {
   useCallback,
   useContext,
   useEffect,
+  useMemo,
   useRef,
   useState,
   type ReactNode,
 } from "react";
 import Link from "next/link";
 import { useRouter } from "next/navigation";
-import { Search, X, Loader2, ArrowRight, ExternalLink, Sparkles } from "lucide-react";
-import type { Lang, UpdateItem } from "@/lib/types";
+import { Search, X, ArrowRight, ExternalLink, Sparkles } from "lucide-react";
+import type { Lang } from "@/lib/types";
 import { getCategoryById, catShort } from "@/lib/categories";
+import { searchItems } from "@/lib/data";
 
 interface SearchCtxValue {
   open: (initialQuery?: string) => void;
@@ -31,8 +33,6 @@ const POPULAR_HI = ["प्रवेश पत्र (NTA)", "परिणाम
 export function SearchProvider({ lang, children }: { lang: Lang; children: ReactNode }) {
   const [isOpen, setIsOpen] = useState(false);
   const [query, setQuery] = useState("");
-  const [results, setResults] = useState<UpdateItem[]>([]);
-  const [loadedKey, setLoadedKey] = useState<string | null>(null);
   const inputRef = useRef<HTMLInputElement>(null);
   const router = useRouter();
 
@@ -40,6 +40,14 @@ export function SearchProvider({ lang, children }: { lang: Lang; children: React
     setQuery(initialQuery);
     setIsOpen(true);
   }, []);
+
+  useEffect(() => {
+    try {
+      document.cookie = `opp_lang=${lang};path=/;max-age=31536000;SameSite=Lax`;
+    } catch {
+      // ignore cookie errors
+    }
+  }, [lang]);
 
   useEffect(() => {
     function onKeyDown(e: KeyboardEvent) {
@@ -65,34 +73,8 @@ export function SearchProvider({ lang, children }: { lang: Lang; children: React
     };
   }, [isOpen]);
 
-  const searchKey = `${isOpen ? "open" : "closed"}|${lang}|${query.trim()}`;
-
-  useEffect(() => {
-    if (!isOpen) return;
-    const controller = new AbortController();
-    const t = setTimeout(async () => {
-      try {
-        const params = new URLSearchParams({ q: query.trim(), lang, limit: "12" });
-        const res = await fetch(`/api/search?${params.toString()}`, {
-          signal: controller.signal,
-        });
-        const data = await res.json();
-        if (Array.isArray(data.results)) {
-          setResults(data.results);
-          setLoadedKey(searchKey);
-        }
-      } catch {
-        // aborted or network error
-      }
-    }, 160);
-    return () => {
-      controller.abort();
-      clearTimeout(t);
-    };
-  }, [query, isOpen, lang, searchKey]);
-
-  const loading = isOpen && loadedKey !== searchKey;
-  const visibleResults = loadedKey === searchKey ? results : [];
+  // Local in-browser search over verified official items (works 100% on static hosting)
+  const visibleResults = useMemo(() => (isOpen ? searchItems(query).slice(0, 12) : []), [isOpen, query]);
 
   function submitSearch(e?: React.FormEvent) {
     e?.preventDefault();
@@ -121,7 +103,6 @@ export function SearchProvider({ lang, children }: { lang: Lang; children: React
                 placeholder={lang === "hi" ? "नौकरी, रिजल्ट, प्रवेश पत्र, योजना खोजें…" : "Search jobs, results, admit cards, schemes…"}
                 className="flex-1 bg-transparent outline-none text-base text-slate-900 placeholder:text-slate-400"
               />
-              {loading && <Loader2 className="w-4 h-4 text-slate-400 animate-spin" />}
               <button
                 type="button"
                 onClick={() => setIsOpen(false)}
@@ -151,14 +132,9 @@ export function SearchProvider({ lang, children }: { lang: Lang; children: React
               </div>
 
               <div className="p-2">
-                {visibleResults.length === 0 && !loading ? (
+                {visibleResults.length === 0 ? (
                   <div className="py-10 text-center text-sm text-slate-500">
                     {lang === "hi" ? "कोई परिणाम नहीं मिला। दूसरे शब्द से खोजें।" : "No matching updates found. Try a broader keyword."}
-                  </div>
-                ) : loading && visibleResults.length === 0 ? (
-                  <div className="py-10 flex items-center justify-center gap-2 text-sm text-slate-500">
-                    <Loader2 className="w-4 h-4 animate-spin text-blue-600" />
-                    {lang === "hi" ? "खोज रहे हैं…" : "Searching official updates…"}
                   </div>
                 ) : (
                   visibleResults.map((item) => {
