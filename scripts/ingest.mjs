@@ -266,21 +266,24 @@ function makeSummaries({ category, organization, titleEn, titleHi, sourceUrl, la
   const shortTitleEn = truncateAtWord(titleEn, 130);
   const shortTitleHi = truncateAtWord(titleHi, 130);
 
+  const isUP = /uttar pradesh|उत्तर प्रदेश/i.test(organization);
+  const govLabelEn = isUP ? "Government of Uttar Pradesh" : "Government of India";
+  const govLabelHi = isUP ? "उत्तर प्रदेश सरकार" : "भारत सरकार";
   const enTemplates = {
     jobs: `${organization} has released an official recruitment update: "${shortTitleEn}".`,
     results: `${organization} has published an official result notice: "${shortTitleEn}".`,
     "admit-cards": `${organization} has released an official admit card / exam notice: "${shortTitleEn}".`,
-    schemes: `${organization} (Government of India) has shared an update related to government schemes and public welfare: "${shortTitleEn}".`,
+    schemes: `${govLabelEn} (${organization}) has shared an update related to government schemes and public welfare: "${shortTitleEn}".`,
     exams: `${organization} has published an official examination notice: "${shortTitleEn}".`,
-    notifications: `${organization} (Government of India) has issued an official release: "${shortTitleEn}".`,
+    notifications: `${govLabelEn} (${organization}) has issued an official release: "${shortTitleEn}".`,
   };
   const hiTemplates = {
     jobs: `${organization} द्वारा भर्ती संबंधी आधिकारिक जानकारी जारी की गई है: "${shortTitleHi}"।`,
     results: `${organization} ने परिणाम से संबंधित आधिकारिक सूचना जारी की है: "${shortTitleHi}"।`,
     "admit-cards": `${organization} ने प्रवेश पत्र / परीक्षा संबंधी आधिकारिक सूचना जारी की है: "${shortTitleHi}"।`,
-    schemes: `भारत सरकार (${organization}) ने सरकारी योजनाओं और जनकल्याण से संबंधित आधिकारिक अपडेट साझा किया है: "${shortTitleHi}"।`,
+    schemes: `${govLabelHi} (${organization}) ने सरकारी योजनाओं और जनकल्याण से संबंधित आधिकारिक अपडेट साझा किया है: "${shortTitleHi}"।`,
     exams: `${organization} ने परीक्षा संबंधी आधिकारिक सूचना जारी की है: "${shortTitleHi}"।`,
-    notifications: `भारत सरकार (${organization}) ने एक आधिकारिक प्रेस विज्ञप्ति जारी की है: "${shortTitleHi}"।`,
+    notifications: `${govLabelHi} (${organization}) ने एक आधिकारिक प्रेस विज्ञप्ति जारी की है: "${shortTitleHi}"।`,
   };
 
   let summaryEn = enTemplates[category] || enTemplates.notifications;
@@ -736,10 +739,12 @@ async function fetchPIBDetails(candidates, concurrency = 6) {
         const bodyContainer = $(".innner-page-main-about-us-content-right-part").first();
         const root = bodyContainer.length ? bodyContainer : $("body");
         const paras = [];
-        root.find("p").each((_, p) => {
-          const t = cleanText($(p).text());
-          if (t.length < 55) return;
-          if (/press information bureau|all rights reserved|cookies|help|sitemap|follow us|the website belongs to|site is hosted by|https?:\/\/|^\*\*\*/i.test(t)) return;
+        root.find("p, li").each((_, el) => {
+          // skip li items that wrap larger containers
+          if (el.tagName && el.tagName.toLowerCase() === "li" && $(el).find("ul, ol, p").length > 0) return;
+          const t = cleanText($(el).text());
+          if (t.length < 45 || t.length > 3500) return;
+          if (/press information bureau|all rights reserved|cookies|help|sitemap|follow us|the website belongs to|site is hosted by|https?:\/\/|^\*\*\*|scroll to top|प्रेस सूचना ब्यूरो/i.test(t)) return;
           if (paras.includes(t)) return;
           paras.push(t);
         });
@@ -760,6 +765,8 @@ async function fetchPIBDetails(candidates, concurrency = 6) {
           ministry: ministry || undefined,
           excerptEn: !isHindiBody && bodyText ? truncateAtWord(bodyText, 900) : undefined,
           excerptHi: isHindiBody && bodyText ? truncateAtWord(bodyText, 900) : undefined,
+          officialBodyEn: !isHindiBody && paras.length ? paras.slice(0, 10) : undefined,
+          officialBodyHi: isHindiBody && paras.length ? paras.slice(0, 10) : undefined,
         };
       } catch {
         results[i] = null;
@@ -798,7 +805,8 @@ async function connectorPIB(lang = "en") {
       langParam,
       ministry: ministry || "",
       title,
-      url: `https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=${prid}&lang=${langParam}&reg=${reg}`,
+      // PressReleseDetailm.aspx renders the full server-side body; PressReleaseDetail.aspx is an empty shell.
+      url: `https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=${prid}&lang=${langParam}&reg=${reg}`,
     });
   };
 
@@ -823,24 +831,24 @@ async function connectorPIB(lang = "en") {
     const excerptEn = lang === "en" ? d.excerptEn || undefined : undefined;
     const excerptHi = lang === "hi" ? d.excerptHi || undefined : undefined;
 
-    return {
-      item: makeBaseItem({
-        category,
-        originalTitle: c.title,
-        sourceLanguage: lang,
-        organization: `PIB • ${ministry}`,
-        sourceName: `PIB (${lang === "hi" ? "हिन्दी" : "English"}, Official)`,
-        sourceUrl: c.url,
-        publishedAt: d.publishedAt,
-        excerptEn,
-        excerptHi,
-        importantInfo: [
-          { labelEn: "Ministry / Department", labelHi: "मंत्रालय / विभाग", value: ministry },
-          { labelEn: "Press Release ID", labelHi: "प्रेस विज्ञप्ति आईडी", value: `PRID ${c.prid}` },
-        ],
-      }),
-      isScheme,
-    };
+    const item = makeBaseItem({
+      category,
+      originalTitle: c.title,
+      sourceLanguage: lang,
+      organization: `PIB • ${ministry}`,
+      sourceName: `PIB (${lang === "hi" ? "हिन्दी" : "English"}, Official)`,
+      sourceUrl: c.url,
+      publishedAt: d.publishedAt,
+      excerptEn,
+      excerptHi,
+      importantInfo: [
+        { labelEn: "Ministry / Department", labelHi: "मंत्रालय / विभाग", value: ministry },
+        { labelEn: "Press Release ID", labelHi: "प्रेस विज्ञप्ति आईडी", value: `PRID ${c.prid}` },
+      ],
+    });
+    if (lang === "en" && d.officialBodyEn?.length) item.officialBodyEn = d.officialBodyEn;
+    if (lang === "hi" && d.officialBodyHi?.length) item.officialBodyHi = d.officialBodyHi;
+    return { item, isScheme };
   });
 
   // Prefer scheme-related releases plus top general government notifications
@@ -870,6 +878,500 @@ async function fetchTrendsIndia() {
     });
   });
   return trends.slice(0, 20);
+}
+
+// ---------- UP Information Department Press Releases (official HTML table -> PDF links) ----------
+
+async function connectorUPPress(kind = "cm") {
+  const pageUrl =
+    kind === "cm"
+      ? "https://information.up.gov.in/cm_press_release_details.aspx"
+      : "https://information.up.gov.in/other_press_release_details.aspx";
+  const html = await fetchText(pageUrl, 25000);
+  const $ = cheerio.load(html);
+  const items = [];
+  const seen = new Set();
+
+  $("table tr").each((_, tr) => {
+    const tds = $(tr).find("td");
+    if (tds.length < 3) return;
+    const title = cleanText($(tds[1]).text());
+    if (title.length < 15 || title.length > 320) return;
+    // Guard against legacy font encoding junk (only clean Unicode Hindi/ASCII accepted)
+    const devChars = (title.match(/[\u0900-\u097F]/g) || []).length;
+    if (devChars < 4 && !/[A-Za-z]{4}/.test(title)) return;
+    if (!/[\u0900-\u097F]/.test(title)) return;
+
+    const dateTxt = cleanText($(tds[2]).text());
+    const publishedAt = parseDateText(dateTxt) || undefined;
+
+    let pdfHref = "";
+    $(tr).find('a[href*="UploadDocument"], button.btndownload a, a[href*=".pdf"]').each((__, a) => {
+      if (pdfHref) return;
+      const href = absUrl($(a).attr("href"), pageUrl);
+      if (href && /\.pdf(\?|$)/i.test(href) && hostOf(href).endsWith("information.up.gov.in")) pdfHref = href;
+    });
+    if (!pdfHref || seen.has(pdfHref)) return;
+    seen.add(pdfHref);
+
+    let category = "notifications";
+    if (/रिक्ति|भर्ती|vacancy|recruitment|नौकरी|बहाली/i.test(title)) {
+      category = "jobs";
+    } else if (
+      /योजना|कमल|किसान|महिला|छात्र|स्कूटी|टैबलेट|आयुष्मान|रोजगार|कौशल|ऋण|सब्सिडी|पेंशन|छात्रवृत्ति|स्वास्थ्य|शिक्षा|कल्याण|आवास|सम्मान निधि|लाभ|उद्यम/i.test(
+        title
+      )
+    ) {
+      category = "schemes";
+    }
+
+    const item = makeBaseItem({
+      category,
+      originalTitle: title,
+      sourceLanguage: "hi",
+      organization: "उत्तर प्रदेश सूचना विभाग (UP Information Department)",
+      sourceName: "UP Information Dept — Press Releases (Official)",
+      sourceUrl: pdfHref,
+      noticeUrl: pdfHref,
+      publishedAt,
+      importantInfo: [
+        { labelEn: "Issuing Authority", labelHi: "जारी करने वाला विभाग", value: "सूचना विभाग, उत्तर प्रदेश शासन (information.up.gov.in)" },
+        ...(publishedAt ? [{ labelEn: "Press Release Date", labelHi: "प्रेस विज्ञप्ति तिथि", value: dateTxt || publishedAt }] : []),
+        { labelEn: "Document Format", labelHi: "दस्तावेज़ प्रारूप", value: "आधिकारिक प्रेस विज्ञप्ति PDF (PDF व्यूअर में खोलें)" },
+      ],
+    });
+    items.push(item);
+  });
+
+  items.sort((a, b) => String(b.publishedAt || "").localeCompare(String(a.publishedAt || "")));
+  return items.slice(0, 25);
+}
+
+// ---------- News On AIR (Prasar Bharati — official RSS feeds) ----------
+
+function isoDateFromRss(pubDate) {
+  if (!pubDate) return undefined;
+  const dt = new Date(pubDate);
+  if (Number.isNaN(dt.getTime())) return parseDateText(pubDate) || undefined;
+  try {
+    return new Intl.DateTimeFormat("en-CA", {
+      timeZone: "Asia/Kolkata",
+      year: "numeric",
+      month: "2-digit",
+      day: "2-digit",
+    }).format(dt);
+  } catch {
+    return dt.toISOString().slice(0, 10);
+  }
+}
+
+async function connectorNOA(feedUrl) {
+  const xml = await fetchText(feedUrl, 28000);
+  const $ = cheerio.load(xml, { xmlMode: true });
+  const items = [];
+  const seen = new Set();
+
+  $("item").each((_, node) => {
+    const title = cleanText($(node).find("title").first().text());
+    const link = cleanText($(node).find("link").first().text());
+    const pubDate = cleanText($(node).find("pubDate").first().text());
+    if (title.length < 12 || !link || !hostOf(link).endsWith("newsonair.gov.in")) return;
+    if (seen.has(link)) return;
+    seen.add(link);
+
+    const contentEl = $(node)
+      .find("*")
+      .filter((__, el) => el.tagName && el.tagName.toLowerCase().endsWith("encoded"))
+      .first();
+    const rawHtml = contentEl.length ? contentEl.text() : "";
+    const descText = cleanText($(node).find("description").first().text());
+
+    let paras = [];
+    if (rawHtml) {
+      const $$ = cheerio.load(rawHtml);
+      $$("p").each((__, p) => {
+        const t = cleanText($(p).text());
+        if (t.length < 45) return;
+        if (/listen to the news bulletin|click here to listen|copyright|all rights reserved|download.*app|^\*\*\*/i.test(t)) return;
+        if (!paras.includes(t)) paras.push(t);
+      });
+      if (paras.length === 0) {
+        const fallback = cleanText($$("body").text());
+        if (fallback.length > 80) paras = [truncateAtWord(fallback, 600)];
+      }
+    }
+
+    // Split very long bulletin paragraphs into readable ~2-3 sentence chunks
+    const chunkedParas = [];
+    for (const p of paras) {
+      if (p.length <= 650) {
+        chunkedParas.push(p);
+      } else {
+        const sents = p.split(/(?<=[.!?])\s+(?=[A-Z"“])/);
+        let cur = "";
+        for (const s of sents) {
+          if ((cur + " " + s).trim().length > 620 && cur) {
+            chunkedParas.push(cur);
+            cur = s;
+          } else {
+            cur = (cur + " " + s).trim();
+          }
+        }
+        if (cur) chunkedParas.push(cur);
+      }
+    }
+    const officialBodyEn = chunkedParas.length ? chunkedParas.slice(0, 8) : undefined;
+    const excerptEn = paras.length
+      ? truncateAtWord(paras.slice(0, 2).join(" "), 450)
+      : descText
+        ? truncateAtWord(descText, 450)
+        : undefined;
+
+    // Categorize carefully — sports results or court judgments must not land in exam `results`
+    const examCtx = /exam|recruit|admission|entrance|candidate|admit card|scorecard|merit list of|written test|bharati|bharti/i.test(title);
+    let category = "notifications";
+    if (/admit card|hall ticket|call letter/i.test(title) && examCtx) {
+      category = "admit-cards";
+    } else if (/recruitment|vacan(cy|cies)|job fair|rojgar mela|rozgar mela|employment fair|bharti/i.test(title)) {
+      category = "jobs";
+    } else if (/result|scorecard|merit list/i.test(title) && examCtx) {
+      category = "results";
+    } else if (SCHEME_KEYWORDS.test(title) || /yojana|yojna|scheme|ayushman|kisan|mudra|subsid/i.test(title)) {
+      category = "schemes";
+    }
+
+    const item = makeBaseItem({
+      category,
+      originalTitle: title,
+      sourceLanguage: "en",
+      organization: "Prasar Bharati — News On AIR (All India Radio)",
+      sourceName: "News On AIR — Prasar Bharati (Official)",
+      sourceUrl: link,
+      publishedAt: isoDateFromRss(pubDate),
+      excerptEn,
+      importantInfo: [
+        { labelEn: "Broadcaster", labelHi: "प्रसारक", value: "All India Radio / Prasar Bharati — News On AIR" },
+      ],
+    });
+    if (officialBodyEn) item.officialBodyEn = officialBodyEn;
+    items.push(item);
+  });
+
+  items.sort((a, b) => String(b.publishedAt || "").localeCompare(String(a.publishedAt || "")));
+  return items.slice(0, 12);
+}
+
+// ---------- PDF Facts Extraction (unpdf — verbatim clean lines, never invented) ----------
+
+const PDF_ALLOWED_HOSTS = /(^|\.)(nta\.ac\.in|cdnbbsr\.s3waas\.gov\.in|s3waas\.gov\.in|sbi\.co\.in|sbi\.bank\.in|upsc\.gov\.in|ibps\.in)$/i;
+
+function pdfUrlForItem(item) {
+  for (const u of [item.noticeUrl, item.sourceUrl]) {
+    if (u && /\.pdf(\?|$)/i.test(u) && PDF_ALLOWED_HOSTS.test(hostOf(u))) return u;
+  }
+  return "";
+}
+
+const PDF_ABBREV = [
+  "Sr", "Jr", "Mr", "Mrs", "Ms", "Dr", "Prof", "Shri", "Sh", "Smt", "Kum", "No", "Nos", "Rs", "vs",
+  "etc", "Fig", "Sec", "Dept", "Advt", "Ltd", "Pvt", "Corp", "Jan", "Feb", "Mar", "Apr", "Jun", "Jul",
+  "Aug", "Sep", "Sept", "Oct", "Nov", "Dec",
+];
+const PDF_ABBREV_RE = new RegExp("\\b(" + PDF_ABBREV.join("|") + ")\\.(?=\\s)", "gi");
+const PDF_ROMAN_RE = /\b(i|ii|iii|iv|v|vi|vii|viii|ix|x)\.(?=\s+[A-Z])/g;
+const PDF_DOT_TOKEN = "QZDOTQZ";
+
+function normalizePdfSentence(raw) {
+  const s = cleanText(raw)
+    .replace(/[\u00AD\u200B\u200C\u200D\uFEFF]/g, "")
+    .replace(/[^\x20-\x7E\u20B9\u2010-\u2022\u2018-\u201D]/g, " ");
+  return cleanText(s)
+    .replace(/^(?:[ivxlcdm]+\.|[a-z]\.|\(?\d+\)|\d+\.|[-•*])\s+/i, "")
+    .trim();
+}
+
+function cleanPdfSentences(pageTexts) {
+  const lineFreq = new Map();
+  for (const p of pageTexts.slice(0, 14)) {
+    const seenInPage = new Set(String(p || "").split("\n").map(cleanText).filter((l) => l.length > 6));
+    for (const l of seenInPage) lineFreq.set(l, (lineFreq.get(l) || 0) + 1);
+  }
+  const pageCount = Math.max(1, Math.min(14, pageTexts.length));
+  const isBoilerplate = (l) =>
+    lineFreq.get(l) >= Math.max(3, Math.ceil(pageCount * 0.35)) ||
+    /^page\s+\d+\s*(?:of|\/)\s*\d+$/i.test(l) ||
+    /^\d+$/.test(l);
+
+  const out = [];
+  const seen = new Set();
+  for (const pageRaw of pageTexts.slice(0, 14)) {
+    const rawPage = String(pageRaw || "").replace(/[\uE000-\uF8FF]/g, "");
+    if (!rawPage.trim()) continue;
+    const rawLines = rawPage.replace(/(\w)-\s*\n\s*(\w)/g, "$1$2").split("\n");
+
+    const chunks = [];
+    let cur = "";
+    for (const rawL of rawLines) {
+      const lineClean = cleanText(rawL.replace(/page\s+\d+\s*(?:of|\/)\s*\d+/gi, " "));
+      if (!lineClean || isBoilerplate(lineClean)) continue;
+      const isListStart = /^(?:[ivxlcdm]+\.|\(?\d+[.)]|[a-z][.)]|[-•*])\s+/i.test(lineClean);
+      const prevEndsSentence = /[.:;!?]["”')\]]?$/.test(cur);
+      if (!cur) {
+        cur = lineClean;
+      } else if (isListStart || (prevEndsSentence && cur.length >= 55) || cur.length >= 300) {
+        chunks.push(cur);
+        cur = lineClean;
+      } else {
+        cur += " " + lineClean;
+      }
+    }
+    if (cur) chunks.push(cur);
+
+    const sentences = [];
+    for (const ch of chunks) {
+      const protectedCh = ch
+        .replace(PDF_ABBREV_RE, (m) => m.replace(/\./g, PDF_DOT_TOKEN))
+        .replace(PDF_ROMAN_RE, (m) => m.replace(/\./g, PDF_DOT_TOKEN))
+        .replace(/(\d)\.(?=\d)/g, "$1" + PDF_DOT_TOKEN);
+      for (const pt of protectedCh.split(/(?<=[.!?])\s+(?=[A-Z"“])/)) {
+        sentences.push(pt.split(PDF_DOT_TOKEN).join("."));
+      }
+    }
+
+    for (const rawPart of sentences) {
+      const s = normalizePdfSentence(rawPart);
+      if (s.length < 26 || s.length > 330) continue;
+      if (s.split(/\s+/).length < 5) continue;
+      if (/(\s+\d+){4,}/.test(s) || s.includes("##")) continue;
+      const letters = (s.match(/[A-Za-z]/g) || []).length;
+      if (letters < s.length * 0.45) continue;
+      const key = s.toLowerCase().slice(0, 75);
+      if (seen.has(key)) continue;
+      seen.add(key);
+      out.push(s);
+    }
+  }
+  return out;
+}
+
+function extractUrgentFromSentence(s) {
+  const m = s.match(
+    /\b(?:latest by|last date(?:\s+for)?|closing date|on or before|up to|upto|extended till|extended to|till)\b[^.]{0,90}?(\d{1,2})[./-](\d{1,2})[./-](\d{2,4})/i
+  );
+  if (!m) return null;
+  const dd = Number(m[1]);
+  const mm = Number(m[2]);
+  let yyyy = Number(m[3]);
+  if (yyyy < 100) yyyy += 2000;
+  if (dd < 1 || dd > 31 || mm < 1 || mm > 12 || yyyy < 2020 || yyyy > 2035) return null;
+  const iso = `${yyyy}-${String(mm).padStart(2, "0")}-${String(dd).padStart(2, "0")}`;
+  if (/correct|edit|modification|challenge|objection/i.test(s)) {
+    return { iso, labelEn: "Correction / Challenge Window Closing", labelHi: "सुधार / आपत्ति विंडो अंतिम तिथि" };
+  }
+  if (/last date|closing date/i.test(s)) {
+    return { iso, labelEn: "Closing Date Stated in PDF", labelHi: "PDF में उल्लिखित अंतिम तिथि" };
+  }
+  return null;
+}
+
+function buildPdfFacts(pageTexts) {
+  const sentences = cleanPdfSentences(pageTexts);
+  if (sentences.length < 4) return { facts: null, urgentDate: null };
+
+  const used = new Set();
+  const take = (fn, cap) => {
+    const out = [];
+    for (const s of sentences) {
+      if (out.length >= cap) break;
+      const key = s.toLowerCase().slice(0, 60);
+      if (used.has(key)) continue;
+      if (fn(s)) {
+        used.add(key);
+        out.push(s);
+      }
+    }
+    return out;
+  };
+
+  const dateRe = /\b(?:\d{1,2}[./-]\d{1,2}[./-]\d{2,4}|\d{1,2}\s+(?:jan|feb|mar|apr|may|jun|jul|aug|sep|oct|nov|dec)[a-z]*\s+\d{4})\b/i;
+  const fee = take(
+    (s) => /\b(?:application fee|examination fee|exam fee|fee of|intimation charges|non[- ]refundable)\b/i.test(s) && /\b(?:rs\.?|₹|inr)\s*[\d,]|\d{2,6}\s*(?:\/-)?\s*(?:for|per)\b/i.test(s),
+    4
+  );
+  const eligibility = take(
+    (s) =>
+      /\b(?:eligib|essential qualification|educational qualification|age limit|age relaxation|age shall|candidate must possess|minimum qualification)\b/i.test(s) &&
+      !dateRe.test(s.slice(0, 40)),
+    5
+  );
+  const documents = take(
+    (s) => /\b(?:photograph|signature|thumb impression|original certificate|identity proof|photo identity|passbook|aadhaar card|document verification)\b/i.test(s),
+    4
+  );
+  const process = take(
+    (s) => /\b(?:apply online|how to apply|online registration|log in to|login to|candidate has to|candidate should|steps to|click on)\b/i.test(s),
+    5
+  );
+  const contacts = take(
+    (s) => /\b(?:helpline|helpdesk|toll[- ]free)\b/i.test(s) || /\b[a-z0-9._%+-]+@[a-z0-9.-]+\.[a-z]{2,}\b/i.test(s),
+    3
+  );
+  const dates = take((s) => dateRe.test(s) && /\b(?:date|window|closing|opening|extended|schedule|exam|admit|registration|correction|shift)\b/i.test(s), 5);
+  const overview = take(
+    (s) => /\b(?:public notice|notification|admit card|result|recruitment|examination|vacanc|notice is hereby)\b/i.test(s) && s.length >= 45,
+    3
+  );
+
+  // Urgent date: take the soonest future closing/correction date found
+  const istToday = new Intl.DateTimeFormat("en-CA", { timeZone: "Asia/Kolkata" }).format(new Date());
+  let urgentDate = null;
+  for (const s of sentences) {
+    if (!/(?:latest by|last date|closing date|extended|up to|upto|on or before|till)/i.test(s)) continue;
+    const u = extractUrgentFromSentence(s);
+    if (!u || u.iso < istToday) continue;
+    if (!urgentDate || u.iso < urgentDate.iso) urgentDate = u;
+  }
+
+  const facts = { overview, eligibility, dates, fee, documents, process, contacts };
+  const hasAny = Object.values(facts).some((arr) => arr.length > 0);
+  return { facts: hasAny ? facts : null, urgentDate };
+}
+
+async function enrichWithPdfFacts(finalItems, prevItems) {
+  // 1) Carry forward already-extracted pdfFacts / urgentDate from previous snapshot by URL
+  const prevByUrl = new Map();
+  for (const p of prevItems || []) {
+    for (const u of [p.noticeUrl, p.sourceUrl]) {
+      if (u && !prevByUrl.has(u)) prevByUrl.set(u, p);
+    }
+  }
+  let carried = 0;
+  for (const it of finalItems) {
+    if (it.pdfFacts && it.urgentDate) continue;
+    for (const u of [it.noticeUrl, it.sourceUrl]) {
+      if (!u || !prevByUrl.has(u)) continue;
+      const p = prevByUrl.get(u);
+      if (!it.pdfFacts && p.pdfFacts) {
+        it.pdfFacts = p.pdfFacts;
+        carried++;
+      }
+      if (!it.urgentDate && p.urgentDate) it.urgentDate = p.urgentDate;
+      if (!it.pdfFactsChecked && p.pdfFactsChecked) it.pdfFactsChecked = true;
+      break;
+    }
+  }
+
+  // 2) Fetch & parse a bounded, organisation-balanced set of newest PDFs lacking facts (works on Mac & cloud)
+  const pool = finalItems
+    .filter((it) => !it.pdfFacts && !it.pdfFactsChecked && pdfUrlForItem(it))
+    .sort((a, b) => String(b.publishedAt || "").localeCompare(String(a.publishedAt || "")));
+  const groups = new Map();
+  for (const it of pool) {
+    const key = /sbi/i.test(it.organization) ? "sbi" : /nta/i.test(it.organization) ? "nta" : /ibps/i.test(it.organization) ? "ibps" : /upsc/i.test(it.organization) ? "upsc" : it.organization;
+    if (!groups.has(key)) groups.set(key, []);
+    groups.get(key).push(it);
+  }
+  const candidates = [];
+  const groupLists = Array.from(groups.values());
+  for (let round = 0; candidates.length < 18 && round < 10; round++) {
+    for (const list of groupLists) {
+      if (list[round] && candidates.length < 18) candidates.push(list[round]);
+    }
+  }
+
+  let unpdfMod = null;
+  try {
+    unpdfMod = await import("unpdf");
+  } catch {
+    unpdfMod = null;
+  }
+  if (!unpdfMod || candidates.length === 0) {
+    console.log(`PDF facts: carried forward ${carried}, fresh skipped (unpdf available: ${Boolean(unpdfMod)})`);
+    return;
+  }
+
+  let parsedCount = 0;
+  let index = 0;
+  const concurrency = 3;
+  async function worker() {
+    while (index < candidates.length) {
+      const it = candidates[index++];
+      const url = pdfUrlForItem(it);
+      try {
+        const res = await fetch(url, {
+          headers: { "User-Agent": USER_AGENT, Accept: "application/pdf,*/*" },
+          redirect: "follow",
+          signal: AbortSignal.timeout(12000),
+        });
+        if (!res.ok) continue;
+        const len = Number(res.headers.get("content-length") || "0");
+        if (len > 8 * 1024 * 1024) continue;
+        const buf = await res.arrayBuffer();
+        if (buf.byteLength > 8 * 1024 * 1024 || buf.byteLength < 1000) continue;
+        const pdf = await unpdfMod.getDocumentProxy(new Uint8Array(buf), { verbosity: 0 });
+        const { text } = await unpdfMod.extractText(pdf, { mergePages: false });
+        const { facts, urgentDate } = buildPdfFacts(Array.isArray(text) ? text : [String(text)]);
+        if (facts) {
+          it.pdfFacts = facts;
+          parsedCount++;
+        }
+        if (urgentDate && !it.urgentDate) it.urgentDate = urgentDate;
+        it.pdfFactsChecked = true;
+      } catch {
+        // Silent per-PDF failure — item still renders with links & curated guidance
+      }
+    }
+  }
+  await Promise.all(Array.from({ length: concurrency }, () => worker()));
+  console.log(`PDF facts: carried forward ${carried}, newly parsed ${parsedCount} (attempted ${candidates.length})`);
+}
+
+// ---------- PIB Official YouTube Briefings (RSS -> videos.json) ----------
+
+async function fetchPIBVideos() {
+  const url = "https://www.youtube.com/feeds/videos.xml?channel_id=UCGn6a5SI8SNlj7WylmPD6GQ";
+  const xml = await fetchText(url, 15000);
+  const $ = cheerio.load(xml, { xmlMode: true });
+  const videos = [];
+  const seen = new Set();
+
+  $("entry").each((_, entry) => {
+    const title = cleanText($(entry).find("title").first().text());
+    const idEl = $(entry)
+      .find("*")
+      .filter((__, el) => el.tagName && el.tagName.toLowerCase().endsWith("videoid"))
+      .first();
+    const videoId = cleanText(idEl.text()) || cleanText($(entry).find("id").first().text()).replace(/^yt:video:/, "");
+    if (!videoId || !title || seen.has(videoId)) return;
+    seen.add(videoId);
+
+    const pubRaw = cleanText($(entry).find("published").first().text());
+    let publishedAt = "";
+    if (pubRaw) {
+      const d = new Date(pubRaw);
+      if (!Number.isNaN(d.getTime())) publishedAt = d.toISOString();
+    }
+    const thumbEl = $(entry)
+      .find("*")
+      .filter((__, el) => el.tagName && el.tagName.toLowerCase().endsWith("thumbnail"))
+      .first();
+    const thumbAttr = thumbEl.length ? thumbEl.attr("url") : "";
+    const descEl = $(entry)
+      .find("*")
+      .filter((__, el) => el.tagName && el.tagName.toLowerCase().endsWith("description"))
+      .first();
+
+    videos.push({
+      videoId,
+      title,
+      url: `https://www.youtube.com/watch?v=${videoId}`,
+      publishedAt,
+      thumbnail: thumbAttr || `https://i.ytimg.com/vi/${videoId}/hqdefault.jpg`,
+      description: truncateAtWord(cleanText(descEl.text()), 320),
+    });
+  });
+
+  return videos.slice(0, 15);
 }
 
 // ---------- Orchestration ----------
@@ -930,6 +1432,34 @@ const CONNECTORS = [
     url: "https://www.pib.gov.in/indexd.aspx?reg=3&lang=2",
     categoryHint: "Schemes & Govt Notifications (HI)",
     run: () => connectorPIB("hi"),
+  },
+  {
+    id: "up-cm-press",
+    name: "UP Information Department — CM Press Releases",
+    url: "https://information.up.gov.in/cm_press_release_details.aspx",
+    categoryHint: "UP Schemes, Bharti & Official Press Releases (Hindi PDF)",
+    run: () => connectorUPPress("cm"),
+  },
+  {
+    id: "up-other-press",
+    name: "UP Information Department — Department Press Releases",
+    url: "https://information.up.gov.in/other_press_release_details.aspx",
+    categoryHint: "UP Govt Department Press Releases (Hindi PDF)",
+    run: () => connectorUPPress("other"),
+  },
+  {
+    id: "noa-national",
+    name: "News On AIR — National News (Prasar Bharati)",
+    url: "https://newsonair.gov.in/category/national/feed/",
+    categoryHint: "Official Government & National News",
+    run: () => connectorNOA("https://newsonair.gov.in/category/national/feed/"),
+  },
+  {
+    id: "noa-regional",
+    name: "News On AIR — Regional News (Prasar Bharati)",
+    url: "https://newsonair.gov.in/category/regional-news/feed/",
+    categoryHint: "Official State / Regional Government News",
+    run: () => connectorNOA("https://newsonair.gov.in/category/regional-news/feed/"),
   },
 ];
 
@@ -1022,12 +1552,19 @@ async function main() {
     "PIB (हिन्दी, Official)": ["pib-hi"],
   };
   const identityOf = (item) => `${item.sourceUrl}|${String(item.originalTitle || "").slice(0, 90)}`;
-  let finalItems = deduped;
+  const fixPibUrl = (u) => (typeof u === "string" ? u.replace("PressReleaseDetail.aspx", "PressReleseDetailm.aspx") : u);
+  let finalItems = deduped.map((it) => ({
+    ...it,
+    sourceUrl: fixPibUrl(it.sourceUrl),
+    noticeUrl: fixPibUrl(it.noticeUrl),
+  }));
   const updatesPath = path.join(OUT_DIR, "updates.json");
+  let prevItems = [];
   if (existsSync(updatesPath)) {
     try {
-      const prev = JSON.parse(readFileSync(updatesPath, "utf8"));
-      if (Array.isArray(prev)) {
+      const parsedPrev = JSON.parse(readFileSync(updatesPath, "utf8"));
+      if (Array.isArray(parsedPrev)) {
+        prevItems = parsedPrev;
         const okFeedIds = new Set(sourceReports.filter((s) => s.status === "ok").map((s) => s.id));
         const existingIdentities = new Set(finalItems.map(identityOf));
         const existingSlugs = new Set(finalItems.map((x) => x.slug));
@@ -1041,13 +1578,15 @@ async function main() {
 
         // Rolling 7-day archive for PIB: homepage exposes only the latest ~15 releases per language,
         // so merge fresh items with still-recent archived PIB items (prioritizing scheme items).
-        const retainedPib = prev.filter((p) => {
-          const feeds = p.feedId ? [p.feedId] : (LEGACY_SOURCE_FEEDS[p.sourceName] || []);
-          const f = feeds[0];
-          if (!PIB_FEEDS.has(f) || !isRecent(p)) return false;
-          if (existingIdentities.has(identityOf(p)) || existingSlugs.has(p.slug)) return false;
-          return true;
-        });
+        const retainedPib = prev
+          .map((p) => ({ ...p, sourceUrl: fixPibUrl(p.sourceUrl), noticeUrl: fixPibUrl(p.noticeUrl) }))
+          .filter((p) => {
+            const feeds = p.feedId ? [p.feedId] : (LEGACY_SOURCE_FEEDS[p.sourceName] || []);
+            const f = feeds[0];
+            if (!PIB_FEEDS.has(f) || !isRecent(p)) return false;
+            if (existingIdentities.has(identityOf(p)) || existingSlugs.has(p.slug)) return false;
+            return true;
+          });
         retainedPib.sort((a, b) => {
           const as = a.category === "schemes" ? 1 : 0;
           const bs = b.category === "schemes" ? 1 : 0;
@@ -1066,7 +1605,8 @@ async function main() {
         }
 
         // Standard outage preservation for non-PIB feeds that failed this run
-        for (const p of prev) {
+        for (const rawP of prev) {
+          const p = { ...rawP, sourceUrl: fixPibUrl(rawP.sourceUrl), noticeUrl: fixPibUrl(rawP.noticeUrl) };
           const feeds = p.feedId ? [p.feedId] : (LEGACY_SOURCE_FEEDS[p.sourceName] || null);
           if (!feeds || PIB_FEEDS.has(feeds[0])) continue;
           if (feeds.some((f) => okFeedIds.has(f))) continue;
@@ -1079,6 +1619,23 @@ async function main() {
     } catch {
       // ignore corrupt previous cache
     }
+  }
+
+  // Extract verbatim key facts from official PDFs (with carry-forward across runs)
+  await enrichWithPdfFacts(finalItems, prevItems);
+
+  // Final guarantee: no duplicate slugs (protects generateStaticParams & sitemap)
+  const slugSeen = new Set();
+  for (const it of finalItems) {
+    if (!slugSeen.has(it.slug)) {
+      slugSeen.add(it.slug);
+      continue;
+    }
+    const base = it.slug;
+    let n = 1;
+    while (slugSeen.has(`${base}-${shortHash(it.sourceUrl + n).slice(0, 4)}`)) n++;
+    it.slug = `${base}-${shortHash(it.sourceUrl + n).slice(0, 4)}`;
+    slugSeen.add(it.slug);
   }
 
   let trends = [];
@@ -1122,6 +1679,20 @@ async function main() {
   writeFileSync(updatesPath, JSON.stringify(finalItems, null, 2) + "\n");
   writeFileSync(path.join(OUT_DIR, "trends.json"), JSON.stringify(trends, null, 2) + "\n");
   writeFileSync(path.join(OUT_DIR, "meta.json"), JSON.stringify(meta, null, 2) + "\n");
+
+  // Refresh official PIB YouTube briefings (separate from job/exam categories)
+  const videosPath = path.join(OUT_DIR, "videos.json");
+  try {
+    const videos = await fetchPIBVideos();
+    if (videos.length >= 3) {
+      writeFileSync(videosPath, JSON.stringify(videos, null, 2) + "\n");
+      console.log(`✔ pib-youtube: ${videos.length} videos`);
+    } else if (existsSync(videosPath)) {
+      console.log(`✔ pib-youtube: 0 new items (keeping cached videos.json)`);
+    }
+  } catch (err) {
+    console.log(`✖ pib-youtube failed: ${err instanceof Error ? err.message : String(err)} (keeping cached videos.json)`);
+  }
 
   console.log(`\nDone in ${meta.durationMs}ms — total items: ${finalItems.length}`);
   console.log("Category counts:", meta.categoryCounts);

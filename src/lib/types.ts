@@ -14,6 +14,32 @@ export interface KeyValueInfo {
   value: string;
 }
 
+/** Verbatim lines/sentences extracted from the official PDF notice — never paraphrased or invented. */
+export interface PdfFacts {
+  overview?: string[];
+  eligibility?: string[];
+  dates?: string[];
+  fee?: string[];
+  documents?: string[];
+  process?: string[];
+  contacts?: string[];
+}
+
+export interface ResourceLink {
+  labelEn: string;
+  labelHi: string;
+  url: string;
+}
+
+export interface VideoItem {
+  videoId: string;
+  title: string;
+  url: string;
+  publishedAt: string;
+  thumbnail: string;
+  description: string;
+}
+
 export interface UpdateItem {
   id: string;
   slug: string;
@@ -46,6 +72,14 @@ export interface UpdateItem {
   bodyHi?: string[];
   stepsEn?: string[];
   stepsHi?: string[];
+  officialBodyEn?: string[];
+  officialBodyHi?: string[];
+  pdfFacts?: PdfFacts;
+  /** Internal ingestion marker so scanned/empty PDFs are not re-downloaded every run */
+  pdfFactsChecked?: boolean;
+  resourceLinks?: ResourceLink[];
+  /** Verified closing window from official PDF (e.g. correction window closing date) when distinct from lastDate */
+  urgentDate?: { iso: string; labelEn: string; labelHi: string };
   tags?: string[];
   lastVerifiedLabel?: string;
 }

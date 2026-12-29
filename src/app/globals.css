@@ -72,3 +72,61 @@ body {
 .badge-pulse {
   animation: badgePulse 2s ease-in-out infinite;
 }
+
+/* Running marquee banners — server-rendered links, zero client JS required */
+.ticker-viewport {
+  position: relative;
+  overflow: hidden;
+  height: 3rem; /* fixed reserved height -> zero CLS */
+  flex: 1 1 0%;
+  min-width: 0;
+}
+.ticker-track {
+  display: flex;
+  width: max-content;
+  align-items: center;
+  height: 100%;
+  will-change: transform;
+  animation: ticker-left 68s linear infinite;
+}
+.ticker-half {
+  display: flex;
+  align-items: center;
+  flex-shrink: 0;
+}
+.ticker-reverse .ticker-track {
+  animation-name: ticker-right;
+  animation-duration: 74s;
+}
+.ticker-viewport:hover .ticker-track,
+.ticker-viewport:focus-within .ticker-track,
+.ticker-viewport:active .ticker-track {
+  animation-play-state: paused;
+}
+
+@keyframes ticker-left {
+  from {
+    transform: translate3d(0, 0, 0);
+  }
+  to {
+    transform: translate3d(-50%, 0, 0);
+  }
+}
+@keyframes ticker-right {
+  from {
+    transform: translate3d(-50%, 0, 0);
+  }
+  to {
+    transform: translate3d(0, 0, 0);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .ticker-viewport {
+    overflow-x: auto;
+  }
+  .ticker-track {
+    animation: none !important;
+    transform: none !important;
+  }
+}

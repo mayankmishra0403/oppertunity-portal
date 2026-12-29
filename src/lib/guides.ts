@@ -1,4 +1,4 @@
-import type { CategoryId, UpdateItem } from "./types";
+import type { CategoryId, ResourceLink, UpdateItem } from "./types";
 
 interface GuideInput {
   slug: string;
@@ -17,6 +17,9 @@ interface GuideInput {
   importantInfo: { labelEn: string; labelHi: string; value: string }[];
   sourceUrl: string;
   applyUrl?: string;
+  noticeUrl?: string;
+  publishedAt?: string;
+  resourceLinks?: ResourceLink[];
   tags: string[];
 }
 
@@ -33,6 +36,146 @@ function guide(g: GuideInput): UpdateItem {
 }
 
 export const GUIDES: UpdateItem[] = [
+  guide({
+    slug: "cm-kamal-yojana-apply-status-guide",
+    category: "schemes",
+    organization: "Government of Uttar Pradesh — महिला कल्याण विभाग / CM-KAMAL",
+    sourceName: "CM-KAMAL Official Portal (cmkamal.up.gov.in)",
+    titleEn: "CM Kamal Yojana (Mukhyamantri Karmasheel Atmanirbhar Mahila Labh Yojana) — Apply Online, Eligibility & Status Check",
+    titleHi: "CM Kamal Yojana (सीएम कमल योजना) — ऑनलाइन आवेदन, पात्रता, दस्तावेज़, ₹20,000 सहायता और स्थिति जांच",
+    summaryEn:
+      "CM-KAMAL Yojana is an Uttar Pradesh Government women's empowerment and self-employment scheme on the official portal cmkamal.up.gov.in, providing ₹20,000 in two instalments of ₹10,000 via DBT, free skill/entrepreneurship training and interest-free, collateral-free bank loans. Registration started on 15 December 2026 and application is completely free.",
+    summaryHi:
+      "सीएम कमल योजना (CM-KAMAL — मुख्यमंत्री कर्मशील आत्मनिर्भर महिला लाभ योजना) उत्तर प्रदेश सरकार की महिला सशक्तिकरण और आत्मनिर्भरता योजना है, जिसका आधिकारिक पोर्टल cmkamal.up.gov.in है। इसके तहत पात्र महिलाओं को दो किस्तों में कुल ₹20,000 (₹10,000 + ₹10,000) सीधे बैंक खाते में (DBT), निःशुल्क प्रशिक्षण और ब्याजमुक्त व गारंटीमुक्त बैंक ऋण की सुविधा का लक्ष्य है। पोर्टल पर पंजीकरण 15 दिसंबर 2026, पूर्वाह्न 11:30 बजे से शुरू हुआ और आवेदन पूरी तरह निःशुल्क (₹0) है।",
+    bodyEn: [
+      "What is CM Kamal Yojana? Its full official name on the portal is Mukhyamantri Karmasheel Atmanirbhar Mahila Labh Yojana (मुख्यमंत्री कर्मशील आत्मनिर्भर महिला लाभ योजना — CM-KAMAL). The scheme portal is operated by the Government of Uttar Pradesh (implemented through the Women Welfare / महिला कल्याण setup). Its objective is to support women in skill training, self-employment and small enterprise so they become economically independent.",
+      "Latest verified timeline from official sources: The CM-KAMAL portal launch was announced on 14 December 2026 and the portal's official notice states: 'इस योजना के लिए पंजीकरण दिनांक 15 दिसंबर 2026, पूर्वाह्न 11:30 से प्रारम्भ होगा' (Registration begins on 15 December 2026 at 11:30 AM). On 22 December 2026, Prime Minister Narendra Modi at the Nari Samman Karyakram in Varanasi launched CM Kamal Yojana and released the first instalment of ₹10,000 (PIB Hindi release PRID 2353466).",
+      "Financial assistance and loan support (official statements): Prime Minister Modi stated that the scheme is expected to benefit nearly 3 crore women of the state and each beneficiary will receive ₹20,000 (PIB PRID 2353466, 22 Dec 2026). UP Information Department press releases explain that the ₹20,000 is given in two instalments of ₹10,000 each — the first ₹10,000 via DBT into the beneficiary's bank account, and the second ₹10,000 during/after the free training into her bank account. The UP government also states that after training, women get access to interest-free and guarantee-free (collateral-free) bank loans to expand their enterprise (UP Information Department CM press releases dated 14 Dec and 19 Dec 2026). Note: loan sanction amount and terms depend on bank/official scheme guidelines — no specific maximum loan amount is stated on the portal's application page.",
+      "Zero application fee — protect yourself from fraud: The UP Information Department officially stated on 19 December 2026 that applying under CM Kamal Yojana is completely free (₹0) and the cost of centre staff/assistance is borne by the government, so applicants do not have to pay anyone. Never pay an agent, cyber cafe or centre worker any extra charge for filling the CM Kamal form, and do not share your OTP or Aadhaar details on unofficial websites.",
+      "Three ways to apply on the official portal cmkamal.up.gov.in: (1) Self-apply from home ('स्वयं आवेदन करना है') at cmkamal.up.gov.in/Apply/Aavedan.aspx; (2) Assisted online application ('किसी अन्य की सहायता से फॉर्म भरना है') at cmkamal.up.gov.in/Apply/Aavedan.aspx?mode=anya, where a family member or helper assists you with consent; (3) Government assistance centres — per UP Information Department press releases, Panchayat Sahayaks at Gram Sachivalayas, operators at Common Service Centres (CSC) and officials at Nagar Nikay offices help fill, verify and upload the application form for women who need assistance. The UP Information Department also reported that more than 1 crore women had registered by 19 December 2026.",
+      "How the online form works (verified from Apply/Aavedan.aspx and portal home): The portal home describes a 5-step paperless online process covering Voter ID, Aadhaar eKYC, Family ID, Address and eSign. On the first form page you enter your 12-digit Aadhaar and give UIDAI eKYC consent, complete the captcha and verify via mobile OTP, select Voter ID option (EPIC number available / Form-6 registration number available / neither available), choose Rural or Urban area and your district, tehsil, block and gram panchayat/village (or urban locality), marital status, category and preferred sector/business to work in, and tick the four mandatory eligibility self-declarations (listed in the Eligibility section below).",
+      "Last date and helpline status: As of our latest check, no official application last date (अंतिम तिथि) is published on the CM-KAMAL portal home or application page — so we do not display any unofficial deadline date. Apply as early as possible on the official portal. For portal assistance, the portal mentions help available through your nearest CSC centre (Common Service Centre); a helpline number field in the portal footer was a placeholder at the time of checking, so always verify any toll-free number directly on cmkamal.up.gov.in.",
+      "Status check is also online: After submitting, you can check your application status at cmkamal.up.gov.in/Status.aspx by entering your Application Number (आवेदन संख्या), Mobile Number (मोबाइल नंबर) and Captcha code. Save your application/reference number as soon as it is generated after submission.",
+    ],
+    bodyHi: [
+      "सीएम कमल योजना क्या है? पोर्टल पर इसका पूरा आधिकारिक नाम 'मुख्यमंत्री कर्मशील आत्मनिर्भर महिला लाभ योजना' (CM-KAMAL) है। इसे उत्तर प्रदेश सरकार द्वारा संचालित किया जा रहा है (महिला कल्याण विभाग से संबंधित)। इसका मुख्य उद्देश्य महिलाओं को कौशल प्रशिक्षण, स्वरोजगार और छोटे उद्यम की शुरुआत/विस्तार के माध्यम से आर्थिक रूप से आत्मनिर्भर बनाना है।",
+      "आधिकारिक स्रोतों से सत्यापित समय-रेखा: योजना के पोर्टल का शुभारंभ 14 दिसंबर 2026 को घोषित किया गया और पोर्टल के 'आवश्यक सूचना' संदेश में साफ लिखा है — 'इस योजना के लिए पंजीकरण दिनांक 15 दिसंबर 2026, पूर्वाह्न 11:30 से प्रारम्भ होगा।' इसके बाद 22 दिसंबर 2026 को वाराणसी के 'नारी सम्मान कार्यक्रम' में प्रधानमंत्री नरेन्द्र मोदी ने सीएम कमल योजना का शुभारंभ किया और ₹10,000 की पहली किस्त जारी की (PIB हिन्दी विज्ञप्ति PRID 2353466)।",
+      "₹20,000 सहायता और ब्याजमुक्त ऋण की जानकारी (आधिकारिक बयान): PIB के अनुसार प्रधानमंत्री मोदी ने कहा कि इस योजना से राज्य की लगभग तीन करोड़ महिलाओं को लाभ होगा और प्रत्येक लाभार्थी को कुल ₹20,000 मिलेंगे। उत्तर प्रदेश सूचना विभाग के प्रेस विज्ञप्तियों (14 दिसंबर और 19 दिसंबर 2026) के अनुसार यह राशि दो किस्तों में दी जाएगी — पहली ₹10,000 की किस्त DBT से सीधे बैंक खाते में और निःशुल्क कौशल/उद्यमिता प्रशिक्षण के दौरान/पूर्ण होने पर दूसरी ₹10,000 की किस्त बैंक खाते में। सरकार के अनुसार प्रशिक्षण के बाद महिलाओं को अपना उद्यम बढ़ाने के लिए ब्याजमुक्त और गारंटीमुक्त (collateral-free / बिना गिरवी) बैंक ऋण की व्यवस्था भी की गई है। ध्यान दें: ऋण की अधिकतम राशि और स्वीकृति की शर्तें बैंक एवं आधिकारिक योजना निर्देशों पर निर्भर करेंगी — पोर्टल के आवेदन पृष्ठ पर कोई निश्चित अधिकतम ऋण राशि नहीं लिखी गई है।",
+      "आवेदन शुल्क ₹0 (पूरी तरह निःशुल्क) — ठगी से बचें: उत्तर प्रदेश सूचना विभाग ने 19 दिसंबर 2026 के आधिकारिक विज्ञप्ति में स्पष्ट बताया कि इस योजना में आवेदन करना पूरी तरह निःशुल्क है और केंद्रों के कर्मचारियों/सहायता का खर्च सरकार वहन करती है, इसलिए आवेदक को किसी को कोई पैसा नहीं देना चाहिए। फॉर्म भरने के लिए किसी एजेंट, साइबर कैफे या केंद्र कर्मी को अनधिकृत शुल्क न दें, और OTP या आधार विवरण केवल आधिकारिक पोर्टल पर ही साझा करें।",
+      "आवेदन के तीन आधिकारिक तरीके (cmkamal.up.gov.in): (1) घर बैठे स्वयं आवेदन करना — 'स्वयं आवेदन करना है' विकल्प पर cmkamal.up.gov.in/Apply/Aavedan.aspx; (2) किसी अन्य की सहायता से ऑनलाइन फॉर्म भरना — 'किसी अन्य की सहायता से फॉर्म भरना है' विकल्प पर cmkamal.up.gov.in/Apply/Aavedan.aspx?mode=anya; (3) सरकारी सहायता केंद्र — उत्तर प्रदेश सूचना विभाग के प्रेस विज्ञप्ति के अनुसार ग्राम सचिवालय के पंचायत सहायक, सीएससी केंद्र के ऑपरेटर और नगर निकाय के अधिकारी महिलाओं के फॉर्म भरने, सत्यापन और अपलोड करने में सहायता करते हैं। उत्तर प्रदेश सूचना विभाग की 19 दिसंबर 2026 की सूचना के अनुसार 1 करोड़ से अधिक महिलाएं पहले ही पंजीकरण करा चुकी हैं।",
+      "ऑनलाइन फॉर्म कैसे भरा जाता है (पोर्टल Apply/Aavedan.aspx से सत्यापित): पोर्टल के मुख्य पृष्ठ पर पाँच सरल चरणों का ऑनलाइन पेपरलेस आवेदन बताया गया है — वोटर ID, आधार eKYC, फैमिली ID, पता और eSign। फॉर्म के पहले पृष्ठ पर 12 अंक का आधार नंबर, UIDAI eKYC सहमति, कैप्चा और मोबाइल OTP सत्यापन, वोटर पहचान विकल्प (EPIC नंबर / फॉर्म-6 पंजीकरण संख्या / दोनों उपलब्ध नहीं), ग्रामीण या शहरी क्षेत्र चयन (जनपद, तहसील, ब्लॉक, ग्राम पंचायत/ग्राम या शहरी क्षेत्र), वैवाहिक स्थिति, वर्ग (सामान्य/OBC/SC/ST/EWS) और जिस सेक्टर/व्यवसाय में काम करना चाहती हैं उसका चयन करना होता है, साथ ही 4 अनिवार्य पात्रता स्व-घोषणाओं को स्वीकार करना पड़ता है (नीचे 'पात्रता मानदंड' में पूरी सूची देखें)।",
+      "अंतिम तिथि और हेल्पलाइन की स्थिति: हमारी अंतिम जांच तक CM-KAMAL पोर्टल के मुख्य पेज या आवेदन पृष्ठ पर कोई आधिकारिक अंतिम तिथि (Last Date) घोषित नहीं की गई है — इसलिए हम यहाँ कोई अनौपचारिक तारीख नहीं दिखा रहे हैं। आवेदन जितनी जल्दी हो सके आधिकारिक पोर्टल पर करें। पोर्टल के अनुसार सहायता के लिए नज़दीकी सीएससी केंद्र (Common Service Centre) की मदद ली जा सकती है। किसी भी टोल-फ्री हेल्पलाइन नंबर की पुष्टि सीधे cmkamal.up.gov.in पर ही करें।",
+      "ऑनलाइन स्थिति जांच (Status Check): फॉर्म जमा करने के बाद cmkamal.up.gov.in/Status.aspx पर जाकर 'आवेदन संख्या (Application Number)', 'मोबाइल नंबर' और 'कैप्चा कोड' भरकर अपने आवेदन की स्थिति देख सकती हैं। इसलिए फॉर्म सबमिट करने के तुरंत बाद मिलने वाला आवेदन संख्या अपने पास सुरक्षित लिखकर रख लें।",
+    ],
+    stepsEn: [
+      "Open the official CM-KAMAL portal at https://cmkamal.up.gov.in/ (Uttar Pradesh Government website) and click on 'स्वयं आवेदन करना है' (Self Apply) — direct URL: https://cmkamal.up.gov.in/Apply/Aavedan.aspx.",
+      "Enter your 12-digit Aadhaar number, tick the consent box for UIDAI Aadhaar eKYC, enter the captcha and complete mobile OTP verification. If someone else is filling it for you with your consent, use https://cmkamal.up.gov.in/Apply/Aavedan.aspx?mode=anya instead.",
+      "Select your Voter ID option (EPIC number available / Form-6 registration number available / neither available) and fill the EPIC or Form-6 registration number as applicable.",
+      "Choose your area (Rural or Urban) and fill your district (जनपद), tehsil (तहसील), block (ब्लॉक), gram panchayat/village (ग्राम पंचायत/ग्राम) or urban area details, marital status, category and preferred work/business sector.",
+      "Read and tick all four mandatory self-declarations (UP residence & UP voter list, no income tax payer self/husband, no family member in government service, not working on contract/outsourcing/honorarium in a government department).",
+      "Proceed through the remaining steps shown by the portal (Family ID, bank/DBT details and eSign as presented on the portal) and submit. Note down the Application Number immediately.",
+      "Assisted offline centre option (per UP Information Department): Visit your Gram Sachivalaya (Panchayat Sahayak), nearest CSC centre or Nagar Nikay office — the official fills, verifies and uploads the form on the portal. Application is 100% free (₹0) — do not pay any fee to anyone.",
+      "Check application status at any time on https://cmkamal.up.gov.in/Status.aspx by entering Application Number (txtAppNo), Mobile Number and Captcha Code and clicking the search button.",
+    ],
+    stepsHi: [
+      "आधिकारिक CM-KAMAL पोर्टल https://cmkamal.up.gov.in/ खोलें और मेनू में 'स्वयं आवेदन करना है' पर क्लिक करें — सीधा लिंक: https://cmkamal.up.gov.in/Apply/Aavedan.aspx।",
+      "12 अंक का आधार नंबर डालें, UIDAI द्वारा आधार eKYC की सहमति वाले बॉक्स पर टिक करें, कैप्चा भरें और मोबाइल OTP से सत्यापन पूरा करें। यदि किसी अन्य की सहायता से फॉर्म भरवाना है तो https://cmkamal.up.gov.in/Apply/Aavedan.aspx?mode=anya खोलें।",
+      "वोटर पहचान का विकल्प चुनें (EPIC नंबर उपलब्ध है / फॉर्म-6 का पंजीकरण संख्या उपलब्ध है / दोनों उपलब्ध नहीं हैं) और संबंधित नंबर भरें।",
+      "क्षेत्र (ग्रामीण / शहरी) चुनें और जनपद, तहसील, ब्लॉक, ग्राम पंचायत/ग्राम (या शहरी क्षेत्र का नाम), वैवाहिक स्थिति, वर्ग और किस सेक्टर/व्यवसाय में कार्य करना चाहती हैं — ये विवरण भरें।",
+      "चारों अनिवार्य स्व-घोषणाओं को ध्यान से पढ़ें और सहमति दें (UP निवासी और UP वोटर लिस्ट में नाम, स्वयं/पति आयकर दाता नहीं, परिवार का कोई सदस्य सरकारी सेवा में नहीं, स्वयं सरकारी विभाग में संविदा/आउटसोर्सिंग/मानदेय पर कार्यरत नहीं)।",
+      "पोर्टल पर दिखाए गए आगे के चरण (फैमिली ID, बैंक/DBT विवरण और eSign — जैसे पोर्टल पर चरण दिखाए जाएं) पूरे करें और फॉर्म सबमिट करें। तुरंत आवेदन संख्या (Application Number) लिखकर रख लें।",
+      "सहायता केंद्र से आवेदन (उत्तर प्रदेश सूचना विभाग के अनुसार): ग्राम सचिवालय (पंचायत सहायक), नज़दीकी CSC केंद्र या नगर निकाय कार्यालय जाएं — वहां का अधिकारी/ऑपरेटर आपका फॉर्म भरकर, सत्यापित करके पोर्टल पर अपलोड करेगा। आवेदन 100% निःशुल्क है — किसी को भी कोई शुल्क न दें।",
+      "कभी भी अपने आवेदन की स्थिति देखने के लिए https://cmkamal.up.gov.in/Status.aspx खोलें और आवेदन संख्या, मोबाइल नंबर व कैप्चा कोड भरकर सर्च/खोजें बटन दबाएं।",
+    ],
+    importantInfo: [
+      { labelEn: "Full Scheme Name", labelHi: "योजना का पूरा नाम", value: "मुख्यमंत्री कर्मशील आत्मनिर्भर महिला लाभ योजना (CM-KAMAL)" },
+      { labelEn: "Registration Start (Portal Notice)", labelHi: "पंजीकरण शुरू तिथि (पोर्टल सूचना)", value: "15 दिसंबर 2026, पूर्वाह्न 11:30 बजे" },
+      { labelEn: "Application Fee (UP Info Dept, 19 Dec 2026)", labelHi: "आवेदन शुल्क (UP सूचना विभाग, 19 दिसंबर)", value: "₹0 — पूरी तरह निःशुल्क (कोई पैसा किसी को न दें)" },
+      { labelEn: "Financial Assistance (PM on PIB, 22 Dec 2026)", labelHi: "आर्थिक सहायता (PM मोदी, PIB)", value: "कुल ₹20,000 — दो किस्तों में ₹10,000 + ₹10,000 (DBT द्वारा बैंक खाते में)" },
+      { labelEn: "First Instalment Release", labelHi: "पहली किस्त की रिलीज़", value: "22 दिसंबर 2026 — PM मोदी ने वाराणसी में पहली ₹10,000 किस्त जारी की (पहले चरण में 1 करोड़ महिलाओं को — UP सूचना विभाग)" },
+      { labelEn: "Second Instalment & Training", labelHi: "दूसरी किस्त और प्रशिक्षण", value: "निःशुल्क कौशल/उद्यमिता प्रशिक्षण के दौरान/पूरा होने पर दूसरी ₹10,000 किस्त बैंक खाते में (UP सूचना विभाग)" },
+      { labelEn: "Loans for Enterprise", labelHi: "उद्यम के लिए ऋण", value: "ब्याजमुक्त और गारंटीमुक्त (बिना गिरवी / collateral-free) बैंक ऋण की व्यवस्था" },
+      { labelEn: "Target Beneficiaries", labelHi: "लक्षित लाभार्थी", value: "लगभग 3 करोड़ महिलाएं (PM मोदी के अनुसार, PIB 22 दिसंबर 2026)" },
+      { labelEn: "Last Date", labelHi: "आवेदन की अंतिम तिथि", value: "पोर्टल पर अभी कोई अंतिम तिथि घोषित नहीं — जल्द से जल्द आधिकारिक पोर्टल पर आवेदन करें" },
+      { labelEn: "Status Check", labelHi: "आवेदन की स्थिति जांच", value: "cmkamal.up.gov.in/Status.aspx पर आवेदन संख्या + मोबाइल नंबर + कैप्चा से" },
+    ],
+    sourceUrl: "https://cmkamal.up.gov.in/",
+    applyUrl: "https://cmkamal.up.gov.in/Apply/Aavedan.aspx",
+    publishedAt: "2026-12-15",
+    resourceLinks: [
+      { labelEn: "Check Application Status (आवेदन की स्थिति)", labelHi: "आवेदन की स्थिति जांचें (Status Check)", url: "https://cmkamal.up.gov.in/Status.aspx" },
+      { labelEn: "Assisted Application (किसी अन्य की सहायता से फॉर्म)", labelHi: "किसी अन्य की सहायता से फॉर्म भरें (Assisted Apply)", url: "https://cmkamal.up.gov.in/Apply/Aavedan.aspx?mode=anya" },
+      { labelEn: "PIB Official Release (Hindi): PM launches CM Kamal Yojana — 22 Dec 2026", labelHi: "PIB आधिकारिक विज्ञप्ति (हिन्दी): PM द्वारा CM कमल योजना शुभारंभ — 22 दिसंबर 2026", url: "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2353466&lang=2&reg=48" },
+      { labelEn: "UP Info Dept CM Press Release PDF (Portal launch & benefits — 14 Dec 2026)", labelHi: "UP सूचना विभाग प्रेस विज्ञप्ति PDF (पोर्टल शुभारंभ व लाभ — 14 दिसंबर 2026)", url: "https://information.up.gov.in/admin/UploadDocument/CmPress/compressed_5041f63c-0dc4-4345-b7e9-5333b62cec43.pdf" },
+      { labelEn: "UP Info Dept CM Press Release PDF (Free application ₹0 fee & registrations — 19 Dec 2026)", labelHi: "UP सूचना विभाग प्रेस विज्ञप्ति PDF (आवेदन निःशुल्क व पंजीकरण — 19 दिसंबर 2026)", url: "https://information.up.gov.in/admin/UploadDocument/CmPress/compressed_f2443c20-4edc-426b-a871-87a6a03b0b30.pdf" },
+      { labelEn: "UP Info Dept CM Press Release PDF (Varanasi first instalment — 22 Dec 2026)", labelHi: "UP सूचना विभाग प्रेस विज्ञप्ति PDF (वाराणसी पहली किस्त वितरण — 22 दिसंबर 2026)", url: "https://information.up.gov.in/admin/UploadDocument/CmPress/compressed_17dcd60a-5e35-4dc0-8dee-204fc2e28e4e.pdf" },
+    ],
+    tags: ["cm kamal yojana", "kamal yojana", "सीएम कमल योजना", "कमल योजना", "cm kamal", "मुख्यमंत्री कर्मशील आत्मनिर्भर महिला लाभ योजना", "महिला योजना", "उत्तर प्रदेश योजना", "up mahila yojana", "₹20000 yojana", "self employment women"],
+  }),
+  guide({
+    slug: "ayushman-card-drive-vay-vandana-50-crore",
+    category: "schemes",
+    organization: "National Health Authority (NHA) — Ministry of Health & Family Welfare",
+    sourceName: "PIB / National Health Authority (Official)",
+    titleEn: "Ayushman Card Latest Drive 2026: 50 Crore Cards Milestone, Ayushman Vay Vandana (70+) & How to Create Card",
+    titleHi: "आयुष्मान कार्ड बनवाने की सरकारी मुहिम 2026 — 50 करोड़ कार्ड उपलब्धि, 70+ Vay Vandana योजना और कार्ड बनाने का तरीका",
+    summaryEn:
+      "The government is running an active campaign (IEC outreach + Ayushman App and portal self-registration) to get every eligible family and all senior citizens aged 70+ enrolled for an Ayushman Card. AB PM-JAY recently crossed 50 crore Ayushman cards, offers ₹5 lakh per family per year cashless treatment, and gives 70+ seniors dedicated Vay Vandana cards or an additional ₹5 lakh family top-up cover.",
+    summaryHi:
+      "सरकार हर पात्र परिवार और 70 वर्ष से अधिक उम्र के सभी वरिष्ठ नागरिकों को आयुष्मान कार्ड दिलवाने के लिए सघन जन-संपर्क और पंजीकरण मुहिम चला रही है। AB PM-JAY के तहत हाल ही में 50 करोड़ से अधिक आयुष्मान कार्ड बनाने की उपलब्धि हासिल हुई है। इसमें प्रति परिवार प्रति वर्ष ₹5 लाख तक का कैशलेस इलाज मिलता है और 70+ वरिष्ठ नागरिकों को Ayushman Vay Vandana के तहत अलग कार्ड या अतिरिक्त ₹5 लाख तक के टॉप-अप कवर की सुविधा दी जा रही है।",
+    bodyEn: [
+      "Why the government is pushing Ayushman Card creation now: Under the National Health Authority's nationwide awareness and enrolment campaign, frontline health workers (ASHA, ANM, Anganwadi workers) along with Pradhan Mantri Arogya Mitras at empanelled hospitals help families check eligibility and create cards. PIB (29 December 2026) states that a comprehensive IEC (Information, Education and Communication) and outreach strategy is being implemented across States and UTs — including newspaper campaigns, community radio and TV/radio advertisements, street plays (nukkad natak), mass messaging, social media campaigns and direct community mobilisation by ASHA/ANM/Anganwadi workers — specifically to improve awareness and card saturation among eligible beneficiaries and 70+ senior citizens.",
+      "Milestone verified by PIB (6 December 2026): Under Ayushman Bharat Pradhan Mantri Jan Arogya Yojana (AB PM-JAY), more than 50 crore Ayushman Cards have been created so far (PIB Hindi release PRID 2346196 and English PRID 2346163). AB PM-JAY provides health assurance cover of ₹5 lakh per family per year for secondary and tertiary hospitalisation to around 12 crore families — the bottom 40% of India's population (PIB MoHFW release of 22 December 2026, PRID 2353019). PIB also notes that over 1,900 treatment packages across 27 medical specialties are covered and pre-hospitalisation (up to 3 days) and post-hospitalisation (up to 15 days) expenses for listed packages are included under scheme rules.",
+      "Ayushman Vay Vandana (AB PM-JAY 70+): Launched in October 2024, this component extends coverage to all senior citizens aged 70 years and above irrespective of socio-economic status. Those who belong to an existing AB-PMJAY family receive an additional shared top-up cover of up to ₹5 lakh per year on top of the family's existing ₹5 lakh cover. Importantly, PIB (29 December 2026, PRID 2356477) clarifies that even if other family members use up the base family wallet, the 70+ senior citizens' top-up cover remains available for their treatment. Seniors aged 70+ who are not already covered under PM-JAY get a separate Ayushman Vay Vandana card and can access cashless treatment at any empanelled hospital across India (portability).",
+      "Official numbers as of 30 November 2026 (PIB 22 Dec & 29 Dec 2026): Around 1.41 crore Ayushman Vay Vandana cards have been created so far; hospital admissions authorised for beneficiaries aged 70+ stood at 25.61 lakh, amounting to ₹5,881.43 crore. Under overall AB PM-JAY, 14.11 crore hospital admissions worth ₹2.19 lakh crore have been authorised cumulatively as of 30 November 2026. PIB (22 December 2026) also cites National Health Accounts Estimates showing out-of-pocket expenditure (OOPE) as a share of total health expenditure declining from 62.6% in 2014–15 to 42.7% in 2023–24.",
+      "Official ways to create your Ayushman Card (no agent needed): PIB confirms that beneficiaries can self-verify and generate their Ayushman Card using the official Ayushman App on their smartphone or through the official Beneficiary Web Portal at https://beneficiary.nha.gov.in/ (verified working official NHA portal). Both the portal and the app have a dedicated workflow to create Vay Vandana cards for eligible 70+ citizens. You can also visit your nearest empanelled hospital, Ayushman Arogya Mandir (Ayushman Bharat Health and Wellness Centre) or CSC/PMAM centre where authorised operators/CSEs help with eKYC and card generation — confirm any official fee rules on the portal (online self-card generation on the beneficiary portal/app does not require paying middlemen).",
+      "Official support tools from NHA (verified on PIB PRID 2353019): Toll-free helpline number 14555 for queries and support, the Ayushman Sarathi WhatsApp chatbot, the Ayushman App, and Pradhan Mantri Arogya Mitras (PMAM) stationed at empanelled hospitals to assist beneficiaries during hospitalisation and pre-authorisation. NHA also runs a National Anti-Fraud Unit (NAFU) for strict monitoring against fraud — beneficiaries should never share OTPs with unauthorised callers claiming to 'activate' or 'update' Ayushman cards for a fee.",
+    ],
+    bodyHi: [
+      "सरकार अभी आयुष्मान कार्ड बनवाने की मुहिम पर जोर क्यों दे रही है? राष्ट्रीय स्वास्थ्य प्राधिकरण (NHA) राज्यों और केंद्र शासित प्रदेशों के साथ मिलकर पात्र परिवारों और वरिष्ठ नागरिकों के पंजीकरण में तेजी ला रही है। PIB (29 दिसंबर 2026 की विज्ञप्ति PRID 2356477) के अनुसार सरकार द्वारा एक व्यापक जानकारी-शिक्षा और जनसंपर्क (IEC) रणनीति अपनाई जा रही है — समाचार पत्रों में अभियान, सामुदायिक रेडियो, टीवी और रेडियो विज्ञापन, सड़क नाटक (नुक्कड़ नाटक), जनसंदेश (mass messaging), सोशल मीडिया अभियान तथा ASHA, ANM और आंगनवाड़ी कार्यकर्ताओं द्वारा सीधे समुदाय तक पहुंच। इसका उद्देश्य है कि जो लोग अभी तक कार्ड नहीं बनवा पाए हैं, उन तक भी योजना पहुंचे।",
+      "50 करोड़ कार्ड की उपलब्धि (PIB, 6 दिसंबर 2026): PIB की आधिकारिक विज्ञप्ति के अनुसार आयुष्मान भारत प्रधानमंत्री जन आरोग्य योजना (AB PM-JAY) के तहत अब तक 50 करोड़ से अधिक आयुष्मान कार्ड बनाए जा चुके हैं (PIB हिन्दी PRID 2346196, English PRID 2346163)। AB PM-JAY देश की निचली 40% आबादी (लगभग 12 करोड़ परिवारों) को गंभीर और तृतीयक (secondary & tertiary) अस्पताल उपचार के लिए प्रति वर्ष प्रति परिवार ₹5 लाख तक का कैशलेस स्वास्थ्य बीमा कवर प्रदान करता है (PIB 22 दिसंबर 2026, PRID 2353019)। PIB के अनुसार इसमें 27 चिकित्सा विशेषज्ञताओं की 1,900 से अधिक उपचार पैकेज शामिल हैं, और सूचीबद्ध पैकेजों के लिए भर्ती से पहले के 3 दिन और भर्ती के बाद के 15 दिन के खर्च का कवर भी नियमों के अनुसार दिया जाता है।",
+      "Ayushman Vay Vandana योजना (70+ वरिष्ठ नागरिकों के लिए): अक्टूबर 2024 में शुरू की गई इस योजना के तहत आय या आर्थिक स्थिति की परवाह किए बिना 70 वर्ष और उससे अधिक उम्र के सभी वरिष्ठ नागरिक पात्र हैं। यदि वरिष्ठ नागरिक पहले से AB-PMJAY कवर वाले परिवार का सदस्य है, तो पारिवारिक ₹5 लाख कवर के ऊपर उसे प्रति वर्ष अतिरिक्त ₹5 लाख तक का साझा टॉप-अप कवर मिलता है। PIB (29 दिसंबर 2026) ने स्पष्ट किया है कि भले ही परिवार के अन्य सदस्य मूल पारिवारिक वॉलेट खर्च कर लें, तब भी 70+ वरिष्ठ नागरिकों के इलाज के लिए उनका टॉप-अप कवर उपलब्ध रहता है। जो 70+ वरिष्ठ नागरिक पहले से PM-JAY में शामिल नहीं हैं, उन्हें अलग Ayushman Vay Vandana कार्ड मिलता है जिसे देश के किसी भी सूचीबद्ध अस्पताल में कैशलेस इलाज के लिए इस्तेमाल किया जा सकता है।",
+      "30 नवंबर 2026 तक के आधिकारिक आंकड़े (PIB, 22 और 29 दिसंबर 2026): अब तक लगभग 1.41 करोड़ Ayushman Vay Vandana कार्ड बनाए जा चुके हैं। 70 वर्ष और अधिक आयु के लाभार्थियों के लिए 25.61 लाख अस्पताल भर्ती (admissions) के लिए ₹5,881.43 करोड़ का प्राधिकरण (authorisation) दिया गया है। पूरे AB PM-JAY के तहत 30 नवंबर 2026 तक कुल 14.11 करोड़ अस्पताल भर्तियों के लिए ₹2.19 लाख करोड़ का प्राधिकरण दिया जा चुका है। PIB (22 दिसंबर 2026) के अनुसार राष्ट्रीय स्वास्थ्य लेखा अनुमान के अनुसार स्वास्थ्य पर जेब से होने वाला व्यय (Out-of-Pocket Expenditure) कुल स्वास्थ्य व्यय में 2014–15 के 62.6% से घटकर 2023–24 में 42.7% हो गया है।",
+      "अपना आयुष्मान कार्ड खुद कैसे बनाएं (बिना किसी एजेंट के): PIB ने आधिकारिक रूप से बताया है कि पात्र लाभार्थी स्मार्टफोन पर आधिकारिक 'Ayushman App' से स्वयं अपनी जानकारी सत्यापित करके (self-verification) आयुष्मान कार्ड बना सकते हैं, या आधिकारिक लाभार्थी वेब पोर्टल https://beneficiary.nha.gov.in/ से बना सकते हैं। दोनों (पोर्टल और Ayushman App) पर 70+ वरिष्ठ नागरिकों के लिए Vay Vandana कार्ड बनाने की अलग व्यवस्थित प्रक्रिया (dedicated workflow) बनी हुई है। इसके अलावा नज़दीकी सूचीबद्ध अस्पताल, आयुष्मान आरोग्य मंदिर (AB-HWC), CSC केंद्र या पंजीकृत सामुदायिक सेवा केंद्र पर भी अधिकृत स्टाफ/CSE से eKYC कराकर कार्ड बनवाया जा सकता है — किसी भी बिचौलिए को अतिरिक्त पैसा न दें और शुल्क की जानकारी आधिकारिक पोर्टल पर ही देखें।",
+      "आधिकारिक सहायता व सुरक्षा साधन: NHA ने PIB (PRID 2353019) में टोल-फ्री हेल्पलाइन नंबर 14555, 'Ayushman Sarathi' WhatsApp चैटबॉट, Ayushman App और सूचीबद्ध अस्पतालों में तैनात 'प्रधानमंत्री आरोग्य मित्र' (Pradhan Mantri Arogya Mitra) सहायता सेवाओं की पुष्टि की है। अस्पताल में भर्ती के समय प्राधानमंत्री आरोग्य मित्र प्री-ऑथराइजेशन और इलाज की प्रक्रिया में मदद करते हैं। NHA की National Anti-Fraud Unit (NAFU) धोखाधड़ी पर नियंत्रण रखती है — 'कार्ड एक्टिवेट करने' या 'नया कार्ड बनवाने' के नाम पर फोन करके OTP मांगने वालों को कभी OTP न दें।",
+    ],
+    stepsEn: [
+      "Option A — Official Beneficiary Portal: Open https://beneficiary.nha.gov.in/ in your mobile or computer browser (exact domain: beneficiary.nha.gov.in).",
+      "Option B — Official Ayushman App: Download/open the official 'Ayushman' mobile app published by National Health Authority (NHA) — PIB confirms eligible beneficiaries can self-verify and create their card using the Ayushman App.",
+      "Login with your mobile number and OTP, then search your family using your state, ration card number, family ID or Aadhaar number (as shown on the portal/app). For 70+ senior citizens, use the dedicated Ayushman Vay Vandana card creation workflow.",
+      "Complete eKYC for the beneficiary (Aadhaar OTP/biometric verification as offered) and ensure a clear photo is captured/uploaded. If a family name is missing from the SECC/PM-JAY list, check for RSBY enrolment or assisted enrolment at a registered enrolment centre.",
+      "Once approved, download/print the Ayushman Card (or Vay Vandana Card) and carry it (with Aadhaar/ID) whenever visiting any empanelled government or private hospital in India — treatment is cashless.",
+      "Need help? Call the official toll-free helpline 14555, use the Ayushman Sarathi WhatsApp chatbot, or ask a Pradhan Mantri Arogya Mitra at any empanelled hospital. Never share your OTP with unknown callers asking for money.",
+    ],
+    stepsHi: [
+      "विकल्प 1 — आधिकारिक लाभार्थी पोर्टल: अपने मोबाइल या कंप्यूटर ब्राउज़र में https://beneficiary.nha.gov.in/ खोलें (सही डोमेन: beneficiary.nha.gov.in — ध्यान रहे, pmjay.gov.in अब प्रमुख लाभार्थी पोर्टल नहीं है)।",
+      "विकल्प 2 — आधिकारिक Ayushman App: अपने फोन पर राष्ट्रीय स्वास्थ्य प्राधिकरण (NHA) द्वारा प्रकाशित आधिकारिक 'Ayushman' ऐप खोलें — PIB के अनुसार पात्र लाभार्थी Ayushman App से स्वयं पात्रता सत्यापित करके अपना कार्ड बना सकते हैं।",
+      "अपने मोबाइल नंबर और OTP से लॉगिन करें, फिर राज्य, राशन कार्ड नंबर, फैमिली ID या आधार नंबर की मदद से अपना परिवार खोजें। 70+ वरिष्ठ नागरिकों के लिए Ayushman Vay Vandana कार्ड बनाने की दिए गए अलग वर्कफ़्लो (विकल्प) का चयन करें।",
+      "लाभार्थी का eKYC पूरा करें (पोर्टल/ऐप पर उपलब्ध Aadhaar OTP या बायोमेट्रिक विकल्प से) और स्पष्ट फोटो अपलोड करें। यदि SECC/PM-JAY सूची में परिवार का नाम नहीं मिले और वरिष्ठ नागरिक 70+ है तो Vay Vandana पंजीकरण का विकल्प चुनें।",
+      "स्वीकृति के बाद Ayushman Card (या Vay Vandana Card) डाउनलोड और प्रिंट कर लें। भारत के किसी भी सूचीबद्ध (empanelled) सरकारी या निजी अस्पताल में कैशलेस इलाज के लिए इसे आधार/पहचान प्रमाण के साथ साथ रखें।",
+      "सहायता चाहिए तो? आधिकारिक टोल-फ्री हेल्पलाइन 14555 पर कॉल करें, 'Ayushman Sarathi' WhatsApp चैटबॉट का उपयोग करें, या किसी भी सूचीबद्ध अस्पताल में तैनात प्रधानमंत्री आरोग्य मित्र से मदद लें। अनजान कॉलर को OTP कभी न दें।",
+    ],
+    importantInfo: [
+      { labelEn: "Recent National Milestone", labelHi: "नवीनतम राष्ट्रीय उपलब्धि", value: "50 करोड़ से अधिक Ayushman Cards बनाए गए (PIB, 6 दिसंबर 2026)" },
+      { labelEn: "Base Coverage (AB PM-JAY)", labelHi: "मूल स्वास्थ्य कवर (AB PM-JAY)", value: "₹5 लाख प्रति परिवार प्रति वर्ष — कैशलेस इलाज (लगभग 12 करोड़ परिवार)" },
+      { labelEn: "70+ Ayushman Vay Vandana Benefit", labelHi: "70+ Vay Vandana लाभ", value: "अलग कार्ड (नए 70+ पात्रों को) या अतिरिक्त ₹5 लाख टॉप-अप कवर (पहले से PM-JAY परिवार में)" },
+      { labelEn: "Vay Vandana Cards Created (as of 30 Nov 2026)", labelHi: "Vay Vandana कार्ड संख्या (30 नवंबर 2026 तक)", value: "लगभग 1.41 करोड़ कार्ड; 70+ लाभार्थियों की 25.61 लाख भर्ती के लिए ₹5,881.43 करोड़ प्राधिकृत" },
+      { labelEn: "Where to Apply (Official)", labelHi: "कार्ड बनवाने के आधिकारिक स्थान", value: "beneficiary.nha.gov.in और Ayushman App (स्वयं पंजीकरण) / सूचीबद्ध अस्पताल, आयुष्मान आरोग्य मंदिर, CSC" },
+      { labelEn: "Official Toll-Free Helpline", labelHi: "आधिकारिक टोल-फ्री हेल्पलाइन", value: "14555" },
+      { labelEn: "Out-of-Pocket Expenditure (OOPE) Impact", labelHi: "जेब से व्यय (OOPE) में कमी", value: "कुल स्वास्थ्य व्यय में हिस्सा 62.6% (2014–15) से घटकर 42.7% (2023–24) (PIB)" },
+    ],
+    sourceUrl: "https://beneficiary.nha.gov.in/",
+    applyUrl: "https://beneficiary.nha.gov.in/",
+    publishedAt: "2026-12-29",
+    resourceLinks: [
+      { labelEn: "PIB (Hindi): Ayushman Vay Vandana Update — 29 Dec 2026 (PRID 2356477)", labelHi: "PIB (हिन्दी): Ayushman Vay Vandana अपडेट — 29 दिसंबर 2026", url: "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2356477&lang=2&reg=48" },
+      { labelEn: "PIB (Hindi): 50 Crore Ayushman Cards Milestone — 6 Dec 2026 (PRID 2346196)", labelHi: "PIB (हिन्दी): 50 करोड़ आयुष्मान कार्ड उपलब्धि — 6 दिसंबर 2026", url: "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2346196&lang=2&reg=48" },
+      { labelEn: "PIB (Hindi): AB-PMJAY Packages, Pre/Post Hospitalisation & PM Speech Coverage — 22 Dec 2026 (PRID 2353363)", labelHi: "PIB (हिन्दी): AB-PMJAY पैकेज, उपचार कवर और PM संबोधन — 22 दिसंबर 2026", url: "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2353363&lang=2&reg=48" },
+      { labelEn: "PIB (English): AB PM-JAY Coverage, 12 Crore Families & Helpline 14555 — 22 Dec 2026 (PRID 2353019)", labelHi: "PIB (English): AB PM-JAY कवरेज, 12 करोड़ परिवार व हेल्पलाइन 14555 — 22 दिसंबर 2026", url: "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2353019&lang=1&reg=3" },
+      { labelEn: "PIB (Hindi): Out-of-Pocket Expenditure Decline Data — 22 Dec 2026 (PRID 2353327)", labelHi: "PIB (हिन्दी): जेब से स्वास्थ्य व्यय घटने के आंकड़े — 22 दिसंबर 2026", url: "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2353327&lang=2&reg=48" },
+    ],
+    tags: ["ayushman card", "ayushman card download", "ayushman card apply", "ayushman card kaise banaye", "आयुष्मान कार्ड", "आयुष्मान कार्ड कैसे बनवाएं", "vay vandana", "vay vandana yojana", "70+ health card", "pmjay", "pm jay", "50 crore ayushman cards", "आयुष्मान भारत"],
+  }),
   guide({
     slug: "pm-kisan-samman-nidhi-guide",
     category: "schemes",
@@ -102,18 +245,24 @@ export const GUIDES: UpdateItem[] = [
       "Download or print your Ayushman Card once approved.",
     ],
     stepsHi: [
-      "आधिकारिक PM-JAY लाभार्थी पोर्टल (beneficiary.nha.gov.in) खोलें।",
-      "मोबाइल नंबर और OTP से लॉगिन करें, फिर राज्य / राशन कार्ड / फैमिली ID से परिवार की जानकारी खोजें।",
-      "यदि पहले से नहीं किया है, तो लाभार्थी का eKYC पूरा करें।",
-      "स्वीकृति के बाद अपना आयुष्मान कार्ड डाउनलोड या प्रिंट करें।",
+      "आधिकारिक PM-JAY लाभार्थी पोर्टल (beneficiary.nha.gov.in) खोलें या मोबाइल पर आधिकारिक 'Ayushman' App खोलें (PIB 29 दिसंबर 2026 के अनुसार पात्र लाभार्थी Ayushman App से भी स्वयं पंजीकरण और कार्ड बना सकते हैं)।",
+      "मोबाइल नंबर और OTP से लॉगिन करें, फिर राज्य / राशन कार्ड / फैमिली ID से परिवार की जानकारी खोजें। 70+ वरिष्ठ नागरिकों के लिए पोर्टल और Ayushman App दोनों में Vay Vandana के लिए अलग वर्कफ़्लो (कार्ड बनाने की प्रक्रिया) उपलब्ध है।",
+      "लाभार्थी का eKYC पूरा करें और पात्र सदस्यों के कार्ड बनवाएं — अगर लाभार्थी सूची में नाम नहीं मिले तो नज़दीकी पात्र CSE/Ayushman Mitra केंद्र या सूचीबद्ध अस्पताल के Pradhan Mantri Arogya Mitra से जांच कराएं।",
+      "स्वीकृति के बाद अपना Ayushman Card डाउनलोड/प्रिंट करें। देश भर के किसी भी सूचीबद्ध (empanelled) सरकारी या निजी अस्पताल में कैशलेस इलाज के लिए कार्ड और पहचान प्रमाण ले जाएं। सहायता के लिए टोल-फ्री हेल्पलाइन 14555 डायल करें।",
     ],
     importantInfo: [
-      { labelEn: "Health Coverage", labelHi: "स्वास्थ्य कवरेज", value: "Up to ₹5 lakh per family per year (cashless)" },
-      { labelEn: "Official Helpline (as published by NHA)", labelHi: "आधिकारिक हेल्पलाइन", value: "14555 / 1800-111-565" },
-      { labelEn: "Beneficiary Portal", labelHi: "लाभार्थी पोर्टल", value: "beneficiary.nha.gov.in" },
+      { labelEn: "Health Coverage", labelHi: "स्वास्थ्य कवरेज", value: "Up to ₹5 lakh per family per year (cashless, secondary & tertiary care)" },
+      { labelEn: "Latest Milestone (6 Dec 2026, PIB)", labelHi: "नवीनतम उपलब्धि (6 दिसंबर 2026, PIB)", value: "50 करोड़ से अधिक Ayushman Cards बनाए गए (50+ crore cards)" },
+      { labelEn: "For Senior Citizens (70+)", labelHi: "70+ वरिष्ठ नागरिकों के लिए", value: "Ayushman Vay Vandana — अतिरिक्त ₹5 लाख तक टॉप-अप कवर / अलग कार्ड" },
+      { labelEn: "Official Helpline (as published by PIB)", labelHi: "आधिकारिक टोल-फ्री हेल्पलाइन (PIB)", value: "14555" },
+      { labelEn: "Beneficiary Portal & App", labelHi: "लाभार्थी पोर्टल और ऐप", value: "beneficiary.nha.gov.in और Ayushman App" },
     ],
     sourceUrl: "https://beneficiary.nha.gov.in/",
-    tags: ["ayushman", "pmjay", "ayushman bharat", "health card", "आयुष्मान", "स्वास्थ्य"],
+    resourceLinks: [
+      { labelEn: "PIB Release (Hindi): 50 Crore Ayushman Cards Milestone — 6 Dec 2026", labelHi: "PIB विज्ञप्ति (हिन्दी): 50 करोड़ आयुष्मान कार्ड — 6 दिसंबर 2026", url: "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2346196&lang=2&reg=48" },
+      { labelEn: "PIB Release (Hindi): Ayushman Vay Vandana Update — 29 Dec 2026", labelHi: "PIB विज्ञप्ति (हिन्दी): Ayushman Vay Vandana जानकारी — 29 दिसंबर 2026", url: "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2356477&lang=2&reg=48" },
+    ],
+    tags: ["ayushman", "pmjay", "ayushman bharat", "health card", "आयुष्मान", "स्वास्थ्य", "vay vandana"],
   }),
   guide({
     slug: "pm-awas-yojana-urban-guide",
@@ -861,6 +1010,18 @@ export const OFFICIAL_PORTAL_LINKS = [
     nameHi: "SBI करियर (बैंक भर्ती)",
     url: "https://www.sbi.co.in/web/careers/current-openings",
     domain: "sbi.co.in",
+  },
+  {
+    name: "CM-KAMAL Portal (UP Women Yojana)",
+    nameHi: "CM Kamal योजना पोर्टल (उत्तर प्रदेश)",
+    url: "https://cmkamal.up.gov.in/",
+    domain: "cmkamal.up.gov.in",
+  },
+  {
+    name: "Ayushman Beneficiary Portal (PM-JAY)",
+    nameHi: "आयुष्मान लाभार्थी पोर्टल (PM-JAY)",
+    url: "https://beneficiary.nha.gov.in/",
+    domain: "beneficiary.nha.gov.in",
   },
   {
     name: "Press Information Bureau (PIB)",

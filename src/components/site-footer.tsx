@@ -65,7 +65,9 @@ export function SiteFooter({ lang }: { lang: Lang }) {
                 <Link href={`/${lang}/contact`} className="hover:text-white transition">{t.contact}</Link>
               </li>
               <li>
-                <Link href="/sitemap.xml" className="hover:text-white transition">Sitemap.xml</Link>
+                <Link href={`/${lang}/schemes/cm-kamal-yojana-apply-status-guide`} className="hover:text-white transition">
+                  {lang === "hi" ? "CM कमल योजना (स्वयं सहायता गाइड)" : "CM Kamal Yojana Guide"}
+                </Link>
               </li>
             </ul>
           </div>
