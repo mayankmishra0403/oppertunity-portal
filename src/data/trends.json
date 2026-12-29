@@ -6,12 +6,6 @@
     "pubDate": "Tue, 29 Dec 2026 13:50:00 -0800"
   },
   {
-    "title": "dhurandhar 2",
-    "link": "https://trends.google.com/trending/rss?geo=IN",
-    "traffic": "1000+",
-    "pubDate": "Tue, 29 Dec 2026 13:30:00 -0800"
-  },
-  {
     "title": "southampton vs west ham",
     "link": "https://trends.google.com/trending/rss?geo=IN",
     "traffic": "100+",
@@ -20,7 +14,7 @@
   {
     "title": "quadrantids meteor shower",
     "link": "https://trends.google.com/trending/rss?geo=IN",
-    "traffic": "1000+",
+    "traffic": "100+",
     "pubDate": "Tue, 29 Dec 2026 13:00:00 -0800"
   },
   {
@@ -58,5 +52,11 @@
     "link": "https://trends.google.com/trending/rss?geo=IN",
     "traffic": "100+",
     "pubDate": "Tue, 29 Dec 2026 12:20:00 -0800"
+  },
+  {
+    "title": "delhi temperature",
+    "link": "https://trends.google.com/trending/rss?geo=IN",
+    "traffic": "2000+",
+    "pubDate": "Tue, 29 Dec 2026 12:10:00 -0800"
   }
 ]
