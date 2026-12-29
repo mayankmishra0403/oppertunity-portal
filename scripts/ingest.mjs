@@ -719,31 +719,36 @@ async function fetchPIBDetails(candidates, concurrency = 6) {
       const i = index++;
       const c = candidates[i];
       try {
-        const iframeUrl = `https://pib.gov.in/PressReleaseIframePage.aspx?PRID=${c.prid}`;
-        const html = await fetchText(iframeUrl, 12000);
+        // Full server-rendered release page on PIB's redesigned site (ministry, date & body directly).
+        const detailUrl = `https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=${c.prid}&lang=${c.langParam}&reg=${c.reg}`;
+        const html = await fetchText(detailUrl, 12000);
         const $ = cheerio.load(html);
-        $("script, style, nav, header, footer, noscript").remove();
 
-        // Date pattern e.g. "29 DEC 2026 10:09PM"
-        const pageText = cleanText($("body").text());
+        const ministry = cleanText($("#ContentPlaceHolder1_MinistryName").first().text());
+        const dateText = cleanText($("#ContentPlaceHolder1_PrDateTime").first().text()) || cleanText($("#ctl09_lblUpdated").first().text());
+        const pageText = cleanText(dateText || $("body").text());
+
+        // Date pattern e.g. "Posted On: 29 DEC 2026 10:47PM by PIB Delhi"
         const dateMatch = pageText.match(/\b(\d{1,2}\s+(?:JAN|FEB|MAR|APR|MAY|JUN|JUL|AUG|SEP|OCT|NOV|DEC)\s+\d{4})\s+\d{1,2}:\d{2}\s*(?:AM|PM)?/i);
-        const publishedAt = dateMatch ? parseDateText(dateMatch[1]) : parseDateText(pageText.slice(0, 6000));
+        const publishedAt = dateMatch ? parseDateText(dateMatch[1]) : parseDateText(pageText.slice(0, 2000));
 
-        // Extract real release paragraphs
+        // Extract real release paragraphs from article container (avoids nav/footer)
+        const bodyContainer = $(".innner-page-main-about-us-content-right-part").first();
+        const root = bodyContainer.length ? bodyContainer : $("body");
         const paras = [];
-        $("p").each((_, p) => {
+        root.find("p").each((_, p) => {
           const t = cleanText($(p).text());
           if (t.length < 55) return;
-          if (/press information bureau|all rights reserved|cookies|help|sitemap|follow us|https?:\/\/|^\*\*\*/i.test(t)) return;
+          if (/press information bureau|all rights reserved|cookies|help|sitemap|follow us|the website belongs to|site is hosted by|https?:\/\/|^\*\*\*/i.test(t)) return;
           if (paras.includes(t)) return;
           paras.push(t);
         });
 
         let bodyText = paras.slice(0, 4).join(" ");
         if (!bodyText) {
-          // Fallback: text after date marker
-          const marker = /(?:Posted On|प्रविष्टि तिथि)\s*:[\s\S]{0,80}(?:by\s+PIB\s+\w+|PIB\s+\w+)\s*/i.exec(pageText);
-          if (marker) bodyText = pageText.slice(marker.index + marker[0].length, marker.index + marker[0].length + 2000);
+          const fallbackText = cleanText(root.text());
+          const marker = /(?:Posted On|प्रविष्टि तिथि)\s*:[\s\S]{0,80}(?:by\s+PIB\s+\w+|PIB\s+\w+)\s*/i.exec(fallbackText);
+          if (marker) bodyText = fallbackText.slice(marker.index + marker[0].length, marker.index + marker[0].length + 2000);
         }
 
         const devCount = (bodyText.match(/[\u0900-\u097F]/g) || []).length;
@@ -752,6 +757,7 @@ async function fetchPIBDetails(candidates, concurrency = 6) {
 
         results[i] = {
           publishedAt: publishedAt || undefined,
+          ministry: ministry || undefined,
           excerptEn: !isHindiBody && bodyText ? truncateAtWord(bodyText, 900) : undefined,
           excerptHi: isHindiBody && bodyText ? truncateAtWord(bodyText, 900) : undefined,
         };
@@ -768,65 +774,79 @@ async function fetchPIBDetails(candidates, concurrency = 6) {
 async function connectorPIB(lang = "en") {
   const reg = lang === "hi" ? "48" : "3";
   const langParam = lang === "hi" ? "2" : "1";
-  const listUrl = `https://www.pib.gov.in/allRel.aspx?reg=${reg}&lang=${langParam}`;
+  // PIB's redesigned homepage server-renders latest language-specific releases in ul.release_list
+  // (allRel.aspx moved to client-side loading and no longer contains static PRID links).
+  const listUrl = `https://www.pib.gov.in/indexd.aspx?reg=3&lang=${langParam}`;
   const html = await fetchText(listUrl, 20000);
   const $ = cheerio.load(html);
 
   const raw = [];
   const seen = new Set();
 
-  $("h3.font104").each((_, h3) => {
-    const ministry = cleanText($(h3).text()) || "Government of India";
-    const items = $(h3).nextAll("ul").first().find("li a");
-    items.each((__, a) => {
-      const href = $(a).attr("href") || "";
-      const pridMatch = href.match(/PRID=(\d+)/i);
-      if (!pridMatch) return;
-      const prid = pridMatch[1];
-      if (seen.has(prid)) return;
-      const title = cleanText($(a).attr("title") || $(a).text());
-      if (title.length < 15) return;
-      seen.add(prid);
-      const isScheme = !NON_SCHEME_ORGS.test(ministry) && SCHEME_KEYWORDS.test(title);
-      raw.push({
-        prid,
-        ministry,
-        title,
-        isScheme,
-        url: `https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=${prid}&lang=${langParam}&reg=${reg}`,
-      });
+  const addCandidate = (a, ministry) => {
+    const href = $(a).attr("href") || "";
+    const pridMatch = href.match(/PRID=(\d+)/i);
+    if (!pridMatch) return;
+    const prid = pridMatch[1];
+    if (seen.has(prid)) return;
+    const title = cleanText($(a).attr("title") || $(a).text());
+    if (title.length < 15) return;
+    seen.add(prid);
+    raw.push({
+      prid,
+      reg,
+      langParam,
+      ministry: ministry || "",
+      title,
+      url: `https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=${prid}&lang=${langParam}&reg=${reg}`,
     });
-  });
+  };
 
-  // Pick scheme items first (most valuable for our portal), plus top general notifications
-  const schemes = raw.filter((r) => r.isScheme).slice(0, lang === "hi" ? 25 : 30);
-  const general = raw.filter((r) => !r.isScheme).slice(0, lang === "hi" ? 12 : 15);
-  const selected = [...schemes, ...general];
+  $("ul.release_list li a[href*='PRID='], .mostViewedBox a[href*='PRID=']").each((_, a) => addCandidate(a));
 
-  const details = await fetchPIBDetails(selected, 6);
+  // Legacy markup fallback in case PIB serves the older grouped list page
+  if (raw.length === 0) {
+    $("h3.font104").each((_, h3) => {
+      const ministry = cleanText($(h3).text());
+      $(h3).nextAll("ul").first().find("li a").each((__, a) => addCandidate(a, ministry));
+    });
+  }
 
-  return selected.map((c, i) => {
+  const candidates = raw.slice(0, 30);
+  const details = await fetchPIBDetails(candidates, 6);
+
+  const mapped = candidates.map((c, i) => {
     const d = details[i] || {};
-    const category = c.isScheme ? "schemes" : "notifications";
-    const excerptEn = lang === "en" ? d.excerptEn || d.excerptHi && undefined : undefined;
-    const excerptHi = lang === "hi" ? d.excerptHi : undefined;
+    const ministry = d.ministry || c.ministry || "Government of India";
+    const isScheme = !NON_SCHEME_ORGS.test(ministry) && SCHEME_KEYWORDS.test(c.title);
+    const category = isScheme ? "schemes" : "notifications";
+    const excerptEn = lang === "en" ? d.excerptEn || undefined : undefined;
+    const excerptHi = lang === "hi" ? d.excerptHi || undefined : undefined;
 
-    return makeBaseItem({
-      category,
-      originalTitle: c.title,
-      sourceLanguage: lang,
-      organization: `PIB • ${c.ministry}`,
-      sourceName: `PIB (${lang === "hi" ? "हिन्दी" : "English"}, Official)`,
-      sourceUrl: c.url,
-      publishedAt: d.publishedAt,
-      excerptEn,
-      excerptHi,
-      importantInfo: [
-        { labelEn: "Ministry / Department", labelHi: "मंत्रालय / विभाग", value: c.ministry },
-        { labelEn: "Press Release ID", labelHi: "प्रेस विज्ञप्ति आईडी", value: `PRID ${c.prid}` },
-      ],
-    });
+    return {
+      item: makeBaseItem({
+        category,
+        originalTitle: c.title,
+        sourceLanguage: lang,
+        organization: `PIB • ${ministry}`,
+        sourceName: `PIB (${lang === "hi" ? "हिन्दी" : "English"}, Official)`,
+        sourceUrl: c.url,
+        publishedAt: d.publishedAt,
+        excerptEn,
+        excerptHi,
+        importantInfo: [
+          { labelEn: "Ministry / Department", labelHi: "मंत्रालय / विभाग", value: ministry },
+          { labelEn: "Press Release ID", labelHi: "प्रेस विज्ञप्ति आईडी", value: `PRID ${c.prid}` },
+        ],
+      }),
+      isScheme,
+    };
   });
+
+  // Prefer scheme-related releases plus top general government notifications
+  const schemes = mapped.filter((m) => m.isScheme).map((m) => m.item);
+  const general = mapped.filter((m) => !m.isScheme).map((m) => m.item);
+  return [...schemes, ...general];
 }
 
 async function fetchTrendsIndia() {
@@ -900,14 +920,14 @@ const CONNECTORS = [
   {
     id: "pib-en",
     name: "Press Information Bureau — English Releases",
-    url: "https://www.pib.gov.in/allRel.aspx?reg=3&lang=1",
+    url: "https://www.pib.gov.in/indexd.aspx?reg=3&lang=1",
     categoryHint: "Schemes & Govt Notifications (EN)",
     run: () => connectorPIB("en"),
   },
   {
     id: "pib-hi",
     name: "Press Information Bureau — हिन्दी प्रेस विज्ञप्ति",
-    url: "https://www.pib.gov.in/allRel.aspx?reg=48&lang=2",
+    url: "https://www.pib.gov.in/indexd.aspx?reg=3&lang=2",
     categoryHint: "Schemes & Govt Notifications (HI)",
     run: () => connectorPIB("hi"),
   },
@@ -1011,9 +1031,45 @@ async function main() {
         const okFeedIds = new Set(sourceReports.filter((s) => s.status === "ok").map((s) => s.id));
         const existingIdentities = new Set(finalItems.map(identityOf));
         const existingSlugs = new Set(finalItems.map((x) => x.slug));
+        const PIB_FEEDS = new Set(["pib-en", "pib-hi"]);
+        const sevenDaysMs = 7 * 24 * 60 * 60 * 1000;
+        const nowMs = Date.now();
+        const isRecent = (p) => {
+          const t = Date.parse(p.publishedAt || "") || Date.parse(p.fetchedAt || "") || 0;
+          return t > 0 && nowMs - t <= sevenDaysMs;
+        };
+
+        // Rolling 7-day archive for PIB: homepage exposes only the latest ~15 releases per language,
+        // so merge fresh items with still-recent archived PIB items (prioritizing scheme items).
+        const retainedPib = prev.filter((p) => {
+          const feeds = p.feedId ? [p.feedId] : (LEGACY_SOURCE_FEEDS[p.sourceName] || []);
+          const f = feeds[0];
+          if (!PIB_FEEDS.has(f) || !isRecent(p)) return false;
+          if (existingIdentities.has(identityOf(p)) || existingSlugs.has(p.slug)) return false;
+          return true;
+        });
+        retainedPib.sort((a, b) => {
+          const as = a.category === "schemes" ? 1 : 0;
+          const bs = b.category === "schemes" ? 1 : 0;
+          if (as !== bs) return bs - as;
+          return String(b.publishedAt || "").localeCompare(String(a.publishedAt || ""));
+        });
+        const pibRetainedCount = { "pib-en": finalItems.filter((x) => x.feedId === "pib-en").length, "pib-hi": finalItems.filter((x) => x.feedId === "pib-hi").length };
+        const pibCapPerFeed = 40;
+        for (const p of retainedPib) {
+          const f = p.feedId || "pib-en";
+          if (pibRetainedCount[f] >= pibCapPerFeed) continue;
+          pibRetainedCount[f] += 1;
+          existingIdentities.add(identityOf(p));
+          existingSlugs.add(p.slug);
+          finalItems.push({ ...p, feedId: f });
+        }
+
+        // Standard outage preservation for non-PIB feeds that failed this run
         for (const p of prev) {
           const feeds = p.feedId ? [p.feedId] : (LEGACY_SOURCE_FEEDS[p.sourceName] || null);
-          if (!feeds || feeds.some((f) => okFeedIds.has(f))) continue;
+          if (!feeds || PIB_FEEDS.has(feeds[0])) continue;
+          if (feeds.some((f) => okFeedIds.has(f))) continue;
           if (existingIdentities.has(identityOf(p)) || existingSlugs.has(p.slug)) continue;
           existingIdentities.add(identityOf(p));
           existingSlugs.add(p.slug);

@@ -81,6 +81,7 @@ async function main() {
   const localBlobSha = run("git", ["hash-object", updatesPath]);
   const endpoint = `/repos/${OWNER}/${REPO}/contents/${FILE_PATH}`;
   let pushedOrUnchanged = false;
+  let didPushNew = false;
 
   for (let attempt = 1; attempt <= 5; attempt++) {
     const getRes = await ghApi(`${endpoint}?ref=${BRANCH}`);
@@ -107,6 +108,7 @@ async function main() {
     if (putRes.ok) {
       console.log(`✔ Pushed enriched updates.json (${items.length} items) to GitHub ${BRANCH} (${putRes.json.commit.sha.slice(0, 7)}).`);
       pushedOrUnchanged = true;
+      didPushNew = true;
       break;
     }
 
@@ -121,6 +123,10 @@ async function main() {
 
   if (!pushedOrUnchanged) {
     console.warn("⚠ Could not push after retries; cloud scheduled cron will continue running normally.");
+  }
+
+  if (didPushNew) {
+    await triggerWorkflow();
   }
 }
 
