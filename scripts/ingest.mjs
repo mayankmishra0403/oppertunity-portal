@@ -1474,7 +1474,10 @@ async function main() {
     CONNECTORS.map(async (c) => {
       const t0 = Date.now();
       try {
-        const items = await c.run();
+        const timeoutGuard = new Promise((_, reject) =>
+          setTimeout(() => reject(new Error("Connector timed out after 45s")), 45000).unref()
+        );
+        const items = await Promise.race([c.run(), timeoutGuard]);
         return { c, ok: true, items, ms: Date.now() - t0 };
       } catch (err) {
         return { c, ok: false, error: err instanceof Error ? err.message : String(err), ms: Date.now() - t0, items: [] };
@@ -1487,6 +1490,7 @@ async function main() {
     if (!r || !r.ok) {
       const id = r?.c?.id || "unknown";
       const c = CONNECTORS.find((x) => x.id === id);
+      console.log(`✖ ${c?.id || id}: failed — ${r?.error || "unknown error"} (will retain previous items for this feed)`);
       sourceReports.push({
         id: c?.id || id,
         name: c?.name || id,
@@ -1548,6 +1552,8 @@ async function main() {
     "NTA (Official)": ["nta-notices"],
     "IBPS (Official)": ["ibps-official"],
     "SBI Careers (Official)": ["sbi-jobs", "sbi-results"],
+    "UP Information Dept — Press Releases (Official)": ["up-cm-press", "up-other-press"],
+    "News On AIR — Prasar Bharati (Official)": ["noa-national", "noa-regional"],
     "PIB (English, Official)": ["pib-en"],
     "PIB (हिन्दी, Official)": ["pib-hi"],
   };
@@ -1578,7 +1584,7 @@ async function main() {
 
         // Rolling 7-day archive for PIB: homepage exposes only the latest ~15 releases per language,
         // so merge fresh items with still-recent archived PIB items (prioritizing scheme items).
-        const retainedPib = prev
+        const retainedPib = prevItems
           .map((p) => ({ ...p, sourceUrl: fixPibUrl(p.sourceUrl), noticeUrl: fixPibUrl(p.noticeUrl) }))
           .filter((p) => {
             const feeds = p.feedId ? [p.feedId] : (LEGACY_SOURCE_FEEDS[p.sourceName] || []);
@@ -1605,7 +1611,7 @@ async function main() {
         }
 
         // Standard outage preservation for non-PIB feeds that failed this run
-        for (const rawP of prev) {
+        for (const rawP of prevItems) {
           const p = { ...rawP, sourceUrl: fixPibUrl(rawP.sourceUrl), noticeUrl: fixPibUrl(rawP.noticeUrl) };
           const feeds = p.feedId ? [p.feedId] : (LEGACY_SOURCE_FEEDS[p.sourceName] || null);
           if (!feeds || PIB_FEEDS.has(feeds[0])) continue;
@@ -1616,8 +1622,8 @@ async function main() {
           finalItems.push({ ...p, feedId: feeds[0] });
         }
       }
-    } catch {
-      // ignore corrupt previous cache
+    } catch (retErr) {
+      console.warn(`⚠ Previous snapshot retention warning: ${retErr instanceof Error ? retErr.message : String(retErr)}`);
     }
   }
 

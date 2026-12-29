@@ -1,14 +1,14 @@
 {
-  "lastRunAt": "2026-12-29T20:40:51.778Z",
-  "durationMs": 82223,
-  "totalItems": 125,
+  "lastRunAt": "2026-12-29T20:44:29.523Z",
+  "durationMs": 17069,
+  "totalItems": 209,
   "categoryCounts": {
-    "jobs": 27,
-    "results": 10,
+    "jobs": 45,
+    "results": 26,
     "admit-cards": 7,
     "exams": 31,
-    "schemes": 8,
-    "notifications": 42
+    "schemes": 19,
+    "notifications": 81
   },
   "sources": [
     {
@@ -20,8 +20,8 @@
       "official": true,
       "status": "ok",
       "itemsCount": 9,
-      "durationMs": 2747,
-      "fetchedAt": "2026-12-29T20:40:46.833Z",
+      "durationMs": 1031,
+      "fetchedAt": "2026-12-29T20:44:26.354Z",
       "error": null
     },
     {
@@ -33,8 +33,8 @@
       "official": true,
       "status": "ok",
       "itemsCount": 10,
-      "durationMs": 3199,
-      "fetchedAt": "2026-12-29T20:40:46.833Z",
+      "durationMs": 12233,
+      "fetchedAt": "2026-12-29T20:44:26.354Z",
       "error": null
     },
     {
@@ -46,8 +46,8 @@
       "official": true,
       "status": "ok",
       "itemsCount": 40,
-      "durationMs": 1922,
-      "fetchedAt": "2026-12-29T20:40:46.833Z",
+      "durationMs": 666,
+      "fetchedAt": "2026-12-29T20:44:26.354Z",
       "error": null
     },
     {
@@ -59,8 +59,8 @@
       "official": true,
       "status": "ok",
       "itemsCount": 18,
-      "durationMs": 6139,
-      "fetchedAt": "2026-12-29T20:40:46.833Z",
+      "durationMs": 408,
+      "fetchedAt": "2026-12-29T20:44:26.354Z",
       "error": null
     },
     {
@@ -70,10 +70,10 @@
       "domain": "sbi.co.in",
       "categoryHint": "Bank Jobs",
       "official": true,
-      "status": "empty",
-      "itemsCount": 0,
-      "durationMs": 6111,
-      "fetchedAt": "2026-12-29T20:40:46.833Z",
+      "status": "ok",
+      "itemsCount": 25,
+      "durationMs": 1462,
+      "fetchedAt": "2026-12-29T20:44:26.354Z",
       "error": null
     },
     {
@@ -83,10 +83,10 @@
       "domain": "sbi.co.in",
       "categoryHint": "Bank Results",
       "official": true,
-      "status": "empty",
-      "itemsCount": 0,
-      "durationMs": 8595,
-      "fetchedAt": "2026-12-29T20:40:46.833Z",
+      "status": "ok",
+      "itemsCount": 20,
+      "durationMs": 1638,
+      "fetchedAt": "2026-12-29T20:44:26.354Z",
       "error": null
     },
     {
@@ -98,8 +98,8 @@
       "official": true,
       "status": "ok",
       "itemsCount": 15,
-      "durationMs": 8692,
-      "fetchedAt": "2026-12-29T20:40:46.833Z",
+      "durationMs": 13880,
+      "fetchedAt": "2026-12-29T20:44:26.354Z",
       "error": null
     },
     {
@@ -111,8 +111,8 @@
       "official": true,
       "status": "ok",
       "itemsCount": 15,
-      "durationMs": 10781,
-      "fetchedAt": "2026-12-29T20:40:46.833Z",
+      "durationMs": 13707,
+      "fetchedAt": "2026-12-29T20:44:26.354Z",
       "error": null
     },
     {
@@ -122,11 +122,11 @@
       "domain": "information.up.gov.in",
       "categoryHint": "UP Schemes, Bharti & Official Press Releases (Hindi PDF)",
       "official": true,
-      "status": "error",
-      "itemsCount": 0,
-      "durationMs": 52249,
-      "fetchedAt": "2026-12-29T20:40:46.833Z",
-      "error": "Command failed: curl -sL --max-time 25 -A Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36 -H Accept-Language: en-IN,en;q=0.9,hi;q=0.8 https://information.up.gov.in/cm_press_release_details.aspx"
+      "status": "ok",
+      "itemsCount": 25,
+      "durationMs": 442,
+      "fetchedAt": "2026-12-29T20:44:26.354Z",
+      "error": null
     },
     {
       "id": "up-other-press",
@@ -135,11 +135,11 @@
       "domain": "information.up.gov.in",
       "categoryHint": "UP Govt Department Press Releases (Hindi PDF)",
       "official": true,
-      "status": "error",
-      "itemsCount": 0,
-      "durationMs": 77258,
-      "fetchedAt": "2026-12-29T20:40:46.833Z",
-      "error": "Command failed: curl -sL --max-time 25 -A Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36 -H Accept-Language: en-IN,en;q=0.9,hi;q=0.8 https://information.up.gov.in/other_press_release_details.aspx"
+      "status": "ok",
+      "itemsCount": 25,
+      "durationMs": 455,
+      "fetchedAt": "2026-12-29T20:44:26.355Z",
+      "error": null
     },
     {
       "id": "noa-national",
@@ -150,8 +150,8 @@
       "official": true,
       "status": "ok",
       "itemsCount": 10,
-      "durationMs": 2868,
-      "fetchedAt": "2026-12-29T20:40:46.833Z",
+      "durationMs": 673,
+      "fetchedAt": "2026-12-29T20:44:26.355Z",
       "error": null
     },
     {
@@ -163,8 +163,8 @@
       "official": true,
       "status": "ok",
       "itemsCount": 10,
-      "durationMs": 2782,
-      "fetchedAt": "2026-12-29T20:40:46.834Z",
+      "durationMs": 490,
+      "fetchedAt": "2026-12-29T20:44:26.355Z",
       "error": null
     },
     {
@@ -177,7 +177,7 @@
       "status": "ok",
       "itemsCount": 10,
       "durationMs": 0,
-      "fetchedAt": "2026-12-29T20:40:51.778Z",
+      "fetchedAt": "2026-12-29T20:44:29.523Z",
       "error": null
     }
   ]
