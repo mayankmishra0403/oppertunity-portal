@@ -1,14 +1,14 @@
 {
-  "lastRunAt": "2026-12-29T20:06:43.828Z",
-  "durationMs": 13918,
-  "totalItems": 189,
+  "lastRunAt": "2026-12-29T20:37:08.935Z",
+  "durationMs": 6861,
+  "totalItems": 239,
   "categoryCounts": {
     "jobs": 45,
     "results": 26,
     "admit-cards": 7,
     "exams": 31,
-    "schemes": 37,
-    "notifications": 43
+    "schemes": 27,
+    "notifications": 103
   },
   "sources": [
     {
@@ -20,8 +20,8 @@
       "official": true,
       "status": "ok",
       "itemsCount": 9,
-      "durationMs": 3746,
-      "fetchedAt": "2026-12-29T20:06:43.528Z",
+      "durationMs": 2765,
+      "fetchedAt": "2026-12-29T20:37:08.635Z",
       "error": null
     },
     {
@@ -33,8 +33,8 @@
       "official": true,
       "status": "ok",
       "itemsCount": 10,
-      "durationMs": 3108,
-      "fetchedAt": "2026-12-29T20:06:43.528Z",
+      "durationMs": 2766,
+      "fetchedAt": "2026-12-29T20:37:08.635Z",
       "error": null
     },
     {
@@ -46,8 +46,8 @@
       "official": true,
       "status": "ok",
       "itemsCount": 40,
-      "durationMs": 2697,
-      "fetchedAt": "2026-12-29T20:06:43.528Z",
+      "durationMs": 2505,
+      "fetchedAt": "2026-12-29T20:37:08.635Z",
       "error": null
     },
     {
@@ -59,8 +59,8 @@
       "official": true,
       "status": "ok",
       "itemsCount": 18,
-      "durationMs": 2717,
-      "fetchedAt": "2026-12-29T20:06:43.528Z",
+      "durationMs": 2112,
+      "fetchedAt": "2026-12-29T20:37:08.635Z",
       "error": null
     },
     {
@@ -72,8 +72,8 @@
       "official": true,
       "status": "ok",
       "itemsCount": 25,
-      "durationMs": 7450,
-      "fetchedAt": "2026-12-29T20:06:43.528Z",
+      "durationMs": 5198,
+      "fetchedAt": "2026-12-29T20:37:08.635Z",
       "error": null
     },
     {
@@ -85,8 +85,8 @@
       "official": true,
       "status": "ok",
       "itemsCount": 20,
-      "durationMs": 8011,
-      "fetchedAt": "2026-12-29T20:06:43.528Z",
+      "durationMs": 5468,
+      "fetchedAt": "2026-12-29T20:37:08.635Z",
       "error": null
     },
     {
@@ -98,8 +98,8 @@
       "official": true,
       "status": "ok",
       "itemsCount": 15,
-      "durationMs": 10567,
-      "fetchedAt": "2026-12-29T20:06:43.528Z",
+      "durationMs": 6541,
+      "fetchedAt": "2026-12-29T20:37:08.635Z",
       "error": null
     },
     {
@@ -111,8 +111,8 @@
       "official": true,
       "status": "ok",
       "itemsCount": 15,
-      "durationMs": 13605,
-      "fetchedAt": "2026-12-29T20:06:43.528Z",
+      "durationMs": 6364,
+      "fetchedAt": "2026-12-29T20:37:08.635Z",
       "error": null
     },
     {
@@ -125,7 +125,7 @@
       "status": "ok",
       "itemsCount": 10,
       "durationMs": 0,
-      "fetchedAt": "2026-12-29T20:06:43.828Z",
+      "fetchedAt": "2026-12-29T20:37:08.935Z",
       "error": null
     }
   ]
