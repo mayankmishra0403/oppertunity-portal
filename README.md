@@ -62,46 +62,57 @@ npm run deploy:cf
 
 ## How Auto-Updates Work (Zero Manual Daily Posting)
 
-### 1) Active right now on this Mac (LaunchAgent)
+### 1) 24/7 Cloud Auto-Updates (ACTIVE — GitHub Actions → Cloudflare)
 
-A macOS LaunchAgent **`xyz.oppertunity.autoingest`** runs **every 30 minutes** (`StartInterval = 1800`) and has been verified end-to-end (ingest → build → deploy, exit code 0).
+The site updates **every 30 minutes 24/7 even when your Mac is shut down, asleep, or offline** via **GitHub Actions** building and deploying directly to your Cloudflare Worker `oppertunity`.
 
-Because macOS TCC blocks background `launchd` agents from accessing `~/Desktop`, the scheduler runs from a self-contained mirror **outside Desktop** at `~/.local/share/oppertunity-auto/project` via `~/.local/share/oppertunity-auto/run.sh`:
-1. `npm run ingest` — fetches official sources (or preserves cached items for any failing feed).
-2. `npm run build` — builds fresh static HTML from the updated JSON.
-3. `wrangler deploy` — publishes to Cloudflare Workers on `oppertunity.xyz` and `www.oppertunity.xyz`.
+- **Repository:** <https://github.com/mayankmishra0403/oppertunity-portal> (public — GitHub Actions is free and unlimited on public repos; each run takes ~1 minute).
+- **Workflow:** `.github/workflows/auto-ingest.yml` — triggers on `schedule` (`*/30 * * * *` UTC) and manual `workflow_dispatch`. Runs with `concurrency.group = auto-ingest` (`cancel-in-progress: false`) so deploys never overlap.
+- **Steps:** checkout `main` → `npm ci` → `node scripts/ingest.mjs` → `npm run build` (with `NEXT_PUBLIC_ADSENSE_CLIENT` / `NEXT_PUBLIC_ADSENSE_SLOT` Variables) → `npm exec -- wrangler deploy` (uses pinned `wrangler@4.156.0` from `devDependencies`) → non-blocking commit of `src/data/*` snapshot back to `main` (`git pull --rebase` first).
+- **Configured on GitHub:**
+  - Secrets: `CLOUDFLARE_API_TOKEN` (Workers Scripts Edit + Zone Workers Routes), `CLOUDFLARE_ACCOUNT_ID` (`0d94e3a4450b6285ae0f5841fbc2938a`).
+  - Variables: `NEXT_PUBLIC_ADSENSE_CLIENT` (`ca-pub-1350030335514411`).
+  - Actions workflow permissions: **Read and write**.
+- **Source behaviour from GitHub cloud IPs (verified by live CI test):**
+  - `ok` from cloud: UPSC exams, UPSC results, NTA notices, IBPS, SBI current openings, Google Trends IN.
+  - Blocked by WAF/datacenter IP filter (`empty`): PIB English/Hindi (`pib.gov.in`) and SBI results archive. `scripts/ingest.mjs` outage-preservation **keeps all previously known items** for any feed not `ok`, so those sections never go empty and never lose items. The local feeder below refreshes them with fresh residential-IP items whenever the Mac is on.
 
-- Uses your saved Wrangler OAuth login in `~/.wrangler/config/default.toml` — no extra credentials needed.
-- Log file: `~/.local/share/oppertunity-auto/logs/auto-update.log`.
-- Data updates happen automatically every 30 min. **Only if you edit site code/templates** in the Desktop project, sync code into the scheduler mirror with:
-  ```bash
-  bash scripts/sync-auto-mirror.sh
-  ```
+Useful commands (from any terminal):
+```bash
+# List recent cloud runs:
+gh run list -R mayankmishra0403/oppertunity-portal --limit 5
+
+# Trigger a cloud ingest + build + deploy right now:
+gh workflow run auto-ingest.yml -R mayankmishra0403/oppertunity-portal --ref main
+```
+
+> If you rotate the Cloudflare token, update the GitHub secret with:
+> `gh secret set CLOUDFLARE_API_TOKEN -R mayankmishra0403/oppertunity-portal --body "NEW_TOKEN"` (pass the token string directly to `--body`; never use `--body -`).
+
+### 2) Local Residential-IP Enrichment Feeder (Mac LaunchAgent — helper while Mac is ON)
+
+PIB (`pib.gov.in`) and SBI's results archive serve WAF/challenge pages to datacenter IPs, but return full official data to a normal Indian residential connection. So while this Mac is ON, LaunchAgent **`xyz.oppertunity.autoingest`** (`StartInterval = 1800`) enriches the cloud snapshot:
+
+1. macOS `launchd` runs `~/.local/share/oppertunity-auto/run.sh` (outside `~/Desktop` to avoid macOS TCC restrictions), which executes `scripts/local-feeder-run.sh` from the mirror at `~/.local/share/oppertunity-auto/project`.
+2. It downloads the latest `src/data/updates.json` from GitHub `main` (so feed-preservation merges on the newest data), runs `npm run ingest` locally, then `node scripts/local-enrich-push.mjs`.
+3. `local-enrich-push.mjs` pushes `src/data/updates.json` to GitHub via the GitHub Contents API (blob-SHA skip when unchanged, retry on 409 conflicts, sanity guards so failed local ingests never push) and triggers `workflow_dispatch` — the next cloud build picks up both cloud-fresh jobs feeds and Mac-fresh PIB/SBI-results data.
+4. **The Mac does not run `wrangler deploy` in this mode** — GitHub Actions is the single deployer to Cloudflare, so Mac and cloud never race on deployments or flip-flop content. When the Mac is off, cloud continues updating all cloud-reachable sources on schedule.
 
 Useful commands:
 ```bash
-# Run an update immediately:
+# Run the local feeder immediately (still deploys via GitHub Actions):
 launchctl kickstart gui/$(id -u)/xyz.oppertunity.autoingest
 
-# Temporarily pause auto-updates:
+# Temporarily pause the local Mac feeder (24/7 cloud updates keep running!):
 launchctl bootout gui/$(id -u)/xyz.oppertunity.autoingest
 
-# Re-enable auto-updates:
+# Re-enable the local Mac feeder:
 launchctl bootstrap gui/$(id -u) ~/Library/LaunchAgents/xyz.oppertunity.autoingest.plist
 ```
 
-> Note: local `launchd` runs only while this Mac is powered on (missed intervals run when it wakes). For true 24/7 cloud-side scheduling even when your Mac is off, use GitHub Actions below (both can coexist safely — deploys are atomic and overlapping local runs are lock-protected).
-
-### 2) Optional 24/7 cloud-side automation via GitHub Actions
-
-`.github/workflows/auto-ingest.yml` runs every **30 minutes** (`*/30 * * * *`) on GitHub Actions: it ingests, builds, deploys to Cloudflare first, and commits a data snapshot back to the repo as non-blocking backup.
-
-1. Push this repo to GitHub (`git remote add origin ... && git push -u origin main`).
-2. Create a Cloudflare API token at <https://dash.cloudflare.com/profile/api-tokens> with permissions **Account → Workers Scripts: Edit** and **Account → Workers Routes / Zone: Read** (template "Edit Cloudflare Workers" works for Workers Static Assets deploys).
-3. In GitHub repo → **Settings → Secrets and variables → Actions → New repository secret**, add:
-   - `CLOUDFLARE_API_TOKEN`
-   - `CLOUDFLARE_ACCOUNT_ID` = `0d94e3a4450b6285ae0f5841fbc2938a`
-4. **Settings → Actions → General → Workflow permissions**: enable **Read and write permissions** (needed for the optional backup commit).
+- Local feeder log: `~/.local/share/oppertunity-auto/logs/auto-update.log`.
+- If you edit `scripts/ingest.mjs` or feeder scripts locally, run `bash scripts/sync-auto-mirror.sh` to update the mirror's code.
+- One-off manual deploy directly from your Mac (optional): `npm run deploy:cf` (uses local Wrangler OAuth login).
 
 ---
 
@@ -123,14 +134,13 @@ launchctl bootstrap gui/$(id -u) ~/Library/LaunchAgents/xyz.oppertunity.autoinge
 1. Apply for AdSense using your live domain `https://oppertunity.xyz` (About, Contact, Privacy, Disclaimer, and Editorial Policy pages are all live and linked in the footer — good for review).
 2. Once approved, get a Slot ID by creating a Display Ad Unit in AdSense.
 3. Because pages are **prebuilt static HTML**, AdSense variables are read **at build time**:
-   - **Local Mac auto-updates:** create `.env.local` in the scheduler mirror project (or in the Desktop project and run `bash scripts/sync-auto-mirror.sh` to copy it over):
+   - **Cloud auto-updates (24/7 deployer):** add `NEXT_PUBLIC_ADSENSE_SLOT` (and `NEXT_PUBLIC_ADSENSE_CLIENT` if overriding default) under **Settings → Secrets and variables → Actions → Variables**, or via CLI:
      ```bash
-     # ~/.local/share/oppertunity-auto/project/.env.local
-     NEXT_PUBLIC_ADSENSE_CLIENT=ca-pub-XXXXXXXXXXXXXXXX
-     NEXT_PUBLIC_ADSENSE_SLOT=1234567890
+     gh variable set NEXT_PUBLIC_ADSENSE_SLOT -R mayankmishra0403/oppertunity-portal --body "1234567890"
+     gh workflow run auto-ingest.yml -R mayankmishra0403/oppertunity-portal --ref main
      ```
-     The next scheduled run (or `npm run deploy:cf` for Desktop `.env.local`) builds live `<ins class="adsbygoogle">` units into every page.
-   - **GitHub Actions:** add `NEXT_PUBLIC_ADSENSE_CLIENT` and `NEXT_PUBLIC_ADSENSE_SLOT` under **Settings → Secrets and variables → Actions → Variables** — already wired into the workflow's `npm run build` step.
+     The next cloud build (within 30 minutes, or immediately via `workflow_dispatch` above) builds live `<ins class="adsbygoogle">` units into every page and deploys to Cloudflare.
+   - One-off manual local deploy: put `NEXT_PUBLIC_ADSENSE_SLOT` in `.env.local` and run `npm run deploy:cf`.
 4. Until set, clean non-clickable dashed placeholders labelled **Advertisement** render so layout never shifts.
 
 ---
