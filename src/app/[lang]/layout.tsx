@@ -1,9 +1,11 @@
 import type { Metadata } from "next";
+import { Suspense } from "react";
 import { Noto_Sans, Noto_Sans_Devanagari } from "next/font/google";
 import { notFound } from "next/navigation";
 import "../globals.css";
 import type { Lang } from "@/lib/types";
 import { SITE_NAME, SITE_URL, ui } from "@/lib/i18n";
+import { PostHogAnalytics } from "@/components/posthog-analytics";
 import { SearchProvider } from "@/components/search-dialog";
 import { SiteHeader } from "@/components/site-header";
 import { SiteFooter } from "@/components/site-footer";
@@ -114,6 +116,9 @@ export default async function LangLayout({
         )}
       </head>
       <body className={`${lang === "hi" ? "lang-hi" : ""} flex min-h-screen flex-col antialiased`}>
+        <Suspense fallback={null}>
+          <PostHogAnalytics />
+        </Suspense>
         <SearchProvider lang={lang}>
           <SiteHeader lang={lang} />
           <main className="flex-1">{children}</main>

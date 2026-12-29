@@ -135,6 +135,16 @@ launchctl bootstrap gui/$(id -u) ~/Library/LaunchAgents/xyz.oppertunity.autoinge
 
 ---
 
+## Analytics — PostHog (Project 756801, US Cloud)
+
+PostHog is preconfigured with default project values in `src/lib/posthog.ts` so every build (local, scheduler mirror, and CI) sends analytics out of the box:
+- **Ingestion host (US Cloud):** `https://us.i.posthog.com` (`NEXT_PUBLIC_POSTHOG_HOST` overrides at build time).
+- **Project API key:** public write-only `phc_...` token (`NEXT_PUBLIC_POSTHOG_KEY` overrides at build time). Project ID: `756801`.
+- `src/components/posthog-analytics.tsx` (`<Suspense>`-wrapped in `src/app/[lang]/layout.tsx`) initializes `posthog-js` once and captures `$pageview` on initial load and on every App Router client-side navigation (`usePathname` + `useSearchParams`). Autocapture, pageleave, and `person_profiles: 'identified_only'` are enabled.
+- Privacy Policy (`/en/privacy`, `/hi/privacy`) discloses PostHog analytics and Cloudflare hosting.
+
+---
+
 ## Adding More Official Sources Later
 
 1. Open `scripts/ingest.mjs` and write a small connector function that fetches the official listing page using `fetchText(url)` and parses rows/cards with `cheerio`.

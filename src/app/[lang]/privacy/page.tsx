@@ -28,7 +28,8 @@ export default async function PrivacyPage({ params }: { params: Promise<{ lang: 
           </p>
           <ul>
             <li><strong>भाषा पसंद कुकी:</strong> हम केवल आपकी भाषा पसंद (`opp_lang` — Hindi या English) याद रखने के लिए एक छोटी कुकी सेट करते हैं।</li>
-            <li><strong>सामान्य तकनीकी लॉग:</strong> हमारे होस्टिंग प्रदाता (जैसे Vercel) सुरक्षा और प्रदर्शन के लिए मानक सर्वर लॉग (IP पता, ब्राउज़र प्रकार, अनुरोधित पेज) रख सकते हैं।</li>
+            <li><strong>उपयोग एनालिटिक्स (PostHog):</strong> हम PostHog (US Cloud) का उपयोग करके अनाम ब्राउज़िंग आँकड़े — जैसे कौन से पेज देखे गए, पेज पर बिताया समय और क्लिक — एकत्र कर सकते हैं ताकि पोर्टल को बेहतर बनाया जा सके। इसके लिए छोटी कुकी / localStorage का उपयोग होता है; हम PostHog पर व्यक्तिगत सरकारी आवेदन विवरण नहीं भेजते।</li>
+            <li><strong>सामान्य तकनीकी लॉग:</strong> हमारा होस्टिंग प्रदाता (Cloudflare) सुरक्षा और प्रदर्शन के लिए मानक सर्वर लॉग (IP पता, ब्राउज़र प्रकार, अनुरोधित पेज) रख सकता है।</li>
           </ul>
           <h2>2. विज्ञापन और कुकी (Google AdSense)</h2>
           <p>
@@ -49,7 +50,8 @@ export default async function PrivacyPage({ params }: { params: Promise<{ lang: 
           </p>
           <ul>
             <li><strong>Language preference cookie:</strong> We store a single cookie (`opp_lang`) solely to remember whether you prefer Hindi or English.</li>
-            <li><strong>Standard server logs:</strong> Our hosting provider (e.g., Vercel) may maintain standard technical logs (IP address, browser user agent, requested URL) for security and reliability.</li>
+            <li><strong>Usage analytics (PostHog):</strong> We use PostHog (US Cloud) to collect aggregate, anonymous usage analytics — such as pages viewed, time on page, and link/button interactions — so we can improve the portal. It uses a small cookie/localStorage entry to recognize a browser session; we do not send application credentials or government-form personal details to PostHog. You can block analytics cookies via your browser settings or content blockers.</li>
+            <li><strong>Standard server logs:</strong> Our hosting provider (Cloudflare) may maintain standard technical logs (IP address, browser user agent, requested URL) for security and reliability.</li>
           </ul>
           <h2>2. Cookies &amp; Google AdSense</h2>
           <p>
