@@ -4,7 +4,7 @@
 
 const STATIC_EXT = /\.(?:css|js|mjs|map|json|xml|txt|png|jpe?g|webp|gif|svg|ico|woff2?|ttf|otf|pdf)$/i;
 
-export default {
+const worker = {
   async fetch(request, env) {
     const url = new URL(request.url);
     const path = url.pathname;
@@ -27,3 +27,5 @@ export default {
     });
   },
 };
+
+export default worker;
