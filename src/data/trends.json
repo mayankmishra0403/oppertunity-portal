@@ -1,6 +1,30 @@
 [
   {
+    "title": "टेस्ट क्रिकेट",
+    "link": "https://trends.google.com/trending/rss?geo=IN",
+    "traffic": "500+",
+    "pubDate": "Tue, 29 Dec 2026 10:50:00 -0800"
+  },
+  {
+    "title": "temperature in delhi",
+    "link": "https://trends.google.com/trending/rss?geo=IN",
+    "traffic": "200+",
+    "pubDate": "Tue, 29 Dec 2026 10:50:00 -0800"
+  },
+  {
+    "title": "jaipur weather",
+    "link": "https://trends.google.com/trending/rss?geo=IN",
+    "traffic": "200+",
+    "pubDate": "Tue, 29 Dec 2026 10:50:00 -0800"
+  },
+  {
     "title": "spurs vs brighton",
+    "link": "https://trends.google.com/trending/rss?geo=IN",
+    "traffic": "2000+",
+    "pubDate": "Tue, 29 Dec 2026 10:40:00 -0800"
+  },
+  {
+    "title": "hull vs leeds",
     "link": "https://trends.google.com/trending/rss?geo=IN",
     "traffic": "1000+",
     "pubDate": "Tue, 29 Dec 2026 10:40:00 -0800"
@@ -9,12 +33,6 @@
     "title": "smriti mandhana",
     "link": "https://trends.google.com/trending/rss?geo=IN",
     "traffic": "5000+",
-    "pubDate": "Tue, 29 Dec 2026 10:40:00 -0800"
-  },
-  {
-    "title": "hull vs leeds",
-    "link": "https://trends.google.com/trending/rss?geo=IN",
-    "traffic": "500+",
     "pubDate": "Tue, 29 Dec 2026 10:40:00 -0800"
   },
   {
@@ -40,23 +58,5 @@
     "link": "https://trends.google.com/trending/rss?geo=IN",
     "traffic": "200+",
     "pubDate": "Tue, 29 Dec 2026 10:30:00 -0800"
-  },
-  {
-    "title": "wrexham vs blackburn rovers",
-    "link": "https://trends.google.com/trending/rss?geo=IN",
-    "traffic": "100+",
-    "pubDate": "Tue, 29 Dec 2026 10:30:00 -0800"
-  },
-  {
-    "title": "delhi temperature today",
-    "link": "https://trends.google.com/trending/rss?geo=IN",
-    "traffic": "200+",
-    "pubDate": "Tue, 29 Dec 2026 10:10:00 -0800"
-  },
-  {
-    "title": "south africa cricket team",
-    "link": "https://trends.google.com/trending/rss?geo=IN",
-    "traffic": "10000+",
-    "pubDate": "Tue, 29 Dec 2026 10:00:00 -0800"
   }
 ]
