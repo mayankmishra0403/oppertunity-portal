@@ -74,8 +74,8 @@ The site updates **every 30 minutes 24/7 even when your Mac is shut down, asleep
   - Variables: `NEXT_PUBLIC_ADSENSE_CLIENT` (`ca-pub-1350030335514411`).
   - Actions workflow permissions: **Read and write**.
 - **Source behaviour from GitHub cloud IPs (verified by live CI test):**
-  - `ok` from cloud: UPSC exams, UPSC results, NTA notices, IBPS, SBI current openings, Google Trends IN.
-  - Blocked by WAF/datacenter IP filter (`empty`): PIB English/Hindi (`pib.gov.in`) and SBI results archive. `scripts/ingest.mjs` outage-preservation **keeps all previously known items** for any feed not `ok`, so those sections never go empty and never lose items. The local feeder below refreshes them with fresh residential-IP items whenever the Mac is on.
+  - `ok` from cloud: UPSC exams, UPSC results, NTA notices, IBPS, PIB English & Hindi (via `indexd.aspx` release list + `PressReleseDetailm.aspx` detail pages, merged with a 7-day rolling PIB archive), and Google Trends IN.
+  - Intermittent WAF blocks on datacenter IPs (`empty`): SBI Careers (`sbi-jobs`, `sbi-results` sometimes return a WAF page to cloud IPs). `scripts/ingest.mjs` outage-preservation **keeps all previously known items** for any feed not `ok`, so SBI items never disappear. The local feeder below refreshes SBI from a residential IP whenever the Mac is on.
 
 Useful commands (from any terminal):
 ```bash
@@ -91,7 +91,7 @@ gh workflow run auto-ingest.yml -R mayankmishra0403/oppertunity-portal --ref mai
 
 ### 2) Local Residential-IP Enrichment Feeder (Mac LaunchAgent — helper while Mac is ON)
 
-PIB (`pib.gov.in`) and SBI's results archive serve WAF/challenge pages to datacenter IPs, but return full official data to a normal Indian residential connection. So while this Mac is ON, LaunchAgent **`xyz.oppertunity.autoingest`** (`StartInterval = 1800`) enriches the cloud snapshot:
+SBI Careers intermittently serves WAF/challenge pages to datacenter IPs, but returns full official data to a normal Indian residential connection (and residential PIB fetches also add Hindi/English scheme coverage). So while this Mac is ON, LaunchAgent **`xyz.oppertunity.autoingest`** (`StartInterval = 1800`) enriches the cloud snapshot:
 
 1. macOS `launchd` runs `~/.local/share/oppertunity-auto/run.sh` (outside `~/Desktop` to avoid macOS TCC restrictions), which executes `scripts/local-feeder-run.sh` from the mirror at `~/.local/share/oppertunity-auto/project`.
 2. It downloads the latest `src/data/updates.json` from GitHub `main` (so feed-preservation merges on the newest data), runs `npm run ingest` locally, then `node scripts/local-enrich-push.mjs`.
