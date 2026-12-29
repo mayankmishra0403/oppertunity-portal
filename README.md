@@ -22,7 +22,8 @@ A bilingual (**Hindi** `/hi` + **English** `/en`) government information portal 
 - **Outage & dedupe protection:** items are deduplicated by `sourceUrl` + title and tagged with connector `feedId`; if a specific feed fails during a run, only that feed's previously verified items are preserved.
 - **19 curated evergreen official guides** (PM-KISAN, Ayushman Bharat PM-JAY, PMAY, PM Ujjwala, Atal Pension, MUDRA, NSP Scholarships, e-Shram, MGNREGA, PM Surya Ghar, PM Vishwakarma, PMJDY, myScheme, Sukanya Samriddhi, UPSC/NTA/IBPS/NCS how-to guides) clearly badged as **Official Guide** and never mixed into live counters.
 - **Instant client-side search** (⌘K / Ctrl+K modal, hero suggestions, `/[lang]/search` page) in Hindi & English — runs locally in the browser over verified official items, with zero server dependency.
-- **SEO:** `sitemap.xml` with hreflang alternates, `robots.txt`, canonical URLs, custom PNG Open Graph image, JSON-LD (`WebSite`, `BreadcrumbList`, `NewsArticle`/`Article`, `FAQPage`).
+- **Hindi-first default:** visiting `/` (or bare `/jobs`, `/results`, etc.) 302-redirects straight to `/hi...` so users always land in Hindi first and switch to English via the header `English` link. `/hi` and `/en` remain 100% indexable and cross-linked with reciprocal `hreflang` (`hi`, `en`, `x-default` → `/hi...`).
+- **SEO stack:** shared complete-metadata builder (`src/lib/seo.ts`) — self-referencing canonicals, `hreflang` (`hi`, `en`, `x-default` → Hindi), `sitemap.xml` with `xhtml:link` alternates and dedupe, `robots.txt` (allows AdSense `Mediapartners-Google`; `/search` is `noindex, follow` and crawlable so `noindex` is read), Open Graph 16:9 + 4:3 + 1:1 images, Twitter cards, `googlebot` `max-image-preview:large`/`max-snippet:-1`, `manifest.webmanifest` (`start_url: /hi`), RSS 2.0 feed `/feed.xml`, and JSON-LD (`Organization` with 512×512 logo, `WebSite`, `CollectionPage` + `ItemList`, `BreadcrumbList` with full item URLs, `Article` with publisher logo and multi-ratio images, `FAQPage`). All category items render directly in static HTML (no hidden behind JS-only Load More) plus Prev/Next internal links on detail pages.
 - **AdSense-ready** `AdSlot` component — ads are clearly labelled and never placed deceptively near Apply/Download buttons.
 - **Transparency & trust pages:** `/[lang]/sources` (per-source fetch status), About, Disclaimer ("NOT an official government website"), Privacy, Contact, Editorial Policy.
 
@@ -35,8 +36,11 @@ The site uses **Next.js static export** (`output: "export"` in `next.config.ts`)
 - Static HTML/CSS/JS/images are served directly from Cloudflare's global CDN edge — **no SSR runtime, no cold starts, unlimited free static asset requests**.
 - A tiny `worker/index.js` wrapper (`main`, `[assets] binding = "ASSETS"`, `run_worker_first = true`) serves static files directly while sending `Cloudflare-CDN-Cache-Control: no-store` on HTML pages — so new 30-minute deployments and AdSense verification crawlers always get fresh HTML immediately, never stale edge-cache copies.
 - Routing uses Worker Routes `oppertunity.xyz/*` and `www.oppertunity.xyz/*` on the existing Cloudflare-proxied zone, so SSL and DNS work automatically without deleting external DNS records.
-- `public/index.html` handles `/` → `/en` or `/hi` based on the `opp_lang` cookie (or browser language), and persists `opp_lang` for a year.
-- `scripts/post-export.mjs` adds static redirect pages for non-locale links (`/jobs` → `/en/jobs` or `/hi/jobs`).
+- `worker/index.js` handles locale/host redirects at the edge (single hop, no splash screen):
+  - `https://www.oppertunity.xyz/*` → **301** to `https://oppertunity.xyz/...` (canonical host consolidation).
+  - `/` (and `/index.html`) and non-locale paths (`/jobs`, `/results`, `/search?q=...`, etc.) → **302** to `/hi...` (query string preserved; 302 keeps both `/hi` and `/en` independently indexable).
+  - `/sitemap.xml`, `/robots.txt`, `/feed.xml`, `/manifest.webmanifest` get short, explicit cache headers (`max-age=120`) so new URLs appear quickly after each 30-minute deploy.
+- `public/index.html` and `scripts/post-export.mjs` also provide Hindi-first static fallbacks (AdSense `<head>` script preserved on both).
 - `src/app/[lang]/` is the root layout; unmatched URLs serve a localized 404 (`out/404.html`) with HTTP 404 status via `not_found_handling = "404-page"`.
 
 ---
@@ -118,9 +122,18 @@ launchctl bootstrap gui/$(id -u) ~/Library/LaunchAgents/xyz.oppertunity.autoinge
 
 ## Domain & Google Search Console
 
-- Both `https://oppertunity.xyz` and `https://www.oppertunity.xyz` are attached and serving HTTPS on Cloudflare.
-- Canonical URLs in metadata point to `https://oppertunity.xyz` (`SITE_URL` in `src/lib/i18n.ts`).
-- Submit `https://oppertunity.xyz/sitemap.xml` in **Google Search Console** (property `https://oppertunity.xyz` — verify via Cloudflare DNS TXT record or HTML tag/file).
+- `https://oppertunity.xyz` is the canonical host — `https://www.oppertunity.xyz` 301-redirects to it, and `/` 302-redirects to `https://oppertunity.xyz/hi` (Hindi-first default).
+- Canonical URLs, `hreflang` (`hi`, `en`, `x-default` → `/hi...`) and `sitemap.xml` all point to `https://oppertunity.xyz`.
+- **Verify ownership in Google Search Console (HTML tag method — zero code changes needed):**
+  1. In Search Console → Add property → `https://oppertunity.xyz` → choose **HTML tag** and copy only the `content="..."` value (the verification token).
+  2. Save it as a GitHub Actions Variable (picked up by `.github/workflows/auto-ingest.yml` on every cloud build) and trigger a deploy:
+     ```bash
+     gh variable set NEXT_PUBLIC_GOOGLE_SITE_VERIFICATION -R mayankmishra0403/oppertunity-portal --body "YOUR_GOOGLE_TOKEN"
+     gh workflow run auto-ingest.yml -R mayankmishra0403/oppertunity-portal --ref main
+     ```
+  3. Once the run goes green, click **Verify** in Search Console (the tag renders on `/hi` after following `/` → `/hi`; Google follows HTTP redirects). Alternatively, drop Google's `googleXXXXXXXX.html` file into `public/` to verify by file.
+  4. Bing Webmaster Tools supports `NEXT_PUBLIC_BING_SITE_VERIFICATION` (`msvalidate.01`) the same way.
+- After verification, submit sitemap: `https://oppertunity.xyz/sitemap.xml` (and optionally RSS feed `https://oppertunity.xyz/feed.xml`).
 
 ---
 

@@ -10,7 +10,9 @@ export interface Crumb {
 
 export function Breadcrumbs({ lang, items }: { lang: Lang; items: Crumb[] }) {
   const t = ui(lang);
-  const all: Crumb[] = [{ label: t.home, href: `/${lang}` }, ...items];
+  const homeCrumb: Crumb = { label: t.home, href: `/${lang}` };
+  const all: Crumb[] = [homeCrumb, ...items];
+  const fallbackLastUrl = `${SITE_URL}/${lang}`;
 
   const jsonLd = {
     "@context": "https://schema.org",
@@ -18,8 +20,8 @@ export function Breadcrumbs({ lang, items }: { lang: Lang; items: Crumb[] }) {
     itemListElement: all.map((c, idx) => ({
       "@type": "ListItem",
       position: idx + 1,
-      name: c.label,
-      item: c.href ? `${SITE_URL}${c.href}` : undefined,
+      name: c.label.replace(/\s+/g, " ").trim().slice(0, 110),
+      item: c.href ? `${SITE_URL}${c.href}` : idx === 0 ? `${SITE_URL}/${lang}` : fallbackLastUrl,
     })),
   };
 
@@ -30,19 +32,25 @@ export function Breadcrumbs({ lang, items }: { lang: Lang; items: Crumb[] }) {
         dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd).replace(/</g, "\\u003c") }}
       />
       <ol className="flex flex-wrap items-center gap-1.5 text-xs text-slate-500">
-        {all.map((c, idx) => (
-          <li key={`${c.label}-${idx}`} className="flex items-center gap-1.5 min-w-0">
-            {idx > 0 && <ChevronRight className="w-3.5 h-3.5 text-slate-400 shrink-0" />}
-            {c.href ? (
-              <Link href={c.href} className="hover:text-blue-700 transition inline-flex items-center gap-1">
-                {idx === 0 && <Home className="w-3.5 h-3.5" />}
-                <span>{c.label}</span>
-              </Link>
-            ) : (
-              <span className="text-slate-800 font-medium line-clamp-1 max-w-xs">{c.label}</span>
-            )}
-          </li>
-        ))}
+        {all.map((c, idx) => {
+          const isLast = idx === all.length - 1;
+          return (
+            <li key={`${c.label}-${idx}`} className="flex items-center gap-1.5 min-w-0">
+              {idx > 0 && <ChevronRight className="w-3.5 h-3.5 text-slate-400 shrink-0" />}
+              {!isLast && c.href ? (
+                <Link href={c.href} className="hover:text-blue-700 transition inline-flex items-center gap-1">
+                  {idx === 0 && <Home className="w-3.5 h-3.5" />}
+                  <span>{c.label}</span>
+                </Link>
+              ) : (
+                <span aria-current={isLast ? "page" : undefined} className="text-slate-800 font-medium line-clamp-1 max-w-xs">
+                  {idx === 0 && <Home className="w-3.5 h-3.5 inline mr-1 -mt-0.5" />}
+                  {c.label}
+                </span>
+              )}
+            </li>
+          );
+        })}
       </ol>
     </nav>
   );

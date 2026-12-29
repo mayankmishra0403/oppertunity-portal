@@ -11,11 +11,11 @@ export default function RootNotFound() {
           This link may have changed. Browse the latest sarkari jobs, results, admit cards and schemes below.
         </p>
         <div className="mt-6 flex items-center justify-center gap-3">
-          <Link href="/en" className="px-4 py-2.5 rounded-xl bg-blue-700 text-white text-sm font-semibold">
-            English Home
-          </Link>
-          <Link href="/hi" className="px-4 py-2.5 rounded-xl bg-slate-100 text-slate-800 text-sm font-semibold">
+          <Link href="/hi" className="px-4 py-2.5 rounded-xl bg-blue-700 text-white text-sm font-semibold">
             हिन्दी होम
+          </Link>
+          <Link href="/en" className="px-4 py-2.5 rounded-xl bg-slate-100 text-slate-800 text-sm font-semibold">
+            English Home
           </Link>
         </div>
       </div>

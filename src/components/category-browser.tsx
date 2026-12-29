@@ -21,7 +21,6 @@ export function CategoryBrowser({
   const [q, setQ] = useState("");
   const [source, setSource] = useState("all");
   const [sort, setSort] = useState<"newest" | "deadline">("newest");
-  const [visibleCount, setVisibleCount] = useState(24);
   const t = ui(lang);
 
   const filtered = useMemo(() => {
@@ -86,7 +85,6 @@ export function CategoryBrowser({
               value={q}
               onChange={(e) => {
                 setQ(e.target.value);
-                setVisibleCount(24);
               }}
               placeholder={lang === "hi" ? "इस श्रेणी में खोजें (जैसे NTA, SBI, UPSC)…" : "Filter this category (e.g. NTA, SBI, UPSC)…"}
               className="w-full pl-10 pr-4 py-2.5 rounded-xl border border-slate-200 bg-slate-50 focus:bg-white focus:border-blue-400 focus:ring-2 focus:ring-blue-100 outline-none text-sm text-slate-900"
@@ -145,24 +143,12 @@ export function CategoryBrowser({
         </div>
       ) : (
         <div className="space-y-3">
-          {filtered.slice(0, visibleCount).map((item, idx) => (
+          {filtered.map((item, idx) => (
             <div key={item.slug} className="space-y-3">
               <UpdateCard item={item} lang={lang} />
-              {idx === 5 && <AdSlot className="my-2" minHeight={90} />}
+              {(idx === 5 || idx === 25) && <AdSlot className="my-2" minHeight={90} />}
             </div>
           ))}
-        </div>
-      )}
-
-      {visibleCount < filtered.length && (
-        <div className="text-center pt-2">
-          <button
-            type="button"
-            onClick={() => setVisibleCount((c) => c + 24)}
-            className="px-6 py-3 rounded-xl bg-blue-700 hover:bg-blue-800 text-white font-semibold text-sm shadow-sm transition"
-          >
-            {t.loadMore} ({filtered.length - visibleCount} {lang === "hi" ? "बाकी" : "more"})
-          </button>
         </div>
       )}
 

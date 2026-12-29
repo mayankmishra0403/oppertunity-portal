@@ -2,9 +2,10 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { RefreshCw } from "lucide-react";
-import { CATEGORIES, getCategoryBySlug, catDesc, catName } from "@/lib/categories";
+import { CATEGORIES, getCategoryBySlug, catDesc, catName, catSeoTitle, catSeoDesc } from "@/lib/categories";
 import { INGEST_META, getItemsByCategory } from "@/lib/data";
-import { formatDateTime } from "@/lib/i18n";
+import { SITE_URL, formatDateTime } from "@/lib/i18n";
+import { buildPageMetadata, cleanItemTitle } from "@/lib/seo";
 import type { Lang } from "@/lib/types";
 import { Breadcrumbs } from "@/components/breadcrumbs";
 import { CategoryIcon } from "@/components/category-icon";
@@ -26,22 +27,13 @@ export async function generateMetadata({
   const cat = getCategoryBySlug(category);
   if (!cat) return {};
 
-  const title = catName(cat, lang);
-  const desc = catDesc(cat, lang);
-  return {
-    title,
-    description: desc,
-    alternates: {
-      canonical: `/${lang}/${cat.slug}`,
-      languages: { en: `/en/${cat.slug}`, hi: `/hi/${cat.slug}` },
-    },
-    openGraph: {
-      title: `${title} | Opportunity`,
-      description: desc,
-      url: `/${lang}/${cat.slug}`,
-      type: "website",
-    },
-  };
+  return buildPageMetadata({
+    lang,
+    suffix: `/${cat.slug}`,
+    title: catSeoTitle(cat, lang),
+    description: catSeoDesc(cat, lang),
+    ogType: "website",
+  });
 }
 
 const SOURCE_CANDIDATES = ["NTA", "UPSC", "IBPS", "SBI", "PIB", "Canara", "PFRDA"];
@@ -69,10 +61,40 @@ export default async function CategoryPage({
   );
 
   const otherCats = CATEGORIES.filter((c) => c.id !== cat.id);
+  const catUrl = `${SITE_URL}/${lang}/${cat.slug}`;
+
+  const collectionLd = {
+    "@context": "https://schema.org",
+    "@type": "CollectionPage",
+    "@id": `${catUrl}#webpage`,
+    name: catSeoTitle(cat, lang),
+    description: catSeoDesc(cat, lang),
+    url: catUrl,
+    inLanguage: lang === "hi" ? "hi-IN" : "en-IN",
+    isPartOf: { "@id": `${SITE_URL}/#website` },
+    about: { "@id": `${SITE_URL}/#organization` },
+    mainEntity: {
+      "@type": "ItemList",
+      numberOfItems: liveItems.length,
+      itemListElement: liveItems.slice(0, 25).map((it, idx) => ({
+        "@type": "ListItem",
+        position: idx + 1,
+        url: `${SITE_URL}/${lang}/${it.category}/${it.slug}`,
+        name: cleanItemTitle(it, lang),
+      })),
+    },
+  };
 
   return (
     <div className="max-w-7xl mx-auto px-4 pb-6">
-      <Breadcrumbs lang={lang} items={[{ label: catName(cat, lang) }]} />
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(collectionLd).replace(/</g, "\\u003c") }}
+      />
+      <Breadcrumbs
+        lang={lang}
+        items={[{ label: catName(cat, lang), href: `/${lang}/${cat.slug}` }]}
+      />
 
       <header className="relative overflow-hidden rounded-3xl bg-white border border-slate-200 shadow-sm mb-6">
         <div className={`h-1.5 bg-gradient-to-r ${cat.accentBg}`} />

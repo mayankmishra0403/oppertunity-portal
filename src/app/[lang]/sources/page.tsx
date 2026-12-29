@@ -4,6 +4,7 @@ import { CheckCircle2, AlertCircle, Clock, ExternalLink, Database, RefreshCw, Sh
 import { INGEST_META, getCategoryCount } from "@/lib/data";
 import { CATEGORIES } from "@/lib/categories";
 import { formatDateTime, ui } from "@/lib/i18n";
+import { buildPageMetadata } from "@/lib/seo";
 import type { Lang } from "@/lib/types";
 import { Breadcrumbs } from "@/components/breadcrumbs";
 import { OFFICIAL_PORTAL_LINKS } from "@/lib/guides";
@@ -15,15 +16,15 @@ export async function generateMetadata({
 }): Promise<Metadata> {
   const { lang: raw } = await params;
   const lang: Lang = raw === "hi" ? "hi" : "en";
-  return {
+  return buildPageMetadata({
+    lang,
+    suffix: "/sources",
     title: lang === "hi" ? "आधिकारिक स्रोत और लाइव अपडेट स्थिति" : "Official Sources & Live Fetch Status",
     description:
-      "Live status of every official source automatically fetched by Opportunity (oppertunity.xyz), including UPSC, NTA, IBPS, SBI and PIB.",
-    alternates: {
-      canonical: `/${lang}/sources`,
-      languages: { en: "/en/sources", hi: "/hi/sources" },
-    },
-  };
+      lang === "hi"
+        ? "Opportunity द्वारा लाइव फ़ेच किए जाने वाले प्रत्येक आधिकारिक स्रोत की स्थिति — UPSC, NTA, IBPS, SBI और PIB का लाइव सिंक स्टेटस और डोमेन विवरण।"
+        : "Live status of every official source automatically fetched by Opportunity (oppertunity.xyz), including UPSC, NTA, IBPS, SBI and PIB.",
+  });
 }
 
 export default async function SourcesPage({ params }: { params: Promise<{ lang: string }> }) {
@@ -35,7 +36,7 @@ export default async function SourcesPage({ params }: { params: Promise<{ lang: 
 
   return (
     <div className="max-w-6xl mx-auto px-4 pb-8">
-      <Breadcrumbs lang={lang} items={[{ label: t.sourcesStatus }]} />
+      <Breadcrumbs lang={lang} items={[{ label: t.sourcesStatus, href: `/${lang}/sources` }]} />
 
       <header className="bg-white rounded-3xl border border-slate-200 p-6 sm:p-8 shadow-sm mb-6 border-t-4 border-t-emerald-600">
         <h1 className="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight">{t.sourcesStatus}</h1>

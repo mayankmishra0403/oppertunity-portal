@@ -1,14 +1,21 @@
 import type { Metadata } from "next";
 import { Mail, ShieldAlert, CheckCircle2 } from "lucide-react";
 import { ProsePage } from "@/components/prose-page";
+import { buildPageMetadata } from "@/lib/seo";
 import type { Lang } from "@/lib/types";
 
 export async function generateMetadata({ params }: { params: Promise<{ lang: string }> }): Promise<Metadata> {
-  const { lang } = await params;
-  return {
-    title: lang === "hi" ? "संपर्क करें" : "Contact Us",
-    alternates: { canonical: `/${lang}/contact`, languages: { en: "/en/contact", hi: "/hi/contact" } },
-  };
+  const { lang: raw } = await params;
+  const lang: Lang = raw === "hi" ? "hi" : "en";
+  return buildPageMetadata({
+    lang,
+    suffix: "/contact",
+    title: lang === "hi" ? "संपर्क करें (Contact Us)" : "Contact Us",
+    description:
+      lang === "hi"
+        ? "Opportunity से संपर्क करें — सूचना में सुधार, सुझाव या विज्ञापन संबंधी पूछताछ के लिए हमारी संपर्क जानकारी देखें।"
+        : "Get in touch with Opportunity — corrections, feedback and advertising inquiries for oppertunity.xyz.",
+  });
 }
 
 export default async function ContactPage({ params }: { params: Promise<{ lang: string }> }) {
@@ -18,6 +25,7 @@ export default async function ContactPage({ params }: { params: Promise<{ lang: 
   return (
     <ProsePage
       lang={lang}
+      currentHref={`/${lang}/contact`}
       title={lang === "hi" ? "हमसे संपर्क करें" : "Contact Us"}
       subtitle={
         lang === "hi"

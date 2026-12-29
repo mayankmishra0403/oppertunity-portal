@@ -1,13 +1,20 @@
 import type { Metadata } from "next";
 import { ProsePage } from "@/components/prose-page";
+import { buildPageMetadata } from "@/lib/seo";
 import type { Lang } from "@/lib/types";
 
 export async function generateMetadata({ params }: { params: Promise<{ lang: string }> }): Promise<Metadata> {
-  const { lang } = await params;
-  return {
-    title: lang === "hi" ? "हमारे बारे में" : "About Us",
-    alternates: { canonical: `/${lang}/about`, languages: { en: "/en/about", hi: "/hi/about" } },
-  };
+  const { lang: raw } = await params;
+  const lang: Lang = raw === "hi" ? "hi" : "en";
+  return buildPageMetadata({
+    lang,
+    suffix: "/about",
+    title: lang === "hi" ? "हमारे बारे में (About Opportunity)" : "About Us",
+    description:
+      lang === "hi"
+        ? "Opportunity (oppertunity.xyz) के बारे में जानें — छात्रों और अभ्यर्थियों के लिए स्वतंत्र द्विभाषी सरकारी सूचना पोर्टल, जहाँ जानकारी सीधे आधिकारिक स्रोतों से ली जाती है।"
+        : "Learn about Opportunity (oppertunity.xyz) — an independent bilingual portal bringing sarkari jobs, results, admit cards and schemes directly from official sources.",
+  });
 }
 
 export default async function AboutPage({ params }: { params: Promise<{ lang: string }> }) {
@@ -17,6 +24,7 @@ export default async function AboutPage({ params }: { params: Promise<{ lang: st
   return (
     <ProsePage
       lang={lang}
+      currentHref={`/${lang}/about`}
       title={lang === "hi" ? "Opportunity (oppertunity.xyz) के बारे में" : "About Opportunity (oppertunity.xyz)"}
       subtitle={
         lang === "hi"

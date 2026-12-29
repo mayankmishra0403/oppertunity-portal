@@ -1,13 +1,20 @@
 import type { Metadata } from "next";
 import { ProsePage } from "@/components/prose-page";
+import { buildPageMetadata } from "@/lib/seo";
 import type { Lang } from "@/lib/types";
 
 export async function generateMetadata({ params }: { params: Promise<{ lang: string }> }): Promise<Metadata> {
-  const { lang } = await params;
-  return {
-    title: lang === "hi" ? "संपादकीय नीति" : "Editorial & Sourcing Policy",
-    alternates: { canonical: `/${lang}/editorial-policy`, languages: { en: "/en/editorial-policy", hi: "/hi/editorial-policy" } },
-  };
+  const { lang: raw } = await params;
+  const lang: Lang = raw === "hi" ? "hi" : "en";
+  return buildPageMetadata({
+    lang,
+    suffix: "/editorial-policy",
+    title: lang === "hi" ? "संपादकीय और स्रोत नीति" : "Editorial & Sourcing Policy",
+    description:
+      lang === "hi"
+        ? "Opportunity की संपादकीय नीति — सूचना केवल .gov.in, .nic.in और अन्य आधिकारिक स्रोतों से कैसे ली जाती है, हम किसी जॉब पोर्टल से कॉपी क्यों नहीं करते।"
+        : "How Opportunity sources and verifies information — official whitelist (.gov.in, .nic.in, official bodies) only, zero copying from job aggregators.",
+  });
 }
 
 export default async function EditorialPolicyPage({ params }: { params: Promise<{ lang: string }> }) {
@@ -17,6 +24,7 @@ export default async function EditorialPolicyPage({ params }: { params: Promise<
   return (
     <ProsePage
       lang={lang}
+      currentHref={`/${lang}/editorial-policy`}
       title={lang === "hi" ? "संपादकीय और स्रोत नीति" : "Editorial & Sourcing Policy"}
       subtitle={
         lang === "hi"

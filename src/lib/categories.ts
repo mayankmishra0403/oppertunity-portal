@@ -140,3 +140,45 @@ export function catShort(cat: CategoryDef, lang: Lang): string {
 export function catDesc(cat: CategoryDef, lang: Lang): string {
   return lang === "hi" ? cat.descHi : cat.descEn;
 }
+
+/** Search-optimized, natural category titles (rendered with `| Opportunity` template). */
+export function catSeoTitle(cat: CategoryDef, lang: Lang): string {
+  const year = new Date().getFullYear();
+  const hi: Record<CategoryId, string> = {
+    jobs: `सरकारी नौकरी ${year} — नवीनतम सरकारी भर्ती व Sarkari Jobs`,
+    results: `सरकारी रिजल्ट ${year} — परीक्षा परिणाम व मेरिट लिस्ट`,
+    "admit-cards": `प्रवेश पत्र / Admit Card ${year} — डाउनलोड सूचनाएं`,
+    schemes: `सरकारी योजनाएं ${year} — Sarkari Yojana हिन्दी में`,
+    exams: `सरकारी परीक्षा ${year} — तिथि, उत्तर कुंजी व सिलेबस`,
+    notifications: `सरकारी सूचनाएं ${year} — आधिकारिक घोषणाएं व विज्ञप्तियां`,
+  };
+  const en: Record<CategoryId, string> = {
+    jobs: `Latest Sarkari Jobs ${year} — Government Job Notifications`,
+    results: `Sarkari Result ${year} — Official Exam Results & Merit Lists`,
+    "admit-cards": `Admit Card ${year} — Download Hall Tickets & Exam Notices`,
+    schemes: `Sarkari Schemes & Yojana ${year} — Govt Welfare Schemes`,
+    exams: `Govt Exam Dates ${year} — Schedule, Answer Key & Syllabus`,
+    notifications: `Govt Notifications ${year} — Official Notices & Releases`,
+  };
+  return (lang === "hi" ? hi : en)[cat.id] || catName(cat, lang);
+}
+
+export function catSeoDesc(cat: CategoryDef, lang: Lang): string {
+  const hi: Record<CategoryId, string> = {
+    jobs: "सरकारी नौकरी भर्ती की नवीनतम सूचनाएं — UPSC, IBPS, बैंक, PSU और केंद्र/राज्य सरकारी विभागों के आधिकारिक पोर्टल से सीधे लाइव अपडेट, अंतिम तिथि और मूल PDF लिंक के साथ।",
+    results: "सभी सरकारी परीक्षा रिजल्ट, अंतिम परिणाम, मेरिट लिस्ट और स्कोरकार्ड की आधिकारिक सूचनाएं — UPSC, NTA, IBPS और अन्य बोर्ड की आधिकारिक वेबसाइट से सीधे लिंक।",
+    "admit-cards": "हर परीक्षा के प्रवेश पत्र (Admit Card), हॉल टिकट और एग्जाम सिटी सूचना की आधिकारिक सूचना एक जगह — NTA, UPSC और अन्य संस्थाओं के सीधे डाउनलोड लिंक के साथ।",
+    schemes: "केंद्र सरकार की सरकारी योजनाएं (Sarkari Yojana), मोदी योजना अपडेट, पेंशन, छात्रवृत्ति और सब्सिडी की सटीक जानकारी — PIB और आधिकारिक सरकारी स्रोतों से सीधे।",
+    exams: "सरकारी परीक्षा की तारीख, परीक्षा कार्यक्रम, आवेदन तिथि, करेक्शन विंडो, उत्तर कुंजी (Answer Key) और सिलेबस — सीधे परीक्षा संचालक की आधिकारिक वेबसाइट से अपडेट।",
+    notifications: "प्रेस सूचना ब्यूरो (PIB) और भारत सरकार के मंत्रालयों की नवीनतम आधिकारिक सूचनाएं, घोषणाएं और प्रेस विज्ञप्तियां — हिन्दी और English में सीधे स्रोत के साथ।",
+  };
+  const en: Record<CategoryId, string> = {
+    jobs: "Latest government job notifications from UPSC, IBPS, PSU banks and official recruitment portals — vacancies, last dates and original PDF links in one place.",
+    results: "Official exam results, final merit lists and score card announcements from UPSC, NTA, IBPS and government recruiting bodies with direct source links.",
+    "admit-cards": "Official admit card, hall ticket and exam city intimation notices in one place — direct download links to NTA, UPSC and other official exam portals.",
+    schemes: "Central government welfare schemes, PIB scheme announcements, pensions, subsidies and scholarships explained clearly in Hindi & English with official links.",
+    exams: "Official exam dates, schedules, application deadlines, correction windows, answer keys and syllabus notices directly from conducting authorities.",
+    notifications: "Latest official press releases and public announcements from the Press Information Bureau (PIB) and Government of India ministries.",
+  };
+  return (lang === "hi" ? hi : en)[cat.id] || catDesc(cat, lang);
+}

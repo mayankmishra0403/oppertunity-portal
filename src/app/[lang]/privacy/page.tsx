@@ -1,13 +1,20 @@
 import type { Metadata } from "next";
 import { ProsePage } from "@/components/prose-page";
+import { buildPageMetadata } from "@/lib/seo";
 import type { Lang } from "@/lib/types";
 
 export async function generateMetadata({ params }: { params: Promise<{ lang: string }> }): Promise<Metadata> {
-  const { lang } = await params;
-  return {
-    title: lang === "hi" ? "गोपनीयता नीति" : "Privacy Policy",
-    alternates: { canonical: `/${lang}/privacy`, languages: { en: "/en/privacy", hi: "/hi/privacy" } },
-  };
+  const { lang: raw } = await params;
+  const lang: Lang = raw === "hi" ? "hi" : "en";
+  return buildPageMetadata({
+    lang,
+    suffix: "/privacy",
+    title: lang === "hi" ? "गोपनीयता नीति (Privacy Policy)" : "Privacy Policy",
+    description:
+      lang === "hi"
+        ? "Opportunity की गोपनीयता नीति — हम कौन सी जानकारी एकत्र करते हैं, भाषा कुकी, PostHog एनालिटिक्स और Google AdSense विज्ञापन कुकीज़ के बारे में पूरी जानकारी।"
+        : "Privacy Policy of Opportunity (oppertunity.xyz) — what data we collect, language cookies, PostHog analytics and Google AdSense advertising cookies.",
+  });
 }
 
 export default async function PrivacyPage({ params }: { params: Promise<{ lang: string }> }) {
@@ -17,6 +24,7 @@ export default async function PrivacyPage({ params }: { params: Promise<{ lang: 
   return (
     <ProsePage
       lang={lang}
+      currentHref={`/${lang}/privacy`}
       title={lang === "hi" ? "गोपनीयता नीति (Privacy Policy)" : "Privacy Policy"}
       subtitle="oppertunity.xyz"
     >

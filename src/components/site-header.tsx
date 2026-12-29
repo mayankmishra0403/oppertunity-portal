@@ -60,6 +60,7 @@ export function SiteHeader({ lang }: { lang: Lang }) {
             <Link
               href={altPath}
               hrefLang={otherLang}
+              lang={otherLang}
               onClick={() => {
                 try {
                   document.cookie = `opp_lang=${otherLang};path=/;max-age=31536000;SameSite=Lax`;

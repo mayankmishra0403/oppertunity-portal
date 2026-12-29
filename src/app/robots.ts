@@ -9,7 +9,11 @@ export default function robots(): MetadataRoute.Robots {
       {
         userAgent: "*",
         allow: "/",
-        disallow: ["/api/", "/*/search"],
+      },
+      {
+        // Explicitly welcome AdSense's crawler for ad relevance & site review
+        userAgent: "Mediapartners-Google",
+        allow: "/",
       },
     ],
     sitemap: `${SITE_URL}/sitemap.xml`,

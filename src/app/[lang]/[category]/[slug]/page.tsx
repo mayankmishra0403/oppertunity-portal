@@ -12,10 +12,20 @@ import {
   Database,
   CheckCircle2,
   Info,
+  ArrowLeft,
+  ArrowRight,
 } from "lucide-react";
 import { getCategoryBySlug, catName, catShort } from "@/lib/categories";
-import { ALL_ITEMS, buildFaqs, getItemBySlug, getRelatedItems } from "@/lib/data";
+import { ALL_ITEMS, buildFaqs, getItemBySlug, getItemsByCategory, getRelatedItems } from "@/lib/data";
 import { SITE_NAME, SITE_URL, formatDate, formatDateTime, ui } from "@/lib/i18n";
+import {
+  LOGO_PNG_URL,
+  buildPageMetadata,
+  cleanItemTitle,
+  cleanWordTruncate,
+  itemMetaDescription,
+  toIsoWithTz,
+} from "@/lib/seo";
 import type { Lang, UpdateItem } from "@/lib/types";
 import { Breadcrumbs } from "@/components/breadcrumbs";
 import { StatusBadge, CompactUpdateRow } from "@/components/update-row";
@@ -37,8 +47,7 @@ function hostOf(url?: string): string {
 }
 
 function cleanDisplayTitle(item: UpdateItem, lang: Lang): string {
-  const raw = lang === "hi" ? item.titleHi || item.originalTitle : item.sourceLanguage === "hi" ? item.titleHi || item.originalTitle : item.titleEn || item.originalTitle;
-  return raw.replace(/\s*— सरकारी अपडेट$/, "").trim();
+  return cleanItemTitle(item, lang);
 }
 
 export async function generateMetadata({
@@ -51,29 +60,20 @@ export async function generateMetadata({
   const item = getItemBySlug(category, slug);
   if (!item) return {};
 
-  const title = cleanDisplayTitle(item, lang);
-  const summary = (lang === "hi" ? item.summaryHi : item.summaryEn) || item.originalTitle;
+  const title = cleanWordTruncate(cleanItemTitle(item, lang), 95, false);
+  const description = itemMetaDescription(item, lang);
+  const primaryCat = getCategoryBySlug(item.category);
 
-  return {
-    title: title.length > 95 ? title.slice(0, 92) + "…" : title,
-    description: summary.slice(0, 158),
-    alternates: {
-      canonical: `/${lang}/${item.category}/${item.slug}`,
-      languages: {
-        en: `/en/${item.category}/${item.slug}`,
-        hi: `/hi/${item.category}/${item.slug}`,
-      },
-    },
-    openGraph: {
-      title: cleanDisplayTitle(item, lang),
-      description: summary.slice(0, 200),
-      url: `/${lang}/${item.category}/${item.slug}`,
-      type: "article",
-      publishedTime: item.publishedAt,
-      modifiedTime: item.fetchedAt || undefined,
-    },
-    robots: { index: true, follow: true },
-  };
+  return buildPageMetadata({
+    lang,
+    suffix: `/${item.category}/${item.slug}`,
+    title,
+    description,
+    ogType: "article",
+    publishedTime: toIsoWithTz(item.publishedAt),
+    modifiedTime: toIsoWithTz(item.fetchedAt) || toIsoWithTz(item.publishedAt),
+    ...(primaryCat ? { section: catName(primaryCat, lang) } : {}),
+  });
 }
 
 export default async function DetailPage({
@@ -120,22 +120,43 @@ export default async function DetailPage({
   const faqs = buildFaqs(item, hostOf(item.sourceUrl) || "official portal");
   const canonicalUrl = `${SITE_URL}${primaryCatUrl}`;
 
+  // Adjacent items in the same primary category for internal link graph & user flow
+  const siblings = getItemsByCategory(item.category, { includeGuides: true });
+  const siblingIdx = siblings.findIndex((s) => s.slug === item.slug && s.category === item.category);
+  const prevItem = siblingIdx > 0 ? siblings[siblingIdx - 1] : undefined;
+  const nextItem = siblingIdx >= 0 && siblingIdx < siblings.length - 1 ? siblings[siblingIdx + 1] : undefined;
+
+  const datePublished = toIsoWithTz(item.publishedAt);
+  const dateModified = toIsoWithTz(item.fetchedAt) || datePublished;
+
   const articleLd: Record<string, unknown> = {
     "@context": "https://schema.org",
-    "@type": item.isGuide ? "Article" : "NewsArticle",
-    headline: title.slice(0, 110),
-    description: summary.slice(0, 200),
+    "@type": "Article",
+    "@id": `${canonicalUrl}#article`,
+    headline: cleanWordTruncate(title, 110, false),
+    description: cleanWordTruncate(summary || item.originalTitle, 200, true),
+    image: [
+      `${SITE_URL}/og-image.png`,
+      `${SITE_URL}/og-image-4x3.png`,
+      `${SITE_URL}/og-image-1x1.png`,
+    ],
     inLanguage: lang === "hi" ? "hi-IN" : "en-IN",
     mainEntityOfPage: { "@type": "WebPage", "@id": canonicalUrl },
-    author: { "@type": "Organization", name: SITE_NAME, url: SITE_URL },
-    publisher: { "@type": "Organization", name: SITE_NAME, url: SITE_URL },
+    author: { "@type": "Organization", "@id": `${SITE_URL}/#organization`, name: SITE_NAME, url: SITE_URL },
+    publisher: {
+      "@type": "Organization",
+      "@id": `${SITE_URL}/#organization`,
+      name: SITE_NAME,
+      url: SITE_URL,
+      logo: { "@type": "ImageObject", url: LOGO_PNG_URL, width: 512, height: 512 },
+    },
+    isPartOf: { "@id": `${SITE_URL}/#website` },
     isBasedOn: item.sourceUrl,
-    about: item.organization,
+    about: { "@type": "Organization", name: item.organization },
     isAccessibleForFree: true,
   };
-  if (item.publishedAt) articleLd.datePublished = item.publishedAt;
-  if (item.fetchedAt) articleLd.dateModified = item.fetchedAt;
-  else if (item.publishedAt) articleLd.dateModified = item.publishedAt;
+  if (datePublished) articleLd.datePublished = datePublished;
+  if (dateModified) articleLd.dateModified = dateModified;
 
   const faqLd = {
     "@context": "https://schema.org",
@@ -162,7 +183,7 @@ export default async function DetailPage({
         lang={lang}
         items={[
           { label: catName(cat, lang), href: `/${lang}/${cat.slug}` },
-          { label: title },
+          { label: cleanWordTruncate(title, 110, false), href: primaryCatUrl },
         ]}
       />
 
@@ -406,6 +427,50 @@ export default async function DetailPage({
               </div>
             </div>
           </article>
+
+          {(prevItem || nextItem) && (
+            <nav
+              aria-label={lang === "hi" ? "संबंधित पिछला और अगला अपडेट" : "Previous and next update"}
+              className="grid grid-cols-1 sm:grid-cols-2 gap-3"
+            >
+              {prevItem ? (
+                <Link
+                  href={`/${lang}/${prevItem.category}/${prevItem.slug}`}
+                  rel="prev"
+                  className="group rounded-2xl bg-white border border-slate-200 hover:border-blue-300 p-4 transition flex items-start gap-2.5"
+                >
+                  <ArrowLeft className="w-4 h-4 text-blue-600 mt-0.5 shrink-0" />
+                  <div className="min-w-0">
+                    <div className="text-[11px] font-semibold text-slate-500 uppercase tracking-wide mb-1">
+                      {lang === "hi" ? "पिछला अपडेट" : "Previous update"}
+                    </div>
+                    <div className="text-xs sm:text-sm font-semibold text-slate-800 group-hover:text-blue-700 line-clamp-2 leading-snug">
+                      {cleanItemTitle(prevItem, lang)}
+                    </div>
+                  </div>
+                </Link>
+              ) : (
+                <div className="hidden sm:block" />
+              )}
+              {nextItem && (
+                <Link
+                  href={`/${lang}/${nextItem.category}/${nextItem.slug}`}
+                  rel="next"
+                  className="group rounded-2xl bg-white border border-slate-200 hover:border-blue-300 p-4 transition flex items-start justify-end gap-2.5 text-right"
+                >
+                  <div className="min-w-0">
+                    <div className="text-[11px] font-semibold text-slate-500 uppercase tracking-wide mb-1">
+                      {lang === "hi" ? "अगला अपडेट" : "Next update"}
+                    </div>
+                    <div className="text-xs sm:text-sm font-semibold text-slate-800 group-hover:text-blue-700 line-clamp-2 leading-snug">
+                      {cleanItemTitle(nextItem, lang)}
+                    </div>
+                  </div>
+                  <ArrowRight className="w-4 h-4 text-blue-600 mt-0.5 shrink-0" />
+                </Link>
+              )}
+            </nav>
+          )}
         </div>
 
         {/* Sidebar */}

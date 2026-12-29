@@ -13,7 +13,12 @@ export async function generateMetadata({
   const lang: Lang = raw === "hi" ? "hi" : "en";
   return {
     title: lang === "hi" ? "खोजें — सरकारी अपडेट खोज" : "Search — Find Sarkari Updates",
+    description:
+      lang === "hi"
+        ? "सरकारी नौकरी, रिजल्ट, प्रवेश पत्र और योजनाओं की आधिकारिक सूचनाओं में खोजें।"
+        : "Search official sarkari jobs, results, admit cards and scheme notices.",
     robots: { index: false, follow: true },
+    alternates: { canonical: `/${lang}/search` },
   };
 }
 
@@ -30,6 +35,9 @@ export default async function SearchPage({
     <Suspense
       fallback={
         <div className="max-w-7xl mx-auto px-4 py-16 text-center text-sm text-slate-500">
+          <h1 className="text-2xl font-bold text-slate-900 mb-3">
+            {lang === "hi" ? "सरकारी अपडेट खोजें" : "Search Sarkari Updates"}
+          </h1>
           {lang === "hi" ? "खोज लोड हो रही है…" : "Loading search…"}
         </div>
       }

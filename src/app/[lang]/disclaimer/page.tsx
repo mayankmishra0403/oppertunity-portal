@@ -1,13 +1,20 @@
 import type { Metadata } from "next";
 import { ProsePage } from "@/components/prose-page";
+import { buildPageMetadata } from "@/lib/seo";
 import type { Lang } from "@/lib/types";
 
 export async function generateMetadata({ params }: { params: Promise<{ lang: string }> }): Promise<Metadata> {
-  const { lang } = await params;
-  return {
+  const { lang: raw } = await params;
+  const lang: Lang = raw === "hi" ? "hi" : "en";
+  return buildPageMetadata({
+    lang,
+    suffix: "/disclaimer",
     title: lang === "hi" ? "अस्वीकरण (Disclaimer)" : "Disclaimer",
-    alternates: { canonical: `/${lang}/disclaimer`, languages: { en: "/en/disclaimer", hi: "/hi/disclaimer" } },
-  };
+    description:
+      lang === "hi"
+        ? "Opportunity (oppertunity.xyz) किसी सरकारी संगठन से संबद्ध नहीं है — आधिकारिक लिंक, मूल सूचना की प्राथमिकता और विज्ञापन संबंधी अस्वीकरण पढ़ें।"
+        : "Opportunity (oppertunity.xyz) is not a government website. Read our full disclaimer on official links, source accuracy and advertisements.",
+  });
 }
 
 export default async function DisclaimerPage({ params }: { params: Promise<{ lang: string }> }) {
@@ -17,6 +24,7 @@ export default async function DisclaimerPage({ params }: { params: Promise<{ lan
   return (
     <ProsePage
       lang={lang}
+      currentHref={`/${lang}/disclaimer`}
       title={lang === "hi" ? "अस्वीकरण (Disclaimer)" : "Disclaimer"}
       subtitle={lang === "hi" ? "कृपया हमारी वेबसाइट उपयोग करने से पहले यह महत्वपूर्ण सूचना ध्यान से पढ़ें।" : "Please read this notice carefully before using oppertunity.xyz."}
     >

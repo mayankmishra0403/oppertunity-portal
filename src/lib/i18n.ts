@@ -7,7 +7,7 @@ export const SITE_DOMAIN = "oppertunity.xyz";
 export const UI = {
   en: {
     tagline: "Sarkari Jobs, Results, Admit Cards & Schemes",
-    heroTitle: "Every Sarkari Update. Directly from Official Sources.",
+    heroTitle: "Sarkari Jobs, Results & Schemes — Directly from Official Sources.",
     heroSubtitle:
       "Live government jobs, results, admit cards, exams and welfare schemes in Hindi & English — automatically fetched from official government portals, never copied from third-party sites.",
     searchPlaceholder: "Search SSC, NTA, UPSC, Bank Jobs, Result, Yojana…",
@@ -83,7 +83,7 @@ export const UI = {
   },
   hi: {
     tagline: "सरकारी नौकरी, रिजल्ट, प्रवेश पत्र और योजनाएं",
-    heroTitle: "हर सरकारी अपडेट — सीधे आधिकारिक स्रोत से",
+    heroTitle: "सरकारी नौकरी, रिजल्ट और योजनाएं — सीधे आधिकारिक स्रोत से",
     heroSubtitle:
       "सरकारी नौकरी, रिजल्ट, प्रवेश पत्र, परीक्षा सूचना और सरकारी योजनाएं — हिन्दी और English में, बिना किसी थर्ड-पार्टी वेबसाइट से कॉपी किए, सीधे आधिकारिक पोर्टल से अपने आप अपडेट।",
     searchPlaceholder: "SSC, NTA, UPSC, बैंक भर्ती, Result, योजना खोजें…",

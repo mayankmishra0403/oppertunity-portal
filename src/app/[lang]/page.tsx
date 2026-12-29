@@ -10,6 +10,7 @@ import {
 } from "@/lib/data";
 import { GUIDES, OFFICIAL_PORTAL_LINKS } from "@/lib/guides";
 import { SITE_NAME, SITE_URL, formatDateTime, ui } from "@/lib/i18n";
+import { buildPageMetadata } from "@/lib/seo";
 import type { Lang } from "@/lib/types";
 import { CategoryIcon } from "@/components/category-icon";
 import { HeroSearch } from "@/components/hero-search";
@@ -25,31 +26,21 @@ export async function generateMetadata({
 }): Promise<Metadata> {
   const { lang: raw } = await params;
   const lang: Lang = raw === "hi" ? "hi" : "en";
-  return {
-    alternates: {
-      canonical: `/${lang}`,
-      languages: { en: "/en", hi: "/hi" },
+  return buildPageMetadata({
+    lang,
+    suffix: "",
+    title: {
+      absolute:
+        lang === "hi"
+          ? "Opportunity — सरकारी नौकरी, रिजल्ट, प्रवेश पत्र और योजनाएं"
+          : "Opportunity — Sarkari Jobs, Sarkari Result, Admit Card & Schemes",
     },
-  };
+    description:
+      lang === "hi"
+        ? "सरकारी नौकरी भर्ती, सरकारी रिजल्ट, प्रवेश पत्र (Admit Card), परीक्षा तिथि और सरकारी योजनाओं की नवीनतम सूचनाएं — सीधे सरकारी आधिकारिक पोर्टल से हर 30 मिनट में अपडेट।"
+        : "Latest Sarkari jobs, results, admit cards, exam dates and government scheme updates — fetched every 30 minutes directly from official Indian government portals.",
+  });
 }
-
-const POPULAR_EN = [
-  { label: "NTA Admit Card", q: "NTA admit card" },
-  { label: "UPSC Result", q: "UPSC result" },
-  { label: "SBI Jobs", q: "SBI recruitment" },
-  { label: "IBPS PO", q: "IBPS" },
-  { label: "Answer Key", q: "answer key" },
-  { label: "PM Kisan", q: "Kisan" },
-];
-
-const POPULAR_HI = [
-  { label: "NTA प्रवेश पत्र", q: "admit card" },
-  { label: "UPSC परिणाम", q: "UPSC result" },
-  { label: "SBI भर्ती", q: "SBI" },
-  { label: "IBPS भर्ती", q: "IBPS" },
-  { label: "उत्तर कुंजी", q: "answer key" },
-  { label: "PM किसान योजना", q: "Kisan" },
-];
 
 export default async function HomePage({ params }: { params: Promise<{ lang: string }> }) {
   const { lang: raw } = await params;
@@ -66,36 +57,45 @@ export default async function HomePage({ params }: { params: Promise<{ lang: str
   const notifications = getItemsByCategory("notifications", { includeGuides: false });
   const latestFeed = getItemsByCategory("all", { includeGuides: false, limit: 8 });
   const popularSchemeGuides = GUIDES.filter((g) => g.category === "schemes").slice(0, 6);
-  const popular = lang === "hi" ? POPULAR_HI : POPULAR_EN;
 
-  const websiteLd = {
-    "@context": "https://schema.org",
-    "@type": "WebSite",
-    name: SITE_NAME,
-    url: SITE_URL,
-    inLanguage: lang === "hi" ? "hi-IN" : "en-IN",
-    potentialAction: {
-      "@type": "SearchAction",
-      target: {
-        "@type": "EntryPoint",
-        urlTemplate: `${SITE_URL}/${lang}/search?q={search_term_string}`,
-      },
-      "query-input": "required name=search_term_string",
-    },
+  // Point popular links to real, indexable landing pages / evergreen guides (not noindex search URLs)
+  const guideLink = (slug: string, fallbackCat: string) => {
+    const g = GUIDES.find((x) => x.slug === slug);
+    return g ? `/${lang}/${g.category}/${g.slug}` : `/${lang}/${fallbackCat}`;
   };
+  const popularHi = [
+    { label: "NTA प्रवेश पत्र", href: `/${lang}/admit-cards` },
+    { label: "UPSC परिणाम", href: `/${lang}/results` },
+    { label: "SBI भर्ती", href: `/${lang}/jobs` },
+    { label: "IBPS भर्ती", href: `/${lang}/jobs` },
+    { label: "उत्तर कुंजी", href: `/${lang}/exams` },
+    { label: "PM किसान योजना", href: guideLink("pm-kisan-samman-nidhi-guide", "schemes") },
+  ];
+  const popularEn = [
+    { label: "NTA Admit Card", href: `/${lang}/admit-cards` },
+    { label: "UPSC Result", href: `/${lang}/results` },
+    { label: "SBI Jobs", href: `/${lang}/jobs` },
+    { label: "IBPS PO", href: `/${lang}/jobs` },
+    { label: "Answer Key", href: `/${lang}/exams` },
+    { label: "PM Kisan Yojana", href: guideLink("pm-kisan-samman-nidhi-guide", "schemes") },
+  ];
+  const popular = lang === "hi" ? popularHi : popularEn;
 
-  const orgLd = {
+  const pageLd = {
     "@context": "https://schema.org",
-    "@type": "Organization",
-    name: SITE_NAME,
-    url: SITE_URL,
-    description: t.disclaimerShort,
+    "@type": "CollectionPage",
+    "@id": `${SITE_URL}/${lang}#webpage`,
+    name: t.heroTitle,
+    description: t.heroSubtitle,
+    url: `${SITE_URL}/${lang}`,
+    inLanguage: lang === "hi" ? "hi-IN" : "en-IN",
+    isPartOf: { "@id": `${SITE_URL}/#website` },
+    about: { "@id": `${SITE_URL}/#organization` },
   };
 
   return (
     <div>
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(websiteLd).replace(/</g, "\\u003c") }} />
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(orgLd).replace(/</g, "\\u003c") }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(pageLd).replace(/</g, "\\u003c") }} />
 
       {/* HERO */}
       <section className="relative bg-gradient-to-br from-[#0c1f4a] via-[#122c66] to-[#1d4ed8] text-white overflow-hidden">
@@ -123,8 +123,8 @@ export default async function HomePage({ params }: { params: Promise<{ lang: str
               <span className="text-blue-200/80 font-medium">{t.popularSearches}</span>
               {popular.map((p) => (
                 <Link
-                  key={p.q + p.label}
-                  href={`/${lang}/search?q=${encodeURIComponent(p.q)}`}
+                  key={p.href + p.label}
+                  href={p.href}
                   className="px-3 py-1 rounded-full bg-white/10 hover:bg-white/20 border border-white/15 text-white transition"
                 >
                   {p.label}
