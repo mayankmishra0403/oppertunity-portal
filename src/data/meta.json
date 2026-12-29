@@ -1,0 +1,132 @@
+{
+  "lastRunAt": "2026-12-29T17:37:52.764Z",
+  "durationMs": 9005,
+  "totalItems": 203,
+  "categoryCounts": {
+    "notifications": 31,
+    "schemes": 47,
+    "admit-cards": 7,
+    "exams": 31,
+    "jobs": 57,
+    "results": 30
+  },
+  "sources": [
+    {
+      "id": "upsc-exams",
+      "name": "UPSC Active Examinations",
+      "url": "https://upsc.gov.in/active-examinations/",
+      "domain": "upsc.gov.in",
+      "categoryHint": "Jobs & Exam Dates",
+      "official": true,
+      "status": "ok",
+      "itemsCount": 9,
+      "durationMs": 421,
+      "fetchedAt": "2026-12-29T17:37:52.231Z",
+      "error": null
+    },
+    {
+      "id": "upsc-results",
+      "name": "UPSC Recruitment Test Results",
+      "url": "https://upsc.gov.in/recruitment-tests/results/",
+      "domain": "upsc.gov.in",
+      "categoryHint": "Results",
+      "official": true,
+      "status": "ok",
+      "itemsCount": 10,
+      "durationMs": 1373,
+      "fetchedAt": "2026-12-29T17:37:52.231Z",
+      "error": null
+    },
+    {
+      "id": "nta-notices",
+      "name": "NTA Official Notices (Admit Cards, Results, Answer Keys)",
+      "url": "https://nta.ac.in/",
+      "domain": "nta.ac.in",
+      "categoryHint": "Admit Cards, Results, Exams",
+      "official": true,
+      "status": "ok",
+      "itemsCount": 40,
+      "durationMs": 570,
+      "fetchedAt": "2026-12-29T17:37:52.231Z",
+      "error": null
+    },
+    {
+      "id": "ibps-official",
+      "name": "IBPS Official Recruitment & Results",
+      "url": "https://www.ibps.in/",
+      "domain": "ibps.in",
+      "categoryHint": "Banking Jobs, Results, Admit Cards",
+      "official": true,
+      "status": "ok",
+      "itemsCount": 18,
+      "durationMs": 602,
+      "fetchedAt": "2026-12-29T17:37:52.231Z",
+      "error": null
+    },
+    {
+      "id": "sbi-jobs",
+      "name": "SBI Careers — Current Openings",
+      "url": "https://www.sbi.co.in/web/careers/current-openings",
+      "domain": "sbi.co.in",
+      "categoryHint": "Bank Jobs",
+      "official": true,
+      "status": "ok",
+      "itemsCount": 25,
+      "durationMs": 1933,
+      "fetchedAt": "2026-12-29T17:37:52.231Z",
+      "error": null
+    },
+    {
+      "id": "sbi-results",
+      "name": "SBI Careers — Recruitment Results Archive",
+      "url": "https://www.sbi.co.in/web/careers/recruitment-results-archive",
+      "domain": "sbi.co.in",
+      "categoryHint": "Bank Results",
+      "official": true,
+      "status": "ok",
+      "itemsCount": 20,
+      "durationMs": 2061,
+      "fetchedAt": "2026-12-29T17:37:52.231Z",
+      "error": null
+    },
+    {
+      "id": "pib-en",
+      "name": "Press Information Bureau — English Releases",
+      "url": "https://www.pib.gov.in/allRel.aspx?reg=3&lang=1",
+      "domain": "pib.gov.in",
+      "categoryHint": "Schemes & Govt Notifications (EN)",
+      "official": true,
+      "status": "ok",
+      "itemsCount": 32,
+      "durationMs": 5663,
+      "fetchedAt": "2026-12-29T17:37:52.231Z",
+      "error": null
+    },
+    {
+      "id": "pib-hi",
+      "name": "Press Information Bureau — हिन्दी प्रेस विज्ञप्ति",
+      "url": "https://www.pib.gov.in/allRel.aspx?reg=48&lang=2",
+      "domain": "pib.gov.in",
+      "categoryHint": "Schemes & Govt Notifications (HI)",
+      "official": true,
+      "status": "ok",
+      "itemsCount": 32,
+      "durationMs": 8454,
+      "fetchedAt": "2026-12-29T17:37:52.231Z",
+      "error": null
+    },
+    {
+      "id": "google-trends-in",
+      "name": "Google Trends — India Daily Trending Searches (Topic discovery only)",
+      "url": "https://trends.google.com/trending/rss?geo=IN",
+      "domain": "trends.google.com",
+      "categoryHint": "Trending Discovery",
+      "official": false,
+      "status": "ok",
+      "itemsCount": 10,
+      "durationMs": 0,
+      "fetchedAt": "2026-12-29T17:37:52.764Z",
+      "error": null
+    }
+  ]
+}
