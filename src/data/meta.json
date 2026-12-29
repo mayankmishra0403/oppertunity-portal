@@ -1,6 +1,6 @@
 {
-  "lastRunAt": "2026-12-29T18:54:36.440Z",
-  "durationMs": 7477,
+  "lastRunAt": "2026-12-29T18:58:43.687Z",
+  "durationMs": 10002,
   "totalItems": 173,
   "categoryCounts": {
     "jobs": 45,
@@ -20,8 +20,8 @@
       "official": true,
       "status": "ok",
       "itemsCount": 9,
-      "durationMs": 2368,
-      "fetchedAt": "2026-12-29T18:54:36.247Z",
+      "durationMs": 9479,
+      "fetchedAt": "2026-12-29T18:58:43.391Z",
       "error": null
     },
     {
@@ -33,8 +33,8 @@
       "official": true,
       "status": "ok",
       "itemsCount": 10,
-      "durationMs": 2375,
-      "fetchedAt": "2026-12-29T18:54:36.247Z",
+      "durationMs": 6281,
+      "fetchedAt": "2026-12-29T18:58:43.391Z",
       "error": null
     },
     {
@@ -46,8 +46,8 @@
       "official": true,
       "status": "ok",
       "itemsCount": 40,
-      "durationMs": 2670,
-      "fetchedAt": "2026-12-29T18:54:36.247Z",
+      "durationMs": 2841,
+      "fetchedAt": "2026-12-29T18:58:43.391Z",
       "error": null
     },
     {
@@ -59,8 +59,8 @@
       "official": true,
       "status": "ok",
       "itemsCount": 18,
-      "durationMs": 2468,
-      "fetchedAt": "2026-12-29T18:54:36.247Z",
+      "durationMs": 9692,
+      "fetchedAt": "2026-12-29T18:58:43.391Z",
       "error": null
     },
     {
@@ -72,8 +72,8 @@
       "official": true,
       "status": "ok",
       "itemsCount": 25,
-      "durationMs": 7271,
-      "fetchedAt": "2026-12-29T18:54:36.247Z",
+      "durationMs": 6745,
+      "fetchedAt": "2026-12-29T18:58:43.391Z",
       "error": null
     },
     {
@@ -85,8 +85,8 @@
       "official": true,
       "status": "empty",
       "itemsCount": 0,
-      "durationMs": 6145,
-      "fetchedAt": "2026-12-29T18:54:36.247Z",
+      "durationMs": 9446,
+      "fetchedAt": "2026-12-29T18:58:43.391Z",
       "error": null
     },
     {
@@ -98,8 +98,8 @@
       "official": true,
       "status": "empty",
       "itemsCount": 0,
-      "durationMs": 1545,
-      "fetchedAt": "2026-12-29T18:54:36.247Z",
+      "durationMs": 5533,
+      "fetchedAt": "2026-12-29T18:58:43.391Z",
       "error": null
     },
     {
@@ -111,8 +111,8 @@
       "official": true,
       "status": "empty",
       "itemsCount": 0,
-      "durationMs": 1435,
-      "fetchedAt": "2026-12-29T18:54:36.247Z",
+      "durationMs": 5357,
+      "fetchedAt": "2026-12-29T18:58:43.391Z",
       "error": null
     },
     {
@@ -125,7 +125,7 @@
       "status": "ok",
       "itemsCount": 10,
       "durationMs": 0,
-      "fetchedAt": "2026-12-29T18:54:36.440Z",
+      "fetchedAt": "2026-12-29T18:58:43.687Z",
       "error": null
     }
   ]
