@@ -1,5 +1,28 @@
 [
   {
+    "id": "e18d5d219d",
+    "slug": "advance-intimation-of-examination-city-allotted-to-the-applicants-of-e18d5d",
+    "category": "exams",
+    "extraCategories": [],
+    "titleEn": "Advance Intimation of Examination City allotted to the Applicants of the Joint Entrance Examination (Main) 2027 - (Session 1) examination - reg.",
+    "titleHi": "Advance Intimation of परीक्षा City allotted to the Applicants of the Joint Entrance परीक्षा (Main) 2027 - (Session 1) परीक्षा - reg.",
+    "originalTitle": "Advance Intimation of Examination City allotted to the Applicants of the Joint Entrance Examination (Main) 2027 - (Session 1) examination - reg.",
+    "sourceLanguage": "en",
+    "summaryEn": "National Testing Agency (NTA) has published an official examination notice: \"Advance Intimation of Examination City allotted to the Applicants of the Joint Entrance Examination (Main) 2027 - (Session 1)…\". Always verify full details, eligibility and instructions on the official source (nta.ac.in).",
+    "summaryHi": "National Testing Agency (NTA) ने परीक्षा संबंधी आधिकारिक सूचना जारी की है: \"Advance Intimation of परीक्षा City allotted to the Applicants of the Joint Entrance परीक्षा (Main) 2027 - (Session 1) परीक्षा …\"। पूरी जानकारी, पात्रता और निर्देशों के लिए आधिकारिक स्रोत (nta.ac.in) पर अवश्य जांच करें।",
+    "organization": "National Testing Agency (NTA)",
+    "sourceName": "NTA (Official)",
+    "sourceUrl": "https://nta.ac.in/Download/Notice/Notice_20261230203620.pdf",
+    "noticeUrl": "https://nta.ac.in/Download/Notice/Notice_20261230203620.pdf",
+    "publishedAt": "2026-12-30",
+    "importantInfo": [],
+    "isPdf": true,
+    "fetchedAt": "2026-12-30T15:23:38.521Z",
+    "categoryLabel": "Exam",
+    "feedId": "nta-notices",
+    "pdfFactsChecked": true
+  },
+  {
     "id": "2958ecc97e",
     "slug": "o-o-07-2026-tgt-answer-key-qs-objection-2958ec",
     "category": "exams",
@@ -35,7 +58,7 @@
       }
     ],
     "isPdf": true,
-    "fetchedAt": "2026-12-30T14:52:53.457Z",
+    "fetchedAt": "2026-12-30T15:23:38.927Z",
     "categoryLabel": "Exam",
     "feedId": "upessc-teaching",
     "pdfFactsChecked": true
@@ -233,7 +256,7 @@
       }
     ],
     "isPdf": false,
-    "fetchedAt": "2026-12-30T14:54:02.502Z",
+    "fetchedAt": "2026-12-30T15:23:38.702Z",
     "categoryLabel": "Govt Notification",
     "officialBodyEn": [
       "The Government today said Artificial Intelligence (AI) will transform roles across the IT sector as per Niti Aayog Report. In a written reply to a question in Lok Sabha today, Minister of State for Electronics and Information Technology Jitin Prasada said that routine roles such as junior Quality Assurance engineers and Level-1 customer support engineers face reduction risk. The Minister said that new roles are emerging in categories such as enterprise AI roles, frontier technology roles, and AI governance roles.",
@@ -287,37 +310,6 @@
     "feedId": "pib-en"
   },
   {
-    "id": "3ed1fc51fe",
-    "slug": "bis-introduces-new-standard-to-strengthen-dairy-traceability-3ed1fc",
-    "category": "notifications",
-    "extraCategories": [],
-    "titleEn": "BIS introduces new standard to strengthen dairy traceability",
-    "titleHi": "BIS introduces new standard to strengthen dairy traceability — सरकारी अपडेट",
-    "originalTitle": "BIS introduces new standard to strengthen dairy traceability",
-    "sourceLanguage": "en",
-    "summaryEn": "The Bureau of Indian Standards (BIS) has introduced the new standard IS 20328:2026 to strengthen farm-to-fork traceability in milk and milk products. The New Indian Standard establishes a systematic framework to track milk and milk products from collection…",
-    "summaryHi": "भारत सरकार (Prasar Bharati — News On AIR (All India Radio)) ने एक आधिकारिक प्रेस विज्ञप्ति जारी की है: \"BIS introduces new standard to strengthen dairy traceability — सरकारी अपडेट\"। पूरी जानकारी, पात्रता और निर्देशों के लिए आधिकारिक स्रोत (newsonair.gov.in) पर अवश्य जांच करें।",
-    "excerptEn": "The Bureau of Indian Standards (BIS) has introduced the new standard IS 20328:2026 to strengthen farm-to-fork traceability in milk and milk products. The New Indian Standard establishes a systematic framework to track milk and milk products from collection and processing to retail distribution, strengthening food safety, transparency and consumer confidence. The New Indian Standard aims to strengthen traceability across the dairy supply chain…",
-    "organization": "Prasar Bharati — News On AIR (All India Radio)",
-    "sourceName": "News On AIR — Prasar Bharati (Official)",
-    "sourceUrl": "https://newsonair.gov.in/bis-introduces-new-standard-to-strengthen-dairy-traceability/",
-    "publishedAt": "2026-12-30",
-    "importantInfo": [
-      {
-        "labelEn": "Broadcaster",
-        "labelHi": "प्रसारक",
-        "value": "All India Radio / Prasar Bharati — News On AIR"
-      }
-    ],
-    "isPdf": false,
-    "fetchedAt": "2026-12-30T14:54:02.234Z",
-    "categoryLabel": "Govt Notification",
-    "officialBodyEn": [
-      "The Bureau of Indian Standards (BIS) has introduced the new standard IS 20328:2026 to strengthen farm-to-fork traceability in milk and milk products. The New Indian Standard establishes a systematic framework to track milk and milk products from collection and processing to retail distribution, strengthening food safety, transparency and consumer confidence. The New Indian Standard aims to strengthen traceability across the dairy supply chain and enable quicker identification and withdrawal of affected batches in case of food safety concerns or product recalls. The Ministry of Consumer…"
-    ],
-    "feedId": "noa-national"
-  },
-  {
     "id": "602d5abd7d",
     "slug": "both-houses-of-parliament-adjourned-sine-die-as-winter-session-ends-602d5a",
     "category": "notifications",
@@ -341,7 +333,7 @@
       }
     ],
     "isPdf": false,
-    "fetchedAt": "2026-12-30T14:54:02.234Z",
+    "fetchedAt": "2026-12-30T15:23:38.691Z",
     "categoryLabel": "Govt Notification",
     "officialBodyEn": [
       "Both Houses of Parliament have been adjourned sine die. Today was the last day of the Winter Session, which began on the 21st of this month. The Session provided seven sittings spread over a period of ten days.",
@@ -349,40 +341,6 @@
       "In his valedictory remarks, Lok Sabha Speaker Om Birla said the House recorded productivity of over 141 per cent during the session. Rajya Sabha Chairman C P Radhakrishnan said that the winter session of the Parliament witnessed seven scheduled sittings, during which Members engaged in meaningful discussions on important matters relating to governance, foreign policy and public welfare. He said, the House recorded a productivity of 119 per cent during the session.",
       "Both Lok Sabha and Rajya Sabha took up Discussion on Ensuring Dignity, Opportunities and Inclusive Development of Tribals – Journey towards Viksit Bharat. External Affairs Minister Dr S Jaishankar gave suo-moto statement in both houses on Prime Minister Narendra Modi’s four nation visit, while Commerce Minister Piyush Goyal made a statement on the conclusion of trade deals with the European Union, US and Canada.",
       "During the winter session, both Houses of Parliament transacted important government legislative and financial business, engaging in active and constructive debates."
-    ],
-    "feedId": "noa-national"
-  },
-  {
-    "id": "a2533dfb14",
-    "slug": "both-houses-of-parliament-adjourned-sine-die-winter-session-conclude-a2533d",
-    "category": "notifications",
-    "extraCategories": [],
-    "titleEn": "Both Houses of Parliament adjourned sine die, Winter Session concludes",
-    "titleHi": "Both Houses of Parliament adjourned sine die, Winter Session concludes — सरकारी अपडेट",
-    "originalTitle": "Both Houses of Parliament adjourned sine die, Winter Session concludes",
-    "sourceLanguage": "en",
-    "summaryEn": "Both Houses of Parliament adjourned sine die. The Lok Sabha has been adjourned sine die, bringing the Winter Session of Parliament, which began on the 21st of this month, to a close. In his valedictory remarks, Lok Sabha Speaker Om Birla said that eight Bills…",
-    "summaryHi": "भारत सरकार (Prasar Bharati — News On AIR (All India Radio)) ने एक आधिकारिक प्रेस विज्ञप्ति जारी की है: \"Both Houses of Parliament adjourned sine die, Winter Session concludes — सरकारी अपडेट\"। पूरी जानकारी, पात्रता और निर्देशों के लिए आधिकारिक स्रोत (newsonair.gov.in) पर अवश्य जांच करें।",
-    "excerptEn": "Both Houses of Parliament adjourned sine die. The Lok Sabha has been adjourned sine die, bringing the Winter Session of Parliament, which began on the 21st of this month, to a close. In his valedictory remarks, Lok Sabha Speaker Om Birla said that eight Bills were introduced and seven Bills were passed by the House during the session.",
-    "organization": "Prasar Bharati — News On AIR (All India Radio)",
-    "sourceName": "News On AIR — Prasar Bharati (Official)",
-    "sourceUrl": "https://newsonair.gov.in/both-houses-of-parliament-adjourned-sine-die-winter-session-concludes/",
-    "publishedAt": "2026-12-30",
-    "importantInfo": [
-      {
-        "labelEn": "Broadcaster",
-        "labelHi": "प्रसारक",
-        "value": "All India Radio / Prasar Bharati — News On AIR"
-      }
-    ],
-    "isPdf": false,
-    "fetchedAt": "2026-12-30T14:54:02.237Z",
-    "categoryLabel": "Govt Notification",
-    "officialBodyEn": [
-      "Both Houses of Parliament adjourned sine die. The Lok Sabha has been adjourned sine die, bringing the Winter Session of Parliament, which began on the 21st of this month, to a close.",
-      "In his valedictory remarks, Lok Sabha Speaker Om Birla said that eight Bills were introduced and seven Bills were passed by the House during the session.",
-      "The Speaker referred to the extensive discussion held on 28th December under Rule 193 on ‘Ensuring Dignity, Providing Opportunities and Inclusive Development of Tribals – Towards Viksit Bharat’. He informed the House that the discussion, originally scheduled for eight hours, continued for 12 hours and 36 minutes, with 70 members participating. Mr Birla also noted that the highest-ever number of Private Members’ Bills in the history of the Lok Sabha was introduced in a single day during the session.",
-      "In his valedictory remarks, Rajya Sabha Chairman C P Radhakrishnan said that eight key Bills were passed during the Winter Session. He said the House held seven scheduled sittings, during which members engaged in meaningful discussions on important issues relating to governance, foreign policy and public welfare. He added that the House recorded a productivity of 119 per cent during the session."
     ],
     "feedId": "noa-national"
   },
@@ -410,7 +368,7 @@
       }
     ],
     "isPdf": false,
-    "fetchedAt": "2026-12-30T14:54:02.500Z",
+    "fetchedAt": "2026-12-30T15:23:38.700Z",
     "categoryLabel": "Govt Notification",
     "officialBodyEn": [
       "The camera trap has confirmed the presence of a Royal Bengal Tiger inside the Baghmundi forest range of the Adhya Hills of Purulia district of West Bengal. According to sources, this tiger has killed cattle. Earlier, locals had spotted pug marks of the tiger near Gandhudi village of the district. The camera trap, which was installed by the forest department, has confirmed the presence of the tiger. The DFO of Purulia, Anjan Guha, said authorities are taking measures so that the tiger does not do any harm to any local."
@@ -418,20 +376,20 @@
     "feedId": "noa-regional"
   },
   {
-    "id": "9e26fc9053",
-    "slug": "compensation-to-sexual-assault-survivors-should-be-released-in-phase-9e26fc",
+    "id": "f7a4b925dc",
+    "slug": "citizens-safety-must-take-precedence-over-business-interests-it-mini-f7a4b9",
     "category": "notifications",
     "extraCategories": [],
-    "titleEn": "Compensation to sexual assault survivors should be released in phases: Delhi HC",
-    "titleHi": "Compensation to sexual assault survivors should be released in phases: Delhi HC — सरकारी अपडेट",
-    "originalTitle": "Compensation to sexual assault survivors should be released in phases: Delhi HC",
+    "titleEn": "Citizens’ safety must take precedence over business interests: IT Minister Ashwini Vaishnaw",
+    "titleHi": "Citizens’ safety must take precedence over business interests: IT Minister Ashwini Vaishnaw — सरकारी अपडेट",
+    "originalTitle": "Citizens’ safety must take precedence over business interests: IT Minister Ashwini Vaishnaw",
     "sourceLanguage": "en",
-    "summaryEn": "The Delhi High Court has emphasised that compensation awarded to sexual assault survivors should be disbursed in phases to ensure timely financial assistance while safeguarding the remaining amount for their future needs and rehabilitation. A Division Bench…",
-    "summaryHi": "भारत सरकार (Prasar Bharati — News On AIR (All India Radio)) ने एक आधिकारिक प्रेस विज्ञप्ति जारी की है: \"Compensation to sexual assault survivors should be released in phases: Delhi HC — सरकारी अपडेट\"। पूरी जानकारी, पात्रता और निर्देशों के लिए आधिकारिक स्रोत (newsonair.gov.in) पर अवश्य जांच करें।",
-    "excerptEn": "The Delhi High Court has emphasised that compensation awarded to sexual assault survivors should be disbursed in phases to ensure timely financial assistance while safeguarding the remaining amount for their future needs and rehabilitation. A Division Bench of Justice Prathiba M Singh and Justice Dinesh Bhatt observed that releasing the entire compensation amount at once, particularly in cases involving minor survivors, could result in the money…",
+    "summaryEn": "Electronics and Information Technology Minister Ashwini Vaishnaw today emphasised that citizens’ safety must take precedence over business interests. The Minister made these remarks while interacting with a National Daily; he said digital platforms must…",
+    "summaryHi": "भारत सरकार (Prasar Bharati — News On AIR (All India Radio)) ने एक आधिकारिक प्रेस विज्ञप्ति जारी की है: \"Citizens’ safety must take precedence over business interests: IT Minister Ashwini Vaishnaw — सरकारी अपडेट\"। पूरी जानकारी, पात्रता और निर्देशों के लिए आधिकारिक स्रोत (newsonair.gov.in) पर अवश्य जांच करें।",
+    "excerptEn": "Electronics and Information Technology Minister Ashwini Vaishnaw today emphasised that citizens’ safety must take precedence over business interests. The Minister made these remarks while interacting with a National Daily; he said digital platforms must independently examine potentially harmful content and take responsibility for checking deepfakes. Mr Vaishnaw said public confidence in the digital ecosystem depends on the authenticity and…",
     "organization": "Prasar Bharati — News On AIR (All India Radio)",
     "sourceName": "News On AIR — Prasar Bharati (Official)",
-    "sourceUrl": "https://newsonair.gov.in/compensation-to-sexual-assault-survivors-should-be-released-in-phases-delhi-hc/",
+    "sourceUrl": "https://newsonair.gov.in/citizens-safety-must-take-precedence-over-business-interests-it-minister-ashwini-vaishnaw/",
     "publishedAt": "2026-12-30",
     "importantInfo": [
       {
@@ -441,10 +399,41 @@
       }
     ],
     "isPdf": false,
-    "fetchedAt": "2026-12-30T14:54:02.503Z",
+    "fetchedAt": "2026-12-30T15:23:38.688Z",
     "categoryLabel": "Govt Notification",
     "officialBodyEn": [
-      "The Delhi High Court has emphasised that compensation awarded to sexual assault survivors should be disbursed in phases to ensure timely financial assistance while safeguarding the remaining amount for their future needs and rehabilitation. A Division Bench of Justice Prathiba M Singh and Justice Dinesh Bhatt observed that releasing the entire compensation amount at once, particularly in cases involving minor survivors, could result in the money being used by family members instead of being spent on their welfare. The Court approved a revised mechanism for disbursement of compensation and…"
+      "Electronics and Information Technology Minister Ashwini Vaishnaw today emphasised that citizens’ safety must take precedence over business interests. The Minister made these remarks while interacting with a National Daily; he said digital platforms must independently examine potentially harmful content and take responsibility for checking deepfakes. Mr Vaishnaw said public confidence in the digital ecosystem depends on the authenticity and credibility of online information. He noted that the misuse of deepfake technology is increasingly threatening this trust through fabricated images, videos…"
+    ],
+    "feedId": "noa-national"
+  },
+  {
+    "id": "13001da1f1",
+    "slug": "cold-wave-conditions-to-prevail-over-himachal-pradesh-jammu-and-kash-13001d",
+    "category": "notifications",
+    "extraCategories": [],
+    "titleEn": "Cold wave conditions to prevail over Himachal Pradesh, Jammu and Kashmir and Ladakh till Friday; Very Dense fog condition predicted over Haryana, Chandigarh, Delhi and Punjab for tomorrow",
+    "titleHi": "Cold wave conditions to prevail over Himachal Pradesh, Jammu and Kashmir and Ladakh till Friday; Very Dense fog condition predicted over Haryana, Chandigarh, Delhi and Punjab for tomorrow — सरकारी अपडेट",
+    "originalTitle": "Cold wave conditions to prevail over Himachal Pradesh, Jammu and Kashmir and Ladakh till Friday; Very Dense fog condition predicted over Haryana, Chandigarh, Delhi and Punjab for tomorrow",
+    "sourceLanguage": "en",
+    "summaryEn": "The India Meteorological Department (IMD) has forecast cold wave conditions over Himachal Pradesh, Jammu and Kashmir and Ladakh till Friday. Orange colour warning for very dense fog conditions has also been issued for Haryana, Chandigarh, Delhi and Punjab for…",
+    "summaryHi": "भारत सरकार (Prasar Bharati — News On AIR (All India Radio)) ने एक आधिकारिक प्रेस विज्ञप्ति जारी की है: \"Cold wave conditions to prevail over Himachal Pradesh, Jammu and Kashmir and Ladakh till Friday; Very Dense fog condition…\"। पूरी जानकारी, पात्रता और निर्देशों के लिए आधिकारिक स्रोत (newsonair.gov.in) पर अवश्य जांच करें।",
+    "excerptEn": "The India Meteorological Department (IMD) has forecast cold wave conditions over Himachal Pradesh, Jammu and Kashmir and Ladakh till Friday. Orange colour warning for very dense fog conditions has also been issued for Haryana, Chandigarh, Delhi and Punjab for tomorrow, while dense Fog is likely to prevail over Himachal Pradesh, Uttarakhand, West Uttar Pradesh, Rajasthan, Jharkhand, Odisha, Sub-Himalayan West Bengal and Sikkim tomorrow. Gradual…",
+    "organization": "Prasar Bharati — News On AIR (All India Radio)",
+    "sourceName": "News On AIR — Prasar Bharati (Official)",
+    "sourceUrl": "https://newsonair.gov.in/cold-wave-conditions-to-prevail-over-himachal-pradesh-jammu-and-kashmir-and-ladakh-till-friday-very-dense-fog-condition-predicted-over-haryana-chandigarh-delhi-and-punjab-for-tomorrow/",
+    "publishedAt": "2026-12-30",
+    "importantInfo": [
+      {
+        "labelEn": "Broadcaster",
+        "labelHi": "प्रसारक",
+        "value": "All India Radio / Prasar Bharati — News On AIR"
+      }
+    ],
+    "isPdf": false,
+    "fetchedAt": "2026-12-30T15:23:38.698Z",
+    "categoryLabel": "Govt Notification",
+    "officialBodyEn": [
+      "The India Meteorological Department (IMD) has forecast cold wave conditions over Himachal Pradesh, Jammu and Kashmir and Ladakh till Friday. Orange colour warning for very dense fog conditions has also been issued for Haryana, Chandigarh, Delhi and Punjab for tomorrow, while dense Fog is likely to prevail over Himachal Pradesh, Uttarakhand, West Uttar Pradesh, Rajasthan, Jharkhand, Odisha, Sub-Himalayan West Bengal and Sikkim tomorrow. Gradual fall in minimum temperature by 3-5 degree Celsius is expected over East India till Saturday. IMD has also advised fishermen not to venture into the Arabian Sea for tomorrow."
     ],
     "feedId": "noa-regional"
   },
@@ -516,7 +505,7 @@
       }
     ],
     "isPdf": false,
-    "fetchedAt": "2026-12-30T14:54:13.536Z",
+    "fetchedAt": "2026-12-30T15:23:44.038Z",
     "categoryLabel": "Govt Notification",
     "officialBodyEn": [
       "The Department of Posts continued its transformation during 2026, strengthening its role as a nationwide provider of postal, logistics, financial and citizen-centric services. With a focus on business growth, digital modernisation, international cooperation, rural outreach and improved customer experience, the Department undertook several initiatives to expand the reach and relevance of India Post.",
@@ -556,7 +545,7 @@
       }
     ],
     "isPdf": false,
-    "fetchedAt": "2026-12-30T14:54:02.233Z",
+    "fetchedAt": "2026-12-30T15:23:38.690Z",
     "categoryLabel": "Govt Notification",
     "officialBodyEn": [
       "Deputy National Security Adviser Pavan Kapoor today assumed charge as India’s new Foreign Secretary. The 1990-batch Indian Foreign Service officer succeeds Vikram Misri, who served as the Foreign Secretary from July 2024. The Appointments Committee of the Cabinet had approved his appointment earlier this month, for a tenure of two years. The new Foreign Secretary is a career diplomat with over three and a half decades of experience in international diplomacy, foreign policy and national security. Mr Kapoor has held a wide range of senior diplomatic and government positions, including…"
@@ -592,7 +581,7 @@
       }
     ],
     "isPdf": false,
-    "fetchedAt": "2026-12-30T14:54:13.536Z",
+    "fetchedAt": "2026-12-30T15:23:44.038Z",
     "categoryLabel": "Govt Notification",
     "officialBodyEn": [
       "Reflecting on 2026, the Department of Telecommunications (DoT) marks a landmark year of structural reform and technological advancement across digital infrastructure, last-mile connectivity, citizen-centric services, and indigenous R&D. Throughout the year, surging broadband and mobile adoption—paired with some of the world's most affordable data tariffs, solidified India’s standing as a global digital leader.",
@@ -607,6 +596,37 @@
       "Optical Fibre Cable (OFC) length increased from 19.35 lakh route km (2019) to 44.23 lakh route km (as on 30.9.2026)."
     ],
     "feedId": "pib-en"
+  },
+  {
+    "id": "b799b4de62",
+    "slug": "ecl-provides-additional-10-000-assistance-to-families-of-trapped-min-b799b4",
+    "category": "notifications",
+    "extraCategories": [],
+    "titleEn": "ECL provides additional ₹10,000 assistance to families of trapped miners",
+    "titleHi": "ECL provides additional ₹10,000 assistance to families of trapped miners — सरकारी अपडेट",
+    "originalTitle": "ECL provides additional ₹10,000 assistance to families of trapped miners",
+    "sourceLanguage": "en",
+    "summaryEn": "In view of the prolonged rescue and recovery operation at Chinakuri No. 3 Underground Mine, Eastern Coalfields Limited (ECL) has extended an additional Rs 10,000 in cash as out-of-pocket financial assistance to each of the 25 families of trapped coal miners…",
+    "summaryHi": "भारत सरकार (Prasar Bharati — News On AIR (All India Radio)) ने एक आधिकारिक प्रेस विज्ञप्ति जारी की है: \"ECL provides additional ₹10,000 assistance to families of trapped miners — सरकारी अपडेट\"। पूरी जानकारी, पात्रता और निर्देशों के लिए आधिकारिक स्रोत (newsonair.gov.in) पर अवश्य जांच करें।",
+    "excerptEn": "In view of the prolonged rescue and recovery operation at Chinakuri No. 3 Underground Mine, Eastern Coalfields Limited (ECL) has extended an additional Rs 10,000 in cash as out-of-pocket financial assistance to each of the 25 families of trapped coal miners who continue to await the outcome of the operation. The families are currently waiting outside the mine premises and at hotels arranged in coordination with the district administration. ECL…",
+    "organization": "Prasar Bharati — News On AIR (All India Radio)",
+    "sourceName": "News On AIR — Prasar Bharati (Official)",
+    "sourceUrl": "https://newsonair.gov.in/ecl-provides-additional-%e2%82%b910000-assistance-to-families-of-trapped-miners/",
+    "publishedAt": "2026-12-30",
+    "importantInfo": [
+      {
+        "labelEn": "Broadcaster",
+        "labelHi": "प्रसारक",
+        "value": "All India Radio / Prasar Bharati — News On AIR"
+      }
+    ],
+    "isPdf": false,
+    "fetchedAt": "2026-12-30T15:23:38.699Z",
+    "categoryLabel": "Govt Notification",
+    "officialBodyEn": [
+      "In view of the prolonged rescue and recovery operation at Chinakuri No. 3 Underground Mine, Eastern Coalfields Limited (ECL) has extended an additional Rs 10,000 in cash as out-of-pocket financial assistance to each of the 25 families of trapped coal miners who continue to await the outcome of the operation. The families are currently waiting outside the mine premises and at hotels arranged in coordination with the district administration. ECL had earlier provided Rs 10,000 as immediate out-of-pocket assistance to the affected families. The additional assistance aims to support them during…"
+    ],
+    "feedId": "noa-regional"
   },
   {
     "id": "455763415a",
@@ -677,10 +697,41 @@
       }
     ],
     "isPdf": false,
-    "fetchedAt": "2026-12-30T14:54:02.236Z",
+    "fetchedAt": "2026-12-30T15:23:38.692Z",
     "categoryLabel": "Govt Notification",
     "officialBodyEn": [
       "The Government has clarified that reports circulating in sections of the media and on social media regarding a hike in domestic LPG cylinder prices are misleading. The Ministry of Petroleum and Natural Gas said that there has been no increase in the prices of domestic LPG cylinders. It has urged media organisations and social media users to verify information before sharing it to avoid unnecessary confusion among citizens. The Ministry also advised people to rely on official sources and refrain from sharing unverified reports."
+    ],
+    "feedId": "noa-national"
+  },
+  {
+    "id": "cee4dc98b6",
+    "slug": "government-introduces-new-standard-to-strengthen-traceability-of-mil-cee4dc",
+    "category": "notifications",
+    "extraCategories": [],
+    "titleEn": "Government introduces new standard to strengthen traceability of milk and milk products from farm to consumer",
+    "titleHi": "Government introduces new standard to strengthen traceability of milk and milk products from farm to consumer — सरकारी अपडेट",
+    "originalTitle": "Government introduces new standard to strengthen traceability of milk and milk products from farm to consumer",
+    "sourceLanguage": "en",
+    "summaryEn": "The Bureau of Indian Standards (BIS) has introduced the new standard IS 20328:2026 to strengthen farm-to-fork traceability in milk and milk products. The New Indian Standard establishes a systematic framework to track milk and milk products from collection…",
+    "summaryHi": "भारत सरकार (Prasar Bharati — News On AIR (All India Radio)) ने एक आधिकारिक प्रेस विज्ञप्ति जारी की है: \"Government introduces new standard to strengthen traceability of milk and milk products from farm to consumer — सरकारी अपडेट\"। पूरी जानकारी, पात्रता और निर्देशों के लिए आधिकारिक स्रोत (newsonair.gov.in) पर अवश्य जांच करें।",
+    "excerptEn": "The Bureau of Indian Standards (BIS) has introduced the new standard IS 20328:2026 to strengthen farm-to-fork traceability in milk and milk products. The New Indian Standard establishes a systematic framework to track milk and milk products from collection and processing to retail distribution, strengthening food safety, transparency and consumer confidence. The New Indian Standard aims to strengthen traceability across the dairy supply chain…",
+    "organization": "Prasar Bharati — News On AIR (All India Radio)",
+    "sourceName": "News On AIR — Prasar Bharati (Official)",
+    "sourceUrl": "https://newsonair.gov.in/government-introduces-new-standard-to-strengthen-traceability-of-milk-and-milk-products-from-farm-to-consumer/",
+    "publishedAt": "2026-12-30",
+    "importantInfo": [
+      {
+        "labelEn": "Broadcaster",
+        "labelHi": "प्रसारक",
+        "value": "All India Radio / Prasar Bharati — News On AIR"
+      }
+    ],
+    "isPdf": false,
+    "fetchedAt": "2026-12-30T15:23:38.687Z",
+    "categoryLabel": "Govt Notification",
+    "officialBodyEn": [
+      "The Bureau of Indian Standards (BIS) has introduced the new standard IS 20328:2026 to strengthen farm-to-fork traceability in milk and milk products. The New Indian Standard establishes a systematic framework to track milk and milk products from collection and processing to retail distribution, strengthening food safety, transparency and consumer confidence. The New Indian Standard aims to strengthen traceability across the dairy supply chain and enable quicker identification and withdrawal of affected batches in case of food safety concerns or product recalls. The Ministry of Consumer…"
     ],
     "feedId": "noa-national"
   },
@@ -713,7 +764,7 @@
       }
     ],
     "isPdf": false,
-    "fetchedAt": "2026-12-30T14:54:13.536Z",
+    "fetchedAt": "2026-12-30T15:23:44.038Z",
     "categoryLabel": "Govt Notification",
     "officialBodyEn": [
       "The Government of India and the Asian Development Bank (ADB) on 28th December 2026 signed a $139.546 million loan to improve urban service delivery and municipal governance in Puducherry.",
@@ -724,6 +775,38 @@
       "The project will also strengthen the municipal government’s institutional capacity and financial sustainability by implementing more efficient revenue collection measures, financial management system upgrades, a digital municipal service management platform, and integrated planning for water security and inclusive sanitation."
     ],
     "feedId": "pib-en"
+  },
+  {
+    "id": "c85bb46536",
+    "slug": "government-of-india-and-adb-sign-loan-agreement-worth-139-546-millio-c85bb4",
+    "category": "notifications",
+    "extraCategories": [],
+    "titleEn": "Government of India and ADB sign loan agreement worth 139.546 million US dollars",
+    "titleHi": "Government of India and ADB sign loan agreement worth 139.546 million US dollars — सरकारी अपडेट",
+    "originalTitle": "Government of India and ADB sign loan agreement worth 139.546 million US dollars",
+    "sourceLanguage": "en",
+    "summaryEn": "The Government of India and the Asian Development Bank ADB have signed a loan agreement worth 139.546 million US dollars to improve urban service delivery and municipal governance in Puducherry. The Ministry of Finance said that the Puducherry Integrated…",
+    "summaryHi": "भारत सरकार (Prasar Bharati — News On AIR (All India Radio)) ने एक आधिकारिक प्रेस विज्ञप्ति जारी की है: \"Government of India and ADB sign loan agreement worth 139.546 million US dollars — सरकारी अपडेट\"। पूरी जानकारी, पात्रता और निर्देशों के लिए आधिकारिक स्रोत (newsonair.gov.in) पर अवश्य जांच करें।",
+    "excerptEn": "The Government of India and the Asian Development Bank ADB have signed a loan agreement worth 139.546 million US dollars to improve urban service delivery and municipal governance in Puducherry. The Ministry of Finance said that the Puducherry Integrated Urban Livability Improvement Project will strengthen resilient water supply and sanitation services, modernise urban public spaces and enhance municipal finances and institutional capacity. The…",
+    "organization": "Prasar Bharati — News On AIR (All India Radio)",
+    "sourceName": "News On AIR — Prasar Bharati (Official)",
+    "sourceUrl": "https://newsonair.gov.in/government-of-india-and-adb-sign-loan-agreement-worth-139-546-million-us-dollars/",
+    "publishedAt": "2026-12-30",
+    "importantInfo": [
+      {
+        "labelEn": "Broadcaster",
+        "labelHi": "प्रसारक",
+        "value": "All India Radio / Prasar Bharati — News On AIR"
+      }
+    ],
+    "isPdf": false,
+    "fetchedAt": "2026-12-30T15:23:38.699Z",
+    "categoryLabel": "Govt Notification",
+    "officialBodyEn": [
+      "The Government of India and the Asian Development Bank ADB have signed a loan agreement worth 139.546 million US dollars to improve urban service delivery and municipal governance in Puducherry. The Ministry of Finance said that the Puducherry Integrated Urban Livability Improvement Project will strengthen resilient water supply and sanitation services, modernise urban public spaces and enhance municipal finances and institutional capacity.",
+      "The project will include the construction of an underground sewer network, rehabilitation of parts of the existing sewer network and the establishment of a new sewage treatment plant with a capacity of 50 million litres per day. The project will also strengthen municipal governance and financial sustainability through improved revenue collection measures, upgraded financial management systems and a digital municipal service management platform. It will further promote integrated planning for water security and inclusive sanitation."
+    ],
+    "feedId": "noa-regional"
   },
   {
     "id": "96deb60828",
@@ -794,7 +877,7 @@
       }
     ],
     "isPdf": false,
-    "fetchedAt": "2026-12-30T14:54:02.501Z",
+    "fetchedAt": "2026-12-30T15:23:38.700Z",
     "categoryLabel": "Govt Notification",
     "officialBodyEn": [
       "Union Minister of State for Home Affairs Nityanand Rai has said that the Government has taken various measures to strengthen surveillance and curb trafficking of synthetic drugs across the country, particularly along international borders and coastal areas. In a written reply to a question in the Rajya Sabha today, the Minister said that dedicated Anti-Narcotics Task Forces (ANTFs) have been constituted in all States and UTs to strengthen intelligence gathering, enforcement and inter-agency coordination.",
@@ -827,7 +910,7 @@
       }
     ],
     "isPdf": false,
-    "fetchedAt": "2026-12-30T14:54:02.232Z",
+    "fetchedAt": "2026-12-30T15:23:38.689Z",
     "categoryLabel": "Govt Notification",
     "officialBodyEn": [
       "India and Egypt today discussed ways to enhance cooperation in cultural, academic and technological fields. The discussions took place during a meeting in Cairo between India’s Ambassador to Egypt Suresh K Reddy and Egypt-India Friendship Association President Mohamed Higazy, its members and university professors. In a social media post, Indian Embassy in Egypt said, the meeting featured fruitful discussions and inspiring ideas, reflecting a shared enthusiasm for fostering stronger connections and deepening the bonds of friendship between the two nations. The meeting also explored new…"
@@ -858,7 +941,7 @@
       }
     ],
     "isPdf": false,
-    "fetchedAt": "2026-12-30T14:54:02.503Z",
+    "fetchedAt": "2026-12-30T15:23:38.702Z",
     "categoryLabel": "Govt Notification",
     "officialBodyEn": [
       "Union Agriculture and Farmers’ Welfare Minister Shivraj Singh Chouhan today stated that Indian farmers’ interests are fully protected in the recently concluded free trade agreements, including the agreement with the United States. He said that no concessions have been made for imports of agricultural products produced in abundance in India. The Minister was addressing a press conference in New Delhi. Mr Chouhan said that to help farmers benefit from new international markets, the government will use the database of more than 10 crore PM-KISAN beneficiaries.",
@@ -915,39 +998,6 @@
     "feedId": "pib-en"
   },
   {
-    "id": "8431db08cd",
-    "slug": "it-minister-ashwini-vaishnaw-says-digital-services-in-india-must-com-8431db",
-    "category": "notifications",
-    "extraCategories": [],
-    "titleEn": "IT Minister Ashwini Vaishnaw says digital services in India must comply with Indian laws",
-    "titleHi": "IT Minister Ashwini Vaishnaw says digital services in India must comply with Indian laws — सरकारी अपडेट",
-    "originalTitle": "IT Minister Ashwini Vaishnaw says digital services in India must comply with Indian laws",
-    "sourceLanguage": "en",
-    "summaryEn": "Electronics and IT Minister Ashwini Vaishnaw has emphasised that all digital services operating in India must abide by the laws of the country. The Minister said this in an interview with an English newspaper. He said that as digital services increasingly…",
-    "summaryHi": "भारत सरकार (Prasar Bharati — News On AIR (All India Radio)) ने एक आधिकारिक प्रेस विज्ञप्ति जारी की है: \"IT Minister Ashwini Vaishnaw says digital services in India must comply with Indian laws — सरकारी अपडेट\"। पूरी जानकारी, पात्रता और निर्देशों के लिए आधिकारिक स्रोत (newsonair.gov.in) पर अवश्य जांच करें।",
-    "excerptEn": "Electronics and IT Minister Ashwini Vaishnaw has emphasised that all digital services operating in India must abide by the laws of the country. The Minister said this in an interview with an English newspaper. He said that as digital services increasingly operate across geographical boundaries, ensuring compliance with Indian laws has become an important aspect of online safety and accountability. Mr Vaishnaw noted that while online platforms…",
-    "organization": "Prasar Bharati — News On AIR (All India Radio)",
-    "sourceName": "News On AIR — Prasar Bharati (Official)",
-    "sourceUrl": "https://newsonair.gov.in/it-minister-ashwini-vaishnaw-says-digital-services-in-india-must-comply-with-indian-laws/",
-    "publishedAt": "2026-12-30",
-    "importantInfo": [
-      {
-        "labelEn": "Broadcaster",
-        "labelHi": "प्रसारक",
-        "value": "All India Radio / Prasar Bharati — News On AIR"
-      }
-    ],
-    "isPdf": false,
-    "fetchedAt": "2026-12-30T14:54:02.236Z",
-    "categoryLabel": "Govt Notification",
-    "officialBodyEn": [
-      "Electronics and IT Minister Ashwini Vaishnaw has emphasised that all digital services operating in India must abide by the laws of the country. The Minister said this in an interview with an English newspaper. He said that as digital services increasingly operate across geographical boundaries, ensuring compliance with Indian laws has become an important aspect of online safety and accountability. Mr Vaishnaw noted that while online platforms and digital tools offer significant convenience to citizens, they must also operate within the legal framework of the country where their services are provided.",
-      "He further emphasised that service providers must fulfill their responsibilities and warned that failure to do so will invite consequences.",
-      "In an interview with a private news agency, Mr Vaishnaw said that human beings must remain more important than bots. He said that the misuse of automated programmes, or bots, to manipulate online activity poses a growing concern for citizens and the digital ecosystem. The Minister said that coordinated bot networks can create artificial public opinion, amplify hate speech and spread false information, potentially aggravating social tensions and affecting public safety. Mr Vaishnaw noted that the consultation paper on online safety in India has identified the harmful use of bots as an emerging online threat."
-    ],
-    "feedId": "noa-national"
-  },
-  {
     "id": "c19e3cd2d5",
     "slug": "jan-shikshan-sansthans-c19e3c",
     "category": "notifications",
@@ -990,6 +1040,37 @@
     "feedId": "pib-en"
   },
   {
+    "id": "c4660bb31c",
+    "slug": "maharashtra-cm-devendra-fadnavis-directs-officials-to-activate-cmrf-c4660b",
+    "category": "notifications",
+    "extraCategories": [],
+    "titleEn": "Maharashtra CM Devendra Fadnavis directs officials to activate CMRF cells across 316 drought-affected talukas",
+    "titleHi": "Maharashtra CM Devendra Fadnavis directs officials to activate CMRF cells across 316 drought-affected talukas — सरकारी अपडेट",
+    "originalTitle": "Maharashtra CM Devendra Fadnavis directs officials to activate CMRF cells across 316 drought-affected talukas",
+    "sourceLanguage": "en",
+    "summaryEn": "Maharashtra Chief Minister Devendra Fadnavis has directed officials to immediately activate Chief Minister’s Relief Fund (CMRF) cells at the taluka level across 316 drought-affected talukas, covering 34,562 villages, to improve access to healthcare services.…",
+    "summaryHi": "भारत सरकार (Prasar Bharati — News On AIR (All India Radio)) ने एक आधिकारिक प्रेस विज्ञप्ति जारी की है: \"Maharashtra CM Devendra Fadnavis directs officials to activate CMRF cells across 316 drought-affected talukas — सरकारी अपडेट\"। पूरी जानकारी, पात्रता और निर्देशों के लिए आधिकारिक स्रोत (newsonair.gov.in) पर अवश्य जांच करें।",
+    "excerptEn": "Maharashtra Chief Minister Devendra Fadnavis has directed officials to immediately activate Chief Minister’s Relief Fund (CMRF) cells at the taluka level across 316 drought-affected talukas, covering 34,562 villages, to improve access to healthcare services. At a review meeting held at his official residence today, Mr Fadnavis stressed the need to ensure that treatment and healthcare facilities, particularly for heatstroke and illnesses caused…",
+    "organization": "Prasar Bharati — News On AIR (All India Radio)",
+    "sourceName": "News On AIR — Prasar Bharati (Official)",
+    "sourceUrl": "https://newsonair.gov.in/maharashtra-cm-devendra-fadnavis-directs-officials-to-activate-cmrf-cells-across-316-drought-affected-talukas/",
+    "publishedAt": "2026-12-30",
+    "importantInfo": [
+      {
+        "labelEn": "Broadcaster",
+        "labelHi": "प्रसारक",
+        "value": "All India Radio / Prasar Bharati — News On AIR"
+      }
+    ],
+    "isPdf": false,
+    "fetchedAt": "2026-12-30T15:23:38.700Z",
+    "categoryLabel": "Govt Notification",
+    "officialBodyEn": [
+      "Maharashtra Chief Minister Devendra Fadnavis has directed officials to immediately activate Chief Minister’s Relief Fund (CMRF) cells at the taluka level across 316 drought-affected talukas, covering 34,562 villages, to improve access to healthcare services. At a review meeting held at his official residence today, Mr Fadnavis stressed the need to ensure that treatment and healthcare facilities, particularly for heatstroke and illnesses caused by changing weather conditions, reach people in rural and remote areas."
+    ],
+    "feedId": "noa-regional"
+  },
+  {
     "id": "4071a751c6",
     "slug": "morth-sms-4071a7",
     "category": "notifications",
@@ -1018,7 +1099,7 @@
       }
     ],
     "isPdf": false,
-    "fetchedAt": "2026-12-30T14:54:13.492Z",
+    "fetchedAt": "2026-12-30T15:23:43.755Z",
     "categoryLabel": "Govt Notification",
     "officialBodyHi": [
       "सड़क परिवहन एवं राजमार्ग मंत्रालय (MoRTH) ने नागरिकों को सलाह दी है कि वे मंत्रालय या परिवहन विभाग का रूप दिखाकर भेजे जा रहे फर्जी SMS से सावधान रहें। इन संदेशों में नकली या छोटे (शॉर्ट) URL के जरिए ट्रैफिक चालान भरने की माँग की जाती है। संदेश में दावा होता है कि प्राप्तकर्ता ने ट्रैफिक नियम तोड़ा है, और जल्दबाजी पैदा करने तथा तुरंत भुगतान कराने के लिए धमकाने वाली भाषा इस्तेमाल की जाती है।",
@@ -1033,37 +1114,6 @@
       "अनचाहे लिंक और QR कोड से बचें: आधिकारिक वेब पता सीधे ब्राउज़र में टाइप करें।"
     ],
     "feedId": "pib-hi"
-  },
-  {
-    "id": "f34a72fe85",
-    "slug": "mumbai-police-forms-dedicated-squads-to-curb-drug-related-offences-a-f34a72",
-    "category": "notifications",
-    "extraCategories": [],
-    "titleEn": "Mumbai Police forms dedicated squads to curb drug-related offences ahead of New Year",
-    "titleHi": "Mumbai Police forms dedicated squads to curb drug-related offences ahead of New Year — सरकारी अपडेट",
-    "originalTitle": "Mumbai Police forms dedicated squads to curb drug-related offences ahead of New Year",
-    "sourceLanguage": "en",
-    "summaryEn": "Mumbai Police’s Anti-Narcotics Cell (ANC) has formed dedicated squads across its five units to crack down on drug peddling and possession cases ahead of New Year celebrations on December 30 and 31, DCP Pournima Chougule Shringi said. The ANC has identified…",
-    "summaryHi": "भारत सरकार (Prasar Bharati — News On AIR (All India Radio)) ने एक आधिकारिक प्रेस विज्ञप्ति जारी की है: \"Mumbai Police forms dedicated squads to curb drug-related offences ahead of New Year — सरकारी अपडेट\"। पूरी जानकारी, पात्रता और निर्देशों के लिए आधिकारिक स्रोत (newsonair.gov.in) पर अवश्य जांच करें।",
-    "excerptEn": "Mumbai Police’s Anti-Narcotics Cell (ANC) has formed dedicated squads across its five units to crack down on drug peddling and possession cases ahead of New Year celebrations on December 30 and 31, DCP Pournima Chougule Shringi said. The ANC has identified around 30 party locations where male and female officers will conduct decoy operations in plain clothes. She said vans of the cell will also patrol 15 to 20 locations across the city. Ms…",
-    "organization": "Prasar Bharati — News On AIR (All India Radio)",
-    "sourceName": "News On AIR — Prasar Bharati (Official)",
-    "sourceUrl": "https://newsonair.gov.in/mumbai-police-forms-dedicated-squads-to-curb-drug-related-offences-ahead-of-new-year/",
-    "publishedAt": "2026-12-30",
-    "importantInfo": [
-      {
-        "labelEn": "Broadcaster",
-        "labelHi": "प्रसारक",
-        "value": "All India Radio / Prasar Bharati — News On AIR"
-      }
-    ],
-    "isPdf": false,
-    "fetchedAt": "2026-12-30T14:54:02.503Z",
-    "categoryLabel": "Govt Notification",
-    "officialBodyEn": [
-      "Mumbai Police’s Anti-Narcotics Cell (ANC) has formed dedicated squads across its five units to crack down on drug peddling and possession cases ahead of New Year celebrations on December 30 and 31, DCP Pournima Chougule Shringi said. The ANC has identified around 30 party locations where male and female officers will conduct decoy operations in plain clothes. She said vans of the cell will also patrol 15 to 20 locations across the city. Ms Shringi said that to decode new code words created daily to mislead police agencies, the cell is monitoring social media and using AI tools. She urged…"
-    ],
-    "feedId": "noa-regional"
   },
   {
     "id": "eb4efe5c67",
@@ -1094,7 +1144,7 @@
       }
     ],
     "isPdf": false,
-    "fetchedAt": "2026-12-30T14:54:13.536Z",
+    "fetchedAt": "2026-12-30T15:23:44.038Z",
     "categoryLabel": "Govt Notification",
     "officialBodyEn": [
       "The National Biodiversity Authority has achieved a significant milestone by crossing Rs. 250 crore in cumulative disbursement under the Access and Benefit-Sharing (ABS) mechanism across the country. With the latest disbursement of Rs. 6 crore, the cumulative ABS amount disbursed has reached Rs. 250.08 crore, while the total ABS amount realised by the Authority stands at Rs. 278 crore.",
@@ -1134,7 +1184,7 @@
       }
     ],
     "isPdf": false,
-    "fetchedAt": "2026-12-30T14:54:02.235Z",
+    "fetchedAt": "2026-12-30T15:23:38.691Z",
     "categoryLabel": "Govt Notification",
     "officialBodyEn": [
       "National Highways Authority of India (NHAI) has successfully launched Multi-Lane Free Flow (MLFF) based tolling system at the Badarpur Toll Plaza on Delhi-Agra section of National Highway-44 at the Delhi- Haryana border. This is the 10th MLFF enabled toll plaza launched in the country. Road Trasnport and Highways Ministry said that the MLFF system introduces barrier-less tolling, enabling vehicles traveling between Delhi and Faridabad to pass through toll location without stopping. It said that NHAI has successfully rolled out MLFF based tolling system at nine other locations in the country.",
@@ -1171,7 +1221,7 @@
       }
     ],
     "isPdf": false,
-    "fetchedAt": "2026-12-30T14:54:13.536Z",
+    "fetchedAt": "2026-12-30T15:23:44.038Z",
     "categoryLabel": "Govt Notification",
     "officialBodyEn": [
       "In a significant step towards strengthening the availability of experienced faculty and enhancing the quality of medical education across the country, the National Medical Commission (NMC) has proposed increasing the upper age limit for medical faculty in medical institutions from 70 to 75 years.",
@@ -1213,7 +1263,7 @@
       }
     ],
     "isPdf": false,
-    "fetchedAt": "2026-12-30T14:54:13.536Z",
+    "fetchedAt": "2026-12-30T15:23:44.038Z",
     "categoryLabel": "Govt Notification",
     "officialBodyEn": [
       "Education is in the Concurrent List of the Constitution and most of the Government schools are under the administration of the State Government and its bodies. Bridging gender and social category gaps at all levels of school education is one of the major objectives of Samagra Shiksha. The scheme has been aligned with National Education Policy, 2020 with the aim to ensure that all children have access to qualitative and holistic education with an equitable and inclusive classroom environment which should take care of their diverse background, multilingual needs, different academic abilities and make them active participants in the learning process.",
@@ -1258,7 +1308,7 @@
       }
     ],
     "isPdf": false,
-    "fetchedAt": "2026-12-30T14:54:13.537Z",
+    "fetchedAt": "2026-12-30T15:23:44.038Z",
     "categoryLabel": "Govt Notification",
     "officialBodyEn": [
       "The State/UT-wise details of single-teacher schools and enrolment therein, as per UDISE+ 2025-26, are placed at Annexure-I.",
@@ -1298,7 +1348,7 @@
       }
     ],
     "isPdf": false,
-    "fetchedAt": "2026-12-30T14:54:02.237Z",
+    "fetchedAt": "2026-12-30T15:23:38.693Z",
     "categoryLabel": "Govt Notification",
     "officialBodyEn": [
       "Parliamentary Affairs Minister Kiren Rijiju has described the Winter Session of Parliament as highly productive and beneficial for the country.",
@@ -1307,37 +1357,6 @@
       "The Minister further accused the Congress of disregarding constitutional institutions. He said that institutions such as the judiciary, the Election Commission and Parliament had been established under the Constitution to ensure the proper functioning of the country."
     ],
     "feedId": "noa-national"
-  },
-  {
-    "id": "bdc79c11d6",
-    "slug": "pm-surya-ghar-pm-kusum-and-biogas-projects-are-demand-driven-renewab-bdc79c",
-    "category": "notifications",
-    "extraCategories": [],
-    "titleEn": "PM Surya Ghar, PM-KUSUM and biogas projects are demand-driven: Renewable Energy Minister Pralhad Joshi",
-    "titleHi": "PM Surya Ghar, PM-KUSUM and biogas projects are demand-driven: Renewable Energy Minister Pralhad Joshi — सरकारी अपडेट",
-    "originalTitle": "PM Surya Ghar, PM-KUSUM and biogas projects are demand-driven: Renewable Energy Minister Pralhad Joshi",
-    "sourceLanguage": "en",
-    "summaryEn": "Minister for New and Renewable Energy Pralhad Joshi today informed that PM Surya Ghar, PM-KUSUM and biogas projects are demand-driven and implemented based on the requirements of states, beneficiaries and farmers. Replying to supplementaries in the Lok Sabha…",
-    "summaryHi": "भारत सरकार (Prasar Bharati — News On AIR (All India Radio)) ने एक आधिकारिक प्रेस विज्ञप्ति जारी की है: \"PM Surya Ghar, PM-KUSUM and biogas projects are demand-driven: Renewable Energy Minister Pralhad Joshi — सरकारी अपडेट\"। पूरी जानकारी, पात्रता और निर्देशों के लिए आधिकारिक स्रोत (newsonair.gov.in) पर अवश्य जांच करें।",
-    "excerptEn": "Minister for New and Renewable Energy Pralhad Joshi today informed that PM Surya Ghar, PM-KUSUM and biogas projects are demand-driven and implemented based on the requirements of states, beneficiaries and farmers. Replying to supplementaries in the Lok Sabha today, Mr Joshi said nearly 55 per cent of the Central Financial Assistance CFA has been released across the country, and it includes schemes related to biogas and PM-KUSUM. He said the…",
-    "organization": "Prasar Bharati — News On AIR (All India Radio)",
-    "sourceName": "News On AIR — Prasar Bharati (Official)",
-    "sourceUrl": "https://newsonair.gov.in/pm-surya-ghar-pm-kusum-and-biogas-projects-are-demand-driven-renewable-energy-minister-pralhad-joshi/",
-    "publishedAt": "2026-12-30",
-    "importantInfo": [
-      {
-        "labelEn": "Broadcaster",
-        "labelHi": "प्रसारक",
-        "value": "All India Radio / Prasar Bharati — News On AIR"
-      }
-    ],
-    "isPdf": false,
-    "fetchedAt": "2026-12-30T14:54:02.504Z",
-    "categoryLabel": "Govt Notification",
-    "officialBodyEn": [
-      "Minister for New and Renewable Energy Pralhad Joshi today informed that PM Surya Ghar, PM-KUSUM and biogas projects are demand-driven and implemented based on the requirements of states, beneficiaries and farmers. Replying to supplementaries in the Lok Sabha today, Mr Joshi said nearly 55 per cent of the Central Financial Assistance CFA has been released across the country, and it includes schemes related to biogas and PM-KUSUM. He said the PM-KUSUM scheme was scheduled to continue until March 31. Mr Joshi said, although the scheme period has ended, projects already sanctioned under it are…"
-    ],
-    "feedId": "noa-regional"
   },
   {
     "id": "d8f5f0316d",
@@ -1363,7 +1382,7 @@
       }
     ],
     "isPdf": false,
-    "fetchedAt": "2026-12-30T14:54:02.502Z",
+    "fetchedAt": "2026-12-30T15:23:38.701Z",
     "categoryLabel": "Govt Notification",
     "officialBodyEn": [
       "Chief Election Commissioner of India, Gyanesh Kumar has assured the people of Punjab of free, fair and peaceful conduct of upcoming Assembly Elections in the state. Addressing a press conference in Chandigarh today after two-days review meeting with all the agencies involved in the election process, he assured that, keeping in view of Punjab as a border state, all precautions will be taken for violence free and fair elections without any inducements. He called upon the voters to use their right to vote without any fear. Mr Gyanesh said that after the Model Code of Conduct (MCC) comes into…"
@@ -1394,7 +1413,7 @@
       }
     ],
     "isPdf": false,
-    "fetchedAt": "2026-12-30T14:54:02.235Z",
+    "fetchedAt": "2026-12-30T15:23:38.692Z",
     "categoryLabel": "Govt Notification",
     "officialBodyEn": [
       "The Reserve Bank of India (RBI), in its December 2026 edition of the Financial Stability Report (FSR), has said that the Indian financial system remains resilient despite global economic uncertainties, geopolitical tensions and emerging cyber and artificial intelligence (AI)-related risks. Releasing the report today, the RBI said India’s strong macroeconomic fundamentals, healthy corporate balance sheets, well-capitalised banking system and prudent policies have helped the economy withstand global challenges. The report noted that banks and non-banking financial institutions continue to…"
@@ -1402,20 +1421,20 @@
     "feedId": "noa-national"
   },
   {
-    "id": "166609770d",
-    "slug": "tripura-cm-manik-saha-announces-3-increase-in-da-and-dr-hike-for-pen-166609",
+    "id": "8bb0c9cc17",
+    "slug": "union-minister-ashwini-vaishnaw-stresses-compliance-with-indian-laws-8bb0c9",
     "category": "notifications",
     "extraCategories": [],
-    "titleEn": "Tripura CM Manik Saha announces 3% increase in DA and DR hike for pensioners",
-    "titleHi": "Tripura CM Manik Saha announces 3% increase in DA and DR hike for pensioners — सरकारी अपडेट",
-    "originalTitle": "Tripura CM Manik Saha announces 3% increase in DA and DR hike for pensioners",
+    "titleEn": "Union Minister Ashwini Vaishnaw stresses compliance with Indian laws is must for all digital services to ensure online safety and accountability",
+    "titleHi": "Union Minister Ashwini Vaishnaw stresses compliance with Indian laws is must for all digital services to ensure online safety and accountability — सरकारी अपडेट",
+    "originalTitle": "Union Minister Ashwini Vaishnaw stresses compliance with Indian laws is must for all digital services to ensure online safety and accountability",
     "sourceLanguage": "en",
-    "summaryEn": "Tripura Chief Minister Dr. Manik Saha today announced a three per cent increase in Dearness Allowance (DA) for state government employees and Dearness Relief (DR) for pensioners during a press conference at the State Secretariat. Following the decision taken…",
-    "summaryHi": "भारत सरकार (Prasar Bharati — News On AIR (All India Radio)) ने एक आधिकारिक प्रेस विज्ञप्ति जारी की है: \"Tripura CM Manik Saha announces 3% increase in DA and DR hike for pensioners — सरकारी अपडेट\"। पूरी जानकारी, पात्रता और निर्देशों के लिए आधिकारिक स्रोत (newsonair.gov.in) पर अवश्य जांच करें।",
-    "excerptEn": "Tripura Chief Minister Dr. Manik Saha today announced a three per cent increase in Dearness Allowance (DA) for state government employees and Dearness Relief (DR) for pensioners during a press conference at the State Secretariat. Following the decision taken at the state Cabinet meeting, employees and pensioners will now receive DA and DR at the rate of 47%, effective from January 1, 2027. According to the Finance Department, the additional…",
+    "summaryEn": "Electronics and IT Minister Ashwini Vaishnaw has emphasised that all digital services operating in India must abide by the laws of the country. The Minister said this in an interview with an English newspaper. He said that as digital services increasingly…",
+    "summaryHi": "भारत सरकार (Prasar Bharati — News On AIR (All India Radio)) ने एक आधिकारिक प्रेस विज्ञप्ति जारी की है: \"Union Minister Ashwini Vaishnaw stresses compliance with Indian laws is must for all digital services to ensure online safety and…\"। पूरी जानकारी, पात्रता और निर्देशों के लिए आधिकारिक स्रोत (newsonair.gov.in) पर अवश्य जांच करें।",
+    "excerptEn": "Electronics and IT Minister Ashwini Vaishnaw has emphasised that all digital services operating in India must abide by the laws of the country. The Minister said this in an interview with an English newspaper. He said that as digital services increasingly operate across geographical boundaries, ensuring compliance with Indian laws has become an important aspect of online safety and accountability. Mr Vaishnaw noted that while online platforms…",
     "organization": "Prasar Bharati — News On AIR (All India Radio)",
     "sourceName": "News On AIR — Prasar Bharati (Official)",
-    "sourceUrl": "https://newsonair.gov.in/tripura-cm-manik-saha-announces-3-increase-in-da-and-dr-hike-for-pensioners/",
+    "sourceUrl": "https://newsonair.gov.in/union-minister-ashwini-vaishnaw-stresses-compliance-with-indian-laws-is-must-for-all-digital-services-to-ensure-online-safety-and-accountability/",
     "publishedAt": "2026-12-30",
     "importantInfo": [
       {
@@ -1425,12 +1444,14 @@
       }
     ],
     "isPdf": false,
-    "fetchedAt": "2026-12-30T14:54:02.504Z",
+    "fetchedAt": "2026-12-30T15:23:38.686Z",
     "categoryLabel": "Govt Notification",
     "officialBodyEn": [
-      "Tripura Chief Minister Dr. Manik Saha today announced a three per cent increase in Dearness Allowance (DA) for state government employees and Dearness Relief (DR) for pensioners during a press conference at the State Secretariat. Following the decision taken at the state Cabinet meeting, employees and pensioners will now receive DA and DR at the rate of 47%, effective from January 1, 2027. According to the Finance Department, the additional financial burden on the state government due to this hike will be approximately 300 crore rupees. Dr. Saha also highlighted that the government has…"
+      "Electronics and IT Minister Ashwini Vaishnaw has emphasised that all digital services operating in India must abide by the laws of the country. The Minister said this in an interview with an English newspaper. He said that as digital services increasingly operate across geographical boundaries, ensuring compliance with Indian laws has become an important aspect of online safety and accountability. Mr Vaishnaw noted that while online platforms and digital tools offer significant convenience to citizens, they must also operate within the legal framework of the country where their services are provided.",
+      "He further emphasised that service providers must fulfill their responsibilities and warned that failure to do so will invite consequences.",
+      "In an interview with a private news agency, Mr Vaishnaw said that human beings must remain more important than bots. He said that the misuse of automated programmes, or bots, to manipulate online activity poses a growing concern for citizens and the digital ecosystem. The Minister said that coordinated bot networks can create artificial public opinion, amplify hate speech and spread false information, potentially aggravating social tensions and affecting public safety. Mr Vaishnaw noted that the consultation paper on online safety in India has identified the harmful use of bots as an emerging online threat."
     ],
-    "feedId": "noa-regional"
+    "feedId": "noa-national"
   },
   {
     "id": "3b5a16c810",
@@ -1461,7 +1482,7 @@
       }
     ],
     "isPdf": false,
-    "fetchedAt": "2026-12-30T14:54:13.536Z",
+    "fetchedAt": "2026-12-30T15:23:44.038Z",
     "categoryLabel": "Govt Notification",
     "officialBodyEn": [
       "The year 2026 marked a significant stride towards Gram Swaraj, with the Ministry of Panchayati Raj advancing its vision of empowered, financially stronger, digitally enabled and inclusive Panchayats. Under the leadership of Prime Minister Shri Narendra Modi, the Union Cabinet approved the Pradhan Mantri Viksit Gram Swaraj Yojana with an outlay of ₹7,395.55 crore, while the Sixteenth Finance Commission recommended grants amounting to ₹4,35,236 crore for Rural Local Bodies for the period 2026–31. SVAMITVA facilitated the preparation of about 3.48 crore property cards (as on 15 December 2026) an more than 2.42 lakh Special Gram Sabhas gave momentum to participatory planning under the People’s Plan Campaign. Through a Whole-of-Government approach, the Ministry advanced key initiatives in 2026, with major highlights given below:",
@@ -1582,7 +1603,7 @@
       }
     ],
     "isPdf": false,
-    "fetchedAt": "2026-12-30T14:54:13.492Z",
+    "fetchedAt": "2026-12-30T15:23:43.754Z",
     "categoryLabel": "Govt Notification",
     "officialBodyHi": [
       "भारतीय राष्ट्रीय राजमार्ग प्राधिकरण (एनएचएआई) ने इलेक्ट्रॉनिक टोल संग्रह प्रणाली में महत्वपूर्ण बदलाव करते हुए दिल्ली-आगरा राष्ट्रीय राजमार्ग-44 के दिल्ली-हरियाणा सीमा पर स्थित बदरपुर टोल प्लाजा पर मल्टी-लेन फ्री फ्लो (एमएलएफएफ) आधारित टोलिंग प्रणाली सफलतापूर्वक शुरू कर दी है। इसके साथ ही यह देश का 10वां एमएलएफएफ सक्षम टोल प्लाजा बन गया है। एमएलएफएफ प्रणाली के अंतर्गत बिना किसी अवरोध के टोल संग्रह की व्यवस्था शुरू की गई है। इससे दिल्ली और फरीदाबाद के बीच यात्रा करने वाले वाहन बिना रुके टोल से गुजर सकेंगे।",
@@ -1623,7 +1644,7 @@
       }
     ],
     "isPdf": false,
-    "fetchedAt": "2026-12-30T14:54:13.492Z",
+    "fetchedAt": "2026-12-30T15:23:43.754Z",
     "categoryLabel": "Govt Notification",
     "officialBodyHi": [
       "कार्यालय प्रधान नियंत्रक संचार लेखा, दिल्ली द्वारा दिनांक 30 दिसम्बर 2026 को संचार लेखा भवन, प्रसाद नगर, नई दिल्ली में हिन्दी कार्यशाला का आयोजन किया गया। कार्यशाला का उद्देश्य अधिकारियों एवं कर्मचारियों को राजभाषा हिन्दी के प्रभावी प्रयोग के प्रति जागरूक करना तथा दैनिक कार्यालयीन कार्यों में हिन्दी के उपयोग को अधिक सरल, सुगम एवं प्रोत्साहित करना था।",
@@ -1664,7 +1685,7 @@
       }
     ],
     "isPdf": false,
-    "fetchedAt": "2026-12-30T14:54:13.492Z",
+    "fetchedAt": "2026-12-30T15:23:43.754Z",
     "categoryLabel": "Govt Notification",
     "officialBodyHi": [
       "डिजिटल इकोसिस्टम में लोगों का भरोसा ऑनलाइन जानकारी की प्रमाणिकता और विश्वसनीयता पर टिका होता है। हालाँकि, डीपफेक तकनीक का गलत इस्तेमाल इस भरोसे के लिए एक बड़ी चुनौती बन गया है। इसके जरिए ऐसी बनावटी तस्वीरें, वीडियो और ऑडियो बनाए जा सकते हैं, जिनका इस्तेमाल किसी व्यक्ति की पहचान चुराने, धोखाधड़ी करने या गलत जानकारी फैलाने के लिए किया जा सकता है। इस तरह की हरकतें महिलाओं सहित कई लोगों को गंभीर नुकसान पहुँचा सकती हैं और डिजिटल संचार की विश्वसनीयता को कमजोर कर सकती हैं। जवाबदेही की जरूरत पर बल देते हुए, केंद्रीय इलेक्ट्रॉनिक्स और सूचना प्रौद्योगिकी मंत्री श्री अश्विनी वैष्णव ने कहा कि डीपफेक कंटेंट की जांच करने की जिम्मेदारी डिजिटल प्लेटफॉर्म्स को लेनी चाहिए।",
@@ -1881,7 +1902,7 @@
       }
     ],
     "isPdf": false,
-    "fetchedAt": "2026-12-30T14:54:13.492Z",
+    "fetchedAt": "2026-12-30T15:23:43.755Z",
     "categoryLabel": "Govt Notification",
     "officialBodyHi": [
       "भारत सरकार तथा विभिन्न सहकारी संस्थाओं के माध्यम से सहकारी डेयरी क्षेत्र को सुदृढ़ बनाने तथा पशुओं के स्वास्थ्य, प्रजनन एवं चारा संबंधी गुणवत्तापूर्ण डेयरी आदानों और सेवाओं तक पहुंच सुगम बनाने के उद्देश्य से कई पहल की हैं। प्रमुख पहल निम्नलिखित हैं:",
@@ -1935,6 +1956,51 @@
       "बहुउद्देशीय ग्राम डेयरी सहकारी समितियों (M-VDCS) के लिए आदर्श उपविधियों में राज्य सहकारी समिति अधिनियम के प्रावधानों के अनुसार समिति की प्रबंध समिति में महिलाओं के उचित प्रतिनिधित्व का प्रावधान किया गया है। तदनुसार, प्रबंध समिति में दो महिला सदस्यों के लिए आरक्षण का प्रावधान है। यह आरक्षण उन समितियों पर लागू होता है, जिनमें कम-से-कम पाँच महिला सदस्य हों।",
       "तेलंगाना में प्राथमिक सहकारी समितियों की जिला-वार संख्या",
       "यह जानकारी केन्द्रीय गृह एवं सहकारिता मंत्री श्री अमित शाह ने राज्य सभा में एक प्रश्न के लिखित उत्तर में दी।"
+    ],
+    "feedId": "pib-hi"
+  },
+  {
+    "id": "668fbe13a2",
+    "slug": "dilli-ensiar-men-purane-vahnon-ki-skraiping-668fbe",
+    "category": "notifications",
+    "extraCategories": [],
+    "titleEn": "दिल्ली-एनसीआर में पुराने वाहनों की स्क्रैपिंग",
+    "titleHi": "दिल्ली-एनसीआर में पुराने वाहनों की स्क्रैपिंग",
+    "originalTitle": "दिल्ली-एनसीआर में पुराने वाहनों की स्क्रैपिंग",
+    "sourceLanguage": "hi",
+    "summaryEn": "Government of India (PIB • सड़क परिवहन एवं राजमार्ग मंत्रालय) has issued an official release: \"दिल्ली-एनसीआर में पुराने वाहनों की स्क्रैपिंग\". Always verify full details, eligibility and instructions on the official source (pib.gov.in).",
+    "summaryHi": "24.12.2026 तक, दिल्ली-एनसीआर में 62 पंजीकृत वाहन स्क्रैपिंग सुविधाएं (आरवीएसएफ) और 16 स्वचालित परीक्षण स्टेशन (एटीएस) कार्यरत हैं। वित्त वर्ष 2022-23, 2023-24, 2024-25, 2025-26 और 2026-27 (14.12.2026 तक) के दौरान दिल्ली/एनसीआर स्थित पंजीकृत वाहन स्क्रैपिंग…",
+    "excerptHi": "24.12.2026 तक, दिल्ली-एनसीआर में 62 पंजीकृत वाहन स्क्रैपिंग सुविधाएं (आरवीएसएफ) और 16 स्वचालित परीक्षण स्टेशन (एटीएस) कार्यरत हैं। वित्त वर्ष 2022-23, 2023-24, 2024-25, 2025-26 और 2026-27 (14.12.2026 तक) के दौरान दिल्ली/एनसीआर स्थित पंजीकृत वाहन स्क्रैपिंग सुविधाओं (आरवीएसएफ) में कुल 2,60,692 वाहनों को स्क्रैप किया गया है। राज्य-वार और वर्ष-वार विवरण नीचे दिया गया है:- (*नोट: राजस्थान का कोई भी आरवीएसएफ एनसीआर क्षेत्र में स्थित नहीं है) मोटर वाहन (वाहन स्क्रैपिंग सुविधा का पंजीकरण और कार्य) नियम, 2021 के नियम 3(एफ) तथा केंद्रीय मोटर वाहन नियम, 1989 के नियम 174(1)(ix) के अनुसार, उपयोग-अवधि पूर्ण कर चुके वाहन (ईएलवी) वे वाहन हैं, जो निम्नलिखित श्रेणियों में आते हैं:-",
+    "organization": "PIB • सड़क परिवहन एवं राजमार्ग मंत्रालय",
+    "sourceName": "PIB (हिन्दी, Official)",
+    "sourceUrl": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2357389&lang=2&reg=48",
+    "publishedAt": "2026-12-30",
+    "importantInfo": [
+      {
+        "labelEn": "Ministry / Department",
+        "labelHi": "मंत्रालय / विभाग",
+        "value": "सड़क परिवहन एवं राजमार्ग मंत्रालय"
+      },
+      {
+        "labelEn": "Press Release ID",
+        "labelHi": "प्रेस विज्ञप्ति आईडी",
+        "value": "PRID 2357389"
+      }
+    ],
+    "isPdf": false,
+    "fetchedAt": "2026-12-30T15:23:43.754Z",
+    "categoryLabel": "Govt Notification",
+    "officialBodyHi": [
+      "24.12.2026 तक, दिल्ली-एनसीआर में 62 पंजीकृत वाहन स्क्रैपिंग सुविधाएं (आरवीएसएफ) और 16 स्वचालित परीक्षण स्टेशन (एटीएस) कार्यरत हैं।",
+      "वित्त वर्ष 2022-23, 2023-24, 2024-25, 2025-26 और 2026-27 (14.12.2026 तक) के दौरान दिल्ली/एनसीआर स्थित पंजीकृत वाहन स्क्रैपिंग सुविधाओं (आरवीएसएफ) में कुल 2,60,692 वाहनों को स्क्रैप किया गया है। राज्य-वार और वर्ष-वार विवरण नीचे दिया गया है:-",
+      "(*नोट: राजस्थान का कोई भी आरवीएसएफ एनसीआर क्षेत्र में स्थित नहीं है)",
+      "मोटर वाहन (वाहन स्क्रैपिंग सुविधा का पंजीकरण और कार्य) नियम, 2021 के नियम 3(एफ) तथा केंद्रीय मोटर वाहन नियम, 1989 के नियम 174(1)(ix) के अनुसार, उपयोग-अवधि पूर्ण कर चुके वाहन (ईएलवी) वे वाहन हैं, जो निम्नलिखित श्रेणियों में आते हैं:-",
+      "(ii) स्वचालित फिटनेस केंद्रों द्वारा अयोग्य घोषित किया गया हो,",
+      "जिनका पंजीकरण मोटर वाहन अधिनियम, 1988 के अध्याय IV के अंतर्गत अथवा किसी न्यायालय के आदेश के कारण रद्द कर दिया गया हो।",
+      "जिन्हें वैध पंजीकृत मालिक द्वारा किसी भी परिस्थिति के कारण स्वयं अपशिष्ट वाहन घोषित किया गया हो,",
+      "जिन्हें वाहन के पहली बार ‘अनुपयुक्त’घोषित किए जाने की तिथि (परीक्षण के दिन को छोड़कर) अथवा फिटनेस प्रमाणपत्र की समाप्ति की तिथि, इनमें से जो भी बाद में हो, से 180 दिनों के भीतर ‘फिट’घोषित नहीं किया गया हो।",
+      "अतः, उपर्युक्त परिभाषा के अनुसार, उपयोग-अवधि पूर्ण कर चुका कोई भी ईएलवी वैध पंजीकरण नहीं रखेगा। हालांकि, वर्तमान में दिल्ली में 27,37,214 ऐसे वाहन हैं, जिनका पंजीकरण वैध है, लेकिन उनके पास वैध फिटनेस प्रमाणपत्र अथवा वैध प्रदूषण नियंत्रण प्रमाणपत्र (पीयूसीसी) अथवा वैध बीमा नहीं है।",
+      "पुराने वाहनों की स्क्रैपिंग और नए वाहनों की खरीद को प्रोत्साहित करने के लिए, आरवीएसएफ में वाहनों को स्क्रैप कराने पर नागरिकों और राज्य/केंद्रशासित प्रदेश सरकारों को निम्नलिखित प्रोत्साहन प्रदान किए जाते हैं:-"
     ],
     "feedId": "pib-hi"
   },
@@ -2215,7 +2281,7 @@
       }
     ],
     "isPdf": false,
-    "fetchedAt": "2026-12-30T14:54:13.492Z",
+    "fetchedAt": "2026-12-30T15:23:43.754Z",
     "categoryLabel": "Govt Notification",
     "officialBodyHi": [
       "भारत टैक्सी सहकारिता नेतृत्‍व वाला एक राइड-हेलिंग प्‍लेटफॉर्म है जिसका प्रचालन स्‍वतंत्र रूप से सहकार टैक्सी कोऑपरेटिव लिमिटेड (एसटीसीएल) द्वारा किया जाता है जो अपने प्रचालन, उपयोगकर्ता-स्‍तर और वित्तीय अभिलेखों का अनुरक्षण स्‍वयं अपने स्‍तर पर करता है । तदनुसार, नवंबर, 2026 के दौरान कम-से-कम एक राइड तथा 20 या उससे अधिक राइड पूरी करने वाले सारथियों का शहर-वार विवरण के साथ-साथ पायलट और वाणिज्यिक सेवाओं के लिए अलग-अलग औसत मासिक आय (प्‍लेटफॉर्म शुल्‍क के पश्‍चात्) सहकारिता मंत्रालय के पास उपलब्‍ध नहीं है ।",
@@ -2308,178 +2374,43 @@
     "feedId": "pib-hi"
   },
   {
-    "id": "43b6752c46",
-    "slug": "rashtriy-chikitsa-ayog-ne-chikitsa-shiksha-ke-vistar-aur-gunvtta-ko-43b675",
+    "id": "8ce857f2e0",
+    "slug": "vidhi-ayog-ne-bhart-men-sja-niti-pr-riport-snkhya-290-prstut-ki-8ce857",
     "category": "notifications",
     "extraCategories": [],
-    "titleEn": "राष्ट्रीय चिकित्सा आयोग ने चिकित्सा शिक्षा के विस्तार और गुणवत्ता को बढ़ावा देने के लिए मेडिकल फैकल्टी की आयु सीमा बढ़ाकर 75 वर्ष करने का प्रस्ताव रखा",
-    "titleHi": "राष्ट्रीय चिकित्सा आयोग ने चिकित्सा शिक्षा के विस्तार और गुणवत्ता को बढ़ावा देने के लिए मेडिकल फैकल्टी की आयु सीमा बढ़ाकर 75 वर्ष करने का प्रस्ताव रखा",
-    "originalTitle": "राष्ट्रीय चिकित्सा आयोग ने चिकित्सा शिक्षा के विस्तार और गुणवत्ता को बढ़ावा देने के लिए मेडिकल फैकल्टी की आयु सीमा बढ़ाकर 75 वर्ष करने का प्रस्ताव रखा",
+    "titleEn": "विधि आयोग ने भारत में सजा नीति पर रिपोर्ट संख्या 290 प्रस्तुत की",
+    "titleHi": "विधि आयोग ने भारत में सजा नीति पर रिपोर्ट संख्या 290 प्रस्तुत की",
+    "originalTitle": "विधि आयोग ने भारत में सजा नीति पर रिपोर्ट संख्या 290 प्रस्तुत की",
     "sourceLanguage": "hi",
-    "summaryEn": "Government of India (PIB • स्‍वास्‍थ्‍य एवं परिवार कल्‍याण मंत्रालय) has issued an official release: \"राष्ट्रीय चिकित्सा आयोग ने चिकित्सा शिक्षा के विस्तार और गुणवत्ता को बढ़ावा देने के लिए मेडिकल फैकल्टी की आयु सीमा बढ़ाकर 75 वर्ष…\". Always verify full details, eligibility and instructions on the official source (pib.gov.in).",
-    "summaryHi": "राष्ट्रीय चिकित्सा आयोग (एनएमसी) ने देशभर में अनुभवी संकाय की उपलब्धता को सुदृढ़ करने और चिकित्सा शिक्षा की गुणवत्ता बढ़ाने की दिशा में एक महत्वपूर्ण कदम उठाया है। एनएमसी ने चिकित्सा संस्थानों में मेडिकल फैकल्टी की अधिकतम आयु सीमा 70 वर्ष से बढ़ाकर 75 वर्ष…",
-    "excerptHi": "राष्ट्रीय चिकित्सा आयोग (एनएमसी) ने देशभर में अनुभवी संकाय की उपलब्धता को सुदृढ़ करने और चिकित्सा शिक्षा की गुणवत्ता बढ़ाने की दिशा में एक महत्वपूर्ण कदम उठाया है। एनएमसी ने चिकित्सा संस्थानों में मेडिकल फैकल्टी की अधिकतम आयु सीमा 70 वर्ष से बढ़ाकर 75 वर्ष करने का प्रस्ताव रखा है। प्रस्तावित संशोधन का उद्देश्य अनुभवी चिकित्सा शिक्षकों को सेवा में बनाए रखना, संकाय की कमी को दूर करना, शैक्षणिक मार्गदर्शन को सुदृढ़ करना तथा शिक्षण और प्रशिक्षण में निरंतरता सुनिश्चित करना है। यह संशोधन देशभर में चिकित्सा शिक्षा के बुनियादी ढांचे के तेजी से हो रहे विस्तार को ध्यान में रखते हुए किया गया है। इस संबंध में, एनएमसी ने भारत के राजपत्र में 28 दिसंबर, 2026 को चिकित्सा संस्थान (संकाय की अर्हताएं) (संशोधन) विनियम, 2026 का मसौदा प्रकाशित किया है। इन विनियमों को अंतिम रूप देने से पहले हितधारकों से टिप्पणियां और सुझाव आमंत्रित किए गए हैं। अधिकतम आयु सीमा में प्रस्तावित वृद्धि के अलावा, मसौदा संशोधनों का…",
-    "organization": "PIB • स्‍वास्‍थ्‍य एवं परिवार कल्‍याण मंत्रालय",
+    "summaryEn": "Government of India (PIB • विधि एवं न्‍याय मंत्रालय) has issued an official release: \"विधि आयोग ने भारत में सजा नीति पर रिपोर्ट संख्या 290 प्रस्तुत की\". Always verify full details, eligibility and instructions on the official source (pib.gov.in).",
+    "summaryHi": "23वें भारतीय विधि आयोग ने 30.12.2026 को सरकार को अपनी रिपोर्ट संख्या 290 दिनांक 29.12.2026 प्रस्तुत की है, जिसका शीर्षक है \"भारत में सजा नीति: सिद्धांत, दिशानिर्देश और संस्थागत सुधार\"। रिपोर्ट भारत में एक व्यापक सजा नीति शुरू करने की व्यवहारिकता की जांच करने…",
+    "excerptHi": "23वें भारतीय विधि आयोग ने 30.12.2026 को सरकार को अपनी रिपोर्ट संख्या 290 दिनांक 29.12.2026 प्रस्तुत की है, जिसका शीर्षक है \"भारत में सजा नीति: सिद्धांत, दिशानिर्देश और संस्थागत सुधार\"। रिपोर्ट भारत में एक व्यापक सजा नीति शुरू करने की व्यवहारिकता की जांच करने के लिए न्याय विभाग द्वारा गठित और विधि आयोग के अध्यक्ष की अध्यक्षता वाली समिति द्वारा किए गए एक व्यापक अध्ययन पर आधारित है और उसकी पूरक है। समिति की रिपोर्ट दिनांक 09.12.2026, दो खंडों में, परिशिष्ट के रूप में विधि आयोग की रिपोर्ट का एक अभिन्न अंग है। संवैधानिक और वैधानिक प्रावधानों, न्यायिक मिसालों, तुलनात्मक प्रथाओं, व्यापक परामर्शों और भारतीय ज्ञान प्रणाली से न्यायशास्त्रीय दृष्टिकोणों के आधार पर, आयोग ने दो प्रमुख सिफारिशें की हैं, अर्थात्, सक्षम न्यायिक अधिकारियों द्वारा विचार और अपनाने के लिए मौजूदा वैधानिक प्रावधानों और न्यायिक मिसालों पर आधारित एक संरचित सजा ढांचे को स्थापित करना; और न्यायिक स्वतंत्रता पर प्रभाव डाले बिना…",
+    "organization": "PIB • विधि एवं न्‍याय मंत्रालय",
     "sourceName": "PIB (हिन्दी, Official)",
-    "sourceUrl": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2356945&lang=2&reg=48",
+    "sourceUrl": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2357385&lang=2&reg=48",
     "publishedAt": "2026-12-30",
     "importantInfo": [
       {
         "labelEn": "Ministry / Department",
         "labelHi": "मंत्रालय / विभाग",
-        "value": "स्‍वास्‍थ्‍य एवं परिवार कल्‍याण मंत्रालय"
+        "value": "विधि एवं न्‍याय मंत्रालय"
       },
       {
         "labelEn": "Press Release ID",
         "labelHi": "प्रेस विज्ञप्ति आईडी",
-        "value": "PRID 2356945"
+        "value": "PRID 2357385"
       }
     ],
     "isPdf": false,
-    "fetchedAt": "2026-12-30T09:02:02.410Z",
+    "fetchedAt": "2026-12-30T15:23:43.754Z",
     "categoryLabel": "Govt Notification",
     "officialBodyHi": [
-      "राष्ट्रीय चिकित्सा आयोग (एनएमसी) ने देशभर में अनुभवी संकाय की उपलब्धता को सुदृढ़ करने और चिकित्सा शिक्षा की गुणवत्ता बढ़ाने की दिशा में एक महत्वपूर्ण कदम उठाया है। एनएमसी ने चिकित्सा संस्थानों में मेडिकल फैकल्टी की अधिकतम आयु सीमा 70 वर्ष से बढ़ाकर 75 वर्ष करने का प्रस्ताव रखा है।",
-      "प्रस्तावित संशोधन का उद्देश्य अनुभवी चिकित्सा शिक्षकों को सेवा में बनाए रखना, संकाय की कमी को दूर करना, शैक्षणिक मार्गदर्शन को सुदृढ़ करना तथा शिक्षण और प्रशिक्षण में निरंतरता सुनिश्चित करना है। यह संशोधन देशभर में चिकित्सा शिक्षा के बुनियादी ढांचे के तेजी से हो रहे विस्तार को ध्यान में रखते हुए किया गया है।",
-      "इस संबंध में, एनएमसी ने भारत के राजपत्र में 28 दिसंबर, 2026 को चिकित्सा संस्थान (संकाय की अर्हताएं) (संशोधन) विनियम, 2026 का मसौदा प्रकाशित किया है। इन विनियमों को अंतिम रूप देने से पहले हितधारकों से टिप्पणियां और सुझाव आमंत्रित किए गए हैं।",
-      "अधिकतम आयु सीमा में प्रस्तावित वृद्धि के अलावा, मसौदा संशोधनों का उद्देश्य मान्यता प्राप्त चिकित्सा संस्थानों के दंत चिकित्सा विभागों में संकाय की नियुक्ति के संबंध में अधिक नियामक स्पष्टता प्रदान करना भी है। इन संशोधनों में उन स्नातकोत्तर डिप्लोमा धारकों की पात्रता का भी प्रावधान किया गया है, जिन्होंने 8 जून, 2017 से पहले मान्यता प्राप्त सरकारी चिकित्सा संस्थानों में स्थायी वरिष्ठ रेजिडेंट के रूप में कम से कम चार वर्ष का अनुभव पूरा किया है।",
-      "प्रस्तावित संशोधन संकाय की उपलब्धता को सुदृढ़ करने, चिकित्सा शिक्षा के विस्तार को सुगम बनाने, शैक्षणिक मानकों को बेहतर करने और नियामक ढांचे को सुव्यवस्थित करने के लिए एनएमसी के निरंतर प्रयासों का हिस्सा हैं। इसके साथ ही देश में चिकित्सा शिक्षा और प्रशिक्षण की गुणवत्ता बनाए रखने पर भी जोर दिया गया है।",
-      "मसौदा विनियम राष्ट्रीय चिकित्सा आयोग की आधिकारिक वेबसाइट www.nmc.org.in पर उपलब्ध हैं। चिकित्सा संस्थानों, संकाय सदस्यों और अन्य इच्छुक पक्षों सहित सभी हितधारक, मसौदा विनियमों के प्रकाशन की तिथि से 30 दिनों के भीतर निर्धारित प्रारूप में अपनी टिप्पणियां और सुझाव support.pgmonitoring@nmc.org.in पर भेज सकते हैं, ताकि विनियमों को अंतिम रूप देने से पहले उन पर विचार किया जा सके। आधिकारिक राजपत्र अधिसूचना यहां देखी जा सकती है:"
-    ],
-    "feedId": "pib-hi"
-  },
-  {
-    "id": "a3fb840e2a",
-    "slug": "shrm-snvad-uttr-prdesh-ke-agra-aur-pryagraj-men-shrm-snhitaon-pr-jil-a3fb84",
-    "category": "notifications",
-    "extraCategories": [],
-    "titleEn": "श्रम संवाद-उत्तर प्रदेश के आगरा और प्रयागराज में श्रम संहिताओं पर जिला स्तरीय क्षमता निर्माण एवं जागरूकता कार्यक्रम 29 दिसंबर को आयोजित किया गया",
-    "titleHi": "श्रम संवाद-उत्तर प्रदेश के आगरा और प्रयागराज में श्रम संहिताओं पर जिला स्तरीय क्षमता निर्माण एवं जागरूकता कार्यक्रम 29 दिसंबर को आयोजित किया गया",
-    "originalTitle": "श्रम संवाद-उत्तर प्रदेश के आगरा और प्रयागराज में श्रम संहिताओं पर जिला स्तरीय क्षमता निर्माण एवं जागरूकता कार्यक्रम 29 दिसंबर को आयोजित किया गया",
-    "sourceLanguage": "hi",
-    "summaryEn": "Government of India (PIB • श्रम और रोजगार मंत्रालय) has issued an official release: \"श्रम संवाद-उत्तर प्रदेश के आगरा और प्रयागराज में श्रम संहिताओं पर जिला स्तरीय क्षमता निर्माण एवं जागरूकता कार्यक्रम 29 दिसंबर को…\". Always verify full details, eligibility and instructions on the official source (pib.gov.in).",
-    "summaryHi": "श्रम एवं रोजगार मंत्रालय (एमओएलई), भारत सरकार ने अपने निरंतर जनसंपर्क और हितधारकों के साथ संवाद के प्रयासों के तहत उत्तर प्रदेश सरकार के श्रम विभाग के सहयोग से 29 दिसंबर, 2026 को उत्तर प्रदेश के आगरा और प्रयागराज में श्रम संहिताओं पर ‘श्रम संवाद’ के अंतर्गत…",
-    "excerptHi": "श्रम एवं रोजगार मंत्रालय (एमओएलई), भारत सरकार ने अपने निरंतर जनसंपर्क और हितधारकों के साथ संवाद के प्रयासों के तहत उत्तर प्रदेश सरकार के श्रम विभाग के सहयोग से 29 दिसंबर, 2026 को उत्तर प्रदेश के आगरा और प्रयागराज में श्रम संहिताओं पर ‘श्रम संवाद’ के अंतर्गत जिला स्तरीय क्षमता निर्माण एवं जागरूकता कार्यक्रम आयोजित किए। इन कार्यक्रमों का आयोजन नियोक्ताओं और उद्योग जगत के हितधारकों के बीच उन चार श्रम संहिताओं के संबंध में जागरूकता बढ़ाने के उद्देश्य से किया गया जो 21 नवंबर, 2025 से प्रभावी हुईं तथा 8 मई, 2026 को अधिसूचित की गई। कार्यक्रमों में नए श्रम कानून ढांचे के प्रमुख प्रावधानों, अनुपालन संबंधी आवश्यकताओं, श्रमिक कल्याण और सरकार की विभिन्न सामाजिक सुरक्षा पहलों पर ध्यान केंद्रित किया गया। दोनों स्थानों पर आयोजित कार्यक्रमों में विभिन्न क्षेत्रों के 365 से अधिक प्रतिभागियों ने भाग लिया। इनमें नियोक्ता, औद्योगिक प्रतिष्ठानों के प्रतिनिधि, मानव संसाधन, विधि एवं वित्त क्षेत्र के पेशेवर…",
-    "organization": "PIB • श्रम और रोजगार मंत्रालय",
-    "sourceName": "PIB (हिन्दी, Official)",
-    "sourceUrl": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2356888&lang=2&reg=48",
-    "publishedAt": "2026-12-30",
-    "importantInfo": [
-      {
-        "labelEn": "Ministry / Department",
-        "labelHi": "मंत्रालय / विभाग",
-        "value": "श्रम और रोजगार मंत्रालय"
-      },
-      {
-        "labelEn": "Press Release ID",
-        "labelHi": "प्रेस विज्ञप्ति आईडी",
-        "value": "PRID 2356888"
-      }
-    ],
-    "isPdf": false,
-    "fetchedAt": "2026-12-30T09:02:02.410Z",
-    "categoryLabel": "Govt Notification",
-    "officialBodyHi": [
-      "श्रम एवं रोजगार मंत्रालय (एमओएलई), भारत सरकार ने अपने निरंतर जनसंपर्क और हितधारकों के साथ संवाद के प्रयासों के तहत उत्तर प्रदेश सरकार के श्रम विभाग के सहयोग से 29 दिसंबर, 2026 को उत्तर प्रदेश के आगरा और प्रयागराज में श्रम संहिताओं पर ‘श्रम संवाद’ के अंतर्गत जिला स्तरीय क्षमता निर्माण एवं जागरूकता कार्यक्रम आयोजित किए।",
-      "इन कार्यक्रमों का आयोजन नियोक्ताओं और उद्योग जगत के हितधारकों के बीच उन चार श्रम संहिताओं के संबंध में जागरूकता बढ़ाने के उद्देश्य से किया गया जो 21 नवंबर, 2025 से प्रभावी हुईं तथा 8 मई, 2026 को अधिसूचित की गई। कार्यक्रमों में नए श्रम कानून ढांचे के प्रमुख प्रावधानों, अनुपालन संबंधी आवश्यकताओं, श्रमिक कल्याण और सरकार की विभिन्न सामाजिक सुरक्षा पहलों पर ध्यान केंद्रित किया गया।",
-      "दोनों स्थानों पर आयोजित कार्यक्रमों में विभिन्न क्षेत्रों के 365 से अधिक प्रतिभागियों ने भाग लिया। इनमें नियोक्ता, औद्योगिक प्रतिष्ठानों के प्रतिनिधि, मानव संसाधन, विधि एवं वित्त क्षेत्र के पेशेवर, अधिवक्ता तथा श्रम एवं रोजगार से जुड़े अन्य हितधारक शामिल थे।",
-      "कार्यक्रमों में तकनीकी सत्रों की एक श्रृंखला आयोजित की गई। इनका उद्देश्य प्रतिभागियों को श्रम संहिताओं, नियोक्ताओं के दायित्वों, वैधानिक अनुपालन संबंधी आवश्यकताओं और प्रमुख सामाजिक सुरक्षा योजनाओं की व्यावहारिक जानकारी प्रदान करना था।",
-      "आगरा में कार्यक्रम का शुभारंभ उत्तर प्रदेश सरकार के उप श्रम आयुक्त, आगरा श्री सियाराम के परिचयात्मक सत्र से हुआ। श्रम संहिताओं की समग्र जानकारी पर मुख्य संबोधन और पहला तकनीकी सत्र श्रम एवं रोजगार मंत्रालय के निदेशक डॉ. पी.के. जेना ने प्रस्तुत किया। उन्होंने नए विधायी ढांचे के माध्यम से किए गए सुधारों के उद्देश्यों और प्रमुख पहलुओं की जानकारी दी। इसके साथ ही श्रम कानून सुधारों के पीछे की व्यापक सोच तथा नियोक्ताओं और श्रमिकों दोनों के लिए उनके महत्व से प्रतिभागियों को अवगत कराया।",
-      "प्रयागराज में कार्यक्रम का शुभारंभ दीप प्रज्ज्वलन के साथ हुआ। इसके बाद वरुण बेवरेजेज लिमिटेड के प्लांट हेड श्री मनोज द्विवेदी ने स्वागत संबोधन दिया। प्रयागराज के उप श्रम आयुक्त श्री सुमित कुमार ने परिचयात्मक टिप्पणी प्रस्तुत करते हुए कार्यक्रम की पृष्ठभूमि से अवगत कराया। श्रम एवं रोजगार मंत्रालय के सलाहकार डॉ. आर.जी. मीणा ने मुख्य संबोधन दिया। उन्होंने श्रम संहिताओं की पृष्ठभूमि, औचित्य, प्रमुख विशेषताओं और उद्देश्यों का उल्लेख किया। डॉ. मीणा ने पहला तकनीकी सत्र भी संचालित किया जिसमें चारों श्रम संहिताओं और नए विधायी ढांचे के माध्यम से किए गए व्यापक सुधारों की जानकारी दी गई। उन्होंने आत्मनिर्भर भारत के लिए इन सुधारों के महत्व को भी रेखांकित किया।",
-      "दोनों स्थानों पर आयोजित अगले तकनीकी सत्र में श्रम संहिताओं तथा लागू केंद्रीय एवं राज्य नियमों के तहत नियोक्ताओं के लिए अनुपालन संबंधी प्रमुख आवश्यकताओं पर ध्यान केंद्रित किया गया। इन सत्रों में नियोक्ताओं और प्रतिष्ठानों के वैधानिक दायित्वों तथा अनुपालन संबंधी जिम्मेदारियों के बारे में व्यावहारिक मार्गदर्शन प्रदान किया गया।",
-      "कार्यक्रमों में प्रधानमंत्री विकसित भारत रोजगार योजना (पीएमवीबीआरवाई) और प्रधानमंत्री श्रम योगी मानधन (पीएम-एसवाईएम) योजना पर विशेष सत्र भी आयोजित किए गए। इन सत्रों में रोजगार सृजन के लिए रोजगार से जुड़ी प्रोत्साहन योजना की प्रासंगिकता के साथ-साथ असंगठित क्षेत्र के पात्र श्रमिकों के लिए पेंशन एवं सामाजिक सुरक्षा पहल की जानकारी दी गई।",
-      "तकनीकी सत्रों के बाद संवादात्मक प्रश्नोत्तर सत्र आयोजित किए गए। इनमें प्रतिभागियों को वक्ताओं के साथ सीधे संवाद करने और श्रम संहिताओं के विभिन्न पहलुओं, वैधानिक अनुपालन संबंधी आवश्यकताओं, सामाजिक सुरक्षा योजनाओं तथा कार्यान्वयन से जुड़े मुद्दों पर स्पष्टीकरण प्राप्त करने का अवसर मिला। प्रयागराज में सभी पैनल सदस्यों की भागीदारी के साथ एक खुला मंच भी आयोजित किया गया जिसमें उद्योग प्रतिनिधियों और अन्य प्रतिभागियों ने प्रश्न पूछे तथा अपनी शंकाओं का समाधान प्राप्त किया।",
-      "‘श्रम संवाद’ कार्यक्रम क्षमता निर्माण, जागरूकता सृजन और हितधारकों के साथ संवाद के महत्वपूर्ण मंच साबित हुए। इनके माध्यम से नियोक्ताओं और उद्योग प्रतिनिधियों को श्रम कानून ढांचे तथा इससे जुड़ी अनुपालन संबंधी आवश्यकताओं की बेहतर समझ विकसित करने में मदद मिली। केंद्र और राज्य सरकार के प्रतिनिधियों, स्थानीय उद्योग जगत तथा अन्य हितधारकों को एक मंच पर लाकर इन कार्यक्रमों ने अधिक जागरूकता, रचनात्मक संवाद और श्रम संहिताओं के व्यावहारिक कार्यान्वयन की साझा समझ विकसित करने में योगदान दिया। इस प्रकार की जनसंपर्क पहलों का उद्देश्य हितधारकों की सूचित भागीदारी को सुगम बनाना और श्रम संहिताओं के प्रभावी कार्यान्वयन में सहयोग देना है।"
-    ],
-    "feedId": "pib-hi"
-  },
-  {
-    "id": "6331896b79",
-    "slug": "shri-ashvini-vaishnv-ne-kha-manv-ka-mhtv-b-ts-se-adhik-bna-rhna-chah-633189",
-    "category": "notifications",
-    "extraCategories": [],
-    "titleEn": "श्री अश्विनी वैष्णव ने कहा मानव का महत्व बॉट्स से अधिक बना रहना चाहिए",
-    "titleHi": "श्री अश्विनी वैष्णव ने कहा मानव का महत्व बॉट्स से अधिक बना रहना चाहिए",
-    "originalTitle": "श्री अश्विनी वैष्णव ने कहा मानव का महत्व बॉट्स से अधिक बना रहना चाहिए",
-    "sourceLanguage": "hi",
-    "summaryEn": "Government of India (PIB • इलेक्ट्रानिक्स एवं आईटी मंत्रालय) has issued an official release: \"श्री अश्विनी वैष्णव ने कहा मानव का महत्व बॉट्स से अधिक बना रहना चाहिए\". Always verify full details, eligibility and instructions on the official source (pib.gov.in).",
-    "summaryHi": "स्वचालित कार्यक्रमों यानी बॉट्स का ऑनलाइन गतिविधियों में हेरफेर करने के लिए दुरुपयोग नागरिकों और डिजिटल परिवेश के लिए बढ़ती चिंता का विषय है। बॉट्स के समन्वित नेटवर्क कृत्रिम रूप से जनमत तैयार करने के साथ-साथ घृणास्पद भाषण को बढ़ावा दे सकते हैं। इसके साथ ही…",
-    "excerptHi": "स्वचालित कार्यक्रमों यानी बॉट्स का ऑनलाइन गतिविधियों में हेरफेर करने के लिए दुरुपयोग नागरिकों और डिजिटल परिवेश के लिए बढ़ती चिंता का विषय है। बॉट्स के समन्वित नेटवर्क कृत्रिम रूप से जनमत तैयार करने के साथ-साथ घृणास्पद भाषण को बढ़ावा दे सकते हैं। इसके साथ ही इनसे गलत सूचनाएं भी फैल सकती हैं। इससे सामाजिक तनाव बढ़ने और सार्वजनिक सुरक्षा प्रभावित होने की आशंका रहती है। इस तरह की गतिविधियां ऑनलाइन संवादों की विश्वसनीयता को भी कमजोर कर सकती हैं और वास्तविक जनभागीदारी को बिगाड़ सकती हैं। केंद्रीय इलेक्ट्रॉनिक्स और सूचना प्रौद्योगिकी मंत्री श्री अश्विनी वैष्णव ने बल देकर कहा कि प्रौद्योगिकी का उद्देश्य लोगों की सेवा करना होना चाहिए, न कि उनके हितों को नुकसान पहुंचाना, कहा, “मनुष्य का महत्व बॉट्स से अधिक बना रहना चाहिए।” प्रेस ट्रस्ट ऑफ इंडिया (पीटीआई) के साथ एक साक्षात्कार में केन्द्रीय मंत्री ने बॉट्स की समन्वित गतिविधियों से होने वाले नुकसान के बारे में भी बताया। उन्होंने कहा, “इसके अलावा…",
-    "organization": "PIB • इलेक्ट्रानिक्स एवं आईटी मंत्रालय",
-    "sourceName": "PIB (हिन्दी, Official)",
-    "sourceUrl": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2357040&lang=2&reg=48",
-    "publishedAt": "2026-12-30",
-    "importantInfo": [
-      {
-        "labelEn": "Ministry / Department",
-        "labelHi": "मंत्रालय / विभाग",
-        "value": "इलेक्ट्रानिक्स एवं आईटी मंत्रालय"
-      },
-      {
-        "labelEn": "Press Release ID",
-        "labelHi": "प्रेस विज्ञप्ति आईडी",
-        "value": "PRID 2357040"
-      }
-    ],
-    "isPdf": false,
-    "fetchedAt": "2026-12-30T12:12:56.263Z",
-    "categoryLabel": "Govt Notification",
-    "officialBodyHi": [
-      "स्वचालित कार्यक्रमों यानी बॉट्स का ऑनलाइन गतिविधियों में हेरफेर करने के लिए दुरुपयोग नागरिकों और डिजिटल परिवेश के लिए बढ़ती चिंता का विषय है। बॉट्स के समन्वित नेटवर्क कृत्रिम रूप से जनमत तैयार करने के साथ-साथ घृणास्पद भाषण को बढ़ावा दे सकते हैं। इसके साथ ही इनसे गलत सूचनाएं भी फैल सकती हैं। इससे सामाजिक तनाव बढ़ने और सार्वजनिक सुरक्षा प्रभावित होने की आशंका रहती है। इस तरह की गतिविधियां ऑनलाइन संवादों की विश्वसनीयता को भी कमजोर कर सकती हैं और वास्तविक जनभागीदारी को बिगाड़ सकती हैं।",
-      "केंद्रीय इलेक्ट्रॉनिक्स और सूचना प्रौद्योगिकी मंत्री श्री अश्विनी वैष्णव ने बल देकर कहा कि प्रौद्योगिकी का उद्देश्य लोगों की सेवा करना होना चाहिए, न कि उनके हितों को नुकसान पहुंचाना, कहा, “मनुष्य का महत्व बॉट्स से अधिक बना रहना चाहिए।” प्रेस ट्रस्ट ऑफ इंडिया (पीटीआई) के साथ एक साक्षात्कार में केन्द्रीय मंत्री ने बॉट्स की समन्वित गतिविधियों से होने वाले नुकसान के बारे में भी बताया। उन्होंने कहा, “इसके अलावा, डॉक्सिंग (किसी व्यक्ति की निजी जानकारी सार्वजनिक करना), क्लिकबेट जैसी हानिकारक गतिविधियां, झूठी और भ्रामक जानकारी तथा बॉट्स का अप्रामाणिक एवं समन्वित व्यवहार जैसी समस्याएं भी हैं। ये ऐसे नुकसान हैं, जो हमारे समाज में बहुत से लोगों को वास्तव में प्रभावित करते हैं। अब समय आ गया है कि हम एक व्यापक रूपरेखा तैयार करें, ताकि नागरिकों को अपनी बात रखने का अवसर मिल सके।”",
-      "इलेक्ट्रॉनिक्स और सूचना प्रौद्योगिकी मंत्रालय ने 24 दिसंबर, 2026 को जारी अपने भारत में ऑनलाइन सुरक्षा पर परामर्श पत्र में बॉट्स के हानिकारक उपयोग की ऑनलाइन क्षेत्र में उभरते खतरे के रूप में पहचान की है। इस परामर्श पत्र में बताया गया है कि बॉट्स के समन्वित नेटवर्क किस प्रकार फर्जी जनमत तैयार कर सकते हैं, घृणास्पद भाषण को बढ़ावा दे सकते हैं और वास्तविक दुनिया में टकराव भड़का सकते हैं। इसमें बॉट्स द्वारा संचालित खातों की स्पष्ट पहचान सुनिश्चित करने और उनके हानिकारक एवं अप्रामाणिक व्यवहार पर अंकुश लगाने के उपाय भी प्रस्तावित किए गए हैं।",
-      "बॉट्स के हानिकारक उपयोग पर अंकुश लगाने के लिए प्रस्तावित प्रमुख उपाय",
-      "परामर्श पत्र में ऑनलाइन सेवा प्रदाताओं (ओएसपी) के लिए निम्नलिखित जिम्मेदारियां प्रस्तावित की गई हैं:",
-      "यह सुनिश्चित करना कि बॉट्स द्वारा संचालित उपयोगकर्ता खातों की इस रूप में स्पष्ट पहचान और जानकारी दी जाए।",
-      "बॉट्स के माध्यम से किए जाने वाले किसी भी अप्रामाणिक व्यवहार का पता लगाने वाले उपकरणों और तंत्रों को लागू करना, व्यवहार की पहचान की जा सके, उसे रोका जा सके, उसके प्रभाव को कम किया जा सके और निष्क्रिय किया जा सके, जहां इस तरह के व्यवहार से उपयोगकर्ताओं को नुकसान पहुंचने की आशंका हो।",
-      "इन प्रस्तावों का उद्देश्य स्वचालित बॉट्स के दुरुपयोग पर अंकुश लगाना है। पारदर्शिता को बढ़ावा देने और प्लेटफॉर्मों के लिए हानिकारक अप्रामाणिक व्यवहार के विरुद्ध उपाय करना अनिवार्य बनाकर, प्रस्तावित रूपरेखा का लक्ष्य वास्तविक उपयोगकर्ताओं की भागीदारी को सुरक्षित रखना और डिजिटल परिवेश में जवाबदेही को मजबूत करना है।",
-      "ऑनलाइन वित्तीय धोखाधड़ी की स्थिति में तुरंत 1930 पर कॉल करें। किसी भी प्रकार के साइबर अपराध की शिकायत cybercrime.gov.in पर दर्ज कराई जा सकती है।",
-      "अभिभावकों, शिक्षकों, विद्यार्थियों, विशेषज्ञों, उद्योग जगत और नागरिक समाज के सदस्यों से 31 जनवरी, 2027 तक अपने सुझाव आमंत्रित किए गए हैं। सुझाव innovateindia.mygov.in/online-safety/ के माध्यम से अथवा onlinesafety[at]gov[dot]in पर ईमेल द्वारा भेजे जा सकते हैं।"
-    ],
-    "feedId": "pib-hi"
-  },
-  {
-    "id": "1bdf8fab6e",
-    "slug": "shri-ashvini-vaishnv-desh-men-koee-bhi-seva-prdan-krne-ke-lie-bharti-1bdf8f",
-    "category": "notifications",
-    "extraCategories": [],
-    "titleEn": "श्री अश्विनी वैष्णव- देश में कोई भी सेवा प्रदान करने के लिए भारतीय कानूनों का पालन करना अनिवार्य है",
-    "titleHi": "श्री अश्विनी वैष्णव- देश में कोई भी सेवा प्रदान करने के लिए भारतीय कानूनों का पालन करना अनिवार्य है",
-    "originalTitle": "श्री अश्विनी वैष्णव- देश में कोई भी सेवा प्रदान करने के लिए भारतीय कानूनों का पालन करना अनिवार्य है",
-    "sourceLanguage": "hi",
-    "summaryEn": "Government of India (PIB • इलेक्ट्रानिक्स एवं आईटी मंत्रालय) has issued an official release: \"श्री अश्विनी वैष्णव- देश में कोई भी सेवा प्रदान करने के लिए भारतीय कानूनों का पालन करना अनिवार्य है\". Always verify full details, eligibility and instructions on the official source (pib.gov.in).",
-    "summaryHi": "डिजिटल सेवाओं का संचालन भौगोलिक सीमाओं से परे बढ़ने के साथ-साथ भारतीय कानूनों का अनुपालन सुनिश्चित करना ऑनलाइन सुरक्षा और जवाबदेही का एक महत्वपूर्ण पहलू बन गया है। ऑनलाइन प्लेटफॉर्म और डिजिटल साधन के माध्यम से नागरिकों को काफी सुविधाएं प्रदान की जा रही हैं।…",
-    "excerptHi": "डिजिटल सेवाओं का संचालन भौगोलिक सीमाओं से परे बढ़ने के साथ-साथ भारतीय कानूनों का अनुपालन सुनिश्चित करना ऑनलाइन सुरक्षा और जवाबदेही का एक महत्वपूर्ण पहलू बन गया है। ऑनलाइन प्लेटफॉर्म और डिजिटल साधन के माध्यम से नागरिकों को काफी सुविधाएं प्रदान की जा रही हैं। इनके लिए यह भी आवश्यक है कि ये सेवाएं प्रदान प्रक्रिया देश के कानूनी ढांचे के दायरे में रहकर काम करें। केंद्रीय इलेक्ट्रॉनिक्स और सूचना प्रौद्योगिकी मंत्री श्री अश्विनी वैष्णव ने इस बात पर बल दिया कि भारत में संचालित सभी डिजिटल सेवाओं के लिए देश के कानूनों का पालन करना अनिवार्य है। फाइनेंशियल एक्सप्रेस के साथ एक साक्षात्कार में केन्द्रीय मंत्री ने कहा, “यदि भारत में कोई सेवा प्रदान की जाती है, तो भारतीय कानूनों का पालन करना अनिवार्य है।” उन्होंने इस बात पर भी बल दिया कि सेवा प्रदाताओं को अपनी जिम्मेदारियां पूरी करनी होंगी। उन्होंने कहा, “हम उन पर यही दायित्व लागू करना चाहते हैं। और यदि वे इसका पालन नहीं करते हैं, तो इसके परिणाम…",
-    "organization": "PIB • इलेक्ट्रानिक्स एवं आईटी मंत्रालय",
-    "sourceName": "PIB (हिन्दी, Official)",
-    "sourceUrl": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2357035&lang=2&reg=48",
-    "publishedAt": "2026-12-30",
-    "importantInfo": [
-      {
-        "labelEn": "Ministry / Department",
-        "labelHi": "मंत्रालय / विभाग",
-        "value": "इलेक्ट्रानिक्स एवं आईटी मंत्रालय"
-      },
-      {
-        "labelEn": "Press Release ID",
-        "labelHi": "प्रेस विज्ञप्ति आईडी",
-        "value": "PRID 2357035"
-      }
-    ],
-    "isPdf": false,
-    "fetchedAt": "2026-12-30T12:12:56.263Z",
-    "categoryLabel": "Govt Notification",
-    "officialBodyHi": [
-      "डिजिटल सेवाओं का संचालन भौगोलिक सीमाओं से परे बढ़ने के साथ-साथ भारतीय कानूनों का अनुपालन सुनिश्चित करना ऑनलाइन सुरक्षा और जवाबदेही का एक महत्वपूर्ण पहलू बन गया है। ऑनलाइन प्लेटफॉर्म और डिजिटल साधन के माध्यम से नागरिकों को काफी सुविधाएं प्रदान की जा रही हैं। इनके लिए यह भी आवश्यक है कि ये सेवाएं प्रदान प्रक्रिया देश के कानूनी ढांचे के दायरे में रहकर काम करें।",
-      "केंद्रीय इलेक्ट्रॉनिक्स और सूचना प्रौद्योगिकी मंत्री श्री अश्विनी वैष्णव ने इस बात पर बल दिया कि भारत में संचालित सभी डिजिटल सेवाओं के लिए देश के कानूनों का पालन करना अनिवार्य है। फाइनेंशियल एक्सप्रेस के साथ एक साक्षात्कार में केन्द्रीय मंत्री ने कहा, “यदि भारत में कोई सेवा प्रदान की जाती है, तो भारतीय कानूनों का पालन करना अनिवार्य है।” उन्होंने इस बात पर भी बल दिया कि सेवा प्रदाताओं को अपनी जिम्मेदारियां पूरी करनी होंगी। उन्होंने कहा, “हम उन पर यही दायित्व लागू करना चाहते हैं। और यदि वे इसका पालन नहीं करते हैं, तो इसके परिणाम भुगतने होंगे।”",
-      "इस सिद्धांत को और मजबूत करते हुए, इलेक्ट्रॉनिक्स और सूचना प्रौद्योगिकी मंत्रालय ने 24 दिसंबर, 2026 को जारी भारत में ऑनलाइन सुरक्षा पर परामर्श पत्र में ऐसी रूपरेखा प्रस्तावित की है, इससे यह सुनिश्चित किया जा सके कि ऑनलाइन सेवा प्रदाता भारतीय कानूनों के तहत जवाबदेह बने रहें।",
-      "ऑनलाइन सेवा प्रदाताओं के लिए प्रस्तावित प्रमुख अनुपालन उपाय:",
-      "भारतीय कानूनों का अनुपालन: यह सुनिश्चित करना कि प्रदान की जाने वाली सेवाएं और प्लेटफॉर्म की नीतियां लागू भारतीय कानूनों के अनुरूप हों।",
-      "प्लेटफॉर्म की नीतियों में पारदर्शिता: सेवा की शर्तों, गोपनीयता नीतियों और उपयोग सम्बंधी अन्य नीतियों को प्रमुखता से प्रकाशित करना तथा उनमें होने वाले बदलावों की जानकारी उपयोगकर्ताओं को देना।",
-      "प्राधिकारियों के प्रति जवाबदेही: कानूनी अनुपालन के लिए उत्तरदायी वरिष्ठ अधिकारियों की नियुक्ति करना और प्राधिकारियों तथा उपयोगकर्ताओं की शिकायतों के निवारण के लिए उनके संपर्क विवरण प्रकाशित करना।",
-      "प्रदान की जाने वाली सेवाओं के प्रति जिम्मेदारी: प्लेटफॉर्म द्वारा प्रदान की जाने वाली प्रत्येक श्रेणी की सेवा पर लागू दायित्वों को पूरा करना।",
-      "इसके अतिरिक्त, नागरिक साइबर धोखाधड़ी की शिकायत के लिए 1930 पर कॉल कर सकते हैं अथवा राष्ट्रीय साइबर अपराध रिपोर्टिंग पोर्टल cybercrime[at]gov[dot]in के माध्यम से शिकायत दर्ज करा सकते हैं।",
-      "ये प्रस्ताव अभी अंतिम निर्णय नहीं हैं। इसके लिए अभिभावकों, शिक्षकों, विद्यार्थियों, विशेषज्ञों, उद्योग जगत और नागरिक समाज के सदस्यों से 31 जनवरी, 2027 तक innovateindia.mygov.in/online-safety/ के माध्यम से अथवा onlinesafety[at]gov[dot]in पर ईमेल द्वारा सुझाव भेजने का आमंत्रण दिया गया है।"
+      "23वें भारतीय विधि आयोग ने 30.12.2026 को सरकार को अपनी रिपोर्ट संख्या 290 दिनांक 29.12.2026 प्रस्तुत की है, जिसका शीर्षक है \"भारत में सजा नीति: सिद्धांत, दिशानिर्देश और संस्थागत सुधार\"।",
+      "रिपोर्ट भारत में एक व्यापक सजा नीति शुरू करने की व्यवहारिकता की जांच करने के लिए न्याय विभाग द्वारा गठित और विधि आयोग के अध्यक्ष की अध्यक्षता वाली समिति द्वारा किए गए एक व्यापक अध्ययन पर आधारित है और उसकी पूरक है। समिति की रिपोर्ट दिनांक 09.12.2026, दो खंडों में, परिशिष्ट के रूप में विधि आयोग की रिपोर्ट का एक अभिन्न अंग है।",
+      "संवैधानिक और वैधानिक प्रावधानों, न्यायिक मिसालों, तुलनात्मक प्रथाओं, व्यापक परामर्शों और भारतीय ज्ञान प्रणाली से न्यायशास्त्रीय दृष्टिकोणों के आधार पर, आयोग ने दो प्रमुख सिफारिशें की हैं, अर्थात्, सक्षम न्यायिक अधिकारियों द्वारा विचार और अपनाने के लिए मौजूदा वैधानिक प्रावधानों और न्यायिक मिसालों पर आधारित एक संरचित सजा ढांचे को स्थापित करना; और न्यायिक स्वतंत्रता पर प्रभाव डाले बिना, सजा प्रथाओं के अनुसंधान, संस्थागत समन्वय और प्रगतिशील विकास को सुविधाजनक बनाने के लिए एक वैधानिक राष्ट्रीय सजा परिषद की स्थापना करना है।",
+      "प्रस्तावित सजा के ढांचे में पैंतीस दिशानिर्देश, उत्तेजक और शमन करने वाली परिस्थितियों की एक सचित्र सूची, सजा निर्धारित करने के लिए दस चरणों की कार्यप्रणाली और एक मॉडल सजा आदेश जांच सूची शामिल है।",
+      "आयोग ने दंड की पर्याप्तता और आवश्यकता, सजा के आदेशों की पहुंच और समझ, प्रस्तावित दंड विधान के सजा के प्रभाव का आकलन और मौजूदा दंड विधान की सुसंगतता के संबंध में पूरक सिफारिशें भी की हैं। इसने उचित स्तर पर वैधानिक संहिताकरण की संभावना को खुला रखते हुए आगे के अनुसंधान के लिए रास्ते की पहचान की है।",
+      "रिपोर्ट में भारत में सजा के लिए एक सैद्धांतिक और संरचित दृष्टिकोण को आगे बढ़ाने की मांग की गई है, जिसमें व्यक्तिगत न्याय के लिए अपरिहार्य न्यायिक विवेक को संरक्षित करते हुए स्थिरता, आनुपातिकता, निष्पक्षता और पारदर्शिता सुनिश्चित की गई है। रिपोर्ट, अपने व्यापक परिप्रेक्ष्य में, सामाजिक न्याय और सशक्तिकरण, हमारी कानूनी प्रणाली के भारतीयकरण और भारतीय ज्ञान प्रणाली की उन्नति की दिशा में राष्ट्रीय प्रयासों में योगदान करने का भी प्रयास करती है।"
     ],
     "feedId": "pib-hi"
   },
@@ -2512,7 +2443,7 @@
       }
     ],
     "isPdf": false,
-    "fetchedAt": "2026-12-30T14:54:13.492Z",
+    "fetchedAt": "2026-12-30T15:23:43.754Z",
     "categoryLabel": "Govt Notification",
     "officialBodyHi": [
       "महिला एवं बाल विकास राज्य मंत्री, श्रीमती सावित्री ठाकुर ने लोकसभा में 28 दिसंबर 2026 को “आदिवासियों की गरिमा, अवसर एवं समावेशी विकास सुनिश्चित करना – विकसित भारत की ओर यात्रा” विषय पर चर्चा के दौरान अपने संबोधन में जनजातीय समुदायों विशेषकर महिलाओं एवं युवाओं के जीवन में आ रहे परिवर्तनकारी बदलावों पर प्रकाश डाला।",
@@ -2523,6 +2454,141 @@
       "श्रीमती ठाकुर ने श्रीमती द्रौपदी मुर्मु के भारत की पहली जनजातीय महिला राष्ट्रपति बनने पर गर्व व्यक्त किया। उन्होंने इसे जनजातीय समुदायों की पहचान, सम्मान और प्रतिनिधित्व की दिशा में एक महत्वपूर्ण मील का पत्थर करार दिया।",
       "प्रधानमंत्री श्री नरेन्द्र मोदी ने 30 दिसंबर 2026 को एक्स पर एक पोस्ट में श्रीमती सावित्री ठाकुर के योगदान की सराहना की। उन्होंने जनजातीय समुदाय की सदस्य के रूप में अपने अनुभव साझा करने और जनजातीय महिलाओं एवं युवाओं के जीवन में आ रहे सकारात्मक बदलावों को उजागर करने के लिए उनकी प्रशंसा की। उन्होंने विशेष रूप से इस बात पर प्रकाश डाला कि बेहतर आवास, संपर्क, शिक्षा एवं स्वास्थ्य सुविधाओं ने जनजातीय समुदायों के लिए नए अवसर खोलने में किस प्रकार भूमिका निभाई है।",
       "सरकार विकसित भारत के दृष्टिकोण के एक अभिन्न अंग के रूप में जनजातीय समुदायों के लिए गरिमा, समान अवसर एवं समावेशी विकास सुनिश्चित करने के लिए प्रतिबद्ध है।"
+    ],
+    "feedId": "pib-hi"
+  },
+  {
+    "id": "52f938919a",
+    "slug": "snsd-prshn-uchch-shiksha-snsthanon-men-udyog-ke-anurup-pathykrm-52f938",
+    "category": "notifications",
+    "extraCategories": [],
+    "titleEn": "संसद प्रश्न: उच्च शिक्षा संस्थानों में उद्योग के अनुरूप पाठ्यक्रम",
+    "titleHi": "संसद प्रश्न: उच्च शिक्षा संस्थानों में उद्योग के अनुरूप पाठ्यक्रम",
+    "originalTitle": "संसद प्रश्न: उच्च शिक्षा संस्थानों में उद्योग के अनुरूप पाठ्यक्रम",
+    "sourceLanguage": "hi",
+    "summaryEn": "Government of India (PIB • शिक्षा मंत्रालय) has issued an official release: \"संसद प्रश्न: उच्च शिक्षा संस्थानों में उद्योग के अनुरूप पाठ्यक्रम\". Always verify full details, eligibility and instructions on the official source (pib.gov.in).",
+    "summaryHi": "भारत सरकार ने राष्ट्रीय शिक्षा नीति (एनईपी), 2020 की शुरुआत की है, जो कौशल शिक्षा और प्रशिक्षुता के एकीकरण को प्रोत्साहित करती है, शिक्षा में कई बार प्रवेश और निकास के विकल्पों की परिकल्पना करती है तथा आजीवन सीखने को बढ़ावा देती है। इसके अतिरिक्त, इसमें सभी…",
+    "excerptHi": "भारत सरकार ने राष्ट्रीय शिक्षा नीति (एनईपी), 2020 की शुरुआत की है, जो कौशल शिक्षा और प्रशिक्षुता के एकीकरण को प्रोत्साहित करती है, शिक्षा में कई बार प्रवेश और निकास के विकल्पों की परिकल्पना करती है तथा आजीवन सीखने को बढ़ावा देती है। इसके अतिरिक्त, इसमें सभी प्रकार की शिक्षा में व्यावहारिक कौशल को समाहित करने पर जोर दिया गया है और समग्र, बहुविषयक, लचीली एवं विद्यार्थी-केंद्रित शिक्षा की परिकल्पना की गई है। विद्यार्थियों की रोजगार क्षमता बढ़ाने और एनईपी 2020 के उद्देश्यों को प्राप्त करने के लिए राष्ट्रीय क्रेडिट फ्रेमवर्क (एनसीआरएफ) जारी किया गया है, जिसके माध्यम से कौशल शिक्षा को शैक्षणिक व्यवस्था में एकीकृत किया जा सकता है। यह कौशल संवर्धन पाठ्यक्रमों, मूल्य संवर्धन पाठ्यक्रमों, क्षमता संवर्धन पाठ्यक्रमों के साथ-साथ इंटर्नशिप और परियोजनाओं जैसे विविध क्षेत्रों के माध्यम से क्रेडिट अर्जित करने की सुविधा भी प्रदान करता है। एनसीआरएफ में कौशल-आधारित पाठ्यक्रमों के माध्यम से कुल आवश्यक…",
+    "organization": "PIB • शिक्षा मंत्रालय",
+    "sourceName": "PIB (हिन्दी, Official)",
+    "sourceUrl": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2357397&lang=2&reg=48",
+    "publishedAt": "2026-12-30",
+    "importantInfo": [
+      {
+        "labelEn": "Ministry / Department",
+        "labelHi": "मंत्रालय / विभाग",
+        "value": "शिक्षा मंत्रालय"
+      },
+      {
+        "labelEn": "Press Release ID",
+        "labelHi": "प्रेस विज्ञप्ति आईडी",
+        "value": "PRID 2357397"
+      }
+    ],
+    "isPdf": false,
+    "fetchedAt": "2026-12-30T15:23:43.754Z",
+    "categoryLabel": "Govt Notification",
+    "officialBodyHi": [
+      "भारत सरकार ने राष्ट्रीय शिक्षा नीति (एनईपी), 2020 की शुरुआत की है, जो कौशल शिक्षा और प्रशिक्षुता के एकीकरण को प्रोत्साहित करती है, शिक्षा में कई बार प्रवेश और निकास के विकल्पों की परिकल्पना करती है तथा आजीवन सीखने को बढ़ावा देती है। इसके अतिरिक्त, इसमें सभी प्रकार की शिक्षा में व्यावहारिक कौशल को समाहित करने पर जोर दिया गया है और समग्र, बहुविषयक, लचीली एवं विद्यार्थी-केंद्रित शिक्षा की परिकल्पना की गई है।",
+      "विद्यार्थियों की रोजगार क्षमता बढ़ाने और एनईपी 2020 के उद्देश्यों को प्राप्त करने के लिए राष्ट्रीय क्रेडिट फ्रेमवर्क (एनसीआरएफ) जारी किया गया है, जिसके माध्यम से कौशल शिक्षा को शैक्षणिक व्यवस्था में एकीकृत किया जा सकता है। यह कौशल संवर्धन पाठ्यक्रमों, मूल्य संवर्धन पाठ्यक्रमों, क्षमता संवर्धन पाठ्यक्रमों के साथ-साथ इंटर्नशिप और परियोजनाओं जैसे विविध क्षेत्रों के माध्यम से क्रेडिट अर्जित करने की सुविधा भी प्रदान करता है। एनसीआरएफ में कौशल-आधारित पाठ्यक्रमों के माध्यम से कुल आवश्यक क्रेडिट का अधिकतम 50% अर्जित करने का भी प्रावधान है। इन प्रावधानों से उच्च शिक्षण संस्थान विद्यार्थियों को प्रासंगिक ज्ञान उपलब्ध कराने में सक्षम हुए हैं, जिससे वे उद्योग की आवश्यकताओं के अनुरूप तैयार हो रहे हैं।",
+      "तकनीकी संस्थानों के विद्यार्थियों को उद्योग से संबंधित प्रासंगिक ज्ञान उपलब्ध कराना सुनिश्चित करने के लिए अखिल भारतीय तकनीकी शिक्षा परिषद (एआईसीटीई) ने कई कदम उठाए हैं, जिनमें अन्य बातों के साथ-साथ निम्नलिखित शामिल हैं:",
+      "1. उद्योग विशेषज्ञों और शैक्षणिक संस्थानों के परामर्श से परिणाम-आधारित मॉडल पाठ्यक्रमों का विकास और समय-समय पर उनका संशोधन।",
+      "2. एआई, मशीन लर्निंग, डेटा साइंस, रोबोटिक्स, साइबर सुरक्षा, इंटरनेट ऑफ थिंग्स (आईओटी), वीएलएसआई डिजाइन, क्वांटम प्रौद्योगिकियों और अन्य अंतर्विषयक क्षेत्रों में उभरती प्रौद्योगिकियों पर आधारित एवं कौशल-आधारित पाठ्यक्रमों की शुरुआत।",
+      "3. राष्ट्रीय इंटर्नशिप पोर्टल के माध्यम से एआईसीटीई इंटर्नशिप नीति के तहत इंटर्नशिप को बढ़ावा देना।",
+      "4. प्रोजेक्ट प्रैक्टिस, एआईसीटीई आईडिया लैब्स, संस्थान नवाचार परिषदों (आईआईसी) और स्मार्ट इंडिया हैकाथॉन जैसी पहलों के माध्यम से परियोजना-आधारित शिक्षण और नवाचार को बढ़ावा देना।",
+      "5. एआईसीटीई प्रशिक्षण एवं शिक्षण (एटीएएल) अकादमी द्वारा संचालित संकाय विकास कार्यक्रमों (एफडीपी) के माध्यम से संकाय सदस्यों की क्षमता का निर्माण करना, ताकि उभरती प्रौद्योगिकियों और उद्योग की समकालीन कार्यप्रणालियों के संबंध में उनके ज्ञान एवं दक्षताओं को अद्यतन किया जा सके।",
+      "उद्योग और शिक्षा जगत के बीच संबंधों को सुदृढ़ करने के लिए विश्वविद्यालय अनुदान आयोग (यूजीसी) और एआईसीटीई दोनों ही उद्योग जगत के पेशेवरों को प्रैक्टिस प्रोफेसर के रूप में नियुक्त करने को बढ़ावा देते हैं।",
+      "यूजीसी और एआईसीटीई ने विद्यार्थियों को व्यावहारिक एवं उद्योग से संबंधित प्रशिक्षण उपलब्ध कराने के लिए प्रशिक्षुता-संबद्ध डिग्री/डिप्लोमा कार्यक्रमों (एईडीपी) के संबंध में दिशा-निर्देश भी जारी किए हैं।"
+    ],
+    "feedId": "pib-hi"
+  },
+  {
+    "id": "0c1580ca9d",
+    "slug": "snsd-men-prshn-ekl-shikshk-vale-vidyaly-aur-shikshkon-ki-kmi-0c1580",
+    "category": "notifications",
+    "extraCategories": [],
+    "titleEn": "संसद में प्रश्न: एकल शिक्षक वाले विद्यालय और शिक्षकों की कमी",
+    "titleHi": "संसद में प्रश्न: एकल शिक्षक वाले विद्यालय और शिक्षकों की कमी",
+    "originalTitle": "संसद में प्रश्न: एकल शिक्षक वाले विद्यालय और शिक्षकों की कमी",
+    "sourceLanguage": "hi",
+    "summaryEn": "Government of India (PIB • शिक्षा मंत्रालय) has issued an official release: \"संसद में प्रश्न: एकल शिक्षक वाले विद्यालय और शिक्षकों की कमी\". Always verify full details, eligibility and instructions on the official source (pib.gov.in).",
+    "summaryHi": "यूडीआईएसई+ 2025-26 के अनुसार एकल शिक्षक वाले विद्यालयों और उनमें नामांकित विद्यार्थियों का राज्य और केंद्रशासित प्रदेशवार विवरण अनुलग्नक-I में दिया गया है। चूंकि शिक्षा संविधान की समवर्ती सूची का विषय है, इसलिए देश के अधिकांश विद्यालय और शिक्षक शिक्षा संस्थान…",
+    "excerptHi": "यूडीआईएसई+ 2025-26 के अनुसार एकल शिक्षक वाले विद्यालयों और उनमें नामांकित विद्यार्थियों का राज्य और केंद्रशासित प्रदेशवार विवरण अनुलग्नक-I में दिया गया है। चूंकि शिक्षा संविधान की समवर्ती सूची का विषय है, इसलिए देश के अधिकांश विद्यालय और शिक्षक शिक्षा संस्थान संबंधित राज्य सरकारों तथा केंद्रशासित प्रदेश प्रशासनों के प्रशासनिक नियंत्रण में आते हैं। तदनुसार शिक्षकों की भर्ती, उनकी सेवा शर्तें और तैनाती के साथ-साथ राज्य शैक्षिक अनुसंधान और प्रशिक्षण परिषदों (एससीईआरटी) तथा जिला शिक्षा और प्रशिक्षण संस्थानों (डायट) के कर्मचारियों की भर्ती और सेवा संबंधी मामले संबंधित राज्य सरकारों और केंद्रशासित प्रदेश प्रशासनों के प्रशासनिक क्षेत्राधिकार में आते हैं। सरकारी विद्यालयों में शिक्षकों के स्वीकृत पदों और रिक्त पदों के साथ-साथ एससीईआरटी तथा डायट में रिक्तियों से संबंधित आंकड़े संबंधित राज्य सरकारों और केंद्रशासित प्रदेश प्रशासनों द्वारा रखे जाते हैं। यूडीआईएसई+ 2025-26 के अनुसार देशभर के सरकारी…",
+    "organization": "PIB • शिक्षा मंत्रालय",
+    "sourceName": "PIB (हिन्दी, Official)",
+    "sourceUrl": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2357388&lang=2&reg=48",
+    "publishedAt": "2026-12-30",
+    "importantInfo": [
+      {
+        "labelEn": "Ministry / Department",
+        "labelHi": "मंत्रालय / विभाग",
+        "value": "शिक्षा मंत्रालय"
+      },
+      {
+        "labelEn": "Press Release ID",
+        "labelHi": "प्रेस विज्ञप्ति आईडी",
+        "value": "PRID 2357388"
+      }
+    ],
+    "isPdf": false,
+    "fetchedAt": "2026-12-30T15:23:43.754Z",
+    "categoryLabel": "Govt Notification",
+    "officialBodyHi": [
+      "यूडीआईएसई+ 2025-26 के अनुसार एकल शिक्षक वाले विद्यालयों और उनमें नामांकित विद्यार्थियों का राज्य और केंद्रशासित प्रदेशवार विवरण अनुलग्नक-I में दिया गया है।",
+      "चूंकि शिक्षा संविधान की समवर्ती सूची का विषय है, इसलिए देश के अधिकांश विद्यालय और शिक्षक शिक्षा संस्थान संबंधित राज्य सरकारों तथा केंद्रशासित प्रदेश प्रशासनों के प्रशासनिक नियंत्रण में आते हैं। तदनुसार शिक्षकों की भर्ती, उनकी सेवा शर्तें और तैनाती के साथ-साथ राज्य शैक्षिक अनुसंधान और प्रशिक्षण परिषदों (एससीईआरटी) तथा जिला शिक्षा और प्रशिक्षण संस्थानों (डायट) के कर्मचारियों की भर्ती और सेवा संबंधी मामले संबंधित राज्य सरकारों और केंद्रशासित प्रदेश प्रशासनों के प्रशासनिक क्षेत्राधिकार में आते हैं। सरकारी विद्यालयों में शिक्षकों के स्वीकृत पदों और रिक्त पदों के साथ-साथ एससीईआरटी तथा डायट में रिक्तियों से संबंधित आंकड़े संबंधित राज्य सरकारों और केंद्रशासित प्रदेश प्रशासनों द्वारा रखे जाते हैं।",
+      "यूडीआईएसई+ 2025-26 के अनुसार देशभर के सरकारी विद्यालयों में कार्यरत शिक्षकों का राज्य और केंद्रशासित प्रदेशवार विवरण अनुलग्नक-II में दिया गया है।",
+      "विद्यालयों में शिक्षकों की भर्ती संबंधित राज्य सरकारों और केंद्रशासित प्रदेश प्रशासनों द्वारा अपने भर्ती नियमों और प्रक्रियाओं के अनुसार निरंतर की जाने वाली प्रक्रिया है। सेवानिवृत्ति, त्यागपत्र तथा विद्यार्थियों के नामांकन में वृद्धि और नए विद्यालयों की स्थापना के कारण अतिरिक्त शिक्षकों की आवश्यकता जैसे विभिन्न कारकों से समय-समय पर रिक्तियां उत्पन्न होती हैं। इन रिक्तियों को भरने की समय-सीमा संबंधित राज्य सरकारों एवं केंद्रशासित प्रदेश प्रशासनों द्वारा निर्धारित की जाती है।",
+      "केंद्र सरकार राज्यों और केंद्रशासित प्रदेशों के साथ शिक्षकों की शीघ्र नियुक्ति और उनके तर्कसंगत पुनर्तैनाती के मुद्दे को लगातार उठा रही है। विद्यार्थियों और शिक्षकों के बीच उचित अनुपात (पीटीआर) बनाए रखने के लिए राज्यों और केंद्रशासित प्रदेशों को समय-समय पर परामर्श भी जारी किए गए हैं। इसके अतिरिक्त राज्यों और केंद्रशासित प्रदेशों के साथ समय-समय पर समीक्षा बैठकें आयोजित की जाती हैं। इन बैठकों में उन्हें जहां भी एकल शिक्षक वाले विद्यालय मौजूद हैं। वहां ऐसे विद्यालयों की संख्या कम करने तथा विद्यालयों में शिक्षकों की समान और पर्याप्त उपलब्धता सुनिश्चित करने के लिए उचित कदम उठाने की सलाह दी जाती है।",
+      "इसके अलावा केंद्र सरकार समग्र शिक्षा की केंद्र प्रायोजित योजना के माध्यम से राज्यों और केंद्रशासित प्रदेशों को वित्तीय सहायता प्रदान करती है, ताकि समय-समय पर संशोधित निःशुल्क और अनिवार्य बाल शिक्षा का अधिकार (आरटीई) अधिनियम, 2009 के अंतर्गत निर्धारित मानकों के अनुसार विद्यालयी शिक्षा के विभिन्न स्तरों पर विद्यार्थियों और शिक्षकों का उचित अनुपात बनाए रखा जा सके।",
+      "राष्ट्रीय शिक्षा नीति (एनईपी), 2020 के पैरा 2.3 में प्रत्येक विद्यालय में विद्यार्थी-शिक्षक अनुपात 30:1 से कम रखने तथा सामाजिक-आर्थिक रूप से वंचित विद्यार्थियों की अधिक संख्या वाले क्षेत्रों में इसे 25:1 से कम रखने पर बल दिया गया है। यूडीआईएसई+ 2025-26 के अनुसार, देश में विद्यार्थी-शिक्षक अनुपात आधारभूत स्तर पर 10, प्रारंभिक तैयारी स्तर पर 12, मध्य स्तर पर 17 और माध्यमिक स्तर पर 21 है।",
+      "यह जानकारी आज राज्यसभा में एक अतारांकित प्रश्न के उत्तर में शिक्षा राज्य मंत्री श्री जयंत चौधरी ने दी।",
+      "राज्यसभा के अतारांकित प्रश्न संख्या 993 के भाग (क) के उत्तर में संदर्भित अनुलग्नक का उत्तर 30 दिसंबर 2026 को माननीय सांसद डॉ. संतृप्त मिश्रा द्वारा पूछे गए एकल शिक्षक वाले विद्यालय और शिक्षकों की कमी संबंधी प्रश्न के संदर्भ में दिया गया।",
+      "एकल शिक्षक वाले विद्यालय और उनमें विद्यार्थियों का नामांकन"
+    ],
+    "feedId": "pib-hi"
+  },
+  {
+    "id": "0c99b9548c",
+    "slug": "snsdiy-prshn-shiksha-men-laingik-antr-0c99b9",
+    "category": "notifications",
+    "extraCategories": [],
+    "titleEn": "संसदीय प्रश्न: शिक्षा में लैंगिक अंतर",
+    "titleHi": "संसदीय प्रश्न: शिक्षा में लैंगिक अंतर",
+    "originalTitle": "संसदीय प्रश्न: शिक्षा में लैंगिक अंतर",
+    "sourceLanguage": "hi",
+    "summaryEn": "Government of India (PIB • शिक्षा मंत्रालय) has issued an official release: \"संसदीय प्रश्न: शिक्षा में लैंगिक अंतर\". Always verify full details, eligibility and instructions on the official source (pib.gov.in).",
+    "summaryHi": "शिक्षा संविधान की समवर्ती सूची में है और अधिकांश सरकारी विद्यालय राज्य सरकार तथा उसके निकायों के प्रशासन के अंतर्गत हैं। विद्यालयी शिक्षा के सभी स्तरों पर लैंगिक एवं सामाजिक श्रेणी के अंतर को पाटना समग्र शिक्षा के प्रमुख उद्देश्यों में से एक है। इस योजना को…",
+    "excerptHi": "शिक्षा संविधान की समवर्ती सूची में है और अधिकांश सरकारी विद्यालय राज्य सरकार तथा उसके निकायों के प्रशासन के अंतर्गत हैं। विद्यालयी शिक्षा के सभी स्तरों पर लैंगिक एवं सामाजिक श्रेणी के अंतर को पाटना समग्र शिक्षा के प्रमुख उद्देश्यों में से एक है। इस योजना को राष्ट्रीय शिक्षा नीति 2020 के अनुरूप बनाया गया है, ताकि सभी बच्चों को गुणवत्तापूर्ण और समग्र शिक्षा उपलब्ध हो, जिसमें समता और समावेशन वाला कक्षा-वातावरण हो, जो उनकी विविध पृष्ठभूमि, बहुभाषी आवश्यकताओं और भिन्न शैक्षणिक क्षमताओं का ध्यान रखे तथा उन्हें सीखने की प्रक्रिया में सक्रिय भागीदार बनाए। विद्यालयी शिक्षा में बालिकाओं की अधिक भागीदारी सुनिश्चित करने के लिए समग्र शिक्षा के अंतर्गत पहुँच आसान बनाने हेतु पड़ोस में विद्यालय खोलने, कक्षा VIII तक सभी बच्चों को पात्र बालिकाओं सहित निःशुल्क यूनिफार्म एवं पाठ्यपुस्तकें देने, दूरस्थ व कम आबादी वाली बस्तियों के बालिकाओं सहित बच्चों को कक्षा X तक प्रति बच्चा प्रति वर्ष ₹6000 तक परिवहन…",
+    "organization": "PIB • शिक्षा मंत्रालय",
+    "sourceName": "PIB (हिन्दी, Official)",
+    "sourceUrl": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2357401&lang=2&reg=48",
+    "publishedAt": "2026-12-30",
+    "importantInfo": [
+      {
+        "labelEn": "Ministry / Department",
+        "labelHi": "मंत्रालय / विभाग",
+        "value": "शिक्षा मंत्रालय"
+      },
+      {
+        "labelEn": "Press Release ID",
+        "labelHi": "प्रेस विज्ञप्ति आईडी",
+        "value": "PRID 2357401"
+      }
+    ],
+    "isPdf": false,
+    "fetchedAt": "2026-12-30T15:23:43.754Z",
+    "categoryLabel": "Govt Notification",
+    "officialBodyHi": [
+      "शिक्षा संविधान की समवर्ती सूची में है और अधिकांश सरकारी विद्यालय राज्य सरकार तथा उसके निकायों के प्रशासन के अंतर्गत हैं। विद्यालयी शिक्षा के सभी स्तरों पर लैंगिक एवं सामाजिक श्रेणी के अंतर को पाटना समग्र शिक्षा के प्रमुख उद्देश्यों में से एक है। इस योजना को राष्ट्रीय शिक्षा नीति 2020 के अनुरूप बनाया गया है, ताकि सभी बच्चों को गुणवत्तापूर्ण और समग्र शिक्षा उपलब्ध हो, जिसमें समता और समावेशन वाला कक्षा-वातावरण हो, जो उनकी विविध पृष्ठभूमि, बहुभाषी आवश्यकताओं और भिन्न शैक्षणिक क्षमताओं का ध्यान रखे तथा उन्हें सीखने की प्रक्रिया में सक्रिय भागीदार बनाए।",
+      "विद्यालयी शिक्षा में बालिकाओं की अधिक भागीदारी सुनिश्चित करने के लिए समग्र शिक्षा के अंतर्गत पहुँच आसान बनाने हेतु पड़ोस में विद्यालय खोलने, कक्षा VIII तक सभी बच्चों को पात्र बालिकाओं सहित निःशुल्क यूनिफार्म एवं पाठ्यपुस्तकें देने, दूरस्थ व कम आबादी वाली बस्तियों के बालिकाओं सहित बच्चों को कक्षा X तक प्रति बच्चा प्रति वर्ष ₹6000 तक परिवहन सुविधा, दूरस्थ/पहाड़ी क्षेत्रों में अतिरिक्त शिक्षक और शिक्षकों के लिए आवासीय क्वार्टर, बालिकाओं के लिए अलग शौचालय, बालिकाओं की भागीदारी बढ़ाने हेतु शिक्षक संवेदनशीलता कार्यक्रम तथा लैंगिक-संवेदनशील शिक्षण-अधिगम सामग्री को बढ़ावा दिया जाता है।",
+      "इसके अतिरिक्त, बालिकाओं की पहुँच, याददास्त और गुणवत्ता बढ़ाने के लिए नामांकन अभियान, प्रतिधारण एवं प्रेरणा शिविर, लैंगिक संवेदनशीलता मॉड्यूल आदि के माध्यम से समता के अंतर्गत विविध हस्तक्षेपों वाली राज्य-विशिष्ट परियोजनाओं पर भी बल दिया जाता है। इन परियोजनाओं में जीवन कौशल, जागरूकता कार्यक्रम, इन्सिनरेटर, सैनिटरी पैड वेंडिंग मशीन आदि शामिल हैं। समग्र शिक्षा के तहत दिव्यांग (CWSN) बालिकाओं को विद्यालय आने के लिए प्रोत्साहित करने हेतु कक्षा 1 से 12 तक प्रत्यक्ष लाभ अंतरण (DBT) के माध्यम से 10 माह के लिए ₹200 प्रति माह (₹2000 प्रति वर्ष) की छात्रवृत्ति का प्रावधान है।",
+      "बालिकाओं की सुरक्षा सुनिश्चित करने, उन्हें हमले के जोखिम से निपटने में सक्षम बनाने और उनका आत्मविश्वास बढ़ाने के लिए समग्र शिक्षा के अंतर्गत 'रानी लक्ष्मी बाई आत्म रक्षा प्रशिक्षण' का प्रावधान है। इसके तहत सरकारी विद्यालयों में पढ़ने वाली कक्षा VI से XII की बालिकाओं को आत्मरक्षा प्रशिक्षण दिया जाता है। इसके लिए समग्र शिक्षा के अंतर्गत प्रति विद्यालय ₹5000 प्रति माह की दर से तीन माह के लिए वित्तीय सहायता दी जाती है।",
+      "समग्र शिक्षा के तहत वंचित समूहों की बालिकाओं को सुलभ एवं गुणवत्तापूर्ण शिक्षा उपलब्ध कराने और विद्यालयी शिक्षा के सभी स्तरों पर लैंगिक अंतर घटाने हेतु नेताजी सुभाष चंद्र बोस आवासीय विद्यालय और कस्तूरबा गांधी बालिका विद्यालय (KGBV) नामक आवासीय विद्यालय/छात्रावास स्थापित करने का प्रावधान है। KGBV कक्षा VI से XII तक के आवासीय विद्यालय हैं, जो SC, ST, OBC आदि सामाजिक-आर्थिक रूप से वंचित समूहों (SEDGs) की बालिकाओं के लिए हैं। ये शैक्षिक रूप से पिछड़े खंडों में 10-18 वर्ष आयु वर्ग की उन बालिकाओं के लिए बनाए जाते हैं जो कक्षा VI से XII में पढ़ना चाहती हैं।",
+      "समग्र शिक्षा का एक प्रमुख केंद्र-बिंदु ड्रॉपआउट दर और विद्यालय से बाहर बच्चों (OoSC) की संख्या को घटाना है। योजना में सीनियर सेकेंडरी स्तर तक नए विद्यालय खोलने व उन्हें सुदृढ़ करने; विद्यालय भवन एवं अतिरिक्त कक्षाओं के निर्माण; NIOS/SIOS के माध्यम से शिक्षा पूरी करने हेतु विद्यालय से बाहर बच्चों (16 से 19 वर्ष) को सहायता; तथा नामांकन व प्रतिधारण अभियान चलाने का प्रावधान है।",
+      "आर्थिक रूप से कमज़ोर वर्गों के मेधावी विद्यार्थियों को सहयोग देने और उच्च शिक्षा में संक्रमण को सुगम बनाने के लिए राष्ट्रीय साधन-सह-मेधा छात्रवृत्ति योजना (NMMSS) लागू की गई है, जिसके अंतर्गत माध्यमिक स्तर पर पढ़ाई जारी रखने को प्रोत्साहित करने हेतु हर वर्ष कक्षा IX के चयनित विद्यार्थियों को एक लाख नई छात्रवृत्तियाँ दी जाती हैं तथा कक्षा X से XII में उनका नवीनीकरण/निरंतरता रहती है।",
+      "सामाजिक-आर्थिक रूप से वंचित समूहों (SEDG) के लिए डिजिटल विभाजन पाटने हेतु सरकार ने पीएम ई-विद्या, स्वयं, स्वयंप्रभा और दीक्षा जैसी कई डिजिटल पहलें शुरू की हैं। सुदूरतम स्थानों तक बेहतर कनेक्टिविटी (जैसे 4G) और कॉमन सर्विस सेंटर (CSC) के माध्यम से भी उच्च गुणवत्ता वाली शिक्षा की उपलब्धता सुनिश्चित की जाती है। आत्मनिर्भर भारत अभियान के अंतर्गत पीएम ई-विद्या की व्यापक पहल शुरू की गई, जो डिजिटल/ऑनलाइन/ऑन-एयर शिक्षा के सभी प्रयासों को एकीकृत कर देशभर में बहु-माध्यम पहुँच प्रदान करती है, जिसमें सभी राज्यों/संघ राज्य क्षेत्रों को कक्षा 1-12 सहित विभिन्न भारतीय भाषाओं में पूरक शिक्षा देने में सक्षम बनाने के लिए 200 पीएम ई-विद्या DTH टीवी चैनल और 400 रेडियो चैनल हैं। दीक्षा (डिजिटल इंफ्रास्ट्रक्चर फॉर नॉलेज शेयरिंग) राष्ट्र का 'एक राष्ट्र, एक डिजिटल प्लेटफॉर्म' है, जो राज्यों/संघ राज्य क्षेत्रों को विद्यालयी शिक्षा हेतु गुणवत्तापूर्ण ई-सामग्री तथा सभी कक्षाओं के लिए QR कोडित ऊर्जित पाठ्यपुस्तकें (ETBs) उपलब्ध कराता है। समग्र शिक्षा के सूचना एवं संचार प्रौद्योगिकी (ICT) घटक के अंतर्गत विद्यालयों और कार्यरत KGBV में स्मार्ट क्लासरूम तथा ICT लैब स्थापित करने के लिए राज्यों/संघ राज्य क्षेत्रों को वित्तीय सहायता दी जाती है। साथ ही, केंद्रीय बजट 2025 में भारतनेट परियोजना के तहत ग्रामीण क्षेत्रों के सरकारी माध्यमिक विद्यालयों तक चरणबद्ध ढंग से ब्रॉडबैंड कनेक्टिविटी पहुँचाने का प्रावधान है।",
+      "इन सभी प्रयासों से विद्यालय प्रणाली में बालिकाओं की भागीदारी बढ़ी है। UDISE+ के अनुसार 2025-26 के लिए प्रतिधारण दर और ड्रॉप-आउट दर का विवरण इस प्रकार है:",
+      "2025-26 के UDISE+ आँकड़े यह भी दर्शाते हैं कि लैंगिक समानता सूचकांक आधारभूत और प्रारंभिक स्तर पर 1.0 तथा मध्य और माध्यमिक स्तर पर 1.1 है।"
     ],
     "feedId": "pib-hi"
   },
@@ -2555,7 +2621,7 @@
       }
     ],
     "isPdf": false,
-    "fetchedAt": "2026-12-30T14:54:13.492Z",
+    "fetchedAt": "2026-12-30T15:23:43.754Z",
     "categoryLabel": "Govt Notification",
     "officialBodyHi": [
       "प्रधानमंत्री श्री नरेन्द्र मोदी जी के ‘सहकार से समृद्धि’ के विजन को साकार करने के लिए केन्द्रीय गृह एवं सहकारिता मंत्री श्री अमित शाह जी के नेतृत्व में सहकारिता मंत्रालय ग्रामीण अर्थव्यवस्था को मजबूत बनाने, किसानों की आय बढ़ाने, रोजगार के अवसर सृजित करने, महिलाओं एवं युवाओं को आर्थिक रूप से सशक्त बनाने तथा गरीबी उन्मूलन की दिशा में निरंतर कार्य कर रहा है। विश्व बैंक की रिपोर्ट के अनुसार पिछले लगभग 12 वर्षों में देश के करीब 50 करोड़ लोगों के गरीबी रेखा से बाहर आने की ऐतिहासिक उपलब्धि का उत्सव मनाने तथा गरीबी उन्मूलन में सहकारिता क्षेत्र की महत्वपूर्ण भूमिका को रेखांकित करने के उद्देश्य से आज नई दिल्ली में सहकारिता मंत्रालय द्वारा ‘गरीबी उन्मूलन में सहकारिता मंत्रालय का योगदान’ विषय पर एक विशेष कार्यक्रम का आयोजन किया गया।",
@@ -2568,46 +2634,6 @@
       "श्री कृष्ण पाल गुर्जर ने कहा कि हमारे किसान दिन-रात मेहनत करके अनाज का उत्पादन करते हैं, लेकिन कई बार भंडारण की पर्याप्त सुविधा नहीं होने के कारण उन्हें अपनी उपज जल्द बेचनी पड़ती है। किसानों की इस समस्या के समाधान के लिए मोदी सरकार सहकारिता क्षेत्र में दुनिया की सबसे बड़ी विकेन्द्रीकृत अनाज भंडारण योजना को आगे बढ़ा रही है। इस योजना के तहत गाँवों में ही अनाज भंडारण की सुविधाएँ विकसित की जा रही हैं।",
       "केन्द्रीय सहकारिता राज्य मंत्री ने कहा कि आज भारत के किसानों की पहुँच केवल उनके गाँव या जिले तक सीमित नहीं रहनी चाहिए, बल्कि देश और दुनिया के बाजारों तक होनी चाहिए। इसी उद्देश्य से निर्यात को बढ़ावा देने के लिए नेशनल कोऑपरेटिव एक्सपोर्ट्स लिमिटेड (NCEL), जैविक उत्पादों को बढ़ावा देने के लिए नेशनल कोऑपरेटिव ऑर्गेनिक्स लिमिटेड (NCOL) और गुणवत्तापूर्ण बीजों के लिए भारतीय बीज सहकारी समिति लिमिटेड (BBSSL) की स्थापना की गई है। इसके साथ ही भारत टैक्सी और त्रिभुवन सहकारी विश्वविद्यालय जैसी नई पहलों के माध्यम से सहकारिता क्षेत्र को आधुनिक, कुशल और व्यापक स्वरूप प्रदान किया जा रहा है। इन पहलों से किसानों के उत्पादों को बेहतर बाजार मिलेगा, जैविक खेती को नई पहचान मिलेगी और गुणवत्तापूर्ण बीजों के उत्पादन में किसानों की भागीदारी बढ़ेगी। उन्होंने कहा कि अब किसानों की मेहनत की पहचान केवल उनके खेतों तक सीमित नहीं रहेगी, बल्कि अंतरराष्ट्रीय बाजारों तक पहुँचेगी।",
       "श्री गुर्जर ने कहा कि आज देश की महिलाएँ हर क्षेत्र में आगे बढ़ रही हैं। ग्रामीण क्षेत्रों में डेयरी, कृषि, लघु उद्योग और खाद्य प्रसंस्करण जैसे क्षेत्रों में महिलाएँ अपनी मेहनत और हुनर से नई पहचान बना रही हैं। सहकारिता महिलाओं को एक ऐसा मंच प्रदान करती है, जहाँ वे सामूहिक रूप से कार्य कर आर्थिक प्रगति कर सकती हैं। इससे न केवल उनकी आमदनी बढ़ती है, बल्कि उनका आत्मविश्वास और परिवार में निर्णय लेने की क्षमता भी बढ़ती है। उन्होंने कहा कि महिलाएँ केवल परिवार की जिम्मेदारी संभालने वाली नहीं, बल्कि देश की अर्थव्यवस्था को आगे बढ़ाने वाली एक महत्वपूर्ण शक्ति हैं।"
-    ],
-    "feedId": "pib-hi"
-  },
-  {
-    "id": "6e6ffec812",
-    "slug": "shara-ke-jmakrtaon-ko-dhnvapsi-aur-unka-klyan-6e6ffe",
-    "category": "notifications",
-    "extraCategories": [],
-    "titleEn": "सहारा के जमाकर्ताओं को धनवापसी और उनका कल्याण",
-    "titleHi": "सहारा के जमाकर्ताओं को धनवापसी और उनका कल्याण",
-    "originalTitle": "सहारा के जमाकर्ताओं को धनवापसी और उनका कल्याण",
-    "sourceLanguage": "hi",
-    "summaryEn": "Government of India (PIB • सहकारिता मंत्रालय) has issued an official release: \"सहारा के जमाकर्ताओं को धनवापसी और उनका कल्याण\". Always verify full details, eligibility and instructions on the official source (pib.gov.in).",
-    "summaryHi": "सहकारिता मंत्रालय द्वारा रिट याचिका (सिविल) संख्या 191/2022 (पिनाक पाणि मोहंती बनाम भारत संघ एवं अन्य) में दायर एक अंतरिम आवेदन के संदर्भ में, माननीय सर्वोच्च न्यायालय ने दिनांक 29.03.2023 को अन्य बातों के साथ-साथ निम्नलिखित आदेश पारित किया: “(i) Out of the…",
-    "excerptHi": "सहकारिता मंत्रालय द्वारा रिट याचिका (सिविल) संख्या 191/2022 (पिनाक पाणि मोहंती बनाम भारत संघ एवं अन्य) में दायर एक अंतरिम आवेदन के संदर्भ में, माननीय सर्वोच्च न्यायालय ने दिनांक 29.03.2023 को अन्य बातों के साथ-साथ निम्नलिखित आदेश पारित किया: “(i) Out of the total amount of Rs. 24,979.67 Crores lying in the “Sahara-SEBI Refund Account”, Rs. 5000 Crores be transferred to the Central Registrar of Cooperative Societies, who, in turn, shall disburse the same against the legitimate dues of the depositors of the Sahara Group of Cooperative Societies, which shall be paid to the genuine depositors in the most transparent manner and on proper identification and on submitting proof of their deposits and proof of their claims and to be deposited in their respective bank accounts directly. (ii) The disbursement shall be supervised and monitored by Justice R. Subhash Reddy, Former Judge of this Court…",
-    "organization": "PIB • सहकारिता मंत्रालय",
-    "sourceName": "PIB (हिन्दी, Official)",
-    "sourceUrl": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2357164&lang=2&reg=48",
-    "publishedAt": "2026-12-30",
-    "importantInfo": [
-      {
-        "labelEn": "Ministry / Department",
-        "labelHi": "मंत्रालय / विभाग",
-        "value": "सहकारिता मंत्रालय"
-      },
-      {
-        "labelEn": "Press Release ID",
-        "labelHi": "प्रेस विज्ञप्ति आईडी",
-        "value": "PRID 2357164"
-      }
-    ],
-    "isPdf": false,
-    "fetchedAt": "2026-12-30T12:12:56.262Z",
-    "categoryLabel": "Govt Notification",
-    "officialBodyHi": [
-      "सहकारिता मंत्रालय द्वारा रिट याचिका (सिविल) संख्या 191/2022 (पिनाक पाणि मोहंती बनाम भारत संघ एवं अन्य) में दायर एक अंतरिम आवेदन के संदर्भ में, माननीय सर्वोच्च न्यायालय ने दिनांक 29.03.2023 को अन्य बातों के साथ-साथ निम्नलिखित आदेश पारित किया:",
-      "“(i) Out of the total amount of Rs. 24,979.67 Crores lying in the “Sahara-SEBI Refund Account”, Rs. 5000 Crores be transferred to the Central Registrar of Cooperative Societies, who, in turn, shall disburse the same against the legitimate dues of the depositors of the Sahara Group of Cooperative Societies, which shall be paid to the genuine depositors in the most transparent manner and on proper identification and on submitting proof of their deposits and proof of their claims and to be deposited in their respective bank accounts directly.",
-      "(ii) The disbursement shall be supervised and monitored by Justice R. Subhash Reddy, Former Judge of this Court with the able assistance of Shri Gaurav Agarwal, learned Advocate, who is appointed as Amicus Curiae to assist Justice R. Subhash Reddy as well as the Central Registrar of Cooperative Societies in disbursing the amount to the genuine depositors of the Sahara Group of Cooperative Societies. The manner and modalities for making the payment is to be worked out by the Central Registrar of Cooperative Societies in consultation with Justice R. Subhash Reddy, Former Judge of this Court and Shri Gaurav Agarwal, learned Advocate.”",
-      "उक्त पोर्टल का विकास सहारा समूह की चार सहकारी समितियों के वास्तविक जमाकर्ताओं को उनकी वैध बकाया जमा राशि का पारदर्शी तरीके से सीधे उनके संबंधित बैंक खातों में भुगतान सुनिश्चित करने के उद्देश्य से किया गया है। इसके अतिरिक्त, रिफंड पोर्टल के संचालन हेतु एक मानक संचालन प्रक्रिया (SOP) तैयार की गई है, जिसमें वास्तविक जमाकर्ताओं को सुविधा प्रदान करने एवं उनकी जमा राशि वापस करने के उद्देश्य से समय-समय पर संशोधन किए जाते हैं। अब तक SOP में 9 परिशिष्ट जारी किए जा चुके हैं। दिनांक 16.12.2026 तक, सीआरसीएस-सहारा रिफंड पोर्टल के माध्यम से 49,38,795 जमाकर्ताओं को कुल ₹10,658.98 करोड़ की राशि वितरित की जा चुकी है।",
-      "यह जानकारी केन्द्रीय गृह एवं सहकारिता मंत्री श्री अमित शाह ने राज्य सभा में एक प्रश्न के लिखित उत्तर में दी।"
     ],
     "feedId": "pib-hi"
   },
@@ -2640,7 +2666,7 @@
       }
     ],
     "isPdf": false,
-    "fetchedAt": "2026-12-30T14:54:13.492Z",
+    "fetchedAt": "2026-12-30T15:23:43.754Z",
     "categoryLabel": "Govt Notification",
     "officialBodyHi": [
       "केंद्रीय सामाजिक न्याय एवं अधिकारिता मंत्रालय अपनी विभिन्न कल्याणकारी योजनाओं और कार्यक्रमों के माध्यम से सामाजिक कल्याण ढांचे, स्वास्थ्य सेवाओं, नशा मुक्ति एवं पुनर्वास कदमों तथा वरिष्ठ नागरिकों, अनुसूचित जातियों, पिछड़े वर्गों और सफाई कर्मचारियों सहित समाज के कमज़ोर वर्गों के लिए आर्थिक सशक्तिकरण के अवसरों को लगातार मज़बूत कर रहा है।",
@@ -2680,7 +2706,7 @@
       }
     ],
     "isPdf": false,
-    "fetchedAt": "2026-12-30T14:54:02.501Z",
+    "fetchedAt": "2026-12-30T15:23:38.701Z",
     "categoryLabel": "Scheme",
     "officialBodyEn": [
       "The Directorate of Revenue Intelligence (DRI) has seized around 1,46,000 kilograms of subsidised urea in Chennai, foiling an alleged attempt to illegally export the restricted fertiliser to Sri Lanka. Acting on specific intelligence, DRI officers conducted an operation between December 17 and 22 and intercepted six containers at Chennai port. The Finance Ministry said that the containers declared to be carrying Ammonium Chloride were found to contain around one lakh 13300 kilograms of urea. Further investigation led to a warehouse on the outskirts of Chennai, where another 32600 kilograms of…"
@@ -2716,7 +2742,7 @@
       }
     ],
     "isPdf": false,
-    "fetchedAt": "2026-12-30T14:54:13.536Z",
+    "fetchedAt": "2026-12-30T15:23:44.038Z",
     "categoryLabel": "Scheme",
     "officialBodyEn": [
       "Continuing its cracked on illegal diversion of subsided fertiliser, the Directorate of Revenue Intelligence (DRI), in an intelligence led operation, have seized massive quantity of around 146,000 kg urea (fertilizer), foiling an attempt to illegally export the restricted commodity to Sri Lanka.",
@@ -3092,7 +3118,7 @@
       }
     ],
     "isPdf": false,
-    "fetchedAt": "2026-12-30T14:54:13.536Z",
+    "fetchedAt": "2026-12-30T15:23:44.038Z",
     "categoryLabel": "Scheme",
     "officialBodyEn": [
       "The Union Ministry of Social Justice and Empowerment, through the Department of Social Justice and Empowerment, continues to promote educational inclusion and socio-economic empowerment of students belonging to Scheduled Castes (SCs) through the implementation of two Centrally Sponsored Scholarship Schemes, namely, the Pre-Matric Scholarship Scheme for SC Students and Others and the Post-Matric Scholarship Scheme for SC Students.",
@@ -3136,7 +3162,7 @@
       }
     ],
     "isPdf": false,
-    "fetchedAt": "2026-12-30T14:54:13.537Z",
+    "fetchedAt": "2026-12-30T15:23:44.038Z",
     "categoryLabel": "Scheme",
     "officialBodyEn": [
       "Since the launch of Pradhan Mantri Vidya Laxmi (PM Vidyalaxmi) Scheme on 6 November 2024 till 9 December 2026, a total of 1,56,322 education loans for an amount of ₹ 21,416.34 crore have been sanctioned. Out of these, 13.7% of education loans by number and 32.9% by loan amount have been sanctioned for loans of above ₹25 lakh and up to ₹50 lakh. The State-wise details of education loans sanctioned under the Scheme, are at Annexure-I.",
@@ -3181,7 +3207,7 @@
       }
     ],
     "isPdf": false,
-    "fetchedAt": "2026-12-30T14:54:13.536Z",
+    "fetchedAt": "2026-12-30T15:23:44.038Z",
     "categoryLabel": "Scheme",
     "officialBodyEn": [
       "Various Departments, Ministries and Autonomous Bodies of Government of India implement different scholarship schemes for providing financial assistance to all categories of students, as per extant scheme guidelines. Details of scholarship amount, the number of beneficiaries and amount disbursed under each scholarship during the last five years (year-wise, social category-wise) are Annexed.",
@@ -3226,7 +3252,7 @@
       }
     ],
     "isPdf": false,
-    "fetchedAt": "2026-12-30T14:54:13.536Z",
+    "fetchedAt": "2026-12-30T15:23:44.038Z",
     "categoryLabel": "Scheme",
     "officialBodyEn": [
       "The National Means-cum-Merit Scholarship Scheme (NMMSS) is a Central Sector Scheme implemented by the Department of School Education & Literacy, Ministry of Education. Under the scheme, 1,00,000 fresh scholarships @ ₹12,000 per annum per student are awarded every year to meritorious students of economically weaker sections studying in Class IX in State Government, Government-aided and local body schools. The scholarship is continued/renewed in Classes X to XII, subject to fulfilment of the prescribed renewal conditions. The National Means-cum-Merit Scholarship Scheme (NMMSS) has been onboarded onto the National Scholarship Portal (NSP), and all applications are received through the NSP. All eligible students are required to register / renew their application on the National Scholarship Portal every year for the respective academic class. The applications are verified at School Level (L1) and District Level (L2). The final verified applications at both levels are considered for the sanction of scholarships.",
@@ -3313,7 +3339,7 @@
       }
     ],
     "isPdf": false,
-    "fetchedAt": "2026-12-30T14:54:13.536Z",
+    "fetchedAt": "2026-12-30T15:23:44.038Z",
     "categoryLabel": "Scheme",
     "officialBodyEn": [
       "The Union Ministry of Social Justice and Empowerment, through its ‘Support for Marginalized Individuals for Livelihood and Enterprise (SMILE) – Comprehensive Rehabilitation of Persons Engaged in the act of Begging’ (SMILE-Beggary) sub-scheme, continues to strengthen rehabilitation services, social reintegration, skill development and alternative livelihood opportunities for persons engaged in begging in the Union Territory of Puducherry.",
@@ -3491,7 +3517,7 @@
       }
     ],
     "isPdf": false,
-    "fetchedAt": "2026-12-30T14:54:13.536Z",
+    "fetchedAt": "2026-12-30T15:23:44.038Z",
     "categoryLabel": "Scheme",
     "officialBodyEn": [
       "The Union Ministry of Social Justice and Empowerment, through the National Action for Mechanised Sanitation Ecosystem (NAMASTE) Scheme, continues to strengthen occupational safety, healthcare coverage, social security and socio-economic empowerment of sanitation workers and waste pickers, with particular emphasis on ensuring safe and dignified working conditions.",
@@ -3750,7 +3776,7 @@
       }
     ],
     "isPdf": true,
-    "fetchedAt": "2026-12-30T14:52:53.457Z",
+    "fetchedAt": "2026-12-30T15:23:38.927Z",
     "categoryLabel": "Exam",
     "feedId": "upessc-teaching",
     "pdfFactsChecked": true
@@ -3784,7 +3810,7 @@
       }
     ],
     "isPdf": false,
-    "fetchedAt": "2026-12-30T14:54:13.492Z",
+    "fetchedAt": "2026-12-30T15:23:43.754Z",
     "categoryLabel": "Govt Notification",
     "officialBodyHi": [
       "भारत की राष्ट्रपति, श्रीमती द्रौपदी मुर्मु आज, 29 दिसंबर 2026 को राउरकेला, ओडिशा में बीजू पटनायक प्रौद्योगिकी विश्वविद्यालय के 13वें दीक्षांत समारोह में शामिल हुईं।",
@@ -3830,7 +3856,7 @@
       }
     ],
     "isPdf": true,
-    "fetchedAt": "2026-12-30T14:52:53.187Z",
+    "fetchedAt": "2026-12-30T15:23:38.607Z",
     "categoryLabel": "Govt Notification",
     "feedId": "up-cm-press"
   },
@@ -3868,7 +3894,7 @@
       }
     ],
     "isPdf": true,
-    "fetchedAt": "2026-12-30T14:52:53.188Z",
+    "fetchedAt": "2026-12-30T15:23:38.607Z",
     "categoryLabel": "Govt Notification",
     "feedId": "up-cm-press"
   },
@@ -4257,7 +4283,7 @@
       }
     ],
     "isPdf": true,
-    "fetchedAt": "2026-12-30T14:52:53.189Z",
+    "fetchedAt": "2026-12-30T15:23:38.607Z",
     "categoryLabel": "Scheme",
     "feedId": "up-cm-press"
   },
@@ -4295,7 +4321,7 @@
       }
     ],
     "isPdf": true,
-    "fetchedAt": "2026-12-30T14:52:53.189Z",
+    "fetchedAt": "2026-12-30T15:23:38.607Z",
     "categoryLabel": "Scheme",
     "feedId": "up-cm-press"
   },
@@ -4317,7 +4343,7 @@
     "publishedAt": "2026-12-28",
     "importantInfo": [],
     "isPdf": true,
-    "fetchedAt": "2026-12-30T14:54:00.000Z",
+    "fetchedAt": "2026-12-30T15:23:38.523Z",
     "categoryLabel": "Admit Card",
     "feedId": "nta-notices",
     "pdfFactsChecked": true
@@ -4340,7 +4366,7 @@
     "publishedAt": "2026-12-28",
     "importantInfo": [],
     "isPdf": true,
-    "fetchedAt": "2026-12-30T14:54:00.001Z",
+    "fetchedAt": "2026-12-30T15:23:38.523Z",
     "categoryLabel": "Exam",
     "feedId": "nta-notices",
     "pdfFacts": {
@@ -4403,7 +4429,7 @@
       }
     ],
     "isPdf": true,
-    "fetchedAt": "2026-12-30T14:52:53.189Z",
+    "fetchedAt": "2026-12-30T15:23:38.608Z",
     "categoryLabel": "Scheme",
     "feedId": "up-cm-press"
   },
@@ -4425,7 +4451,7 @@
     "publishedAt": "2026-12-27",
     "importantInfo": [],
     "isPdf": true,
-    "fetchedAt": "2026-12-30T14:54:00.001Z",
+    "fetchedAt": "2026-12-30T15:23:38.524Z",
     "categoryLabel": "Admit Card",
     "feedId": "nta-notices",
     "pdfFacts": {
@@ -4464,7 +4490,7 @@
     "publishedAt": "2026-12-27",
     "importantInfo": [],
     "isPdf": true,
-    "fetchedAt": "2026-12-30T14:54:00.002Z",
+    "fetchedAt": "2026-12-30T15:23:38.524Z",
     "categoryLabel": "Exam",
     "feedId": "nta-notices",
     "pdfFactsChecked": true
@@ -4505,7 +4531,7 @@
       }
     ],
     "isPdf": true,
-    "fetchedAt": "2026-12-30T14:52:53.457Z",
+    "fetchedAt": "2026-12-30T15:23:38.927Z",
     "categoryLabel": "Govt Notification",
     "feedId": "upessc-teaching",
     "pdfFactsChecked": true
@@ -4544,7 +4570,7 @@
       }
     ],
     "isPdf": true,
-    "fetchedAt": "2026-12-30T14:52:53.190Z",
+    "fetchedAt": "2026-12-30T15:23:38.608Z",
     "categoryLabel": "Govt Notification",
     "feedId": "up-cm-press"
   },
@@ -4582,7 +4608,7 @@
       }
     ],
     "isPdf": true,
-    "fetchedAt": "2026-12-30T14:52:53.190Z",
+    "fetchedAt": "2026-12-30T15:23:38.608Z",
     "categoryLabel": "Govt Notification",
     "feedId": "up-cm-press"
   },
@@ -4604,7 +4630,7 @@
     "publishedAt": "2026-12-25",
     "importantInfo": [],
     "isPdf": true,
-    "fetchedAt": "2026-12-30T14:54:00.002Z",
+    "fetchedAt": "2026-12-30T15:23:38.524Z",
     "categoryLabel": "Exam",
     "feedId": "nta-notices",
     "pdfFacts": {
@@ -4658,7 +4684,7 @@
       }
     ],
     "isPdf": true,
-    "fetchedAt": "2026-12-30T14:52:53.458Z",
+    "fetchedAt": "2026-12-30T15:23:38.927Z",
     "categoryLabel": "Exam",
     "feedId": "upessc-teaching",
     "pdfFacts": {
@@ -4712,7 +4738,7 @@
       }
     ],
     "isPdf": true,
-    "fetchedAt": "2026-12-30T14:52:53.191Z",
+    "fetchedAt": "2026-12-30T15:23:38.611Z",
     "categoryLabel": "Govt Notification",
     "feedId": "up-cm-press"
   },
@@ -4750,7 +4776,7 @@
       }
     ],
     "isPdf": true,
-    "fetchedAt": "2026-12-30T14:52:53.190Z",
+    "fetchedAt": "2026-12-30T15:23:38.608Z",
     "categoryLabel": "Govt Notification",
     "feedId": "up-cm-press"
   },
@@ -4788,7 +4814,7 @@
       }
     ],
     "isPdf": true,
-    "fetchedAt": "2026-12-30T14:52:53.191Z",
+    "fetchedAt": "2026-12-30T15:23:38.608Z",
     "categoryLabel": "Govt Notification",
     "feedId": "up-cm-press"
   },
@@ -4826,7 +4852,7 @@
       }
     ],
     "isPdf": true,
-    "fetchedAt": "2026-12-30T14:52:53.191Z",
+    "fetchedAt": "2026-12-30T15:23:38.609Z",
     "categoryLabel": "Scheme",
     "feedId": "up-cm-press"
   },
@@ -4848,7 +4874,7 @@
     "publishedAt": "2026-12-24",
     "importantInfo": [],
     "isPdf": true,
-    "fetchedAt": "2026-12-30T14:54:00.002Z",
+    "fetchedAt": "2026-12-30T15:23:38.524Z",
     "categoryLabel": "Exam",
     "feedId": "nta-notices",
     "pdfFactsChecked": true
@@ -4871,7 +4897,7 @@
     "publishedAt": "2026-12-24",
     "importantInfo": [],
     "isPdf": false,
-    "fetchedAt": "2026-12-30T14:53:59.908Z",
+    "fetchedAt": "2026-12-30T15:23:38.664Z",
     "categoryLabel": "Job",
     "feedId": "ibps-official"
   },
@@ -4893,7 +4919,7 @@
     "publishedAt": "2026-12-24",
     "importantInfo": [],
     "isPdf": false,
-    "fetchedAt": "2026-12-30T14:53:59.908Z",
+    "fetchedAt": "2026-12-30T15:23:38.664Z",
     "categoryLabel": "Job",
     "feedId": "ibps-official"
   },
@@ -4915,7 +4941,7 @@
     "publishedAt": "2026-12-24",
     "importantInfo": [],
     "isPdf": false,
-    "fetchedAt": "2026-12-30T14:53:59.908Z",
+    "fetchedAt": "2026-12-30T15:23:38.664Z",
     "categoryLabel": "Job",
     "feedId": "ibps-official"
   },
@@ -4937,7 +4963,7 @@
     "publishedAt": "2026-12-24",
     "importantInfo": [],
     "isPdf": false,
-    "fetchedAt": "2026-12-30T14:53:59.908Z",
+    "fetchedAt": "2026-12-30T15:23:38.664Z",
     "categoryLabel": "Job",
     "feedId": "ibps-official"
   },
@@ -4975,7 +5001,7 @@
       }
     ],
     "isPdf": true,
-    "fetchedAt": "2026-12-30T14:52:53.288Z",
+    "fetchedAt": "2026-12-30T15:23:38.641Z",
     "categoryLabel": "Govt Notification",
     "feedId": "up-other-press"
   },
@@ -5013,7 +5039,7 @@
       }
     ],
     "isPdf": true,
-    "fetchedAt": "2026-12-30T14:52:53.288Z",
+    "fetchedAt": "2026-12-30T15:23:38.642Z",
     "categoryLabel": "Govt Notification",
     "feedId": "up-other-press"
   },
@@ -5051,7 +5077,7 @@
       }
     ],
     "isPdf": true,
-    "fetchedAt": "2026-12-30T14:52:53.288Z",
+    "fetchedAt": "2026-12-30T15:23:38.641Z",
     "categoryLabel": "Govt Notification",
     "feedId": "up-other-press"
   },
@@ -5089,7 +5115,7 @@
       }
     ],
     "isPdf": true,
-    "fetchedAt": "2026-12-30T14:52:53.191Z",
+    "fetchedAt": "2026-12-30T15:23:38.611Z",
     "categoryLabel": "Govt Notification",
     "feedId": "up-cm-press"
   },
@@ -5127,7 +5153,7 @@
       }
     ],
     "isPdf": true,
-    "fetchedAt": "2026-12-30T14:52:53.288Z",
+    "fetchedAt": "2026-12-30T15:23:38.641Z",
     "categoryLabel": "Govt Notification",
     "feedId": "up-other-press"
   },
@@ -5165,7 +5191,7 @@
       }
     ],
     "isPdf": true,
-    "fetchedAt": "2026-12-30T14:52:53.191Z",
+    "fetchedAt": "2026-12-30T15:23:38.612Z",
     "categoryLabel": "Govt Notification",
     "feedId": "up-cm-press"
   },
@@ -5203,7 +5229,7 @@
       }
     ],
     "isPdf": true,
-    "fetchedAt": "2026-12-30T14:52:53.192Z",
+    "fetchedAt": "2026-12-30T15:23:38.612Z",
     "categoryLabel": "Scheme",
     "feedId": "up-cm-press"
   },
@@ -5241,7 +5267,7 @@
       }
     ],
     "isPdf": true,
-    "fetchedAt": "2026-12-30T14:52:53.191Z",
+    "fetchedAt": "2026-12-30T15:23:38.612Z",
     "categoryLabel": "Scheme",
     "feedId": "up-cm-press"
   },
@@ -5263,7 +5289,7 @@
     "publishedAt": "2026-12-23",
     "importantInfo": [],
     "isPdf": true,
-    "fetchedAt": "2026-12-30T14:54:00.002Z",
+    "fetchedAt": "2026-12-30T15:23:38.525Z",
     "categoryLabel": "Exam",
     "feedId": "nta-notices",
     "pdfFactsChecked": true
@@ -5304,7 +5330,7 @@
       }
     ],
     "isPdf": true,
-    "fetchedAt": "2026-12-30T14:52:53.458Z",
+    "fetchedAt": "2026-12-30T15:23:38.928Z",
     "categoryLabel": "Exam",
     "feedId": "upessc-teaching",
     "pdfFactsChecked": true
@@ -5327,7 +5353,7 @@
     "publishedAt": "2026-12-23",
     "importantInfo": [],
     "isPdf": true,
-    "fetchedAt": "2026-12-30T14:53:59.908Z",
+    "fetchedAt": "2026-12-30T15:23:38.664Z",
     "categoryLabel": "Job",
     "feedId": "ibps-official",
     "pdfFacts": {
@@ -5379,7 +5405,7 @@
       }
     ],
     "isPdf": true,
-    "fetchedAt": "2026-12-30T14:52:53.290Z",
+    "fetchedAt": "2026-12-30T15:23:38.642Z",
     "categoryLabel": "Govt Notification",
     "feedId": "up-other-press"
   },
@@ -5417,7 +5443,7 @@
       }
     ],
     "isPdf": true,
-    "fetchedAt": "2026-12-30T14:52:53.289Z",
+    "fetchedAt": "2026-12-30T15:23:38.642Z",
     "categoryLabel": "Govt Notification",
     "feedId": "up-other-press"
   },
@@ -5455,7 +5481,7 @@
       }
     ],
     "isPdf": true,
-    "fetchedAt": "2026-12-30T14:52:53.290Z",
+    "fetchedAt": "2026-12-30T15:23:38.643Z",
     "categoryLabel": "Govt Notification",
     "feedId": "up-other-press"
   },
@@ -5493,7 +5519,7 @@
       }
     ],
     "isPdf": true,
-    "fetchedAt": "2026-12-30T14:52:53.290Z",
+    "fetchedAt": "2026-12-30T15:23:38.643Z",
     "categoryLabel": "Govt Notification",
     "feedId": "up-other-press"
   },
@@ -5531,7 +5557,7 @@
       }
     ],
     "isPdf": true,
-    "fetchedAt": "2026-12-30T14:52:53.289Z",
+    "fetchedAt": "2026-12-30T15:23:38.642Z",
     "categoryLabel": "Govt Notification",
     "feedId": "up-other-press"
   },
@@ -5569,7 +5595,7 @@
       }
     ],
     "isPdf": true,
-    "fetchedAt": "2026-12-30T14:52:53.289Z",
+    "fetchedAt": "2026-12-30T15:23:38.642Z",
     "categoryLabel": "Govt Notification",
     "feedId": "up-other-press"
   },
@@ -5607,7 +5633,7 @@
       }
     ],
     "isPdf": true,
-    "fetchedAt": "2026-12-30T14:52:53.289Z",
+    "fetchedAt": "2026-12-30T15:23:38.642Z",
     "categoryLabel": "Govt Notification",
     "feedId": "up-other-press"
   },
@@ -5645,7 +5671,7 @@
       }
     ],
     "isPdf": true,
-    "fetchedAt": "2026-12-30T14:52:53.288Z",
+    "fetchedAt": "2026-12-30T15:23:38.642Z",
     "categoryLabel": "Govt Notification",
     "feedId": "up-other-press"
   },
@@ -5683,7 +5709,7 @@
       }
     ],
     "isPdf": true,
-    "fetchedAt": "2026-12-30T14:52:53.289Z",
+    "fetchedAt": "2026-12-30T15:23:38.642Z",
     "categoryLabel": "Govt Notification",
     "feedId": "up-other-press"
   },
@@ -5721,7 +5747,7 @@
       }
     ],
     "isPdf": true,
-    "fetchedAt": "2026-12-30T14:52:53.288Z",
+    "fetchedAt": "2026-12-30T15:23:38.642Z",
     "categoryLabel": "Govt Notification",
     "feedId": "up-other-press"
   },
@@ -5761,7 +5787,7 @@
       }
     ],
     "isPdf": true,
-    "fetchedAt": "2026-12-30T14:52:53.458Z",
+    "fetchedAt": "2026-12-30T15:23:38.928Z",
     "categoryLabel": "Govt Notification",
     "feedId": "upessc-teaching",
     "pdfFacts": {
@@ -5815,7 +5841,7 @@
       }
     ],
     "isPdf": true,
-    "fetchedAt": "2026-12-30T14:52:53.290Z",
+    "fetchedAt": "2026-12-30T15:23:38.643Z",
     "categoryLabel": "Govt Notification",
     "feedId": "up-other-press"
   },
@@ -5853,7 +5879,7 @@
       }
     ],
     "isPdf": true,
-    "fetchedAt": "2026-12-30T14:52:53.290Z",
+    "fetchedAt": "2026-12-30T15:23:38.643Z",
     "categoryLabel": "Scheme",
     "feedId": "up-other-press"
   },
@@ -5891,7 +5917,7 @@
       }
     ],
     "isPdf": true,
-    "fetchedAt": "2026-12-30T14:52:53.192Z",
+    "fetchedAt": "2026-12-30T15:23:38.612Z",
     "categoryLabel": "Scheme",
     "feedId": "up-cm-press"
   },
@@ -5929,7 +5955,7 @@
       }
     ],
     "isPdf": true,
-    "fetchedAt": "2026-12-30T14:52:53.288Z",
+    "fetchedAt": "2026-12-30T15:23:38.642Z",
     "categoryLabel": "Scheme",
     "feedId": "up-other-press"
   },
@@ -5951,7 +5977,7 @@
     "publishedAt": "2026-12-22",
     "importantInfo": [],
     "isPdf": true,
-    "fetchedAt": "2026-12-30T14:54:00.002Z",
+    "fetchedAt": "2026-12-30T15:23:38.525Z",
     "categoryLabel": "Exam",
     "feedId": "nta-notices",
     "pdfFactsChecked": true
@@ -5993,7 +6019,7 @@
       }
     ],
     "isPdf": false,
-    "fetchedAt": "2026-12-30T14:52:53.544Z",
+    "fetchedAt": "2026-12-30T15:23:39.344Z",
     "categoryLabel": "Job",
     "feedId": "sbi-jobs"
   },
@@ -6031,7 +6057,7 @@
       }
     ],
     "isPdf": true,
-    "fetchedAt": "2026-12-30T14:52:53.290Z",
+    "fetchedAt": "2026-12-30T15:23:38.643Z",
     "categoryLabel": "Govt Notification",
     "feedId": "up-other-press"
   },
@@ -6069,7 +6095,7 @@
       }
     ],
     "isPdf": true,
-    "fetchedAt": "2026-12-30T14:52:53.290Z",
+    "fetchedAt": "2026-12-30T15:23:38.643Z",
     "categoryLabel": "Govt Notification",
     "feedId": "up-other-press"
   },
@@ -6107,7 +6133,7 @@
       }
     ],
     "isPdf": true,
-    "fetchedAt": "2026-12-30T14:52:53.291Z",
+    "fetchedAt": "2026-12-30T15:23:38.644Z",
     "categoryLabel": "Govt Notification",
     "feedId": "up-other-press"
   },
@@ -6145,7 +6171,7 @@
       }
     ],
     "isPdf": true,
-    "fetchedAt": "2026-12-30T14:52:53.291Z",
+    "fetchedAt": "2026-12-30T15:23:38.644Z",
     "categoryLabel": "Govt Notification",
     "feedId": "up-other-press"
   },
@@ -6183,7 +6209,7 @@
       }
     ],
     "isPdf": true,
-    "fetchedAt": "2026-12-30T14:52:53.290Z",
+    "fetchedAt": "2026-12-30T15:23:38.643Z",
     "categoryLabel": "Govt Notification",
     "feedId": "up-other-press"
   },
@@ -6221,7 +6247,7 @@
       }
     ],
     "isPdf": true,
-    "fetchedAt": "2026-12-30T14:52:53.291Z",
+    "fetchedAt": "2026-12-30T15:23:38.644Z",
     "categoryLabel": "Govt Notification",
     "feedId": "up-other-press"
   },
@@ -6259,7 +6285,7 @@
       }
     ],
     "isPdf": true,
-    "fetchedAt": "2026-12-30T14:52:53.192Z",
+    "fetchedAt": "2026-12-30T15:23:38.612Z",
     "categoryLabel": "Govt Notification",
     "feedId": "up-cm-press"
   },
@@ -6297,7 +6323,7 @@
       }
     ],
     "isPdf": true,
-    "fetchedAt": "2026-12-30T14:52:53.291Z",
+    "fetchedAt": "2026-12-30T15:23:38.643Z",
     "categoryLabel": "Govt Notification",
     "feedId": "up-other-press"
   },
@@ -6335,7 +6361,7 @@
       }
     ],
     "isPdf": true,
-    "fetchedAt": "2026-12-30T14:52:53.290Z",
+    "fetchedAt": "2026-12-30T15:23:38.643Z",
     "categoryLabel": "Scheme",
     "feedId": "up-other-press"
   },
@@ -6373,7 +6399,7 @@
       }
     ],
     "isPdf": true,
-    "fetchedAt": "2026-12-30T14:52:53.192Z",
+    "fetchedAt": "2026-12-30T15:23:38.612Z",
     "categoryLabel": "Scheme",
     "feedId": "up-cm-press"
   },
@@ -6395,7 +6421,7 @@
     "publishedAt": "2026-12-21",
     "importantInfo": [],
     "isPdf": true,
-    "fetchedAt": "2026-12-30T14:54:00.003Z",
+    "fetchedAt": "2026-12-30T15:23:38.525Z",
     "categoryLabel": "Exam",
     "feedId": "nta-notices",
     "pdfFactsChecked": true
@@ -6418,7 +6444,7 @@
     "publishedAt": "2026-12-21",
     "importantInfo": [],
     "isPdf": true,
-    "fetchedAt": "2026-12-30T14:54:00.003Z",
+    "fetchedAt": "2026-12-30T15:23:38.525Z",
     "categoryLabel": "Exam",
     "feedId": "nta-notices",
     "pdfFactsChecked": true
@@ -6441,7 +6467,7 @@
     "publishedAt": "2026-12-21",
     "importantInfo": [],
     "isPdf": true,
-    "fetchedAt": "2026-12-30T14:54:00.002Z",
+    "fetchedAt": "2026-12-30T15:23:38.525Z",
     "categoryLabel": "Exam",
     "feedId": "nta-notices",
     "pdfFacts": {
@@ -6499,7 +6525,7 @@
       }
     ],
     "isPdf": true,
-    "fetchedAt": "2026-12-30T14:52:53.192Z",
+    "fetchedAt": "2026-12-30T15:23:38.613Z",
     "categoryLabel": "Govt Notification",
     "feedId": "up-cm-press"
   },
@@ -6537,7 +6563,7 @@
       }
     ],
     "isPdf": true,
-    "fetchedAt": "2026-12-30T14:52:53.192Z",
+    "fetchedAt": "2026-12-30T15:23:38.612Z",
     "categoryLabel": "Govt Notification",
     "feedId": "up-cm-press"
   },
@@ -6559,7 +6585,7 @@
     "publishedAt": "2026-12-20",
     "importantInfo": [],
     "isPdf": true,
-    "fetchedAt": "2026-12-30T14:54:00.003Z",
+    "fetchedAt": "2026-12-30T15:23:38.525Z",
     "categoryLabel": "Exam",
     "feedId": "nta-notices",
     "pdfFactsChecked": true
@@ -6582,7 +6608,7 @@
     "publishedAt": "2026-12-20",
     "importantInfo": [],
     "isPdf": true,
-    "fetchedAt": "2026-12-30T14:54:00.003Z",
+    "fetchedAt": "2026-12-30T15:23:38.525Z",
     "categoryLabel": "Exam",
     "feedId": "nta-notices",
     "pdfFactsChecked": true
@@ -6621,7 +6647,7 @@
       }
     ],
     "isPdf": true,
-    "fetchedAt": "2026-12-30T14:52:53.192Z",
+    "fetchedAt": "2026-12-30T15:23:38.613Z",
     "categoryLabel": "Govt Notification",
     "feedId": "up-cm-press"
   },
@@ -6643,7 +6669,7 @@
     "publishedAt": "2026-12-19",
     "importantInfo": [],
     "isPdf": true,
-    "fetchedAt": "2026-12-30T14:54:00.003Z",
+    "fetchedAt": "2026-12-30T15:23:38.526Z",
     "categoryLabel": "Exam",
     "feedId": "nta-notices",
     "pdfFacts": {
@@ -6703,7 +6729,7 @@
       }
     ],
     "isPdf": true,
-    "fetchedAt": "2026-12-30T14:52:53.458Z",
+    "fetchedAt": "2026-12-30T15:23:38.928Z",
     "categoryLabel": "Exam",
     "feedId": "upessc-teaching",
     "pdfFacts": {
@@ -6759,7 +6785,7 @@
       }
     ],
     "isPdf": true,
-    "fetchedAt": "2026-12-30T14:52:53.458Z",
+    "fetchedAt": "2026-12-30T15:23:38.928Z",
     "categoryLabel": "Exam",
     "feedId": "upessc-teaching",
     "pdfFactsChecked": true
@@ -6798,7 +6824,7 @@
       }
     ],
     "isPdf": true,
-    "fetchedAt": "2026-12-30T14:52:53.193Z",
+    "fetchedAt": "2026-12-30T15:23:38.613Z",
     "categoryLabel": "Govt Notification",
     "feedId": "up-cm-press"
   },
@@ -6836,7 +6862,7 @@
       }
     ],
     "isPdf": true,
-    "fetchedAt": "2026-12-30T14:52:53.193Z",
+    "fetchedAt": "2026-12-30T15:23:38.613Z",
     "categoryLabel": "Govt Notification",
     "feedId": "up-cm-press"
   },
@@ -6874,7 +6900,7 @@
       }
     ],
     "isPdf": true,
-    "fetchedAt": "2026-12-30T14:52:53.193Z",
+    "fetchedAt": "2026-12-30T15:23:38.613Z",
     "categoryLabel": "Scheme",
     "feedId": "up-cm-press"
   },
@@ -6912,7 +6938,7 @@
       }
     ],
     "isPdf": true,
-    "fetchedAt": "2026-12-30T14:52:53.193Z",
+    "fetchedAt": "2026-12-30T15:23:38.613Z",
     "categoryLabel": "Scheme",
     "feedId": "up-cm-press"
   },
@@ -6952,7 +6978,7 @@
       }
     ],
     "isPdf": true,
-    "fetchedAt": "2026-12-30T14:52:53.458Z",
+    "fetchedAt": "2026-12-30T15:23:38.928Z",
     "categoryLabel": "Govt Notification",
     "feedId": "upessc-teaching",
     "pdfFactsChecked": true
@@ -6990,7 +7016,7 @@
       }
     ],
     "isPdf": false,
-    "fetchedAt": "2026-12-30T14:54:02.625Z",
+    "fetchedAt": "2026-12-30T15:23:39.047Z",
     "categoryLabel": "Result",
     "feedId": "upsc-results"
   },
@@ -7027,7 +7053,7 @@
       }
     ],
     "isPdf": false,
-    "fetchedAt": "2026-12-30T14:54:02.624Z",
+    "fetchedAt": "2026-12-30T15:23:39.047Z",
     "categoryLabel": "Result",
     "feedId": "upsc-results"
   },
@@ -7064,7 +7090,7 @@
       }
     ],
     "isPdf": false,
-    "fetchedAt": "2026-12-30T14:54:02.624Z",
+    "fetchedAt": "2026-12-30T15:23:39.047Z",
     "categoryLabel": "Result",
     "feedId": "upsc-results"
   },
@@ -7101,7 +7127,7 @@
       }
     ],
     "isPdf": false,
-    "fetchedAt": "2026-12-30T14:54:02.624Z",
+    "fetchedAt": "2026-12-30T15:23:39.047Z",
     "categoryLabel": "Result",
     "feedId": "upsc-results"
   },
@@ -7138,7 +7164,7 @@
       }
     ],
     "isPdf": false,
-    "fetchedAt": "2026-12-30T14:54:02.624Z",
+    "fetchedAt": "2026-12-30T15:23:39.047Z",
     "categoryLabel": "Result",
     "feedId": "upsc-results"
   },
@@ -7175,7 +7201,7 @@
       }
     ],
     "isPdf": false,
-    "fetchedAt": "2026-12-30T14:54:02.625Z",
+    "fetchedAt": "2026-12-30T15:23:39.047Z",
     "categoryLabel": "Result",
     "feedId": "upsc-results"
   },
@@ -7212,7 +7238,7 @@
       }
     ],
     "isPdf": false,
-    "fetchedAt": "2026-12-30T14:54:02.625Z",
+    "fetchedAt": "2026-12-30T15:23:39.047Z",
     "categoryLabel": "Result",
     "feedId": "upsc-results"
   },
@@ -7249,7 +7275,7 @@
       }
     ],
     "isPdf": false,
-    "fetchedAt": "2026-12-30T14:54:02.624Z",
+    "fetchedAt": "2026-12-30T15:23:39.047Z",
     "categoryLabel": "Result",
     "feedId": "upsc-results"
   },
@@ -7286,7 +7312,7 @@
       }
     ],
     "isPdf": false,
-    "fetchedAt": "2026-12-30T14:54:02.624Z",
+    "fetchedAt": "2026-12-30T15:23:39.047Z",
     "categoryLabel": "Result",
     "feedId": "upsc-results"
   },
@@ -7323,7 +7349,7 @@
       }
     ],
     "isPdf": false,
-    "fetchedAt": "2026-12-30T14:54:02.624Z",
+    "fetchedAt": "2026-12-30T15:23:39.047Z",
     "categoryLabel": "Result",
     "feedId": "upsc-results"
   },
@@ -7345,7 +7371,7 @@
     "publishedAt": "2026-12-16",
     "importantInfo": [],
     "isPdf": true,
-    "fetchedAt": "2026-12-30T14:54:00.003Z",
+    "fetchedAt": "2026-12-30T15:23:38.526Z",
     "categoryLabel": "Exam",
     "feedId": "nta-notices",
     "pdfFactsChecked": true
@@ -7368,7 +7394,7 @@
     "publishedAt": "2026-12-14",
     "importantInfo": [],
     "isPdf": true,
-    "fetchedAt": "2026-12-30T14:54:00.003Z",
+    "fetchedAt": "2026-12-30T15:23:38.526Z",
     "categoryLabel": "Exam",
     "feedId": "nta-notices",
     "pdfFacts": {
@@ -7423,7 +7449,7 @@
       }
     ],
     "isPdf": true,
-    "fetchedAt": "2026-12-30T14:52:53.459Z",
+    "fetchedAt": "2026-12-30T15:23:38.928Z",
     "categoryLabel": "Govt Notification",
     "feedId": "upessc-teaching",
     "pdfFactsChecked": true
@@ -7464,7 +7490,7 @@
       }
     ],
     "isPdf": true,
-    "fetchedAt": "2026-12-30T14:52:53.459Z",
+    "fetchedAt": "2026-12-30T15:23:38.928Z",
     "categoryLabel": "Exam",
     "feedId": "upessc-teaching",
     "pdfFactsChecked": true
@@ -7505,7 +7531,7 @@
       }
     ],
     "isPdf": true,
-    "fetchedAt": "2026-12-30T14:52:53.459Z",
+    "fetchedAt": "2026-12-30T15:23:38.929Z",
     "categoryLabel": "Exam",
     "feedId": "upessc-teaching",
     "pdfFacts": {
@@ -7539,7 +7565,7 @@
     "publishedAt": "2026-12-12",
     "importantInfo": [],
     "isPdf": false,
-    "fetchedAt": "2026-12-30T14:53:59.909Z",
+    "fetchedAt": "2026-12-30T15:23:38.664Z",
     "categoryLabel": "Job",
     "feedId": "ibps-official"
   },
@@ -7561,7 +7587,7 @@
     "publishedAt": "2026-12-11",
     "importantInfo": [],
     "isPdf": true,
-    "fetchedAt": "2026-12-30T14:54:00.003Z",
+    "fetchedAt": "2026-12-30T15:23:38.526Z",
     "categoryLabel": "Admit Card",
     "feedId": "nta-notices",
     "pdfFactsChecked": true
@@ -7584,7 +7610,7 @@
     "publishedAt": "2026-12-10",
     "importantInfo": [],
     "isPdf": true,
-    "fetchedAt": "2026-12-30T14:54:00.003Z",
+    "fetchedAt": "2026-12-30T15:23:38.526Z",
     "categoryLabel": "Exam",
     "feedId": "nta-notices",
     "pdfFactsChecked": true
@@ -7607,7 +7633,7 @@
     "publishedAt": "2026-12-09",
     "importantInfo": [],
     "isPdf": true,
-    "fetchedAt": "2026-12-30T14:54:00.003Z",
+    "fetchedAt": "2026-12-30T15:23:38.526Z",
     "categoryLabel": "Exam",
     "feedId": "nta-notices",
     "pdfFactsChecked": true
@@ -7630,7 +7656,7 @@
     "publishedAt": "2026-12-09",
     "importantInfo": [],
     "isPdf": false,
-    "fetchedAt": "2026-12-30T14:53:59.909Z",
+    "fetchedAt": "2026-12-30T15:23:38.664Z",
     "categoryLabel": "Job",
     "feedId": "ibps-official"
   },
@@ -7652,7 +7678,7 @@
     "publishedAt": "2026-12-08",
     "importantInfo": [],
     "isPdf": true,
-    "fetchedAt": "2026-12-30T14:54:00.004Z",
+    "fetchedAt": "2026-12-30T15:23:38.526Z",
     "categoryLabel": "Admit Card",
     "feedId": "nta-notices",
     "pdfFactsChecked": true
@@ -7675,7 +7701,7 @@
     "publishedAt": "2026-12-08",
     "importantInfo": [],
     "isPdf": true,
-    "fetchedAt": "2026-12-30T14:54:00.004Z",
+    "fetchedAt": "2026-12-30T15:23:38.526Z",
     "categoryLabel": "Admit Card",
     "feedId": "nta-notices",
     "pdfFactsChecked": true
@@ -7698,7 +7724,7 @@
     "publishedAt": "2026-12-08",
     "importantInfo": [],
     "isPdf": true,
-    "fetchedAt": "2026-12-30T14:54:00.004Z",
+    "fetchedAt": "2026-12-30T15:23:38.526Z",
     "categoryLabel": "Exam",
     "feedId": "nta-notices",
     "pdfFactsChecked": true
@@ -7734,7 +7760,7 @@
       }
     ],
     "isPdf": true,
-    "fetchedAt": "2026-12-30T14:54:02.359Z",
+    "fetchedAt": "2026-12-30T15:23:38.920Z",
     "categoryLabel": "Govt Notification",
     "feedId": "ctet-official",
     "pdfFacts": {
@@ -7770,7 +7796,7 @@
     "publishedAt": "2026-12-05",
     "importantInfo": [],
     "isPdf": true,
-    "fetchedAt": "2026-12-30T14:54:00.004Z",
+    "fetchedAt": "2026-12-30T15:23:38.527Z",
     "categoryLabel": "Exam",
     "feedId": "nta-notices",
     "pdfFactsChecked": true
@@ -7793,7 +7819,7 @@
     "publishedAt": "2026-12-05",
     "importantInfo": [],
     "isPdf": true,
-    "fetchedAt": "2026-12-30T14:54:00.004Z",
+    "fetchedAt": "2026-12-30T15:23:38.526Z",
     "categoryLabel": "Exam",
     "feedId": "nta-notices",
     "pdfFacts": {
@@ -7830,7 +7856,7 @@
     "publishedAt": "2026-12-05",
     "importantInfo": [],
     "isPdf": false,
-    "fetchedAt": "2026-12-30T14:53:59.909Z",
+    "fetchedAt": "2026-12-30T15:23:38.664Z",
     "categoryLabel": "Job",
     "feedId": "ibps-official"
   },
@@ -7870,7 +7896,7 @@
       }
     ],
     "isPdf": true,
-    "fetchedAt": "2026-12-30T14:52:53.459Z",
+    "fetchedAt": "2026-12-30T15:23:38.929Z",
     "categoryLabel": "Govt Notification",
     "feedId": "upessc-teaching",
     "pdfFactsChecked": true
@@ -7893,7 +7919,7 @@
     "publishedAt": "2026-12-02",
     "importantInfo": [],
     "isPdf": true,
-    "fetchedAt": "2026-12-30T14:54:00.004Z",
+    "fetchedAt": "2026-12-30T15:23:38.527Z",
     "categoryLabel": "Exam",
     "feedId": "nta-notices",
     "pdfFactsChecked": true
@@ -7916,7 +7942,7 @@
     "publishedAt": "2026-12-02",
     "importantInfo": [],
     "isPdf": true,
-    "fetchedAt": "2026-12-30T14:54:00.004Z",
+    "fetchedAt": "2026-12-30T15:23:38.527Z",
     "categoryLabel": "Exam",
     "feedId": "nta-notices",
     "pdfFactsChecked": true
@@ -7939,7 +7965,7 @@
     "publishedAt": "2026-12-02",
     "importantInfo": [],
     "isPdf": true,
-    "fetchedAt": "2026-12-30T14:54:00.004Z",
+    "fetchedAt": "2026-12-30T15:23:38.527Z",
     "categoryLabel": "Exam",
     "feedId": "nta-notices",
     "pdfFactsChecked": true
@@ -7962,7 +7988,7 @@
     "publishedAt": "2026-12-01",
     "importantInfo": [],
     "isPdf": true,
-    "fetchedAt": "2026-12-30T14:54:00.011Z",
+    "fetchedAt": "2026-12-30T15:23:38.527Z",
     "categoryLabel": "Admit Card",
     "feedId": "nta-notices",
     "pdfFactsChecked": true
@@ -7985,7 +8011,7 @@
     "publishedAt": "2026-12-01",
     "importantInfo": [],
     "isPdf": true,
-    "fetchedAt": "2026-12-30T14:54:00.011Z",
+    "fetchedAt": "2026-12-30T15:23:38.527Z",
     "categoryLabel": "Exam",
     "feedId": "nta-notices",
     "pdfFactsChecked": true
@@ -8008,7 +8034,7 @@
     "publishedAt": "2026-11-30",
     "importantInfo": [],
     "isPdf": true,
-    "fetchedAt": "2026-12-30T14:54:00.011Z",
+    "fetchedAt": "2026-12-30T15:23:38.527Z",
     "categoryLabel": "Admit Card",
     "feedId": "nta-notices",
     "pdfFactsChecked": true
@@ -8031,7 +8057,7 @@
     "publishedAt": "2026-11-30",
     "importantInfo": [],
     "isPdf": true,
-    "fetchedAt": "2026-12-30T14:54:00.012Z",
+    "fetchedAt": "2026-12-30T15:23:38.527Z",
     "categoryLabel": "Exam",
     "feedId": "nta-notices",
     "pdfFacts": {
@@ -8074,7 +8100,7 @@
     "publishedAt": "2026-11-30",
     "importantInfo": [],
     "isPdf": true,
-    "fetchedAt": "2026-12-30T14:54:00.012Z",
+    "fetchedAt": "2026-12-30T15:23:38.527Z",
     "categoryLabel": "Exam",
     "feedId": "nta-notices",
     "pdfFacts": {
@@ -8117,7 +8143,7 @@
     "publishedAt": "2026-11-30",
     "importantInfo": [],
     "isPdf": true,
-    "fetchedAt": "2026-12-30T14:54:00.012Z",
+    "fetchedAt": "2026-12-30T15:23:38.527Z",
     "categoryLabel": "Exam",
     "feedId": "nta-notices",
     "pdfFacts": {
@@ -8166,7 +8192,7 @@
     "publishedAt": "2026-11-30",
     "importantInfo": [],
     "isPdf": true,
-    "fetchedAt": "2026-12-30T14:54:00.012Z",
+    "fetchedAt": "2026-12-30T15:23:38.527Z",
     "categoryLabel": "Exam",
     "feedId": "nta-notices",
     "pdfFacts": {
@@ -8208,7 +8234,7 @@
     "publishedAt": "2026-11-30",
     "importantInfo": [],
     "isPdf": false,
-    "fetchedAt": "2026-12-30T14:53:59.909Z",
+    "fetchedAt": "2026-12-30T15:23:38.664Z",
     "categoryLabel": "Job",
     "feedId": "ibps-official"
   },
@@ -8244,7 +8270,7 @@
       }
     ],
     "isPdf": false,
-    "fetchedAt": "2026-12-30T14:52:53.546Z",
+    "fetchedAt": "2026-12-30T15:23:39.345Z",
     "categoryLabel": "Job",
     "feedId": "sbi-jobs"
   },
@@ -8266,7 +8292,7 @@
     "publishedAt": "2026-11-27",
     "importantInfo": [],
     "isPdf": true,
-    "fetchedAt": "2026-12-30T14:54:00.012Z",
+    "fetchedAt": "2026-12-30T15:23:38.527Z",
     "categoryLabel": "Exam",
     "feedId": "nta-notices",
     "pdfFactsChecked": true
@@ -8289,30 +8315,7 @@
     "publishedAt": "2026-11-27",
     "importantInfo": [],
     "isPdf": true,
-    "fetchedAt": "2026-12-30T14:54:00.012Z",
-    "categoryLabel": "Exam",
-    "feedId": "nta-notices",
-    "pdfFactsChecked": true
-  },
-  {
-    "id": "8bcd94627d",
-    "slug": "advance-intimation-of-examination-city-allotted-to-the-applicants-of-8bcd94",
-    "category": "exams",
-    "extraCategories": [],
-    "titleEn": "Advance Intimation of Examination City allotted to the applicants of the Rashtriya Military School Common Entrance Test (RMS CET)-2026- Reg.",
-    "titleHi": "Advance Intimation of परीक्षा City allotted to the applicants of the Rashtriya Military School Common Entrance Test (RMS CET)-2026- Reg.",
-    "originalTitle": "Advance Intimation of Examination City allotted to the applicants of the Rashtriya Military School Common Entrance Test (RMS CET)-2026- Reg.",
-    "sourceLanguage": "en",
-    "summaryEn": "National Testing Agency (NTA) has published an official examination notice: \"Advance Intimation of Examination City allotted to the applicants of the Rashtriya Military School Common Entrance Test (RMS…\". Always verify full details, eligibility and instructions on the official source (nta.ac.in).",
-    "summaryHi": "National Testing Agency (NTA) ने परीक्षा संबंधी आधिकारिक सूचना जारी की है: \"Advance Intimation of परीक्षा City allotted to the applicants of the Rashtriya Military School Common Entrance Test (RMS…\"। पूरी जानकारी, पात्रता और निर्देशों के लिए आधिकारिक स्रोत (nta.ac.in) पर अवश्य जांच करें।",
-    "organization": "National Testing Agency (NTA)",
-    "sourceName": "NTA (Official)",
-    "sourceUrl": "https://nta.ac.in/Download/Notice/Notice_20261126182327.pdf",
-    "noticeUrl": "https://nta.ac.in/Download/Notice/Notice_20261126182327.pdf",
-    "publishedAt": "2026-11-26",
-    "importantInfo": [],
-    "isPdf": true,
-    "fetchedAt": "2026-12-30T14:54:00.012Z",
+    "fetchedAt": "2026-12-30T15:23:38.528Z",
     "categoryLabel": "Exam",
     "feedId": "nta-notices",
     "pdfFactsChecked": true
@@ -8335,7 +8338,7 @@
     "publishedAt": "2026-11-26",
     "importantInfo": [],
     "isPdf": true,
-    "fetchedAt": "2026-12-30T14:54:00.012Z",
+    "fetchedAt": "2026-12-30T15:23:38.528Z",
     "categoryLabel": "Exam",
     "feedId": "nta-notices",
     "pdfFactsChecked": true
@@ -8376,7 +8379,7 @@
       }
     ],
     "isPdf": true,
-    "fetchedAt": "2026-12-30T14:52:53.459Z",
+    "fetchedAt": "2026-12-30T15:23:38.929Z",
     "categoryLabel": "Exam",
     "feedId": "upessc-teaching",
     "pdfFactsChecked": true
@@ -8423,7 +8426,7 @@
       }
     ],
     "isPdf": true,
-    "fetchedAt": "2026-12-30T14:52:53.452Z",
+    "fetchedAt": "2026-12-30T15:23:38.924Z",
     "categoryLabel": "Job",
     "feedId": "upessc-teaching",
     "pdfFacts": {
@@ -8475,7 +8478,7 @@
       }
     ],
     "isPdf": true,
-    "fetchedAt": "2026-12-30T14:52:53.460Z",
+    "fetchedAt": "2026-12-30T15:23:38.929Z",
     "categoryLabel": "Govt Notification",
     "feedId": "upessc-teaching",
     "pdfFactsChecked": true
@@ -8516,7 +8519,7 @@
       }
     ],
     "isPdf": true,
-    "fetchedAt": "2026-12-30T14:52:53.460Z",
+    "fetchedAt": "2026-12-30T15:23:38.929Z",
     "categoryLabel": "Exam",
     "feedId": "upessc-teaching",
     "pdfFactsChecked": true
@@ -8557,7 +8560,7 @@
       }
     ],
     "isPdf": true,
-    "fetchedAt": "2026-12-30T14:52:53.460Z",
+    "fetchedAt": "2026-12-30T15:23:38.929Z",
     "categoryLabel": "Exam",
     "feedId": "upessc-teaching",
     "pdfFacts": {
@@ -8611,7 +8614,7 @@
       }
     ],
     "isPdf": true,
-    "fetchedAt": "2026-12-30T14:52:53.460Z",
+    "fetchedAt": "2026-12-30T15:23:38.929Z",
     "categoryLabel": "Job",
     "feedId": "upessc-teaching",
     "pdfFactsChecked": true
@@ -8652,7 +8655,7 @@
       }
     ],
     "isPdf": true,
-    "fetchedAt": "2026-12-30T14:52:53.460Z",
+    "fetchedAt": "2026-12-30T15:23:38.929Z",
     "categoryLabel": "Result",
     "feedId": "upessc-teaching",
     "pdfFactsChecked": true
@@ -8693,7 +8696,7 @@
       }
     ],
     "isPdf": true,
-    "fetchedAt": "2026-12-30T14:52:53.460Z",
+    "fetchedAt": "2026-12-30T15:23:38.930Z",
     "categoryLabel": "Govt Notification",
     "feedId": "upessc-teaching",
     "pdfFactsChecked": true
@@ -8730,7 +8733,7 @@
       }
     ],
     "isPdf": false,
-    "fetchedAt": "2026-12-30T14:52:53.547Z",
+    "fetchedAt": "2026-12-30T15:23:39.346Z",
     "categoryLabel": "Job",
     "feedId": "sbi-jobs"
   },
@@ -8770,7 +8773,7 @@
       }
     ],
     "isPdf": true,
-    "fetchedAt": "2026-12-30T14:52:53.460Z",
+    "fetchedAt": "2026-12-30T15:23:38.930Z",
     "categoryLabel": "Govt Notification",
     "feedId": "upessc-teaching",
     "pdfFactsChecked": true
@@ -8811,7 +8814,7 @@
       }
     ],
     "isPdf": true,
-    "fetchedAt": "2026-12-30T14:52:53.461Z",
+    "fetchedAt": "2026-12-30T15:23:38.930Z",
     "categoryLabel": "Admit Card",
     "feedId": "upessc-teaching",
     "pdfFactsChecked": true
@@ -8852,7 +8855,7 @@
       }
     ],
     "isPdf": true,
-    "fetchedAt": "2026-12-30T14:52:53.461Z",
+    "fetchedAt": "2026-12-30T15:23:38.930Z",
     "categoryLabel": "Govt Notification",
     "feedId": "upessc-teaching",
     "pdfFactsChecked": true
@@ -8893,7 +8896,7 @@
       }
     ],
     "isPdf": true,
-    "fetchedAt": "2026-12-30T14:52:53.461Z",
+    "fetchedAt": "2026-12-30T15:23:38.930Z",
     "categoryLabel": "Govt Notification",
     "feedId": "upessc-teaching",
     "pdfFactsChecked": true
@@ -8934,7 +8937,7 @@
       }
     ],
     "isPdf": true,
-    "fetchedAt": "2026-12-30T14:52:53.461Z",
+    "fetchedAt": "2026-12-30T15:23:38.930Z",
     "categoryLabel": "Govt Notification",
     "feedId": "upessc-teaching",
     "pdfFacts": {
@@ -8984,7 +8987,7 @@
       }
     ],
     "isPdf": false,
-    "fetchedAt": "2026-12-30T14:52:53.548Z",
+    "fetchedAt": "2026-12-30T15:23:39.346Z",
     "categoryLabel": "Job",
     "feedId": "sbi-jobs"
   },
@@ -9030,7 +9033,7 @@
       }
     ],
     "isPdf": true,
-    "fetchedAt": "2026-12-30T14:52:53.453Z",
+    "fetchedAt": "2026-12-30T15:23:38.925Z",
     "categoryLabel": "Job",
     "feedId": "upessc-teaching",
     "pdfFacts": {
@@ -9089,7 +9092,7 @@
       }
     ],
     "isPdf": true,
-    "fetchedAt": "2026-12-30T14:52:53.454Z",
+    "fetchedAt": "2026-12-30T15:23:38.925Z",
     "categoryLabel": "Job",
     "feedId": "upessc-teaching",
     "pdfFacts": {
@@ -9148,9 +9151,22 @@
       }
     ],
     "isPdf": true,
-    "fetchedAt": "2026-12-30T14:52:53.454Z",
+    "fetchedAt": "2026-12-30T15:23:38.925Z",
     "categoryLabel": "Job",
-    "feedId": "upessc-teaching"
+    "feedId": "upessc-teaching",
+    "pdfFacts": {
+      "overview": [],
+      "eligibility": [],
+      "dates": [],
+      "fee": [],
+      "documents": [],
+      "process": [],
+      "contacts": [
+        "No. (09:30 AM – 06:00 PM) (Monday – Saturday) (09:30 AM – 06:30 PM) (Working Days) 8879370946, (09:30 AM – 06:30 PM) (Working Days) 0532-2466851 (10:00 AM – 05:00 PM) (Monday – Saturday) E-mail Support@upessc.org dssrovns2@canarabank.com cb0627@canarabank.com care@payu.com",
+        "uksV%& 1- ftyk fo|ky; fujh{kd@ ftyk csfld f”k{kk vf/kdkjh@ vk;qDr dsUnh; fo|ky; laxBu }kjk gLrk{kfjr vuqHko izek.k i= ij foHkkx ds dk;kZy; dk i=kad o fnukad vo”; vafdr gksA 2- la;qDr f”k{kk funs”kd@e.My Lrj ds l{ke vf/kdkjh@{ks=h; vf/kdkjh }kjk izfrgLrk{kfjr vuqHko izek.k i= ij i=kad o fnukad vo”; vafdr gksA"
+      ]
+    },
+    "pdfFactsChecked": true
   },
   {
     "id": "7d46835e7b",
@@ -9184,7 +9200,7 @@
       }
     ],
     "isPdf": false,
-    "fetchedAt": "2026-12-30T14:52:53.549Z",
+    "fetchedAt": "2026-12-30T15:23:39.347Z",
     "categoryLabel": "Job",
     "feedId": "sbi-jobs"
   },
@@ -9219,7 +9235,7 @@
       }
     ],
     "isPdf": true,
-    "fetchedAt": "2026-12-30T14:54:01.716Z",
+    "fetchedAt": "2026-12-30T15:23:38.815Z",
     "categoryLabel": "Govt Notification",
     "feedId": "dsssb-teaching",
     "pdfFactsChecked": true
@@ -9249,7 +9265,7 @@
       }
     ],
     "isPdf": false,
-    "fetchedAt": "2026-12-30T14:52:53.550Z",
+    "fetchedAt": "2026-12-30T15:23:39.348Z",
     "categoryLabel": "Job",
     "feedId": "sbi-jobs"
   },
@@ -9295,7 +9311,7 @@
       }
     ],
     "isPdf": true,
-    "fetchedAt": "2026-12-30T14:52:53.454Z",
+    "fetchedAt": "2026-12-30T15:23:38.925Z",
     "categoryLabel": "Job",
     "feedId": "upessc-teaching",
     "pdfFacts": {
@@ -9355,7 +9371,7 @@
       }
     ],
     "isPdf": true,
-    "fetchedAt": "2026-12-30T14:52:53.455Z",
+    "fetchedAt": "2026-12-30T15:23:38.925Z",
     "categoryLabel": "Job",
     "feedId": "upessc-teaching",
     "pdfFactsChecked": true
@@ -9391,7 +9407,7 @@
       }
     ],
     "isPdf": true,
-    "fetchedAt": "2026-12-30T14:54:02.359Z",
+    "fetchedAt": "2026-12-30T15:23:38.920Z",
     "categoryLabel": "Exam",
     "feedId": "ctet-official",
     "pdfFacts": {
@@ -9445,7 +9461,7 @@
       }
     ],
     "isPdf": true,
-    "fetchedAt": "2026-12-30T14:52:53.455Z",
+    "fetchedAt": "2026-12-30T15:23:38.925Z",
     "categoryLabel": "Govt Notification",
     "feedId": "upessc-teaching",
     "pdfFacts": {
@@ -9497,7 +9513,7 @@
       }
     ],
     "isPdf": true,
-    "fetchedAt": "2026-12-30T14:54:02.359Z",
+    "fetchedAt": "2026-12-30T15:23:38.920Z",
     "categoryLabel": "Govt Notification",
     "feedId": "ctet-official",
     "pdfFacts": {
@@ -9560,7 +9576,7 @@
       }
     ],
     "isPdf": true,
-    "fetchedAt": "2026-12-30T14:52:53.455Z",
+    "fetchedAt": "2026-12-30T15:23:38.926Z",
     "categoryLabel": "Job",
     "feedId": "upessc-teaching",
     "pdfFactsChecked": true
@@ -9590,7 +9606,7 @@
       }
     ],
     "isPdf": false,
-    "fetchedAt": "2026-12-30T14:52:53.551Z",
+    "fetchedAt": "2026-12-30T15:23:39.348Z",
     "categoryLabel": "Job",
     "feedId": "sbi-jobs"
   },
@@ -9619,7 +9635,7 @@
       }
     ],
     "isPdf": false,
-    "fetchedAt": "2026-12-30T14:52:53.552Z",
+    "fetchedAt": "2026-12-30T15:23:39.349Z",
     "categoryLabel": "Job",
     "feedId": "sbi-jobs"
   },
@@ -9654,7 +9670,7 @@
       }
     ],
     "isPdf": true,
-    "fetchedAt": "2026-12-30T14:54:02.359Z",
+    "fetchedAt": "2026-12-30T15:23:38.920Z",
     "categoryLabel": "Job",
     "feedId": "ctet-official",
     "pdfFacts": {
@@ -9710,9 +9726,21 @@
       }
     ],
     "isPdf": true,
-    "fetchedAt": "2026-12-30T14:52:53.455Z",
+    "fetchedAt": "2026-12-30T15:23:38.926Z",
     "categoryLabel": "Govt Notification",
-    "feedId": "upessc-teaching"
+    "feedId": "upessc-teaching",
+    "pdfFacts": {
+      "overview": [
+        "9-2 os'k i= MkmuyksM djus dh lwpuk kIr gksus ij vH;fFkZ;ksa }kjk vk;ksx ds iksVZy www.upessc.up.gov.in ls os'k i= MkmuyksM fd;k tk ldsxkA blds fy, vH;Fk dks eq[; i`\"B ij fn, x, \"Admit Card Download\" cVu ij fDyd djds viuk jftLV s'ku uEcj rFkk tUe frfFk vafdr djuh gksxhA ;fn vH;Fk fyf[kr ijh{kk ds"
+      ],
+      "eligibility": [],
+      "dates": [],
+      "fee": [],
+      "documents": [],
+      "process": [],
+      "contacts": []
+    },
+    "pdfFactsChecked": true
   },
   {
     "id": "72a9b8bfcb",
@@ -9739,7 +9767,7 @@
       }
     ],
     "isPdf": false,
-    "fetchedAt": "2026-12-30T14:52:53.559Z",
+    "fetchedAt": "2026-12-30T15:23:39.350Z",
     "categoryLabel": "Job",
     "feedId": "sbi-jobs"
   },
@@ -9774,7 +9802,7 @@
       }
     ],
     "isPdf": true,
-    "fetchedAt": "2026-12-30T14:54:02.359Z",
+    "fetchedAt": "2026-12-30T15:23:38.920Z",
     "categoryLabel": "Govt Notification",
     "feedId": "ctet-official",
     "pdfFacts": {
@@ -9823,7 +9851,7 @@
       }
     ],
     "isPdf": true,
-    "fetchedAt": "2026-12-30T14:54:01.716Z",
+    "fetchedAt": "2026-12-30T15:23:38.815Z",
     "categoryLabel": "Govt Notification",
     "feedId": "dsssb-teaching",
     "pdfFactsChecked": true
@@ -9859,7 +9887,7 @@
       }
     ],
     "isPdf": true,
-    "fetchedAt": "2026-12-30T14:54:02.359Z",
+    "fetchedAt": "2026-12-30T15:23:38.921Z",
     "categoryLabel": "Govt Notification",
     "feedId": "ctet-official",
     "pdfFacts": {
@@ -9914,7 +9942,7 @@
       }
     ],
     "isPdf": true,
-    "fetchedAt": "2026-12-30T14:54:02.359Z",
+    "fetchedAt": "2026-12-30T15:23:38.920Z",
     "categoryLabel": "Govt Notification",
     "feedId": "ctet-official",
     "pdfFacts": {
@@ -9995,7 +10023,7 @@
       }
     ],
     "isPdf": true,
-    "fetchedAt": "2026-12-30T14:52:53.456Z",
+    "fetchedAt": "2026-12-30T15:23:38.926Z",
     "categoryLabel": "Job",
     "feedId": "upessc-teaching",
     "pdfFactsChecked": true
@@ -10036,7 +10064,7 @@
       }
     ],
     "isPdf": true,
-    "fetchedAt": "2026-12-30T14:52:53.456Z",
+    "fetchedAt": "2026-12-30T15:23:38.926Z",
     "categoryLabel": "Govt Notification",
     "feedId": "upessc-teaching",
     "pdfFactsChecked": true
@@ -10072,7 +10100,7 @@
       }
     ],
     "isPdf": true,
-    "fetchedAt": "2026-12-30T14:54:02.359Z",
+    "fetchedAt": "2026-12-30T15:23:38.921Z",
     "categoryLabel": "Govt Notification",
     "feedId": "ctet-official",
     "pdfFacts": {
@@ -10120,7 +10148,7 @@
       }
     ],
     "isPdf": true,
-    "fetchedAt": "2026-12-30T14:54:02.360Z",
+    "fetchedAt": "2026-12-30T15:23:38.921Z",
     "categoryLabel": "Result",
     "feedId": "ctet-official",
     "pdfFacts": {
@@ -10173,7 +10201,7 @@
       }
     ],
     "isPdf": true,
-    "fetchedAt": "2026-12-30T14:52:53.456Z",
+    "fetchedAt": "2026-12-30T15:23:38.926Z",
     "categoryLabel": "Job",
     "feedId": "upessc-teaching",
     "pdfFacts": {
@@ -10222,7 +10250,7 @@
       }
     ],
     "isPdf": true,
-    "fetchedAt": "2026-12-30T14:54:02.360Z",
+    "fetchedAt": "2026-12-30T15:23:38.921Z",
     "categoryLabel": "Govt Notification",
     "feedId": "ctet-official",
     "pdfFacts": {
@@ -10269,7 +10297,7 @@
       }
     ],
     "isPdf": true,
-    "fetchedAt": "2026-12-30T14:54:03.950Z",
+    "fetchedAt": "2026-12-30T15:23:39.377Z",
     "categoryLabel": "Job",
     "feedId": "dsssb-teaching",
     "pdfFacts": {
@@ -10345,9 +10373,10 @@
       }
     ],
     "isPdf": true,
-    "fetchedAt": "2026-12-30T14:52:53.456Z",
+    "fetchedAt": "2026-12-30T15:23:38.927Z",
     "categoryLabel": "Job",
-    "feedId": "upessc-teaching"
+    "feedId": "upessc-teaching",
+    "pdfFactsChecked": true
   },
   {
     "id": "ff14d1c187",
@@ -10385,9 +10414,10 @@
       }
     ],
     "isPdf": true,
-    "fetchedAt": "2026-12-30T14:52:53.457Z",
+    "fetchedAt": "2026-12-30T15:23:38.927Z",
     "categoryLabel": "Job",
-    "feedId": "upessc-teaching"
+    "feedId": "upessc-teaching",
+    "pdfFactsChecked": true
   },
   {
     "id": "d9b3bf71d2",
@@ -10419,7 +10449,7 @@
       }
     ],
     "isPdf": false,
-    "fetchedAt": "2026-12-30T14:54:02.361Z",
+    "fetchedAt": "2026-12-30T15:23:38.922Z",
     "categoryLabel": "Admit Card",
     "feedId": "ctet-official"
   },
@@ -10453,7 +10483,7 @@
       }
     ],
     "isPdf": false,
-    "fetchedAt": "2026-12-30T14:54:02.361Z",
+    "fetchedAt": "2026-12-30T15:23:38.922Z",
     "categoryLabel": "Admit Card",
     "feedId": "ctet-official"
   },
@@ -10474,7 +10504,7 @@
     "applyUrl": "https://ibpsreg.ibps.in/bomgeooct26/",
     "importantInfo": [],
     "isPdf": false,
-    "fetchedAt": "2026-12-30T14:53:59.909Z",
+    "fetchedAt": "2026-12-30T15:23:38.664Z",
     "categoryLabel": "Job",
     "feedId": "ibps-official"
   },
@@ -10495,7 +10525,7 @@
     "noticeUrl": "https://www.ibps.in/index.php/specialist-officers",
     "importantInfo": [],
     "isPdf": false,
-    "fetchedAt": "2026-12-30T14:53:59.909Z",
+    "fetchedAt": "2026-12-30T15:23:38.664Z",
     "categoryLabel": "Job",
     "feedId": "ibps-official"
   },
@@ -10516,7 +10546,7 @@
     "noticeUrl": "https://www.ibps.in/index.php/clerical-cadre/",
     "importantInfo": [],
     "isPdf": false,
-    "fetchedAt": "2026-12-30T14:53:59.907Z",
+    "fetchedAt": "2026-12-30T15:23:38.664Z",
     "categoryLabel": "Job",
     "feedId": "ibps-official"
   },
@@ -10537,7 +10567,7 @@
     "applyUrl": "https://ibpsreg.ibps.in/ippblmay26/",
     "importantInfo": [],
     "isPdf": false,
-    "fetchedAt": "2026-12-30T14:53:59.909Z",
+    "fetchedAt": "2026-12-30T15:23:38.664Z",
     "categoryLabel": "Job",
     "feedId": "ibps-official"
   },
@@ -10558,7 +10588,7 @@
     "applyUrl": "https://ibpsreg.ibps.in/nabrdamdec26/",
     "importantInfo": [],
     "isPdf": false,
-    "fetchedAt": "2026-12-30T14:53:59.909Z",
+    "fetchedAt": "2026-12-30T15:23:38.664Z",
     "categoryLabel": "Job",
     "feedId": "ibps-official"
   },
@@ -10579,7 +10609,7 @@
     "noticeUrl": "https://www.ibps.in/index.php/services",
     "importantInfo": [],
     "isPdf": false,
-    "fetchedAt": "2026-12-30T14:53:59.909Z",
+    "fetchedAt": "2026-12-30T15:23:38.664Z",
     "categoryLabel": "Job",
     "feedId": "ibps-official"
   },
@@ -10600,7 +10630,7 @@
     "applyUrl": "https://ibpsreg.ibps.in/rcflocedec26/",
     "importantInfo": [],
     "isPdf": false,
-    "fetchedAt": "2026-12-30T14:53:59.908Z",
+    "fetchedAt": "2026-12-30T15:23:38.664Z",
     "categoryLabel": "Job",
     "feedId": "ibps-official"
   },
@@ -10621,7 +10651,7 @@
     "applyUrl": "https://ibpsreg.ibps.in/rcflvapdec26/",
     "importantInfo": [],
     "isPdf": false,
-    "fetchedAt": "2026-12-30T14:53:59.909Z",
+    "fetchedAt": "2026-12-30T15:23:38.664Z",
     "categoryLabel": "Job",
     "feedId": "ibps-official"
   },
@@ -10656,7 +10686,7 @@
       }
     ],
     "isPdf": false,
-    "fetchedAt": "2026-12-30T14:52:53.550Z",
+    "fetchedAt": "2026-12-30T15:23:39.347Z",
     "categoryLabel": "Job",
     "feedId": "sbi-jobs"
   },
@@ -10696,7 +10726,7 @@
       }
     ],
     "isPdf": false,
-    "fetchedAt": "2026-12-30T14:52:53.545Z",
+    "fetchedAt": "2026-12-30T15:23:39.344Z",
     "categoryLabel": "Job",
     "feedId": "sbi-jobs"
   },
@@ -10731,7 +10761,7 @@
       }
     ],
     "isPdf": false,
-    "fetchedAt": "2026-12-30T14:52:53.550Z",
+    "fetchedAt": "2026-12-30T15:23:39.347Z",
     "categoryLabel": "Job",
     "feedId": "sbi-jobs"
   },
@@ -10759,7 +10789,7 @@
       }
     ],
     "isPdf": true,
-    "fetchedAt": "2026-12-30T14:52:53.552Z",
+    "fetchedAt": "2026-12-30T15:23:39.349Z",
     "categoryLabel": "Job",
     "feedId": "sbi-jobs",
     "pdfFacts": {
@@ -10828,7 +10858,7 @@
       }
     ],
     "isPdf": true,
-    "fetchedAt": "2026-12-30T14:52:53.557Z",
+    "fetchedAt": "2026-12-30T15:23:39.349Z",
     "categoryLabel": "Job",
     "feedId": "sbi-jobs",
     "pdfFacts": {
@@ -10909,7 +10939,7 @@
       }
     ],
     "isPdf": false,
-    "fetchedAt": "2026-12-30T14:52:53.546Z",
+    "fetchedAt": "2026-12-30T15:23:39.345Z",
     "categoryLabel": "Job",
     "feedId": "sbi-jobs"
   },
@@ -10949,7 +10979,7 @@
       }
     ],
     "isPdf": false,
-    "fetchedAt": "2026-12-30T14:52:53.549Z",
+    "fetchedAt": "2026-12-30T15:23:39.347Z",
     "categoryLabel": "Job",
     "feedId": "sbi-jobs"
   },
@@ -10977,7 +11007,7 @@
       }
     ],
     "isPdf": false,
-    "fetchedAt": "2026-12-30T14:52:53.548Z",
+    "fetchedAt": "2026-12-30T15:23:39.346Z",
     "categoryLabel": "Job",
     "feedId": "sbi-jobs"
   },
@@ -11005,7 +11035,7 @@
       }
     ],
     "isPdf": false,
-    "fetchedAt": "2026-12-30T14:52:53.559Z",
+    "fetchedAt": "2026-12-30T15:23:39.350Z",
     "categoryLabel": "Job",
     "feedId": "sbi-jobs"
   },
@@ -11026,7 +11056,7 @@
     "noticeUrl": "https://www.ibps.in/wp-content/uploads/Annexure_Corrigendum_23.12.2026.pdf",
     "importantInfo": [],
     "isPdf": true,
-    "fetchedAt": "2026-12-30T14:53:59.908Z",
+    "fetchedAt": "2026-12-30T15:23:38.664Z",
     "categoryLabel": "Job",
     "feedId": "ibps-official",
     "pdfFactsChecked": true
@@ -11059,7 +11089,7 @@
       }
     ],
     "isPdf": false,
-    "fetchedAt": "2026-12-30T14:54:02.618Z",
+    "fetchedAt": "2026-12-30T15:23:38.907Z",
     "categoryLabel": "Job",
     "feedId": "upsc-exams"
   },
@@ -11091,7 +11121,7 @@
       }
     ],
     "isPdf": false,
-    "fetchedAt": "2026-12-30T14:54:02.618Z",
+    "fetchedAt": "2026-12-30T15:23:38.907Z",
     "categoryLabel": "Job",
     "feedId": "upsc-exams"
   },
@@ -11126,7 +11156,7 @@
       }
     ],
     "isPdf": false,
-    "fetchedAt": "2026-12-30T14:54:02.619Z",
+    "fetchedAt": "2026-12-30T15:23:38.907Z",
     "categoryLabel": "Job",
     "feedId": "upsc-exams"
   },
@@ -11163,7 +11193,7 @@
       }
     ],
     "isPdf": false,
-    "fetchedAt": "2026-12-30T14:54:02.618Z",
+    "fetchedAt": "2026-12-30T15:23:38.907Z",
     "categoryLabel": "Job",
     "feedId": "upsc-exams"
   },
@@ -11200,7 +11230,7 @@
       }
     ],
     "isPdf": false,
-    "fetchedAt": "2026-12-30T14:54:02.618Z",
+    "fetchedAt": "2026-12-30T15:23:38.907Z",
     "categoryLabel": "Job",
     "feedId": "upsc-exams"
   },
@@ -11232,7 +11262,7 @@
       }
     ],
     "isPdf": false,
-    "fetchedAt": "2026-12-30T14:54:02.618Z",
+    "fetchedAt": "2026-12-30T15:23:38.907Z",
     "categoryLabel": "Job",
     "feedId": "upsc-exams"
   },
@@ -11269,7 +11299,7 @@
       }
     ],
     "isPdf": false,
-    "fetchedAt": "2026-12-30T14:54:02.618Z",
+    "fetchedAt": "2026-12-30T15:23:38.907Z",
     "categoryLabel": "Job",
     "feedId": "upsc-exams"
   },
@@ -11304,7 +11334,7 @@
       }
     ],
     "isPdf": false,
-    "fetchedAt": "2026-12-30T14:54:02.618Z",
+    "fetchedAt": "2026-12-30T15:23:38.907Z",
     "categoryLabel": "Job",
     "feedId": "upsc-exams"
   },
@@ -11341,7 +11371,7 @@
       }
     ],
     "isPdf": false,
-    "fetchedAt": "2026-12-30T14:54:02.618Z",
+    "fetchedAt": "2026-12-30T15:23:38.907Z",
     "categoryLabel": "Job",
     "feedId": "upsc-exams"
   },
@@ -11368,7 +11398,7 @@
       }
     ],
     "isPdf": false,
-    "fetchedAt": "2026-12-30T14:52:53.667Z",
+    "fetchedAt": "2026-12-30T15:23:39.265Z",
     "categoryLabel": "Result",
     "feedId": "sbi-results"
   },
@@ -11395,7 +11425,7 @@
       }
     ],
     "isPdf": false,
-    "fetchedAt": "2026-12-30T14:52:53.668Z",
+    "fetchedAt": "2026-12-30T15:23:39.266Z",
     "categoryLabel": "Result",
     "feedId": "sbi-results"
   },
@@ -11422,7 +11452,7 @@
       }
     ],
     "isPdf": false,
-    "fetchedAt": "2026-12-30T14:52:53.665Z",
+    "fetchedAt": "2026-12-30T15:23:39.263Z",
     "categoryLabel": "Result",
     "feedId": "sbi-results"
   },
@@ -11449,7 +11479,7 @@
       }
     ],
     "isPdf": false,
-    "fetchedAt": "2026-12-30T14:52:53.668Z",
+    "fetchedAt": "2026-12-30T15:23:39.266Z",
     "categoryLabel": "Result",
     "feedId": "sbi-results"
   },
@@ -11476,7 +11506,7 @@
       }
     ],
     "isPdf": false,
-    "fetchedAt": "2026-12-30T14:52:53.664Z",
+    "fetchedAt": "2026-12-30T15:23:39.262Z",
     "categoryLabel": "Result",
     "feedId": "sbi-results"
   },
@@ -11503,7 +11533,7 @@
       }
     ],
     "isPdf": false,
-    "fetchedAt": "2026-12-30T14:52:53.664Z",
+    "fetchedAt": "2026-12-30T15:23:39.261Z",
     "categoryLabel": "Result",
     "feedId": "sbi-results"
   },
@@ -11530,7 +11560,7 @@
       }
     ],
     "isPdf": false,
-    "fetchedAt": "2026-12-30T14:52:53.666Z",
+    "fetchedAt": "2026-12-30T15:23:39.264Z",
     "categoryLabel": "Result",
     "feedId": "sbi-results"
   },
@@ -11557,7 +11587,7 @@
       }
     ],
     "isPdf": false,
-    "fetchedAt": "2026-12-30T14:52:53.665Z",
+    "fetchedAt": "2026-12-30T15:23:39.262Z",
     "categoryLabel": "Result",
     "feedId": "sbi-results"
   },
@@ -11584,7 +11614,7 @@
       }
     ],
     "isPdf": false,
-    "fetchedAt": "2026-12-30T14:52:53.664Z",
+    "fetchedAt": "2026-12-30T15:23:39.262Z",
     "categoryLabel": "Result",
     "feedId": "sbi-results"
   },
@@ -11611,7 +11641,7 @@
       }
     ],
     "isPdf": false,
-    "fetchedAt": "2026-12-30T14:52:53.666Z",
+    "fetchedAt": "2026-12-30T15:23:39.264Z",
     "categoryLabel": "Result",
     "feedId": "sbi-results"
   },
@@ -11638,7 +11668,7 @@
       }
     ],
     "isPdf": false,
-    "fetchedAt": "2026-12-30T14:52:53.664Z",
+    "fetchedAt": "2026-12-30T15:23:39.261Z",
     "categoryLabel": "Result",
     "feedId": "sbi-results"
   },
@@ -11665,7 +11695,7 @@
       }
     ],
     "isPdf": false,
-    "fetchedAt": "2026-12-30T14:52:53.665Z",
+    "fetchedAt": "2026-12-30T15:23:39.263Z",
     "categoryLabel": "Result",
     "feedId": "sbi-results"
   },
@@ -11692,7 +11722,7 @@
       }
     ],
     "isPdf": false,
-    "fetchedAt": "2026-12-30T14:52:53.663Z",
+    "fetchedAt": "2026-12-30T15:23:39.260Z",
     "categoryLabel": "Result",
     "feedId": "sbi-results"
   },
@@ -11719,7 +11749,7 @@
       }
     ],
     "isPdf": false,
-    "fetchedAt": "2026-12-30T14:52:53.663Z",
+    "fetchedAt": "2026-12-30T15:23:39.260Z",
     "categoryLabel": "Result",
     "feedId": "sbi-results"
   },
@@ -11746,7 +11776,7 @@
       }
     ],
     "isPdf": false,
-    "fetchedAt": "2026-12-30T14:52:53.668Z",
+    "fetchedAt": "2026-12-30T15:23:39.266Z",
     "categoryLabel": "Result",
     "feedId": "sbi-results"
   },
@@ -11773,7 +11803,7 @@
       }
     ],
     "isPdf": false,
-    "fetchedAt": "2026-12-30T14:52:53.667Z",
+    "fetchedAt": "2026-12-30T15:23:39.265Z",
     "categoryLabel": "Result",
     "feedId": "sbi-results"
   }
