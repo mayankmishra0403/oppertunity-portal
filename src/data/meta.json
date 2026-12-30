@@ -1,14 +1,14 @@
 {
-  "lastRunAt": "2026-12-30T16:22:24.819Z",
-  "durationMs": 119265,
-  "totalItems": 608,
+  "lastRunAt": "2026-12-30T16:30:53.021Z",
+  "durationMs": 87927,
+  "totalItems": 1012,
   "categoryCounts": {
-    "jobs": 185,
-    "results": 84,
-    "exams": 123,
-    "admit-cards": 38,
+    "jobs": 393,
+    "results": 195,
+    "exams": 162,
+    "admit-cards": 74,
     "schemes": 52,
-    "notifications": 126
+    "notifications": 136
   },
   "sources": [
     {
@@ -20,8 +20,8 @@
       "official": true,
       "status": "ok",
       "itemsCount": 9,
-      "durationMs": 5740,
-      "fetchedAt": "2026-12-30T16:21:42.614Z",
+      "durationMs": 6203,
+      "fetchedAt": "2026-12-30T16:30:42.295Z",
       "error": null
     },
     {
@@ -33,8 +33,8 @@
       "official": true,
       "status": "ok",
       "itemsCount": 10,
-      "durationMs": 5166,
-      "fetchedAt": "2026-12-30T16:21:42.614Z",
+      "durationMs": 6255,
+      "fetchedAt": "2026-12-30T16:30:42.295Z",
       "error": null
     },
     {
@@ -46,8 +46,8 @@
       "official": true,
       "status": "ok",
       "itemsCount": 40,
-      "durationMs": 2916,
-      "fetchedAt": "2026-12-30T16:21:42.614Z",
+      "durationMs": 2667,
+      "fetchedAt": "2026-12-30T16:30:42.295Z",
       "error": null
     },
     {
@@ -59,8 +59,8 @@
       "official": true,
       "status": "ok",
       "itemsCount": 18,
-      "durationMs": 2507,
-      "fetchedAt": "2026-12-30T16:21:42.614Z",
+      "durationMs": 2441,
+      "fetchedAt": "2026-12-30T16:30:42.295Z",
       "error": null
     },
     {
@@ -72,8 +72,8 @@
       "official": true,
       "status": "empty",
       "itemsCount": 0,
-      "durationMs": 11036,
-      "fetchedAt": "2026-12-30T16:21:42.614Z",
+      "durationMs": 12200,
+      "fetchedAt": "2026-12-30T16:30:42.295Z",
       "error": null
     },
     {
@@ -85,8 +85,8 @@
       "official": true,
       "status": "empty",
       "itemsCount": 0,
-      "durationMs": 8924,
-      "fetchedAt": "2026-12-30T16:21:42.614Z",
+      "durationMs": 10158,
+      "fetchedAt": "2026-12-30T16:30:42.295Z",
       "error": null
     },
     {
@@ -98,8 +98,8 @@
       "official": true,
       "status": "ok",
       "itemsCount": 15,
-      "durationMs": 18111,
-      "fetchedAt": "2026-12-30T16:21:42.615Z",
+      "durationMs": 16645,
+      "fetchedAt": "2026-12-30T16:30:42.295Z",
       "error": null
     },
     {
@@ -111,8 +111,8 @@
       "official": true,
       "status": "ok",
       "itemsCount": 15,
-      "durationMs": 16895,
-      "fetchedAt": "2026-12-30T16:21:42.615Z",
+      "durationMs": 16499,
+      "fetchedAt": "2026-12-30T16:30:42.296Z",
       "error": null
     },
     {
@@ -124,8 +124,8 @@
       "official": true,
       "status": "error",
       "itemsCount": 0,
-      "durationMs": 77027,
-      "fetchedAt": "2026-12-30T16:21:42.615Z",
+      "durationMs": 77184,
+      "fetchedAt": "2026-12-30T16:30:42.296Z",
       "error": "Command failed: curl -sL --max-time 25 -A Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36 -H Accept-Language: en-IN,en;q=0.9,hi;q=0.8 https://information.up.gov.in/cm_press_release_details.aspx"
     },
     {
@@ -137,8 +137,8 @@
       "official": true,
       "status": "error",
       "itemsCount": 0,
-      "durationMs": 52011,
-      "fetchedAt": "2026-12-30T16:21:42.615Z",
+      "durationMs": 52169,
+      "fetchedAt": "2026-12-30T16:30:42.296Z",
       "error": "Command failed: curl -sL --max-time 25 -A Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36 -H Accept-Language: en-IN,en;q=0.9,hi;q=0.8 https://information.up.gov.in/other_press_release_details.aspx"
     },
     {
@@ -150,8 +150,8 @@
       "official": true,
       "status": "error",
       "itemsCount": 0,
-      "durationMs": 26296,
-      "fetchedAt": "2026-12-30T16:21:42.615Z",
+      "durationMs": 26456,
+      "fetchedAt": "2026-12-30T16:30:42.296Z",
       "error": "UPESSC returned no advertisement or notice items"
     },
     {
@@ -163,8 +163,8 @@
       "official": true,
       "status": "ok",
       "itemsCount": 12,
-      "durationMs": 4710,
-      "fetchedAt": "2026-12-30T16:21:42.615Z",
+      "durationMs": 5121,
+      "fetchedAt": "2026-12-30T16:30:42.296Z",
       "error": null
     },
     {
@@ -176,8 +176,8 @@
       "official": true,
       "status": "ok",
       "itemsCount": 3,
-      "durationMs": 6341,
-      "fetchedAt": "2026-12-30T16:21:42.615Z",
+      "durationMs": 6776,
+      "fetchedAt": "2026-12-30T16:30:42.296Z",
       "error": null
     },
     {
@@ -189,8 +189,8 @@
       "official": true,
       "status": "ok",
       "itemsCount": 10,
-      "durationMs": 4460,
-      "fetchedAt": "2026-12-30T16:21:42.615Z",
+      "durationMs": 4904,
+      "fetchedAt": "2026-12-30T16:30:42.296Z",
       "error": null
     },
     {
@@ -202,8 +202,8 @@
       "official": true,
       "status": "ok",
       "itemsCount": 10,
-      "durationMs": 4558,
-      "fetchedAt": "2026-12-30T16:21:42.615Z",
+      "durationMs": 5138,
+      "fetchedAt": "2026-12-30T16:30:42.296Z",
       "error": null
     },
     {
@@ -214,9 +214,9 @@
       "categoryHint": "Latest Jobs, Results, Admit Cards, Answer Keys, Syllabus, Admissions",
       "official": false,
       "status": "ok",
-      "itemsCount": 238,
-      "durationMs": 12603,
-      "fetchedAt": "2026-12-30T16:21:42.615Z",
+      "itemsCount": 714,
+      "durationMs": 13305,
+      "fetchedAt": "2026-12-30T16:30:42.296Z",
       "error": null
     },
     {
@@ -229,7 +229,7 @@
       "status": "ok",
       "itemsCount": 10,
       "durationMs": 0,
-      "fetchedAt": "2026-12-30T16:22:24.819Z",
+      "fetchedAt": "2026-12-30T16:30:53.021Z",
       "error": null
     }
   ]
