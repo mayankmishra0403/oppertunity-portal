@@ -97160,5 +97160,1455 @@
     "fetchedAt": "2026-12-30T14:37:17.237Z",
     "categoryLabel": "Result",
     "feedId": "sbi-results"
+  },
+  {
+    "id": "e18d5d219d",
+    "slug": "advance-intimation-of-examination-city-allotted-to-the-applicants-of-e18d5d",
+    "category": "exams",
+    "extraCategories": [],
+    "titleEn": "Advance Intimation of Examination City allotted to the Applicants of the Joint Entrance Examination (Main) 2027 - (Session 1) examination - reg.",
+    "titleHi": "Advance Intimation of परीक्षा City allotted to the Applicants of the Joint Entrance परीक्षा (Main) 2027 - (Session 1) परीक्षा - reg.",
+    "originalTitle": "Advance Intimation of Examination City allotted to the Applicants of the Joint Entrance Examination (Main) 2027 - (Session 1) examination - reg.",
+    "sourceLanguage": "en",
+    "summaryEn": "National Testing Agency (NTA) has published an official examination notice: \"Advance Intimation of Examination City allotted to the Applicants of the Joint Entrance Examination (Main) 2027 - (Session 1)…\". Always verify full details, eligibility and instructions on the official source (nta.ac.in).",
+    "summaryHi": "National Testing Agency (NTA) ने परीक्षा संबंधी आधिकारिक सूचना जारी की है: \"Advance Intimation of परीक्षा City allotted to the Applicants of the Joint Entrance परीक्षा (Main) 2027 - (Session 1) परीक्षा …\"। पूरी जानकारी, पात्रता और निर्देशों के लिए आधिकारिक स्रोत (nta.ac.in) पर अवश्य जांच करें।",
+    "organization": "National Testing Agency (NTA)",
+    "sourceName": "NTA (Official)",
+    "sourceUrl": "https://nta.ac.in/Download/Notice/Notice_20261230203620.pdf",
+    "noticeUrl": "https://nta.ac.in/Download/Notice/Notice_20261230203620.pdf",
+    "publishedAt": "2026-12-30",
+    "importantInfo": [],
+    "isPdf": true,
+    "fetchedAt": "2026-12-30T15:24:19.064Z",
+    "categoryLabel": "Exam",
+    "feedId": "nta-notices",
+    "pdfFactsChecked": true
+  },
+  {
+    "id": "6443f559d9",
+    "slug": "ai-skilling-initiatives-6443f5",
+    "category": "notifications",
+    "extraCategories": [],
+    "titleEn": "AI-SKILLING INITIATIVES",
+    "titleHi": "AI-SKILLING INITIATIVES — सरकारी अपडेट",
+    "originalTitle": "AI-SKILLING INITIATIVES",
+    "sourceLanguage": "en",
+    "summaryEn": "Ministry of Skill Development and Entrepreneurship (MSDE) has undertaken the following initiatives to develop AI related skills among the youth: (i) Skilling for AI Readiness (SOAR): Ministry launched the SOAR initiative on 22nd July, 2025, to promote AI…",
+    "summaryHi": "भारत सरकार (PIB • Ministry of Skill Development and Entrepreneurship) ने एक आधिकारिक प्रेस विज्ञप्ति जारी की है: \"AI-SKILLING INITIATIVES — सरकारी अपडेट\"। पूरी जानकारी, पात्रता और निर्देशों के लिए आधिकारिक स्रोत (pib.gov.in) पर अवश्य जांच करें।",
+    "excerptEn": "Ministry of Skill Development and Entrepreneurship (MSDE) has undertaken the following initiatives to develop AI related skills among the youth: (i) Skilling for AI Readiness (SOAR): Ministry launched the SOAR initiative on 22nd July, 2025, to promote AI awareness and foundational AI skills among school students, working professionals, youth and educators. At present, Skilling for AI Readiness (SOAR) is offering 51 AI and AI application oriented NSQF -aligned qualifications. (ii) Introduction of courses under Pradhan Mantri Kaushal Vikas Yojana (PMKVY) 4.0: AI-related job roles have been introduced under PMKVY 4.0, including AI-Business Intelligence Analyst, Data Engineer, Data Scientist, Machine Learning Engineer, DevOps Engineer and Solution Architect. (iii) Introduction of coursed under Directorate General of Training (DGT): Directorate General of Training (DGT) has introduced 31…",
+    "organization": "PIB • Ministry of Skill Development and Entrepreneurship",
+    "sourceName": "PIB (English, Official)",
+    "sourceUrl": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2357105&lang=1&reg=3",
+    "publishedAt": "2026-12-30",
+    "importantInfo": [
+      {
+        "labelEn": "Ministry / Department",
+        "labelHi": "मंत्रालय / विभाग",
+        "value": "Ministry of Skill Development and Entrepreneurship"
+      },
+      {
+        "labelEn": "Press Release ID",
+        "labelHi": "प्रेस विज्ञप्ति आईडी",
+        "value": "PRID 2357105"
+      }
+    ],
+    "isPdf": false,
+    "fetchedAt": "2026-12-30T12:12:56.233Z",
+    "categoryLabel": "Govt Notification",
+    "officialBodyEn": [
+      "Ministry of Skill Development and Entrepreneurship (MSDE) has undertaken the following initiatives to develop AI related skills among the youth:",
+      "(i) Skilling for AI Readiness (SOAR): Ministry launched the SOAR initiative on 22nd July, 2025, to promote AI awareness and foundational AI skills among school students, working professionals, youth and educators. At present, Skilling for AI Readiness (SOAR) is offering 51 AI and AI application oriented NSQF -aligned qualifications.",
+      "(ii) Introduction of courses under Pradhan Mantri Kaushal Vikas Yojana (PMKVY) 4.0: AI-related job roles have been introduced under PMKVY 4.0, including AI-Business Intelligence Analyst, Data Engineer, Data Scientist, Machine Learning Engineer, DevOps Engineer and Solution Architect.",
+      "(iii) Introduction of coursed under Directorate General of Training (DGT): Directorate General of Training (DGT) has introduced 31 new-age and future-skills courses under the Craftsmen Training Scheme (CTS) in Industrial Training Institutes (ITIs) and National Skill Training Institutes (NSTIs), covering areas such as Artificial Intelligence, Mechatronics, the Internet of Things, Cybersecurity and Semiconductors. DGT has also introduced the course Artificial Intelligence Programming Assistant (AIPA) to deliver AI-related training through ITIs and NSTIs, and, in collaboration with industry and academic experts, has developed a 7.5-hour micro-credential course titled Introduction to Artificial Intelligence (AI) for all CTS trainees in ITIs.",
+      "The number of beneficiaries covered under PMKVY 4.0 in AI related job roles are given in Annexure-I and number of trainees certified in new-age and emerging technology trades under CTS are given in Annexure-II. Further, as per the SOAR dashboard, as on 17 December 2026, a total 1,63,482 learners had been certified under the programme.",
+      "The schemes of this Ministry are demand-driven does not provide for establishment of institutional infrastructure and does not have State-wise budgetary provision. The expenditure disbursed under PMKVY 4.0 for (AI)-driven education and skilling are given in Annexure-III.",
+      "The Government has undertaken various measures to promote inclusive and equitable access to AI-related skills, including through the use of BHASHINI which as on 01.04.2026 enabled translation in the platform to facilitate access to digital learning in multiple Indian languages. The Skill India Digital Hub (SIDH) provides access to industry-relevant AI courses, including foundational and advanced courses. Further, training is imparted through a wide network of ITIs, NSTIs and skill development centres under schemes such as PMKVY, NAPS and CTS. Under PMKVY 4.0, district-level outreach has been strengthened through District Skill Committees and Skill Hub Institutions to ensure wider and last-mile access to skill development opportunities, particularly in rural and underserved areas.",
+      "Year-wise and State/UT-wise no of beneficiaries trained and certified in AI related Job roles under PMKVY4.0",
+      "Year-wise and State/UT-wise trainees in new-age and emerging technology trades under CTS",
+      "State-wise, FY-wise disbursement for PMKVY 4.0 AI Related Job Roles"
+    ],
+    "feedId": "pib-en"
+  },
+  {
+    "id": "0f74d72832",
+    "slug": "camera-trap-confirms-royal-bengal-tiger-in-purulia-forest-in-west-be-0f74d7",
+    "category": "notifications",
+    "extraCategories": [],
+    "titleEn": "Camera trap confirms Royal Bengal Tiger in Purulia forest in West Bengal",
+    "titleHi": "Camera trap confirms Royal Bengal Tiger in Purulia forest in West Bengal — सरकारी अपडेट",
+    "originalTitle": "Camera trap confirms Royal Bengal Tiger in Purulia forest in West Bengal",
+    "sourceLanguage": "en",
+    "summaryEn": "The camera trap has confirmed the presence of a Royal Bengal Tiger inside the Baghmundi forest range of the Adhya Hills of Purulia district of West Bengal. According to sources, this tiger has killed cattle. Earlier, locals had spotted pug marks of the tiger…",
+    "summaryHi": "भारत सरकार (Prasar Bharati — News On AIR (All India Radio)) ने एक आधिकारिक प्रेस विज्ञप्ति जारी की है: \"Camera trap confirms Royal Bengal Tiger in Purulia forest in West Bengal — सरकारी अपडेट\"। पूरी जानकारी, पात्रता और निर्देशों के लिए आधिकारिक स्रोत (newsonair.gov.in) पर अवश्य जांच करें।",
+    "excerptEn": "The camera trap has confirmed the presence of a Royal Bengal Tiger inside the Baghmundi forest range of the Adhya Hills of Purulia district of West Bengal. According to sources, this tiger has killed cattle. Earlier, locals had spotted pug marks of the tiger near Gandhudi village of the district. The camera trap, which was installed by the forest department, has confirmed the presence of the tiger. The DFO of Purulia, Anjan Guha, said…",
+    "organization": "Prasar Bharati — News On AIR (All India Radio)",
+    "sourceName": "News On AIR — Prasar Bharati (Official)",
+    "sourceUrl": "https://newsonair.gov.in/camera-trap-confirms-royal-bengal-tiger-in-purulia-forest-in-west-bengal/",
+    "publishedAt": "2026-12-30",
+    "importantInfo": [
+      {
+        "labelEn": "Broadcaster",
+        "labelHi": "प्रसारक",
+        "value": "All India Radio / Prasar Bharati — News On AIR"
+      }
+    ],
+    "isPdf": false,
+    "fetchedAt": "2026-12-30T15:24:24.012Z",
+    "categoryLabel": "Govt Notification",
+    "officialBodyEn": [
+      "The camera trap has confirmed the presence of a Royal Bengal Tiger inside the Baghmundi forest range of the Adhya Hills of Purulia district of West Bengal. According to sources, this tiger has killed cattle. Earlier, locals had spotted pug marks of the tiger near Gandhudi village of the district. The camera trap, which was installed by the forest department, has confirmed the presence of the tiger. The DFO of Purulia, Anjan Guha, said authorities are taking measures so that the tiger does not do any harm to any local."
+    ],
+    "feedId": "noa-regional"
+  },
+  {
+    "id": "f7a4b925dc",
+    "slug": "citizens-safety-must-take-precedence-over-business-interests-it-mini-f7a4b9",
+    "category": "notifications",
+    "extraCategories": [],
+    "titleEn": "Citizens’ safety must take precedence over business interests: IT Minister Ashwini Vaishnaw",
+    "titleHi": "Citizens’ safety must take precedence over business interests: IT Minister Ashwini Vaishnaw — सरकारी अपडेट",
+    "originalTitle": "Citizens’ safety must take precedence over business interests: IT Minister Ashwini Vaishnaw",
+    "sourceLanguage": "en",
+    "summaryEn": "Electronics and Information Technology Minister Ashwini Vaishnaw today emphasised that citizens’ safety must take precedence over business interests. The Minister made these remarks while interacting with a National Daily; he said digital platforms must…",
+    "summaryHi": "भारत सरकार (Prasar Bharati — News On AIR (All India Radio)) ने एक आधिकारिक प्रेस विज्ञप्ति जारी की है: \"Citizens’ safety must take precedence over business interests: IT Minister Ashwini Vaishnaw — सरकारी अपडेट\"। पूरी जानकारी, पात्रता और निर्देशों के लिए आधिकारिक स्रोत (newsonair.gov.in) पर अवश्य जांच करें।",
+    "excerptEn": "Electronics and Information Technology Minister Ashwini Vaishnaw today emphasised that citizens’ safety must take precedence over business interests. The Minister made these remarks while interacting with a National Daily; he said digital platforms must independently examine potentially harmful content and take responsibility for checking deepfakes. Mr Vaishnaw said public confidence in the digital ecosystem depends on the authenticity and…",
+    "organization": "Prasar Bharati — News On AIR (All India Radio)",
+    "sourceName": "News On AIR — Prasar Bharati (Official)",
+    "sourceUrl": "https://newsonair.gov.in/citizens-safety-must-take-precedence-over-business-interests-it-minister-ashwini-vaishnaw/",
+    "publishedAt": "2026-12-30",
+    "importantInfo": [
+      {
+        "labelEn": "Broadcaster",
+        "labelHi": "प्रसारक",
+        "value": "All India Radio / Prasar Bharati — News On AIR"
+      }
+    ],
+    "isPdf": false,
+    "fetchedAt": "2026-12-30T15:24:23.557Z",
+    "categoryLabel": "Govt Notification",
+    "officialBodyEn": [
+      "Electronics and Information Technology Minister Ashwini Vaishnaw today emphasised that citizens’ safety must take precedence over business interests. The Minister made these remarks while interacting with a National Daily; he said digital platforms must independently examine potentially harmful content and take responsibility for checking deepfakes. Mr Vaishnaw said public confidence in the digital ecosystem depends on the authenticity and credibility of online information. He noted that the misuse of deepfake technology is increasingly threatening this trust through fabricated images, videos…"
+    ],
+    "feedId": "noa-national"
+  },
+  {
+    "id": "13001da1f1",
+    "slug": "cold-wave-conditions-to-prevail-over-himachal-pradesh-jammu-and-kash-13001d",
+    "category": "notifications",
+    "extraCategories": [],
+    "titleEn": "Cold wave conditions to prevail over Himachal Pradesh, Jammu and Kashmir and Ladakh till Friday; Very Dense fog condition predicted over Haryana, Chandigarh, Delhi and Punjab for tomorrow",
+    "titleHi": "Cold wave conditions to prevail over Himachal Pradesh, Jammu and Kashmir and Ladakh till Friday; Very Dense fog condition predicted over Haryana, Chandigarh, Delhi and Punjab for tomorrow — सरकारी अपडेट",
+    "originalTitle": "Cold wave conditions to prevail over Himachal Pradesh, Jammu and Kashmir and Ladakh till Friday; Very Dense fog condition predicted over Haryana, Chandigarh, Delhi and Punjab for tomorrow",
+    "sourceLanguage": "en",
+    "summaryEn": "The India Meteorological Department (IMD) has forecast cold wave conditions over Himachal Pradesh, Jammu and Kashmir and Ladakh till Friday. Orange colour warning for very dense fog conditions has also been issued for Haryana, Chandigarh, Delhi and Punjab for…",
+    "summaryHi": "भारत सरकार (Prasar Bharati — News On AIR (All India Radio)) ने एक आधिकारिक प्रेस विज्ञप्ति जारी की है: \"Cold wave conditions to prevail over Himachal Pradesh, Jammu and Kashmir and Ladakh till Friday; Very Dense fog condition…\"। पूरी जानकारी, पात्रता और निर्देशों के लिए आधिकारिक स्रोत (newsonair.gov.in) पर अवश्य जांच करें।",
+    "excerptEn": "The India Meteorological Department (IMD) has forecast cold wave conditions over Himachal Pradesh, Jammu and Kashmir and Ladakh till Friday. Orange colour warning for very dense fog conditions has also been issued for Haryana, Chandigarh, Delhi and Punjab for tomorrow, while dense Fog is likely to prevail over Himachal Pradesh, Uttarakhand, West Uttar Pradesh, Rajasthan, Jharkhand, Odisha, Sub-Himalayan West Bengal and Sikkim tomorrow. Gradual…",
+    "organization": "Prasar Bharati — News On AIR (All India Radio)",
+    "sourceName": "News On AIR — Prasar Bharati (Official)",
+    "sourceUrl": "https://newsonair.gov.in/cold-wave-conditions-to-prevail-over-himachal-pradesh-jammu-and-kashmir-and-ladakh-till-friday-very-dense-fog-condition-predicted-over-haryana-chandigarh-delhi-and-punjab-for-tomorrow/",
+    "publishedAt": "2026-12-30",
+    "importantInfo": [
+      {
+        "labelEn": "Broadcaster",
+        "labelHi": "प्रसारक",
+        "value": "All India Radio / Prasar Bharati — News On AIR"
+      }
+    ],
+    "isPdf": false,
+    "fetchedAt": "2026-12-30T15:24:24.009Z",
+    "categoryLabel": "Govt Notification",
+    "officialBodyEn": [
+      "The India Meteorological Department (IMD) has forecast cold wave conditions over Himachal Pradesh, Jammu and Kashmir and Ladakh till Friday. Orange colour warning for very dense fog conditions has also been issued for Haryana, Chandigarh, Delhi and Punjab for tomorrow, while dense Fog is likely to prevail over Himachal Pradesh, Uttarakhand, West Uttar Pradesh, Rajasthan, Jharkhand, Odisha, Sub-Himalayan West Bengal and Sikkim tomorrow. Gradual fall in minimum temperature by 3-5 degree Celsius is expected over East India till Saturday. IMD has also advised fishermen not to venture into the Arabian Sea for tomorrow."
+    ],
+    "feedId": "noa-regional"
+  },
+  {
+    "id": "c4edad4c37",
+    "slug": "decentralised-grain-storage-in-the-cooperative-sector-c4edad",
+    "category": "notifications",
+    "extraCategories": [],
+    "titleEn": "DECENTRALISED GRAIN STORAGE IN THE COOPERATIVE SECTOR",
+    "titleHi": "DECENTRALISED GRAIN STORAGE IN THE COOPERATIVE SECTOR — सरकारी अपडेट",
+    "originalTitle": "DECENTRALISED GRAIN STORAGE IN THE COOPERATIVE SECTOR",
+    "sourceLanguage": "en",
+    "summaryEn": "The Decentralized Grain Storage Plan is a demand driven initiative in which grain storages are created on the basis of the requirement in Cooperative Sector. Under the plan, a total of 1,290 PACS/Cooperative Societies, with an aggregate storage capacity of…",
+    "summaryHi": "भारत सरकार (PIB • Ministry of Cooperation) ने एक आधिकारिक प्रेस विज्ञप्ति जारी की है: \"DECENTRALISED GRAIN STORAGE IN THE COOPERATIVE SECTOR — सरकारी अपडेट\"। पूरी जानकारी, पात्रता और निर्देशों के लिए आधिकारिक स्रोत (pib.gov.in) पर अवश्य जांच करें।",
+    "excerptEn": "The Decentralized Grain Storage Plan is a demand driven initiative in which grain storages are created on the basis of the requirement in Cooperative Sector. Under the plan, a total of 1,290 PACS/Cooperative Societies, with an aggregate storage capacity of 20.51 LMT, have been identified. Construction work has been commenced in 722 PACS/Cooperative Socities, having storage capacity of 4.21 LMT, out of which construction has been completed in 434 PACS, resulting in the creation of a storage capacity of 2.21 LMT. Further, the State Department of Food and Civil Supplies, Food Corporation of India (FCI), National Agricultural Cooperative Marketing Federation of India Ltd. (NAFED), National Cooperative Consumers Federation of India Limited (NCCF) and State Warehousing Corporations (SWC) have given hiring assurance for 779 PACS/Cooperative godowns with a total storage capacity of 16.10 LMT.…",
+    "organization": "PIB • Ministry of Cooperation",
+    "sourceName": "PIB (English, Official)",
+    "sourceUrl": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2357159&lang=1&reg=3",
+    "publishedAt": "2026-12-30",
+    "importantInfo": [
+      {
+        "labelEn": "Ministry / Department",
+        "labelHi": "मंत्रालय / विभाग",
+        "value": "Ministry of Cooperation"
+      },
+      {
+        "labelEn": "Press Release ID",
+        "labelHi": "प्रेस विज्ञप्ति आईडी",
+        "value": "PRID 2357159"
+      }
+    ],
+    "isPdf": false,
+    "fetchedAt": "2026-12-30T12:12:56.233Z",
+    "categoryLabel": "Govt Notification",
+    "officialBodyEn": [
+      "The Decentralized Grain Storage Plan is a demand driven initiative in which grain storages are created on the basis of the requirement in Cooperative Sector. Under the plan, a total of 1,290 PACS/Cooperative Societies, with an aggregate storage capacity of 20.51 LMT, have been identified. Construction work has been commenced in 722 PACS/Cooperative Socities, having storage capacity of 4.21 LMT, out of which construction has been completed in 434 PACS, resulting in the creation of a storage capacity of 2.21 LMT.",
+      "Further, the State Department of Food and Civil Supplies, Food Corporation of India (FCI), National Agricultural Cooperative Marketing Federation of India Ltd. (NAFED), National Cooperative Consumers Federation of India Limited (NCCF) and State Warehousing Corporations (SWC) have given hiring assurance for 779 PACS/Cooperative godowns with a total storage capacity of 16.10 LMT.",
+      "As the Plan is demand-driven and implementation is undertaken in phased manner on the proposals received from State/UTs, therefore targets are not fixed centrally. However, as per the Agriculture Marketing Infrastructure (AMI) guidelines of Department of Agriculture and Farmers Welfare, construction of godowns by PACS/ Cooperative Societies to be completed within 18 months and to submit completion documents for final subsidy claims. However, an extension of up to 6 additional months can be allowed if the reasons for delay are fully justified.",
+      "This information was given by Union Home Minister and Minister of Cooperation, Shri Amit Shah in a written reply in Rajya Sabha."
+    ],
+    "feedId": "pib-en"
+  },
+  {
+    "id": "b799b4de62",
+    "slug": "ecl-provides-additional-10-000-assistance-to-families-of-trapped-min-b799b4",
+    "category": "notifications",
+    "extraCategories": [],
+    "titleEn": "ECL provides additional ₹10,000 assistance to families of trapped miners",
+    "titleHi": "ECL provides additional ₹10,000 assistance to families of trapped miners — सरकारी अपडेट",
+    "originalTitle": "ECL provides additional ₹10,000 assistance to families of trapped miners",
+    "sourceLanguage": "en",
+    "summaryEn": "In view of the prolonged rescue and recovery operation at Chinakuri No. 3 Underground Mine, Eastern Coalfields Limited (ECL) has extended an additional Rs 10,000 in cash as out-of-pocket financial assistance to each of the 25 families of trapped coal miners…",
+    "summaryHi": "भारत सरकार (Prasar Bharati — News On AIR (All India Radio)) ने एक आधिकारिक प्रेस विज्ञप्ति जारी की है: \"ECL provides additional ₹10,000 assistance to families of trapped miners — सरकारी अपडेट\"। पूरी जानकारी, पात्रता और निर्देशों के लिए आधिकारिक स्रोत (newsonair.gov.in) पर अवश्य जांच करें।",
+    "excerptEn": "In view of the prolonged rescue and recovery operation at Chinakuri No. 3 Underground Mine, Eastern Coalfields Limited (ECL) has extended an additional Rs 10,000 in cash as out-of-pocket financial assistance to each of the 25 families of trapped coal miners who continue to await the outcome of the operation. The families are currently waiting outside the mine premises and at hotels arranged in coordination with the district administration. ECL…",
+    "organization": "Prasar Bharati — News On AIR (All India Radio)",
+    "sourceName": "News On AIR — Prasar Bharati (Official)",
+    "sourceUrl": "https://newsonair.gov.in/ecl-provides-additional-%e2%82%b910000-assistance-to-families-of-trapped-miners/",
+    "publishedAt": "2026-12-30",
+    "importantInfo": [
+      {
+        "labelEn": "Broadcaster",
+        "labelHi": "प्रसारक",
+        "value": "All India Radio / Prasar Bharati — News On AIR"
+      }
+    ],
+    "isPdf": false,
+    "fetchedAt": "2026-12-30T15:24:24.010Z",
+    "categoryLabel": "Govt Notification",
+    "officialBodyEn": [
+      "In view of the prolonged rescue and recovery operation at Chinakuri No. 3 Underground Mine, Eastern Coalfields Limited (ECL) has extended an additional Rs 10,000 in cash as out-of-pocket financial assistance to each of the 25 families of trapped coal miners who continue to await the outcome of the operation. The families are currently waiting outside the mine premises and at hotels arranged in coordination with the district administration. ECL had earlier provided Rs 10,000 as immediate out-of-pocket assistance to the affected families. The additional assistance aims to support them during…"
+    ],
+    "feedId": "noa-regional"
+  },
+  {
+    "id": "cee4dc98b6",
+    "slug": "government-introduces-new-standard-to-strengthen-traceability-of-mil-cee4dc",
+    "category": "notifications",
+    "extraCategories": [],
+    "titleEn": "Government introduces new standard to strengthen traceability of milk and milk products from farm to consumer",
+    "titleHi": "Government introduces new standard to strengthen traceability of milk and milk products from farm to consumer — सरकारी अपडेट",
+    "originalTitle": "Government introduces new standard to strengthen traceability of milk and milk products from farm to consumer",
+    "sourceLanguage": "en",
+    "summaryEn": "The Bureau of Indian Standards (BIS) has introduced the new standard IS 20328:2026 to strengthen farm-to-fork traceability in milk and milk products. The New Indian Standard establishes a systematic framework to track milk and milk products from collection…",
+    "summaryHi": "भारत सरकार (Prasar Bharati — News On AIR (All India Radio)) ने एक आधिकारिक प्रेस विज्ञप्ति जारी की है: \"Government introduces new standard to strengthen traceability of milk and milk products from farm to consumer — सरकारी अपडेट\"। पूरी जानकारी, पात्रता और निर्देशों के लिए आधिकारिक स्रोत (newsonair.gov.in) पर अवश्य जांच करें।",
+    "excerptEn": "The Bureau of Indian Standards (BIS) has introduced the new standard IS 20328:2026 to strengthen farm-to-fork traceability in milk and milk products. The New Indian Standard establishes a systematic framework to track milk and milk products from collection and processing to retail distribution, strengthening food safety, transparency and consumer confidence. The New Indian Standard aims to strengthen traceability across the dairy supply chain…",
+    "organization": "Prasar Bharati — News On AIR (All India Radio)",
+    "sourceName": "News On AIR — Prasar Bharati (Official)",
+    "sourceUrl": "https://newsonair.gov.in/government-introduces-new-standard-to-strengthen-traceability-of-milk-and-milk-products-from-farm-to-consumer/",
+    "publishedAt": "2026-12-30",
+    "importantInfo": [
+      {
+        "labelEn": "Broadcaster",
+        "labelHi": "प्रसारक",
+        "value": "All India Radio / Prasar Bharati — News On AIR"
+      }
+    ],
+    "isPdf": false,
+    "fetchedAt": "2026-12-30T15:24:23.556Z",
+    "categoryLabel": "Govt Notification",
+    "officialBodyEn": [
+      "The Bureau of Indian Standards (BIS) has introduced the new standard IS 20328:2026 to strengthen farm-to-fork traceability in milk and milk products. The New Indian Standard establishes a systematic framework to track milk and milk products from collection and processing to retail distribution, strengthening food safety, transparency and consumer confidence. The New Indian Standard aims to strengthen traceability across the dairy supply chain and enable quicker identification and withdrawal of affected batches in case of food safety concerns or product recalls. The Ministry of Consumer…"
+    ],
+    "feedId": "noa-national"
+  },
+  {
+    "id": "c85bb46536",
+    "slug": "government-of-india-and-adb-sign-loan-agreement-worth-139-546-millio-c85bb4",
+    "category": "notifications",
+    "extraCategories": [],
+    "titleEn": "Government of India and ADB sign loan agreement worth 139.546 million US dollars",
+    "titleHi": "Government of India and ADB sign loan agreement worth 139.546 million US dollars — सरकारी अपडेट",
+    "originalTitle": "Government of India and ADB sign loan agreement worth 139.546 million US dollars",
+    "sourceLanguage": "en",
+    "summaryEn": "The Government of India and the Asian Development Bank ADB have signed a loan agreement worth 139.546 million US dollars to improve urban service delivery and municipal governance in Puducherry. The Ministry of Finance said that the Puducherry Integrated…",
+    "summaryHi": "भारत सरकार (Prasar Bharati — News On AIR (All India Radio)) ने एक आधिकारिक प्रेस विज्ञप्ति जारी की है: \"Government of India and ADB sign loan agreement worth 139.546 million US dollars — सरकारी अपडेट\"। पूरी जानकारी, पात्रता और निर्देशों के लिए आधिकारिक स्रोत (newsonair.gov.in) पर अवश्य जांच करें।",
+    "excerptEn": "The Government of India and the Asian Development Bank ADB have signed a loan agreement worth 139.546 million US dollars to improve urban service delivery and municipal governance in Puducherry. The Ministry of Finance said that the Puducherry Integrated Urban Livability Improvement Project will strengthen resilient water supply and sanitation services, modernise urban public spaces and enhance municipal finances and institutional capacity. The…",
+    "organization": "Prasar Bharati — News On AIR (All India Radio)",
+    "sourceName": "News On AIR — Prasar Bharati (Official)",
+    "sourceUrl": "https://newsonair.gov.in/government-of-india-and-adb-sign-loan-agreement-worth-139-546-million-us-dollars/",
+    "publishedAt": "2026-12-30",
+    "importantInfo": [
+      {
+        "labelEn": "Broadcaster",
+        "labelHi": "प्रसारक",
+        "value": "All India Radio / Prasar Bharati — News On AIR"
+      }
+    ],
+    "isPdf": false,
+    "fetchedAt": "2026-12-30T15:24:24.010Z",
+    "categoryLabel": "Govt Notification",
+    "officialBodyEn": [
+      "The Government of India and the Asian Development Bank ADB have signed a loan agreement worth 139.546 million US dollars to improve urban service delivery and municipal governance in Puducherry. The Ministry of Finance said that the Puducherry Integrated Urban Livability Improvement Project will strengthen resilient water supply and sanitation services, modernise urban public spaces and enhance municipal finances and institutional capacity.",
+      "The project will include the construction of an underground sewer network, rehabilitation of parts of the existing sewer network and the establishment of a new sewage treatment plant with a capacity of 50 million litres per day. The project will also strengthen municipal governance and financial sustainability through improved revenue collection measures, upgraded financial management systems and a digital municipal service management platform. It will further promote integrated planning for water security and inclusive sanitation."
+    ],
+    "feedId": "noa-regional"
+  },
+  {
+    "id": "e84995ed15",
+    "slug": "government-strengthens-surveillance-to-curb-synthetic-drug-trafficki-e84995",
+    "category": "notifications",
+    "extraCategories": [],
+    "titleEn": "Government strengthens surveillance to curb synthetic drug trafficking: Union Minister Nityanand Rai",
+    "titleHi": "Government strengthens surveillance to curb synthetic drug trafficking: Union Minister Nityanand Rai — सरकारी अपडेट",
+    "originalTitle": "Government strengthens surveillance to curb synthetic drug trafficking: Union Minister Nityanand Rai",
+    "sourceLanguage": "en",
+    "summaryEn": "Union Minister of State for Home Affairs Nityanand Rai has said that the Government has taken various measures to strengthen surveillance and curb trafficking of synthetic drugs across the country, particularly along international borders and coastal areas.…",
+    "summaryHi": "भारत सरकार (Prasar Bharati — News On AIR (All India Radio)) ने एक आधिकारिक प्रेस विज्ञप्ति जारी की है: \"Government strengthens surveillance to curb synthetic drug trafficking: Union Minister Nityanand Rai — सरकारी अपडेट\"। पूरी जानकारी, पात्रता और निर्देशों के लिए आधिकारिक स्रोत (newsonair.gov.in) पर अवश्य जांच करें।",
+    "excerptEn": "Union Minister of State for Home Affairs Nityanand Rai has said that the Government has taken various measures to strengthen surveillance and curb trafficking of synthetic drugs across the country, particularly along international borders and coastal areas. In a written reply to a question in the Rajya Sabha today, the Minister said that dedicated Anti-Narcotics Task Forces (ANTFs) have been constituted in all States and UTs to strengthen…",
+    "organization": "Prasar Bharati — News On AIR (All India Radio)",
+    "sourceName": "News On AIR — Prasar Bharati (Official)",
+    "sourceUrl": "https://newsonair.gov.in/government-strengthens-surveillance-to-curb-synthetic-drug-trafficking-union-minister-nityanand-rai/",
+    "publishedAt": "2026-12-30",
+    "importantInfo": [
+      {
+        "labelEn": "Broadcaster",
+        "labelHi": "प्रसारक",
+        "value": "All India Radio / Prasar Bharati — News On AIR"
+      }
+    ],
+    "isPdf": false,
+    "fetchedAt": "2026-12-30T15:24:24.012Z",
+    "categoryLabel": "Govt Notification",
+    "officialBodyEn": [
+      "Union Minister of State for Home Affairs Nityanand Rai has said that the Government has taken various measures to strengthen surveillance and curb trafficking of synthetic drugs across the country, particularly along international borders and coastal areas. In a written reply to a question in the Rajya Sabha today, the Minister said that dedicated Anti-Narcotics Task Forces (ANTFs) have been constituted in all States and UTs to strengthen intelligence gathering, enforcement and inter-agency coordination.",
+      "He also informed that to monitor the investigation of significant drug trafficking cases having inter-State and international ramifications, the Government constituted a Joint Coordination Committee to facilitate coordinated investigation, identification of backward and forward linkages and dismantling of organised drug trafficking networks. Mr Rai said, the Home Ministry has released the Vision Document on Narcotics Control (2026-2029) this year to address the emerging challenges of drug trafficking and drug abuse in the country.",
+      "He also informed that a total of 142 clandestine laboratories involved in the illicit manufacturing of synthetic drugs during the period from 2021 to October this year have been busted. He stated that such clandestine laboratories have been detected in various States, including Rajasthan, Madhya Pradesh, Telangana, Gujarat, Maharashtra and Uttar Pradesh. He informed that during the period from the period Narcotics Control Bureau dismantled 31 clandestine laboratories involved in the illicit manufacture of synthetic drugs, resulting in the arrest of 83 persons."
+    ],
+    "feedId": "noa-regional"
+  },
+  {
+    "id": "c19e3cd2d5",
+    "slug": "jan-shikshan-sansthans-c19e3c",
+    "category": "notifications",
+    "extraCategories": [],
+    "titleEn": "JAN SHIKSHAN SANSTHANS",
+    "titleHi": "JAN SHIKSHAN SANSTHANS — सरकारी अपडेट",
+    "originalTitle": "JAN SHIKSHAN SANSTHANS",
+    "sourceLanguage": "en",
+    "summaryEn": "At present, 294 Jan Shikshan Sansthans (JSS) are functioning across 26 States and 7 UTs. The details of functional JSSs, State-wise including 12 JSSs in Karnataka are given at Annexure-I. Under the JSS Scheme, a total of 15.22 lakh beneficiaries have been…",
+    "summaryHi": "भारत सरकार (PIB • Ministry of Skill Development and Entrepreneurship) ने एक आधिकारिक प्रेस विज्ञप्ति जारी की है: \"JAN SHIKSHAN SANSTHANS — सरकारी अपडेट\"। पूरी जानकारी, पात्रता और निर्देशों के लिए आधिकारिक स्रोत (pib.gov.in) पर अवश्य जांच करें।",
+    "excerptEn": "At present, 294 Jan Shikshan Sansthans (JSS) are functioning across 26 States and 7 UTs. The details of functional JSSs, State-wise including 12 JSSs in Karnataka are given at Annexure-I. Under the JSS Scheme, a total of 15.22 lakh beneficiaries have been trained from 2023-24 to 2025-26. Gender-wise beneficiary details during the last three year (2023-24 to 2025-26) are given at Annexure-I. Under the JSS scheme, a total of Rs 442.16 Crore Grant-in-Aid was released during last three years (2023-24 to 2025-2026). State-wise details of Grant-in-Aid released are given at Annexure-II. At present no such proposal is under consideration.",
+    "organization": "PIB • Ministry of Skill Development and Entrepreneurship",
+    "sourceName": "PIB (English, Official)",
+    "sourceUrl": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2357101&lang=1&reg=3",
+    "publishedAt": "2026-12-30",
+    "importantInfo": [
+      {
+        "labelEn": "Ministry / Department",
+        "labelHi": "मंत्रालय / विभाग",
+        "value": "Ministry of Skill Development and Entrepreneurship"
+      },
+      {
+        "labelEn": "Press Release ID",
+        "labelHi": "प्रेस विज्ञप्ति आईडी",
+        "value": "PRID 2357101"
+      }
+    ],
+    "isPdf": false,
+    "fetchedAt": "2026-12-30T12:12:56.233Z",
+    "categoryLabel": "Govt Notification",
+    "officialBodyEn": [
+      "At present, 294 Jan Shikshan Sansthans (JSS) are functioning across 26 States and 7 UTs. The details of functional JSSs, State-wise including 12 JSSs in Karnataka are given at Annexure-I.",
+      "Under the JSS Scheme, a total of 15.22 lakh beneficiaries have been trained from 2023-24 to 2025-26. Gender-wise beneficiary details during the last three year (2023-24 to 2025-26) are given at Annexure-I.",
+      "Under the JSS scheme, a total of Rs 442.16 Crore Grant-in-Aid was released during last three years (2023-24 to 2025-2026). State-wise details of Grant-in-Aid released are given at Annexure-II.",
+      "At present no such proposal is under consideration.",
+      "State-wise details of functional JSSs and Gender-wise beneficiary details during the last three financial years (2023-24 to 2025-26):",
+      "State-wise Grant-in-aid (GIA) released during the last three financial years (2023-24 to 2025-26):",
+      "This information was given by the Minister of State (Independent Charge), Ministry of Skill Development and Entrepreneurship (MSDE), Shri Jayant Chaudhary in a written reply in the Rajya Sabha today."
+    ],
+    "feedId": "pib-en"
+  },
+  {
+    "id": "c4660bb31c",
+    "slug": "maharashtra-cm-devendra-fadnavis-directs-officials-to-activate-cmrf-c4660b",
+    "category": "notifications",
+    "extraCategories": [],
+    "titleEn": "Maharashtra CM Devendra Fadnavis directs officials to activate CMRF cells across 316 drought-affected talukas",
+    "titleHi": "Maharashtra CM Devendra Fadnavis directs officials to activate CMRF cells across 316 drought-affected talukas — सरकारी अपडेट",
+    "originalTitle": "Maharashtra CM Devendra Fadnavis directs officials to activate CMRF cells across 316 drought-affected talukas",
+    "sourceLanguage": "en",
+    "summaryEn": "Maharashtra Chief Minister Devendra Fadnavis has directed officials to immediately activate Chief Minister’s Relief Fund (CMRF) cells at the taluka level across 316 drought-affected talukas, covering 34,562 villages, to improve access to healthcare services.…",
+    "summaryHi": "भारत सरकार (Prasar Bharati — News On AIR (All India Radio)) ने एक आधिकारिक प्रेस विज्ञप्ति जारी की है: \"Maharashtra CM Devendra Fadnavis directs officials to activate CMRF cells across 316 drought-affected talukas — सरकारी अपडेट\"। पूरी जानकारी, पात्रता और निर्देशों के लिए आधिकारिक स्रोत (newsonair.gov.in) पर अवश्य जांच करें।",
+    "excerptEn": "Maharashtra Chief Minister Devendra Fadnavis has directed officials to immediately activate Chief Minister’s Relief Fund (CMRF) cells at the taluka level across 316 drought-affected talukas, covering 34,562 villages, to improve access to healthcare services. At a review meeting held at his official residence today, Mr Fadnavis stressed the need to ensure that treatment and healthcare facilities, particularly for heatstroke and illnesses caused…",
+    "organization": "Prasar Bharati — News On AIR (All India Radio)",
+    "sourceName": "News On AIR — Prasar Bharati (Official)",
+    "sourceUrl": "https://newsonair.gov.in/maharashtra-cm-devendra-fadnavis-directs-officials-to-activate-cmrf-cells-across-316-drought-affected-talukas/",
+    "publishedAt": "2026-12-30",
+    "importantInfo": [
+      {
+        "labelEn": "Broadcaster",
+        "labelHi": "प्रसारक",
+        "value": "All India Radio / Prasar Bharati — News On AIR"
+      }
+    ],
+    "isPdf": false,
+    "fetchedAt": "2026-12-30T15:24:24.011Z",
+    "categoryLabel": "Govt Notification",
+    "officialBodyEn": [
+      "Maharashtra Chief Minister Devendra Fadnavis has directed officials to immediately activate Chief Minister’s Relief Fund (CMRF) cells at the taluka level across 316 drought-affected talukas, covering 34,562 villages, to improve access to healthcare services. At a review meeting held at his official residence today, Mr Fadnavis stressed the need to ensure that treatment and healthcare facilities, particularly for heatstroke and illnesses caused by changing weather conditions, reach people in rural and remote areas."
+    ],
+    "feedId": "noa-regional"
+  },
+  {
+    "id": "4071a751c6",
+    "slug": "morth-sms-4071a7",
+    "category": "notifications",
+    "extraCategories": [],
+    "titleEn": "MoRTH ने नागरिकों को फर्जी ई-चालान SMS और धोखाधड़ी वाले भुगतान लिंक से सावधान किया",
+    "titleHi": "MoRTH ने नागरिकों को फर्जी ई-चालान SMS और धोखाधड़ी वाले भुगतान लिंक से सावधान किया",
+    "originalTitle": "MoRTH ने नागरिकों को फर्जी ई-चालान SMS और धोखाधड़ी वाले भुगतान लिंक से सावधान किया",
+    "sourceLanguage": "hi",
+    "summaryEn": "Government of India (PIB • सड़क परिवहन एवं राजमार्ग मंत्रालय) has issued an official release: \"MoRTH ने नागरिकों को फर्जी ई-चालान SMS और धोखाधड़ी वाले भुगतान लिंक से सावधान किया\". Always verify full details, eligibility and instructions on the official source (pib.gov.in).",
+    "summaryHi": "सड़क परिवहन एवं राजमार्ग मंत्रालय (MoRTH) ने नागरिकों को सलाह दी है कि वे मंत्रालय या परिवहन विभाग का रूप दिखाकर भेजे जा रहे फर्जी SMS से सावधान रहें। इन संदेशों में नकली या छोटे (शॉर्ट) URL के जरिए ट्रैफिक चालान भरने की माँग की जाती है। संदेश में दावा होता…",
+    "excerptHi": "सड़क परिवहन एवं राजमार्ग मंत्रालय (MoRTH) ने नागरिकों को सलाह दी है कि वे मंत्रालय या परिवहन विभाग का रूप दिखाकर भेजे जा रहे फर्जी SMS से सावधान रहें। इन संदेशों में नकली या छोटे (शॉर्ट) URL के जरिए ट्रैफिक चालान भरने की माँग की जाती है। संदेश में दावा होता है कि प्राप्तकर्ता ने ट्रैफिक नियम तोड़ा है, और जल्दबाजी पैदा करने तथा तुरंत भुगतान कराने के लिए धमकाने वाली भाषा इस्तेमाल की जाती है। परिवहन तंत्र के असली SMS केवल अधिकृत सेंडर आईडी, जैसे VAAHAN, से भेजे जाते हैं। अज्ञात या अनधिकृत सेंडर आईडी से आया कोई भी SMS, खासकर जिसमें संदिग्ध या छोटे भुगतान लिंक हों, फर्जी माना जाए। ऐसे लिंक पर क्लिक न करें, भुगतान न करें, और न ही व्यक्तिगत/बैंकिंग जानकारी या OTP साझा करें। चालान की जानकारी हमेशा जाँचें और भुगतान केवल आधिकारिक ई-चालान पोर्टल पर ही करें:",
+    "organization": "PIB • सड़क परिवहन एवं राजमार्ग मंत्रालय",
+    "sourceName": "PIB (हिन्दी, Official)",
+    "sourceUrl": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2357261&lang=2&reg=48",
+    "publishedAt": "2026-12-30",
+    "importantInfo": [
+      {
+        "labelEn": "Ministry / Department",
+        "labelHi": "मंत्रालय / विभाग",
+        "value": "सड़क परिवहन एवं राजमार्ग मंत्रालय"
+      },
+      {
+        "labelEn": "Press Release ID",
+        "labelHi": "प्रेस विज्ञप्ति आईडी",
+        "value": "PRID 2357261"
+      }
+    ],
+    "isPdf": false,
+    "fetchedAt": "2026-12-30T15:23:43.755Z",
+    "categoryLabel": "Govt Notification",
+    "officialBodyHi": [
+      "सड़क परिवहन एवं राजमार्ग मंत्रालय (MoRTH) ने नागरिकों को सलाह दी है कि वे मंत्रालय या परिवहन विभाग का रूप दिखाकर भेजे जा रहे फर्जी SMS से सावधान रहें। इन संदेशों में नकली या छोटे (शॉर्ट) URL के जरिए ट्रैफिक चालान भरने की माँग की जाती है। संदेश में दावा होता है कि प्राप्तकर्ता ने ट्रैफिक नियम तोड़ा है, और जल्दबाजी पैदा करने तथा तुरंत भुगतान कराने के लिए धमकाने वाली भाषा इस्तेमाल की जाती है।",
+      "परिवहन तंत्र के असली SMS केवल अधिकृत सेंडर आईडी, जैसे VAAHAN, से भेजे जाते हैं।",
+      "अज्ञात या अनधिकृत सेंडर आईडी से आया कोई भी SMS, खासकर जिसमें संदिग्ध या छोटे भुगतान लिंक हों, फर्जी माना जाए। ऐसे लिंक पर क्लिक न करें, भुगतान न करें, और न ही व्यक्तिगत/बैंकिंग जानकारी या OTP साझा करें।",
+      "चालान की जानकारी हमेशा जाँचें और भुगतान केवल आधिकारिक ई-चालान पोर्टल पर ही करें:",
+      "साइबर अपराधी SMS और WhatsApp पर संदेश भेजते हैं कि ट्रैफिक चालान बकाया है, और लिंक या QR कोड के जरिए तुरंत भुगतान करने को कहते हैं। ये संदेश असली जैसे दिख सकते हैं और वाहन का सही पंजीकरण नंबर भी बता सकते हैं। इससे उनके असली होने की गारंटी नहीं मिलती।",
+      "संदेश में ट्रैफिक उल्लंघन बताया जाता है और आगे की कार्रवाई से बचने के लिए तुरंत भुगतान का दबाव डाला जाता है।",
+      "लिंक या QR कोड एक नकली वेबसाइट पर ले जाता है, जो सरकारी पोर्टल जैसी दिखती है। इसका मकसद व्यक्तिगत जानकारी, बैंकिंग विवरण और वन-टाइम पासवर्ड (OTP) चुराना है।",
+      "कुछ उपयोगकर्ताओं से ई-चालान या परिवहन के नाम पर APK (एप्लिकेशन इंस्टॉलेशन) फाइल इंस्टॉल करने को कहा जाता है। इससे फोन से छेड़छाड़ हो सकती है, संवेदनशील डेटा उजागर हो सकता है और वित्तीय धोखाधड़ी हो सकती है।",
+      "भुगतान से पहले जाँच करें: लंबित चालान केवल आधिकारिक पोर्टल पर वाहन पंजीकरण नंबर या चालान विवरण से देखें।",
+      "अनचाहे लिंक और QR कोड से बचें: आधिकारिक वेब पता सीधे ब्राउज़र में टाइप करें।"
+    ],
+    "feedId": "pib-hi"
+  },
+  {
+    "id": "8bb0c9cc17",
+    "slug": "union-minister-ashwini-vaishnaw-stresses-compliance-with-indian-laws-8bb0c9",
+    "category": "notifications",
+    "extraCategories": [],
+    "titleEn": "Union Minister Ashwini Vaishnaw stresses compliance with Indian laws is must for all digital services to ensure online safety and accountability",
+    "titleHi": "Union Minister Ashwini Vaishnaw stresses compliance with Indian laws is must for all digital services to ensure online safety and accountability — सरकारी अपडेट",
+    "originalTitle": "Union Minister Ashwini Vaishnaw stresses compliance with Indian laws is must for all digital services to ensure online safety and accountability",
+    "sourceLanguage": "en",
+    "summaryEn": "Electronics and IT Minister Ashwini Vaishnaw has emphasised that all digital services operating in India must abide by the laws of the country. The Minister said this in an interview with an English newspaper. He said that as digital services increasingly…",
+    "summaryHi": "भारत सरकार (Prasar Bharati — News On AIR (All India Radio)) ने एक आधिकारिक प्रेस विज्ञप्ति जारी की है: \"Union Minister Ashwini Vaishnaw stresses compliance with Indian laws is must for all digital services to ensure online safety and…\"। पूरी जानकारी, पात्रता और निर्देशों के लिए आधिकारिक स्रोत (newsonair.gov.in) पर अवश्य जांच करें।",
+    "excerptEn": "Electronics and IT Minister Ashwini Vaishnaw has emphasised that all digital services operating in India must abide by the laws of the country. The Minister said this in an interview with an English newspaper. He said that as digital services increasingly operate across geographical boundaries, ensuring compliance with Indian laws has become an important aspect of online safety and accountability. Mr Vaishnaw noted that while online platforms…",
+    "organization": "Prasar Bharati — News On AIR (All India Radio)",
+    "sourceName": "News On AIR — Prasar Bharati (Official)",
+    "sourceUrl": "https://newsonair.gov.in/union-minister-ashwini-vaishnaw-stresses-compliance-with-indian-laws-is-must-for-all-digital-services-to-ensure-online-safety-and-accountability/",
+    "publishedAt": "2026-12-30",
+    "importantInfo": [
+      {
+        "labelEn": "Broadcaster",
+        "labelHi": "प्रसारक",
+        "value": "All India Radio / Prasar Bharati — News On AIR"
+      }
+    ],
+    "isPdf": false,
+    "fetchedAt": "2026-12-30T15:24:23.555Z",
+    "categoryLabel": "Govt Notification",
+    "officialBodyEn": [
+      "Electronics and IT Minister Ashwini Vaishnaw has emphasised that all digital services operating in India must abide by the laws of the country. The Minister said this in an interview with an English newspaper. He said that as digital services increasingly operate across geographical boundaries, ensuring compliance with Indian laws has become an important aspect of online safety and accountability. Mr Vaishnaw noted that while online platforms and digital tools offer significant convenience to citizens, they must also operate within the legal framework of the country where their services are provided.",
+      "He further emphasised that service providers must fulfill their responsibilities and warned that failure to do so will invite consequences.",
+      "In an interview with a private news agency, Mr Vaishnaw said that human beings must remain more important than bots. He said that the misuse of automated programmes, or bots, to manipulate online activity poses a growing concern for citizens and the digital ecosystem. The Minister said that coordinated bot networks can create artificial public opinion, amplify hate speech and spread false information, potentially aggravating social tensions and affecting public safety. Mr Vaishnaw noted that the consultation paper on online safety in India has identified the harmful use of bots as an emerging online threat."
+    ],
+    "feedId": "noa-national"
+  },
+  {
+    "id": "6288c31706",
+    "slug": "anusndhan-evn-sankhyiki-anubhag-bhrti-priksha-ke-prinam-6288c3",
+    "category": "notifications",
+    "extraCategories": [],
+    "titleEn": "अनुसंधान एवं सांख्यिकी अनुभाग भर्ती परीक्षा के परिणाम",
+    "titleHi": "अनुसंधान एवं सांख्यिकी अनुभाग भर्ती परीक्षा के परिणाम",
+    "originalTitle": "अनुसंधान एवं सांख्यिकी अनुभाग भर्ती परीक्षा के परिणाम",
+    "sourceLanguage": "hi",
+    "summaryEn": "Government of India (PIB • संघ लोक सेवा आयोग) has issued an official release: \"अनुसंधान एवं सांख्यिकी अनुभाग भर्ती परीक्षा के परिणाम\". Always verify full details, eligibility and instructions on the official source (pib.gov.in).",
+    "summaryHi": "संघ लोक सेवा आयोग द्वारा नवंबर, 2026 माह के दौरान निम्नलिखित भर्ती मामलों को अंतिम रूप दे दिया गया है। अनुशंसित अभ्यर्थियों को डाक के माध्यम से व्यक्तिगत रूप से सूचित कर दिया गया है। अन्य अभ्यर्थियों के आवेदनों पर भी विधिवत विचार किया गया, लेकिन खेद है कि…",
+    "excerptHi": "संघ लोक सेवा आयोग द्वारा नवंबर, 2026 माह के दौरान निम्नलिखित भर्ती मामलों को अंतिम रूप दे दिया गया है। अनुशंसित अभ्यर्थियों को डाक के माध्यम से व्यक्तिगत रूप से सूचित कर दिया गया है। अन्य अभ्यर्थियों के आवेदनों पर भी विधिवत विचार किया गया, लेकिन खेद है कि उन्हें साक्षात्कार के लिए बुलाना/पद के लिए अनुशंसित करना संभव नहीं हो सका।",
+    "organization": "PIB • संघ लोक सेवा आयोग",
+    "sourceName": "PIB (हिन्दी, Official)",
+    "sourceUrl": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2357057&lang=2&reg=48",
+    "publishedAt": "2026-12-30",
+    "importantInfo": [
+      {
+        "labelEn": "Ministry / Department",
+        "labelHi": "मंत्रालय / विभाग",
+        "value": "संघ लोक सेवा आयोग"
+      },
+      {
+        "labelEn": "Press Release ID",
+        "labelHi": "प्रेस विज्ञप्ति आईडी",
+        "value": "PRID 2357057"
+      }
+    ],
+    "isPdf": false,
+    "fetchedAt": "2026-12-30T12:12:56.263Z",
+    "categoryLabel": "Govt Notification",
+    "officialBodyHi": [
+      "संघ लोक सेवा आयोग द्वारा नवंबर, 2026 माह के दौरान निम्नलिखित भर्ती मामलों को अंतिम रूप दे दिया गया है। अनुशंसित अभ्यर्थियों को डाक के माध्यम से व्यक्तिगत रूप से सूचित कर दिया गया है। अन्य अभ्यर्थियों के आवेदनों पर भी विधिवत विचार किया गया, लेकिन खेद है कि उन्हें साक्षात्कार के लिए बुलाना/पद के लिए अनुशंसित करना संभव नहीं हो सका।"
+    ],
+    "feedId": "pib-hi"
+  },
+  {
+    "id": "ae0c9d9382",
+    "slug": "kendriy-svasthy-mntri-shri-jgt-prkash-ndda-ne-biechyu-tr-ma-sentr-me-ae0c9d",
+    "category": "notifications",
+    "extraCategories": [],
+    "titleEn": "केंद्रीय स्वास्थ्य मंत्री श्री जगत प्रकाश नड्डा ने बीएचयू ट्रॉमा सेंटर में हीराबा भवन के लोकार्पण समारोह में मरीज-केंद्रित स्वास्थ्य सेवा के प्रति सरकार की प्रतिबद्धता दोहराई",
+    "titleHi": "केंद्रीय स्वास्थ्य मंत्री श्री जगत प्रकाश नड्डा ने बीएचयू ट्रॉमा सेंटर में हीराबा भवन के लोकार्पण समारोह में मरीज-केंद्रित स्वास्थ्य सेवा के प्रति सरकार की प्रतिबद्धता दोहराई",
+    "originalTitle": "केंद्रीय स्वास्थ्य मंत्री श्री जगत प्रकाश नड्डा ने बीएचयू ट्रॉमा सेंटर में हीराबा भवन के लोकार्पण समारोह में मरीज-केंद्रित स्वास्थ्य सेवा के प्रति सरकार की प्रतिबद्धता दोहराई",
+    "sourceLanguage": "hi",
+    "summaryEn": "Government of India (PIB • स्‍वास्‍थ्‍य एवं परिवार कल्‍याण मंत्रालय) has issued an official release: \"केंद्रीय स्वास्थ्य मंत्री श्री जगत प्रकाश नड्डा ने बीएचयू ट्रॉमा सेंटर में हीराबा भवन के लोकार्पण समारोह में मरीज-केंद्रित…\". Always verify full details, eligibility and instructions on the official source (pib.gov.in).",
+    "summaryHi": "केंद्रीय स्वास्थ्य एवं परिवार कल्याण मंत्री श्री जगत प्रकाश नड्डा ने आज वाराणसी स्थित काशी हिंदू विश्वविद्यालय (बीएचयू) के चिकित्सा विज्ञान संस्थान (आईएमएस) के ट्रॉमा सेंटर में हीराबा भवन के लोकार्पण समारोह को संबोधित किया। चिकित्सा उपचार से आगे बढ़कर…",
+    "excerptHi": "केंद्रीय स्वास्थ्य एवं परिवार कल्याण मंत्री श्री जगत प्रकाश नड्डा ने आज वाराणसी स्थित काशी हिंदू विश्वविद्यालय (बीएचयू) के चिकित्सा विज्ञान संस्थान (आईएमएस) के ट्रॉमा सेंटर में हीराबा भवन के लोकार्पण समारोह को संबोधित किया। चिकित्सा उपचार से आगे बढ़कर स्वास्थ्य सेवाओं में सहयोग प्रदान करने के महत्व पर प्रकाश डालते हुए उन्होंने कहा कि यह पहल मरीजों के साथ आने वाले परिवार के सदस्यों की जरूरतों को ध्यान में रखते हुए सेवा, संवेदना और मानवीय मूल्यों के प्रति गहरी प्रतिबद्धता को दर्शाती है। उन्होंने यह भी घोषणा की कि अखिल भारतीय आयुर्विज्ञान संस्थानों (एम्स) और राष्ट्रीय महत्व के सभी संस्थानों में इसी प्रकार की सुविधाएं विकसित की जाएंगी। श्री नड्डा ने कहा कि प्रधानमंत्री श्री नरेन्द्र मोदी की माता हीराबा जी की पुण्यतिथि पर हीराबा भवन का लोकार्पण उनके सादगी, त्याग, परिश्रम और निःस्वार्थ सेवा के मूल्यों के प्रति श्रद्धांजलि है। ये मूल्य प्रधानमंत्री को गरीबों की सेवा करने और समाज के कल्याण के…",
+    "organization": "PIB • स्‍वास्‍थ्‍य एवं परिवार कल्‍याण मंत्रालय",
+    "sourceName": "PIB (हिन्दी, Official)",
+    "sourceUrl": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2357141&lang=2&reg=48",
+    "publishedAt": "2026-12-30",
+    "importantInfo": [
+      {
+        "labelEn": "Ministry / Department",
+        "labelHi": "मंत्रालय / विभाग",
+        "value": "स्‍वास्‍थ्‍य एवं परिवार कल्‍याण मंत्रालय"
+      },
+      {
+        "labelEn": "Press Release ID",
+        "labelHi": "प्रेस विज्ञप्ति आईडी",
+        "value": "PRID 2357141"
+      }
+    ],
+    "isPdf": false,
+    "fetchedAt": "2026-12-30T12:12:56.263Z",
+    "categoryLabel": "Govt Notification",
+    "officialBodyHi": [
+      "केंद्रीय स्वास्थ्य एवं परिवार कल्याण मंत्री श्री जगत प्रकाश नड्डा ने आज वाराणसी स्थित काशी हिंदू विश्वविद्यालय (बीएचयू) के चिकित्सा विज्ञान संस्थान (आईएमएस) के ट्रॉमा सेंटर में हीराबा भवन के लोकार्पण समारोह को संबोधित किया। चिकित्सा उपचार से आगे बढ़कर स्वास्थ्य सेवाओं में सहयोग प्रदान करने के महत्व पर प्रकाश डालते हुए उन्होंने कहा कि यह पहल मरीजों के साथ आने वाले परिवार के सदस्यों की जरूरतों को ध्यान में रखते हुए सेवा, संवेदना और मानवीय मूल्यों के प्रति गहरी प्रतिबद्धता को दर्शाती है। उन्होंने यह भी घोषणा की कि अखिल भारतीय आयुर्विज्ञान संस्थानों (एम्स) और राष्ट्रीय महत्व के सभी संस्थानों में इसी प्रकार की सुविधाएं विकसित की जाएंगी।",
+      "श्री नड्डा ने कहा कि प्रधानमंत्री श्री नरेन्द्र मोदी की माता हीराबा जी की पुण्यतिथि पर हीराबा भवन का लोकार्पण उनके सादगी, त्याग, परिश्रम और निःस्वार्थ सेवा के मूल्यों के प्रति श्रद्धांजलि है। ये मूल्य प्रधानमंत्री को गरीबों की सेवा करने और समाज के कल्याण के लिए कार्य करने की निरंतर प्रेरणा देते हैं।",
+      "केंद्रीय स्वास्थ्य मंत्री ने इस बात पर जोर दिया कि स्वास्थ्य सेवा में केवल मरीजों का उपचार ही नहीं, बल्कि उनके परिवार के सदस्यों की देखभाल और उन्हें सहयोग प्रदान करना भी शामिल होना चाहिए। उन्होंने कहा कि मरीजों के परिजनों के लिए आवास और भोजन की व्यवस्था से वे उपचार के दौरान मरीजों के साथ रहकर उनकी देखभाल में सहयोग कर सकते हैं। उन्होंने हीराबा भवन को स्वास्थ्य सेवा की इस व्यापक अवधारणा को व्यवहार में लाने की दिशा में एक महत्वपूर्ण कदम बताया और इस सुविधा से जुड़े सभी लोगों को बधाई दी।",
+      "हीराबा भवन एक जी+4 (भूतल सहित चार मंजिला) भवन है। इसमें भूतल और पहली मंजिल पर रसोई एवं भोजन की व्यवस्था के साथ हीराबा आहार गृह तथा दूसरी, तीसरी और चौथी मंजिल पर मरीजों के परिजनों के ठहरने की व्यवस्था है। भवन में वातानुकूलित और गैर-वातानुकूलित सहित कुल 24 कमरे हैं। इनमें वर्तमान में 63 परिजनों के ठहरने की क्षमता है, जिसे डबल-स्टैकिंग व्यवस्था के माध्यम से बढ़ाकर 126 किया जा सकता है। हीराबा रसोई में एक समय में 200 लोगों के बैठकर भोजन करने की व्यवस्था है और यहां प्रतिदिन लगभग 1,500 लोगों के लिए भोजन तैयार किया जा सकता है। केंद्रीय स्वास्थ्य मंत्री ने कहा कि यह पहल 'सेवा, संवेदना और मानवता' की भावना को दर्शाती है, जो स्वास्थ्य सेवाओं के केंद्र में बनी रहनी चाहिए। स्वास्थ्य सेवाओं तक व्यापक पहुंच सुनिश्चित करने के लिए सरकार के प्रयासों का उल्लेख करते हुए श्री नड्डा ने कहा कि प्रधानमंत्री श्री नरेन्द्र मोदी के नेतृत्व में सरकार सुलभ, किफायती, समान और उच्च गुणवत्ता वाली स्वास्थ्य सेवा प्रणाली विकसित करने की दिशा में कार्य कर रही है। उन्होंने आयुष्मान भारत को लोगों को स्वास्थ्य सुरक्षा प्रदान करने की दिशा में एक परिवर्तनकारी पहल बताया और इस बात पर जोर दिया कि स्वास्थ्य सेवा के प्रति सरकार का दृष्टिकोण चिकित्सा सुविधाओं के विस्तार के साथ-साथ नागरिकों के कल्याण और गरिमा के प्रति प्रतिबद्धता को भी समाहित करता है।",
+      "केंद्रीय स्वास्थ्य मंत्री ने समग्र सरकारी दृष्टिकोण के तहत आईएमएस, बीएचयू को प्रदान किए जा रहे सहयोग का भी उल्लेख किया। उन्होंने बताया कि एक आदान-प्रदान कार्यक्रम के माध्यम से संकाय सदस्यों और रेजिडेंट डॉक्टरों के 16 बैचों को एम्स, नई दिल्ली में प्रशिक्षण दिया गया है, जिससे उनके कौशल और संस्थागत क्षमताओं को सुदृढ़ करने में मदद मिली है। उन्होंने आगे बताया कि आईएमएस, बीएचयू में 16 करोड़ रुपये की लागत से स्वास्थ्य प्रबंधन सूचना प्रणाली (एचएमआईएस) स्थापित करने की प्रक्रिया आगे बढ़ाई जा रही है।",
+      "श्री नड्डा ने यह भी जानकारी दी कि विशेष निदान और उपचार सेवाओं को सुदृढ़ करने के लिए लीनियर एक्सीलरेटर और मैमोग्राफी सुविधा को मंजूरी दी गई है। अस्पताल की रसोई के लिए 5 करोड़ रुपये का प्रावधान किया गया है। इसके अलावा, एम्स के मानकों के अनुरूप विकसित किए जाने वाले क्रिटिकल केयर ब्लॉक का कार्य 50 करोड़ रुपये की लागत से आगे बढ़ाया जा रहा है। इन प्रयासों का उद्देश्य आईएमएस, बीएचयू के नैदानिक बुनियादी ढांचे और स्वास्थ्य सेवा प्रदान करने की क्षमताओं को और सुदृढ़ करना है।",
+      "केंद्रीय स्वास्थ्य मंत्री ने देशभर में चिकित्सा शिक्षा और स्वास्थ्य सेवा के बुनियादी ढांचे को सुदृढ़ करने के महत्व के बारे में भी बताया। सरकारी मेडिकल कॉलेजों के विस्तार का उल्लेख करते हुए उन्होंने बताया कि वर्ष 2014 से अब तक देशभर में चिकित्सा शिक्षा के विस्तार के लिए 157 नए सरकारी मेडिकल कॉलेजों को मंजूरी दी गई है। उन्होंने इस बात पर जोर दिया कि चिकित्सा शिक्षा और तृतीयक स्वास्थ्य देखभाल सुविधाएं गुणवत्तापूर्ण स्वास्थ्य सेवाओं को लोगों के करीब पहुंचाने के सरकार के प्रयासों का महत्वपूर्ण हिस्सा हैं।",
+      "इस कार्यक्रम के अंतर्गत बीएचयू के सर सुंदरलाल अस्पताल में प्रस्तावित 1,000 बिस्तरों वाले विश्राम गृह का शिलान्यास भी किया गया। श्री नड्डा ने सेवाधाम फाउंडेशन के सहयोग की सराहना करते हुए कहा कि यह सुविधा पूर्वांचल और पड़ोसी राज्यों से आने वाले मरीजों के परिजनों के लिए आवास की व्यवस्था को और सुदृढ़ करेगी। उन्होंने कहा कि इस पहल से यह सुनिश्चित करने की प्रतिबद्धता को आगे बढ़ाया जाएगा कि मरीजों के साथ आने वाले परिवारों को चिकित्सा उपचार के साथ-साथ देखभाल और सहयोग भी मिल सके।",
+      "इस अवसर पर उत्तर प्रदेश की राज्यपाल श्रीमती आनंदीबेन पटेल ने इस पहल की सराहना की और भारतीय संस्कृति के मूल मूल्यों के रूप में सेवा एवं संवेदना के महत्व को रेखांकित किया। उन्होंने कहा कि मरीजों के साथ आने वाले परिवारों के लिए आवास और भोजन की सुविधाएं उपलब्ध कराना इन मूल्यों को व्यवहार में उतारने का एक माध्यम है और हीराबा जी की स्मृति में एक सार्थक श्रद्धांजलि है। उन्होंने बीएचयू प्रशासन, चिकित्सा विज्ञान संस्थान, डॉक्टरों, कर्मचारियों और इस सुविधा के निर्माण में योगदान देने वाले सभी लोगों को बधाई दी।",
+      "उत्तर प्रदेश के मुख्यमंत्री श्री योगी आदित्यनाथ ने राज्य में स्वास्थ्य सेवाओं और चिकित्सा शिक्षा के बुनियादी ढांचे के विस्तार का उल्लेख किया। इसमें विभिन्न जिलों में मेडिकल कॉलेजों की स्थापना और उत्तर प्रदेश में दो एम्स का संचालन शामिल है। हीराबा भवन के लोकार्पण और प्रस्तावित विश्राम गृह का उल्लेख करते हुए उन्होंने मरीजों के साथ आने वाले परिजनों तक सेवा और संवेदना की भावना पहुंचाने की इस पहल की सराहना की। उन्होंने आधुनिक स्वास्थ्य सेवा के बुनियादी ढांचे को आगे बढ़ाने और विकसित भारत के व्यापक लक्ष्य को साकार करने में प्रधानमंत्री श्री नरेन्द्र मोदी के विजन का भी उल्लेख किया।"
+    ],
+    "feedId": "pib-hi"
+  },
+  {
+    "id": "9eba43fa71",
+    "slug": "ghrelu-upbhog-vyy-srvekshn-2023-24-9eba43",
+    "category": "notifications",
+    "extraCategories": [],
+    "titleEn": "घरेलू उपभोग व्यय सर्वेक्षण 2023–24",
+    "titleHi": "घरेलू उपभोग व्यय सर्वेक्षण 2023–24",
+    "originalTitle": "घरेलू उपभोग व्यय सर्वेक्षण 2023–24",
+    "sourceLanguage": "hi",
+    "summaryEn": "Government of India (PIB • सांख्यिकी एवं कार्यक्रम कार्यान्‍वयन मंत्रालय) has issued an official release: \"घरेलू उपभोग व्यय सर्वेक्षण 2023–24\". Always verify full details, eligibility and instructions on the official source (pib.gov.in).",
+    "summaryHi": "अगस्त 2023 से जुलाई 2024 के बीच किए गए घरेलू उपभोग व्यय सर्वेक्षण के आधार पर 2023-24 में औसत मासिक प्रति व्यक्ति उपभोग व्यय ग्रामीण भारत में ₹4,122 और शहरी भारत में ₹6,996 आंका गया था। विभिन्न सामाजिक कल्याण कार्यक्रमों के तहत बिना किसी लागत के मुफ्त मिली…",
+    "excerptHi": "अगस्त 2023 से जुलाई 2024 के बीच किए गए घरेलू उपभोग व्यय सर्वेक्षण के आधार पर 2023-24 में औसत मासिक प्रति व्यक्ति उपभोग व्यय ग्रामीण भारत में ₹4,122 और शहरी भारत में ₹6,996 आंका गया था। विभिन्न सामाजिक कल्याण कार्यक्रमों के तहत बिना किसी लागत के मुफ्त मिली वस्तुओं के मूल्य को शामिल करने के बाद औसत मासिक प्रति व्यक्ति उपभोग व्यय के आँकड़े बढ़कर ग्रामीण भारत के लिए ₹4,247 और शहरी भारत के लिए ₹7,078 हो गया है। अखिल भारतीय स्तर पर औसत मासिक प्रति व्यक्ति उपभोग व्यय में शहरी-ग्रामीण अंतर 2011-12 के 84% से घटकर 2022-23 में 71% रह गया और 2023-24 में यह और कम होकर 70% हो गया है। सांख्यिकी और कार्यक्रम कार्यान्वयन मंत्रालय द्वारा किए गए सर्वेक्षण स्वास्थ्य, शिक्षा, श्रम बल, प्रति व्यक्ति व्यय आदि के महत्वपूर्ण संकेतकों के अनुमान प्रदान करते हैं। ये आँकड़े ग्रामीण विकास, स्वास्थ्य एवं परिवार कल्याण, श्रम एवं रोजगार, कृषि, नीति आयोग जैसे विभिन्न संबंधित मंत्रालयों की जरूरतों को पूरा करने में मदद…",
+    "organization": "PIB • सांख्यिकी एवं कार्यक्रम कार्यान्‍वयन मंत्रालय",
+    "sourceName": "PIB (हिन्दी, Official)",
+    "sourceUrl": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2357055&lang=2&reg=48",
+    "publishedAt": "2026-12-30",
+    "importantInfo": [
+      {
+        "labelEn": "Ministry / Department",
+        "labelHi": "मंत्रालय / विभाग",
+        "value": "सांख्यिकी एवं कार्यक्रम कार्यान्‍वयन मंत्रालय"
+      },
+      {
+        "labelEn": "Press Release ID",
+        "labelHi": "प्रेस विज्ञप्ति आईडी",
+        "value": "PRID 2357055"
+      }
+    ],
+    "isPdf": false,
+    "fetchedAt": "2026-12-30T12:12:56.263Z",
+    "categoryLabel": "Govt Notification",
+    "officialBodyHi": [
+      "अगस्त 2023 से जुलाई 2024 के बीच किए गए घरेलू उपभोग व्यय सर्वेक्षण के आधार पर 2023-24 में औसत मासिक प्रति व्यक्ति उपभोग व्यय ग्रामीण भारत में ₹4,122 और शहरी भारत में ₹6,996 आंका गया था। विभिन्न सामाजिक कल्याण कार्यक्रमों के तहत बिना किसी लागत के मुफ्त मिली वस्तुओं के मूल्य को शामिल करने के बाद औसत मासिक प्रति व्यक्ति उपभोग व्यय के आँकड़े बढ़कर ग्रामीण भारत के लिए ₹4,247 और शहरी भारत के लिए ₹7,078 हो गया है। अखिल भारतीय स्तर पर औसत मासिक प्रति व्यक्ति उपभोग व्यय में शहरी-ग्रामीण अंतर 2011-12 के 84% से घटकर 2022-23 में 71% रह गया और 2023-24 में यह और कम होकर 70% हो गया है।",
+      "सांख्यिकी और कार्यक्रम कार्यान्वयन मंत्रालय द्वारा किए गए सर्वेक्षण स्वास्थ्य, शिक्षा, श्रम बल, प्रति व्यक्ति व्यय आदि के महत्वपूर्ण संकेतकों के अनुमान प्रदान करते हैं। ये आँकड़े ग्रामीण विकास, स्वास्थ्य एवं परिवार कल्याण, श्रम एवं रोजगार, कृषि, नीति आयोग जैसे विभिन्न संबंधित मंत्रालयों की जरूरतों को पूरा करने में मदद करते हैं। इन अनुमानों का उपयोग मंत्रालयों द्वारा विभिन्न विकास योजनाएँ तैयार करने के लिए किया जाता है।",
+      "घरेलू उपभोग व्यय सर्वेक्षण 2023-24 की सर्वेक्षण रिपोर्ट में सभी राज्यों/केन्द्र शासित प्रदेशों और पूरे भारत के स्तर पर, ग्रामीण और शहरी दोनों क्षेत्रों के लिए, 30 दिनों की अवधि में प्रति व्यक्ति उपभोग का वस्तु-वार मूल्य (रुपये में) दिया गया है। यह रिपोर्ट सार्वजनिक डोमेन में यहाँ उपलब्ध है:",
+      "सरकार ने घरेलू उपभोग व्यय सर्वेक्षण की आवृत्ति और गुणवत्ता में सुधार के लिए कई कदम उठाए हैं। इसमें पिछले चरणों की तुलना में कई सुधार शामिल हैं। इन सुधारों में आय समूहों के आधार पर परिवारों को बेहतर ढंग से शामिल करने के लिए सैंपलिंग मानदंडों में बदलाव; प्रश्नावली में वस्तुओं की संख्या को 347 से बढ़ाकर 405 करना; उपभोग की विभिन्न श्रेणियों के लिए अलग-अलग प्रश्नावली का उपयोग करना; और डेटा संग्रह को बेहतर बनाने तथा याद रखने में होने वाली त्रुटि को कम करने के लिए एक तिमाही के दौरान चुने गए प्रत्येक परिवार के पास तीन बार जाना शामिल है। इसके अलावा कंप्यूटर की सहायता से व्यक्तिगत साक्षात्कार को अपनाना और सरकारी कल्याणकारी योजनाओं के तहत मुफ्त मिलने वाली वस्तुओं को अलग से दर्ज करना भी उपभोग व्यय के अनुमानों की सटीकता और व्यापकता को बेहतर बनाने में सहायक रहा है।",
+      "सांख्यिकी और कार्यक्रम कार्यान्वयन मंत्रालय के राज्य मंत्री (स्वतंत्र प्रभार), योजना मंत्रालय के राज्य मंत्री (स्वतंत्र प्रभार) और संस्कृति मंत्रालय के राज्य मंत्री राव इंद्रजीत सिंह ने आज लोकसभा में यह जानकारी दी।"
+    ],
+    "feedId": "pib-hi"
+  },
+  {
+    "id": "668fbe13a2",
+    "slug": "dilli-ensiar-men-purane-vahnon-ki-skraiping-668fbe",
+    "category": "notifications",
+    "extraCategories": [],
+    "titleEn": "दिल्ली-एनसीआर में पुराने वाहनों की स्क्रैपिंग",
+    "titleHi": "दिल्ली-एनसीआर में पुराने वाहनों की स्क्रैपिंग",
+    "originalTitle": "दिल्ली-एनसीआर में पुराने वाहनों की स्क्रैपिंग",
+    "sourceLanguage": "hi",
+    "summaryEn": "Government of India (PIB • सड़क परिवहन एवं राजमार्ग मंत्रालय) has issued an official release: \"दिल्ली-एनसीआर में पुराने वाहनों की स्क्रैपिंग\". Always verify full details, eligibility and instructions on the official source (pib.gov.in).",
+    "summaryHi": "24.12.2026 तक, दिल्ली-एनसीआर में 62 पंजीकृत वाहन स्क्रैपिंग सुविधाएं (आरवीएसएफ) और 16 स्वचालित परीक्षण स्टेशन (एटीएस) कार्यरत हैं। वित्त वर्ष 2022-23, 2023-24, 2024-25, 2025-26 और 2026-27 (14.12.2026 तक) के दौरान दिल्ली/एनसीआर स्थित पंजीकृत वाहन स्क्रैपिंग…",
+    "excerptHi": "24.12.2026 तक, दिल्ली-एनसीआर में 62 पंजीकृत वाहन स्क्रैपिंग सुविधाएं (आरवीएसएफ) और 16 स्वचालित परीक्षण स्टेशन (एटीएस) कार्यरत हैं। वित्त वर्ष 2022-23, 2023-24, 2024-25, 2025-26 और 2026-27 (14.12.2026 तक) के दौरान दिल्ली/एनसीआर स्थित पंजीकृत वाहन स्क्रैपिंग सुविधाओं (आरवीएसएफ) में कुल 2,60,692 वाहनों को स्क्रैप किया गया है। राज्य-वार और वर्ष-वार विवरण नीचे दिया गया है:- (*नोट: राजस्थान का कोई भी आरवीएसएफ एनसीआर क्षेत्र में स्थित नहीं है) मोटर वाहन (वाहन स्क्रैपिंग सुविधा का पंजीकरण और कार्य) नियम, 2021 के नियम 3(एफ) तथा केंद्रीय मोटर वाहन नियम, 1989 के नियम 174(1)(ix) के अनुसार, उपयोग-अवधि पूर्ण कर चुके वाहन (ईएलवी) वे वाहन हैं, जो निम्नलिखित श्रेणियों में आते हैं:-",
+    "organization": "PIB • सड़क परिवहन एवं राजमार्ग मंत्रालय",
+    "sourceName": "PIB (हिन्दी, Official)",
+    "sourceUrl": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2357389&lang=2&reg=48",
+    "publishedAt": "2026-12-30",
+    "importantInfo": [
+      {
+        "labelEn": "Ministry / Department",
+        "labelHi": "मंत्रालय / विभाग",
+        "value": "सड़क परिवहन एवं राजमार्ग मंत्रालय"
+      },
+      {
+        "labelEn": "Press Release ID",
+        "labelHi": "प्रेस विज्ञप्ति आईडी",
+        "value": "PRID 2357389"
+      }
+    ],
+    "isPdf": false,
+    "fetchedAt": "2026-12-30T15:24:34.873Z",
+    "categoryLabel": "Govt Notification",
+    "officialBodyHi": [
+      "24.12.2026 तक, दिल्ली-एनसीआर में 62 पंजीकृत वाहन स्क्रैपिंग सुविधाएं (आरवीएसएफ) और 16 स्वचालित परीक्षण स्टेशन (एटीएस) कार्यरत हैं।",
+      "वित्त वर्ष 2022-23, 2023-24, 2024-25, 2025-26 और 2026-27 (14.12.2026 तक) के दौरान दिल्ली/एनसीआर स्थित पंजीकृत वाहन स्क्रैपिंग सुविधाओं (आरवीएसएफ) में कुल 2,60,692 वाहनों को स्क्रैप किया गया है। राज्य-वार और वर्ष-वार विवरण नीचे दिया गया है:-",
+      "(*नोट: राजस्थान का कोई भी आरवीएसएफ एनसीआर क्षेत्र में स्थित नहीं है)",
+      "मोटर वाहन (वाहन स्क्रैपिंग सुविधा का पंजीकरण और कार्य) नियम, 2021 के नियम 3(एफ) तथा केंद्रीय मोटर वाहन नियम, 1989 के नियम 174(1)(ix) के अनुसार, उपयोग-अवधि पूर्ण कर चुके वाहन (ईएलवी) वे वाहन हैं, जो निम्नलिखित श्रेणियों में आते हैं:-",
+      "(ii) स्वचालित फिटनेस केंद्रों द्वारा अयोग्य घोषित किया गया हो,",
+      "जिनका पंजीकरण मोटर वाहन अधिनियम, 1988 के अध्याय IV के अंतर्गत अथवा किसी न्यायालय के आदेश के कारण रद्द कर दिया गया हो।",
+      "जिन्हें वैध पंजीकृत मालिक द्वारा किसी भी परिस्थिति के कारण स्वयं अपशिष्ट वाहन घोषित किया गया हो,",
+      "जिन्हें वाहन के पहली बार ‘अनुपयुक्त’घोषित किए जाने की तिथि (परीक्षण के दिन को छोड़कर) अथवा फिटनेस प्रमाणपत्र की समाप्ति की तिथि, इनमें से जो भी बाद में हो, से 180 दिनों के भीतर ‘फिट’घोषित नहीं किया गया हो।",
+      "अतः, उपर्युक्त परिभाषा के अनुसार, उपयोग-अवधि पूर्ण कर चुका कोई भी ईएलवी वैध पंजीकरण नहीं रखेगा। हालांकि, वर्तमान में दिल्ली में 27,37,214 ऐसे वाहन हैं, जिनका पंजीकरण वैध है, लेकिन उनके पास वैध फिटनेस प्रमाणपत्र अथवा वैध प्रदूषण नियंत्रण प्रमाणपत्र (पीयूसीसी) अथवा वैध बीमा नहीं है।",
+      "पुराने वाहनों की स्क्रैपिंग और नए वाहनों की खरीद को प्रोत्साहित करने के लिए, आरवीएसएफ में वाहनों को स्क्रैप कराने पर नागरिकों और राज्य/केंद्रशासित प्रदेश सरकारों को निम्नलिखित प्रोत्साहन प्रदान किए जाते हैं:-"
+    ],
+    "feedId": "pib-hi"
+  },
+  {
+    "id": "547a20d9c7",
+    "slug": "prdhanmntri-ne-prkhyat-gujrati-lekhk-evn-chintk-shri-gunvntbhaee-sha-547a20",
+    "category": "notifications",
+    "extraCategories": [],
+    "titleEn": "प्रधानमंत्री ने प्रख्यात गुजराती लेखक एवं चिंतक श्री गुणवंतभाई शाह के निधन पर शोक व्यक्त किया",
+    "titleHi": "प्रधानमंत्री ने प्रख्यात गुजराती लेखक एवं चिंतक श्री गुणवंतभाई शाह के निधन पर शोक व्यक्त किया",
+    "originalTitle": "प्रधानमंत्री ने प्रख्यात गुजराती लेखक एवं चिंतक श्री गुणवंतभाई शाह के निधन पर शोक व्यक्त किया",
+    "sourceLanguage": "hi",
+    "summaryEn": "Government of India (PIB • प्रधानमंत्री कार्यालय) has issued an official release: \"प्रधानमंत्री ने प्रख्यात गुजराती लेखक एवं चिंतक श्री गुणवंतभाई शाह के निधन पर शोक व्यक्त किया\". Always verify full details, eligibility and instructions on the official source (pib.gov.in).",
+    "summaryHi": "प्रधानमंत्री श्री नरेन्द्र मोदी ने गुजरात के बौद्धिक एवं साहित्यिक जगत की प्रतिष्ठित हस्ती, प्रख्यात चिंतक और सुप्रसिद्ध लेखक श्री गुणवंतभाई शाह के निधन पर गहरा दुख व्यक्त किया है। प्रधानमंत्री ने कहा कि श्री शाह के मौलिक विचारों, निर्भीक अभिव्यक्ति, जीवन के…",
+    "excerptHi": "प्रधानमंत्री श्री नरेन्द्र मोदी ने गुजरात के बौद्धिक एवं साहित्यिक जगत की प्रतिष्ठित हस्ती, प्रख्यात चिंतक और सुप्रसिद्ध लेखक श्री गुणवंतभाई शाह के निधन पर गहरा दुख व्यक्त किया है। प्रधानमंत्री ने कहा कि श्री शाह के मौलिक विचारों, निर्भीक अभिव्यक्ति, जीवन के प्रति अनूठे दृष्टिकोण और गुजराती भाषा पर असाधारण पकड़ ने पीढ़ियों को चिंतन-मनन के लिए प्रेरित किया। श्री मोदी ने कहा कि उनकी रचनाएं और विचार आने वाली पीढ़ियों के हृदय और मस्तिष्क में सदैव अंकित रहेंगे। श्री मोदी ने कहा कि ऐसे प्रभावशाली चिंतक और लेखक का निधन गुजराती साहित्य एवं बौद्धिक चिंतन की दुनिया के लिए अपूरणीय क्षति है।",
+    "organization": "PIB • प्रधानमंत्री कार्यालय",
+    "sourceName": "PIB (हिन्दी, Official)",
+    "sourceUrl": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2357039&lang=2&reg=48",
+    "publishedAt": "2026-12-30",
+    "importantInfo": [
+      {
+        "labelEn": "Ministry / Department",
+        "labelHi": "मंत्रालय / विभाग",
+        "value": "प्रधानमंत्री कार्यालय"
+      },
+      {
+        "labelEn": "Press Release ID",
+        "labelHi": "प्रेस विज्ञप्ति आईडी",
+        "value": "PRID 2357039"
+      }
+    ],
+    "isPdf": false,
+    "fetchedAt": "2026-12-30T12:12:56.263Z",
+    "categoryLabel": "Govt Notification",
+    "officialBodyHi": [
+      "प्रधानमंत्री श्री नरेन्द्र मोदी ने गुजरात के बौद्धिक एवं साहित्यिक जगत की प्रतिष्ठित हस्ती, प्रख्यात चिंतक और सुप्रसिद्ध लेखक श्री गुणवंतभाई शाह के निधन पर गहरा दुख व्यक्त किया है।",
+      "प्रधानमंत्री ने कहा कि श्री शाह के मौलिक विचारों, निर्भीक अभिव्यक्ति, जीवन के प्रति अनूठे दृष्टिकोण और गुजराती भाषा पर असाधारण पकड़ ने पीढ़ियों को चिंतन-मनन के लिए प्रेरित किया।",
+      "श्री मोदी ने कहा कि उनकी रचनाएं और विचार आने वाली पीढ़ियों के हृदय और मस्तिष्क में सदैव अंकित रहेंगे।",
+      "श्री मोदी ने कहा कि ऐसे प्रभावशाली चिंतक और लेखक का निधन गुजराती साहित्य एवं बौद्धिक चिंतन की दुनिया के लिए अपूरणीय क्षति है।",
+      "उन्होंने दिवंगत आत्मा को भावभीनी श्रद्धांजलि अर्पित की और शोकाकुल परिवार तथा उनके असंख्य प्रशंसकों को इस दुख की घड़ी में संबल एवं सांत्वना प्रदान करने की प्रार्थना की।",
+      "श्री मोदी ने सोशल मीडिया मंच 'एक्स' पर एक पोस्ट में कहा;",
+      "ગુજરાતના બૌદ્ધિક અને સાહિત્યિક જગતના પ્રબુદ્ધ વ્યક્તિ, પ્રખર ચિંતક અને લોકપ્રિય લેખક શ્રી ગુણવંતભાઈ શાહના નિધનના સમાચાર અત્યંત દુઃખદ છે. તેમણે માત્ર લખ્યું નથી, પરંતુ સમાજને વિચારતો કર્યો છે. તેમની મૌલિક વિચારધારા, નિર્ભીક અભિવ્યક્તિ, જીવનને જોવાનો અનોખો દૃષ્ટિકોણ અને ગુજરાતી ભાષા પરનું અસાધારણ પ્રભુત્વ તેમને વિશિષ્ટ બનાવતાં હતાં. તેમના લેખન અને વિચારોની છાપ અનેક પેઢીઓના માનસપટ પર અંકિત રહેશે. એક વિચારશીલ કલમનું મૌન થવું એ ગુજરાતી સાહિત્ય અને ચિંતનજગત માટે મોટી ખોટ છે. પરમાત્મા દિવંગત આત્માને ચિરશાંતિ અર્પે અને તેમના પરિવારજનો તથા અગણિત ચાહકોને આ દુઃખ સહન કરવાની શક્તિ આપે. ભાવભીની શ્રદ્ધાંજલિ. ૐ શાંતિ 🙏"
+    ],
+    "feedId": "pib-hi"
+  },
+  {
+    "id": "94920d1579",
+    "slug": "bhart-ki-kheti-ab-pet-bhrne-ke-sath-duniya-ke-bajar-jitne-ko-taiyar-94920d",
+    "category": "notifications",
+    "extraCategories": [],
+    "titleEn": "भारत की खेती अब पेट भरने के साथ दुनिया के बाजार जीतने को तैयार: केंद्रीय मंत्री श्री शिवराज सिंह चौहान ने दिल्ली में प्रेस कॉन्फ्रेंस में रखा 2026 की ऐतिहासिक उपलब्धियों का लेखा-जोखा",
+    "titleHi": "भारत की खेती अब पेट भरने के साथ दुनिया के बाजार जीतने को तैयार: केंद्रीय मंत्री श्री शिवराज सिंह चौहान ने दिल्ली में प्रेस कॉन्फ्रेंस में रखा 2026 की ऐतिहासिक उपलब्धियों का लेखा-जोखा",
+    "originalTitle": "भारत की खेती अब पेट भरने के साथ दुनिया के बाजार जीतने को तैयार: केंद्रीय मंत्री श्री शिवराज सिंह चौहान ने दिल्ली में प्रेस कॉन्फ्रेंस में रखा 2026 की ऐतिहासिक उपलब्धियों का लेखा-जोखा",
+    "sourceLanguage": "hi",
+    "summaryEn": "Government of India (PIB • कृषि एवं किसान कल्‍याण मंत्रालय) has issued an official release: \"भारत की खेती अब पेट भरने के साथ दुनिया के बाजार जीतने को तैयार: केंद्रीय मंत्री श्री शिवराज सिंह चौहान ने दिल्ली में प्रेस…\". Always verify full details, eligibility and instructions on the official source (pib.gov.in).",
+    "summaryHi": "प्रधानमंत्री श्री नरेंद्र मोदी के दूरदर्शी नेतृत्व में भारतीय कृषि क्षेत्र ने वर्ष 2026 सहित पिछले 12 साल में विकास के ऐसे नए कीर्तिमान स्थापित किए हैं, जिनकी गति हरित क्रांति के दौर से भी कहीं अधिक तेज है। केंद्रीय कृषि एवं किसान कल्याण तथा ग्रामीण विकास…",
+    "excerptHi": "प्रधानमंत्री श्री नरेंद्र मोदी के दूरदर्शी नेतृत्व में भारतीय कृषि क्षेत्र ने वर्ष 2026 सहित पिछले 12 साल में विकास के ऐसे नए कीर्तिमान स्थापित किए हैं, जिनकी गति हरित क्रांति के दौर से भी कहीं अधिक तेज है। केंद्रीय कृषि एवं किसान कल्याण तथा ग्रामीण विकास मंत्री श्री शिवराज सिंह चौहान ने आज नई दिल्ली में प्रेस कॉन्फ्रेंस में देश के अन्नदाताओं के परिश्रम, वैज्ञानिकों के शोध और सरकार की किसान हितैषी नीतियों का लेखा-जोखा प्रस्तुत किया। उन्होंने गर्व के साथ बताया कि भारत ने न केवल 3,785.4 लाख टन का सर्वकालिक रिकॉर्ड खाद्यान्न उत्पादन किया है, बल्कि चावल उत्पादन में चीन को पीछे छोड़कर विश्व में पहला स्थान हासिल किया है। श्री चौहान ने वर्ष 2027 के लिए कृषि मंत्रालय की प्राथमिकताओं का ऐलान करते हुए स्पष्ट किया कि सरकार का फोकस अब खेती को उत्पादन केंद्रित से बाजार केंद्रित बनाने, निर्यात की गुणवत्ता बढ़ाने और किसानों की आय को नई ऊंचाइयों पर ले जाने पर है। हरित क्रांति से दोगुनी रफ्तार, विश्व…",
+    "organization": "PIB • कृषि एवं किसान कल्‍याण मंत्रालय",
+    "sourceName": "PIB (हिन्दी, Official)",
+    "sourceUrl": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2357137&lang=2&reg=48",
+    "publishedAt": "2026-12-30",
+    "importantInfo": [
+      {
+        "labelEn": "Ministry / Department",
+        "labelHi": "मंत्रालय / विभाग",
+        "value": "कृषि एवं किसान कल्‍याण मंत्रालय"
+      },
+      {
+        "labelEn": "Press Release ID",
+        "labelHi": "प्रेस विज्ञप्ति आईडी",
+        "value": "PRID 2357137"
+      }
+    ],
+    "isPdf": false,
+    "fetchedAt": "2026-12-30T12:12:56.262Z",
+    "categoryLabel": "Govt Notification",
+    "officialBodyHi": [
+      "प्रधानमंत्री श्री नरेंद्र मोदी के दूरदर्शी नेतृत्व में भारतीय कृषि क्षेत्र ने वर्ष 2026 सहित पिछले 12 साल में विकास के ऐसे नए कीर्तिमान स्थापित किए हैं, जिनकी गति हरित क्रांति के दौर से भी कहीं अधिक तेज है। केंद्रीय कृषि एवं किसान कल्याण तथा ग्रामीण विकास मंत्री श्री शिवराज सिंह चौहान ने आज नई दिल्ली में प्रेस कॉन्फ्रेंस में देश के अन्नदाताओं के परिश्रम, वैज्ञानिकों के शोध और सरकार की किसान हितैषी नीतियों का लेखा-जोखा प्रस्तुत किया। उन्होंने गर्व के साथ बताया कि भारत ने न केवल 3,785.4 लाख टन का सर्वकालिक रिकॉर्ड खाद्यान्न उत्पादन किया है, बल्कि चावल उत्पादन में चीन को पीछे छोड़कर विश्व में पहला स्थान हासिल किया है। श्री चौहान ने वर्ष 2027 के लिए कृषि मंत्रालय की प्राथमिकताओं का ऐलान करते हुए स्पष्ट किया कि सरकार का फोकस अब खेती को उत्पादन केंद्रित से बाजार केंद्रित बनाने, निर्यात की गुणवत्ता बढ़ाने और किसानों की आय को नई ऊंचाइयों पर ले जाने पर है।",
+      "हरित क्रांति से दोगुनी रफ्तार, विश्व में भारत का डंका",
+      "केंद्रीय कृषि मंत्री श्री शिवराज सिंह चौहान ने मीडिया को बताया कि वर्ष 2014 के बाद देश में खाद्यान्न उत्पादन के तमाम पुराने रिकॉर्ड ध्वस्त हो चुके हैं। जहाँ हरित क्रांति के दौर (1967-95) में वार्षिक उत्पादन वृद्धि दर 41 लाख टन प्रति वर्ष थी और 1995-2014 के बीच यह 39 लाख टन थी, वहीं 2014 से 2026 के दौरान यह बढ़कर 84 लाख टन प्रति वर्ष हो गई है। इसी तरह कृषि विकास दर भी 3.42 प्रतिशत से बढ़कर 4.45 प्रतिशत पर पहुँच गई है। वर्ष 2025-26 में कुल खाद्यान्न उत्पादन 3,785.4 लाख टन रहा, जो 2014-15 की तुलना में 50 प्रतिशत अधिक है। भारत आज धान, दलहन, जूट, मिलेट्स (श्री अन्न), मसाले और दूध उत्पादन में दुनिया में पहले स्थान पर है, जबकि गेहूँ, कपास, मूंगफली, गन्ना, फल और सब्जियों में हम दूसरे स्थान पर हैं। विशेष रूप से चावल उत्पादन में हमने चीन को पीछे छोड़ दिया है। मक्का का उत्पादन रिकॉर्ड 550.3 लाख टन पहुँच गया है, जिसमें एक ही साल में 90 लाख टन की वृद्धि हुई है। वहीं बागवानी (हॉर्टिकल्चर) उत्पादन 2013-14 के 277.35 मिलियन टन से बढ़कर 386.91 मिलियन टन हो गया है, जिसमें अकेले फलों का उत्पादन 123.07 मिलियन टन है।",
+      "किसानों के खाते में सीधे 4.66 लाख करोड़ रु. और रिकॉर्ड 30 लाख करोड़ रु. का कृषि ऋण",
+      "कृषि मंत्री श्री चौहान ने कहा कि सरकार के तीन बड़े लक्ष्य हैं- देश की खाद्य सुरक्षा, पोषण सुरक्षा और किसानों की आजीविका को बेहतर बनाना। प्रधानमंत्री किसान सम्मान निधि के तहत अब तक 24 किस्तों में 4 लाख 66 हजार करोड़ रुपये सीधे किसानों के खातों में हस्तांतरित किए जा चुके हैं। अकेले वर्ष 2026 की दो किस्तों में 37,954 करोड़ रुपये डीबीटी के माध्यम से दिए गए हैं। इसके साथ ही वर्ष 2025-26 में किसानों को रिकॉर्ड 30 लाख 3 हजार करोड़ रुपये का कृषि ऋण दिया गया है, जिसमें 14.34 लाख करोड़ रुपये दीर्घकालिक (टर्म) लोन और 15.69 लाख करोड़ रुपये अल्पकालिक ऋण शामिल हैं। किसान क्रेडिट कार्ड पर 2014-15 से अब तक 1 लाख 80 हजार करोड़ रुपये से अधिक की ब्याज सब्सिडी दी गई है। इसके अलावा डीएपी खाद की जो बोरी अंतर्राष्ट्रीय बाजार में लगभग 4,800 रुपये की पड़ती है, उसे केंद्र सरकार किसानों को मात्र 1,350 रुपये में उपलब्ध करा रही है।",
+      "फसल बीमा बना सुरक्षा कवच, 2026 में 18 हजार करोड़ रु. का भुगतान",
+      "प्राकृतिक आपदाओं से होने वाले नुकसान की भरपाई पर बोलते हुए श्री चौहान ने बताया कि प्रधानमंत्री फसल बीमा योजना के दस वर्ष पूरे हो चुके हैं। इस अवधि में लगभग 6 करोड़ 40 लाख किसानों को बीमित किया गया। किसानों ने प्रीमियम के रूप में केवल 40 हजार करोड़ रुपये जमा किए, जिसके बदले उन्हें नुकसान की भरपाई के रूप में 2 लाख 10 हजार करोड़ रुपये का भुगतान किया गया। अकेले वर्ष 2026 में अब तक 18 हजार करोड़ रुपये किसानों के खातों में क्लेम के रूप में भेजे जा चुके हैं।",
+      "दलहन और तिलहन मिशन ने तोड़े लक्ष्य, 2031 तक आत्मनिर्भरता का संकल्प",
+      "भारत को खाद्य तेल और दालों के आयात से मुक्त करने के लिए चलाए जा रहे मिशनों के शानदार परिणाम सामने आए हैं। तिलहन मिशन के तहत 2025-26 में 427 लाख टन के लक्ष्य के मुकाबले 432.6 लाख टन का रिकॉर्ड उत्पादन हुआ। इसमें अकेले सरसों का उत्पादन 137.7 लाख टन और मूंगफली का उत्पादन 131.7 लाख टन रहा। बुवाई का क्षेत्रफल भी 297 लाख हेक्टेयर के लक्ष्य को पार कर 309 लाख हेक्टेयर रहा और पाम ऑयल का रकबा बढ़कर 7 लाख हेक्टेयर हो गया है। दूसरी ओर दलहन मिशन में 266 लाख टन के लक्ष्य के मुकाबले 272.4 लाख टन दालों का उत्पादन हुआ और प्रति हेक्टेयर उत्पादकता भी 943 किलोग्राम के लक्ष्य से बढ़कर 957 किलोग्राम पहुँच गई। एक सवाल के जवाब में केंद्रीय मंत्री श्री शिवराज सिंह चौहान ने बताया कि देश में लगभग 50 करोड़ लोग गरीबी रेखा से ऊपर आए हैं, जिससे भोजन में विविधता बढ़ी है और दाल-सब्जियों की खपत में लगातार इजाफा हो रहा है। इसीलिए सरकार ने 2031 तक दालों में पूर्ण आत्मनिर्भर बनने का लक्ष्य रखा है, जिसके तहत मिशन में ही प्रोसेसिंग के लिए दाल मिल खोलने का प्रावधान किया गया है और किसानों से तुअर, मसूर व उड़द की शत-प्रतिशत खरीद एमएसपी पर सुनिश्चित की गई है।",
+      "एग्री-इंफ्रा और डिजिटल क्रांति: समय से पहले बनीं 12 करोड़ फार्मर आईडी"
+    ],
+    "feedId": "pib-hi"
+  },
+  {
+    "id": "898a8147da",
+    "slug": "bhart-ki-rashtrpti-o-isha-ke-berhampur-sthit-khllikot-yunitri-vishvv-898a81",
+    "category": "notifications",
+    "extraCategories": [],
+    "titleEn": "भारत की राष्ट्रपति ओड़िशा के बेरहामपुर स्थित खल्लीकोट यूनिटरी विश्वविद्यालय के दीक्षांत समारोह में शामिल हुईं",
+    "titleHi": "भारत की राष्ट्रपति ओड़िशा के बेरहामपुर स्थित खल्लीकोट यूनिटरी विश्वविद्यालय के दीक्षांत समारोह में शामिल हुईं",
+    "originalTitle": "भारत की राष्ट्रपति ओड़िशा के बेरहामपुर स्थित खल्लीकोट यूनिटरी विश्वविद्यालय के दीक्षांत समारोह में शामिल हुईं",
+    "sourceLanguage": "hi",
+    "summaryEn": "Government of India (PIB • राष्ट्रपति सचिवालय) has issued an official release: \"भारत की राष्ट्रपति ओड़िशा के बेरहामपुर स्थित खल्लीकोट यूनिटरी विश्वविद्यालय के दीक्षांत समारोह में शामिल हुईं\". Always verify full details, eligibility and instructions on the official source (pib.gov.in).",
+    "summaryHi": "भारत की राष्ट्रपति, श्रीमती द्रौपदी मुर्मु आज, 30 दिसंबर 2026 को गंजाम जिले (ओड़िशा) के बेरहामपुर स्थित खल्लीकोट यूनिटरी विश्वविद्यालय के प्रथम दीक्षांत समारोह में शामिल हुईं। इस अवसर पर अपने संबोधन में राष्ट्रपति ने कहा कि खल्लीकोट विश्वविद्यालय एक नया…",
+    "excerptHi": "भारत की राष्ट्रपति, श्रीमती द्रौपदी मुर्मु आज, 30 दिसंबर 2026 को गंजाम जिले (ओड़िशा) के बेरहामपुर स्थित खल्लीकोट यूनिटरी विश्वविद्यालय के प्रथम दीक्षांत समारोह में शामिल हुईं। इस अवसर पर अपने संबोधन में राष्ट्रपति ने कहा कि खल्लीकोट विश्वविद्यालय एक नया विश्वविद्यालय है, किंतु एक पुराना संस्थान है। यह दक्षिणी ओड़िशा में उच्च शिक्षा का एक प्रकाश-स्तंभ है। इस संस्थान में पढ़ाई कर चुके अनेक विद्यार्थियों ने समाज में विशिष्ट पहचान बनाई है और स्वयं को राष्ट्र की सेवा के लिए समर्पित किया है। भारत के पूर्व राष्ट्रपति श्री वी. वी. गिरि तथा प्रख्यात स्वतंत्रता सेनानी और ओड़िशा के पूर्व मुख्यमंत्री श्री विश्वनाथ दास इसी संस्थान में पढ़े थे। न्यायमूर्ति बी. जगन्नाथ दास, न्यायमूर्ति लिंगराज पाणिग्रही, न्यायमूर्ति बालकृष्ण राव और वाइस एडमिरल एच. एल. शर्मा भी इस संस्थान के प्रतिष्ठित पूर्व छात्र रहे हैं। उन्होंने विश्वास व्यक्त किया कि विद्यार्थी ऐसे महान राष्ट्र-निर्माताओं से प्रेरणा लेंगे और स्वयं भी…",
+    "organization": "PIB • राष्ट्रपति सचिवालय",
+    "sourceName": "PIB (हिन्दी, Official)",
+    "sourceUrl": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2357096&lang=2&reg=48",
+    "publishedAt": "2026-12-30",
+    "importantInfo": [
+      {
+        "labelEn": "Ministry / Department",
+        "labelHi": "मंत्रालय / विभाग",
+        "value": "राष्ट्रपति सचिवालय"
+      },
+      {
+        "labelEn": "Press Release ID",
+        "labelHi": "प्रेस विज्ञप्ति आईडी",
+        "value": "PRID 2357096"
+      }
+    ],
+    "isPdf": false,
+    "fetchedAt": "2026-12-30T12:12:56.262Z",
+    "categoryLabel": "Govt Notification",
+    "officialBodyHi": [
+      "भारत की राष्ट्रपति, श्रीमती द्रौपदी मुर्मु आज, 30 दिसंबर 2026 को गंजाम जिले (ओड़िशा) के बेरहामपुर स्थित खल्लीकोट यूनिटरी विश्वविद्यालय के प्रथम दीक्षांत समारोह में शामिल हुईं।",
+      "इस अवसर पर अपने संबोधन में राष्ट्रपति ने कहा कि खल्लीकोट विश्वविद्यालय एक नया विश्वविद्यालय है, किंतु एक पुराना संस्थान है। यह दक्षिणी ओड़िशा में उच्च शिक्षा का एक प्रकाश-स्तंभ है। इस संस्थान में पढ़ाई कर चुके अनेक विद्यार्थियों ने समाज में विशिष्ट पहचान बनाई है और स्वयं को राष्ट्र की सेवा के लिए समर्पित किया है। भारत के पूर्व राष्ट्रपति श्री वी. वी. गिरि तथा प्रख्यात स्वतंत्रता सेनानी और ओड़िशा के पूर्व मुख्यमंत्री श्री विश्वनाथ दास इसी संस्थान में पढ़े थे। न्यायमूर्ति बी. जगन्नाथ दास, न्यायमूर्ति लिंगराज पाणिग्रही, न्यायमूर्ति बालकृष्ण राव और वाइस एडमिरल एच. एल. शर्मा भी इस संस्थान के प्रतिष्ठित पूर्व छात्र रहे हैं। उन्होंने विश्वास व्यक्त किया कि विद्यार्थी ऐसे महान राष्ट्र-निर्माताओं से प्रेरणा लेंगे और स्वयं भी अपनी एक अलग पहचान बनाएंगे।",
+      "राष्ट्रपति ने कहा कि विद्यार्थी 21वीं सदी की तेजी से बदलती दुनिया में कदम रख रहे हैं। कृत्रिम बुद्धिमत्ता (एआई), जैव प्रौद्योगिकी और तीव्र वैश्विक परिवर्तनों से आकार लेते इस दौर में जिज्ञासा और नए कौशल सीखने की तत्परता उनकी सबसे बड़ी ताकत होगी।",
+      "राष्ट्रपति ने विद्यार्थियों से आग्रह किया कि वे नौकरी खोजने वाले के बजाय नौकरी देने वाले बनें तथा हमारे स्थानीय उद्यम और विरासत को सशक्त करें। उन्होंने कहा कि बेरहामपुर की उद्यमशील संस्कृति से प्रेरणा लेते हुए उन्हें स्टार्टअप्स और नवोन्मेषी उद्यमों के माध्यम से ‘आत्मनिर्भर भारत’ के निर्माण में योगदान देना चाहिए। उन्होंने सलाह दी कि वे इस बात पर ध्यान दें कि उनके ज्ञान और तकनीक से ‘बरहमपुर पट्टा’ के बुनकरों, ग्रामीण किसानों और छोटे व्यापारियों को डिजिटल बाजार नेटवर्क से कैसे जोड़ा जा सकता है। उन्हें दक्षिणी ओड़िशा के समृद्ध साहित्य, जनजातीय संस्कृति और गौरवशाली इतिहास को वैश्विक मंच पर लाने में भी अग्रणी भूमिका निभानी चाहिए।",
+      "राष्ट्रपति ने विद्यार्थियों से कहा कि वे अपनी महत्वाकांक्षा को नैतिकता और समानुभूति से जोड़ें। उन्होंने कहा कि सच्ची सफलता केवल व्यक्तिगत संपत्ति या पदवी से नहीं मापी जाती, बल्कि दूसरों के जीवन में लाए जाने वाले सकारात्मक बदलाव से मापी जाती है। उन्होंने विद्यार्थियों को विनम्रता के साथ आगे बढ़ने, संवैधानिक मूल्यों को बनाए रखने और सदैव सत्य व न्याय के लिए खड़े रहने की सलाह दी।",
+      "राष्ट्रपति ने उपाधि प्राप्त करने वालों और पदक विजेताओं में छात्राओं की उपस्थिति की सराहना करते हुए कहा कि जब बेटियां आगे बढ़ती हैं, तो परिवार समृद्ध होते हैं और राष्ट्र अजेय गति से आगे बढ़ता है। उन्होंने कहा कि ओड़िशा का भविष्य और भारत की नियति उनके जैसी युवा पीढ़ी के सक्षम हाथों में है।"
+    ],
+    "feedId": "pib-hi"
+  },
+  {
+    "id": "5a8d4b2721",
+    "slug": "rashtriy-gram-svraj-abhiyan-5a8d4b",
+    "category": "notifications",
+    "extraCategories": [],
+    "titleEn": "राष्ट्रीय ग्राम स्वराज अभियान",
+    "titleHi": "राष्ट्रीय ग्राम स्वराज अभियान",
+    "originalTitle": "राष्ट्रीय ग्राम स्वराज अभियान",
+    "sourceLanguage": "hi",
+    "summaryEn": "Government of India (PIB • पंचायती राज मंत्रालय) has issued an official release: \"राष्ट्रीय ग्राम स्वराज अभियान\". Always verify full details, eligibility and instructions on the official source (pib.gov.in).",
+    "summaryHi": "पंचायतें, स्थानीय स्वशासन की संस्थाएँ होने के कारण, राज्य का विषय हैं। तदनुसार, पंचायतों की क्षमता को सुदृढ़ करना मुख्य रूप से राज्यों/संघ राज्य क्षेत्रों की जिम्मेदारी है। तथापि, मंत्रालय द्वारा राष्ट्रीय ग्राम स्वराज अभियान योजना कार्यान्वित की गई थी, जिसे…",
+    "excerptHi": "पंचायतें, स्थानीय स्वशासन की संस्थाएँ होने के कारण, राज्य का विषय हैं। तदनुसार, पंचायतों की क्षमता को सुदृढ़ करना मुख्य रूप से राज्यों/संघ राज्य क्षेत्रों की जिम्मेदारी है। तथापि, मंत्रालय द्वारा राष्ट्रीय ग्राम स्वराज अभियान योजना कार्यान्वित की गई थी, जिसे वर्ष 2022-23 से 2025-26 की अवधि के दौरान कार्यान्वयन हेतु अनुमोदित किया गया था। वर्तमान में मंत्रालय द्वारा एक नई अनुमोदित योजना, अर्थात्प्रधानमंत्री विकसित ग्राम स्वराज योजनाकार्यान्वित की जा रही है। इस योजना को सरकार द्वारा दिनांक 28.10.2026 को वर्ष 2026-27 से 2030-31 की अवधि के लिए कुल 7,395.55 करोड़ रुपये के वित्तीय परिव्यय के साथ अनुमोदित किया गया है। यह योजना राजस्थान सहित सभी राज्यों/संघ राज्य क्षेत्रों में लागू है। इसके अतिरिक्त, यह योजना गैर-अनुच्छेद IX क्षेत्रों में, जहाँ पंचायतें अस्तित्व में नहीं हैं, ग्रामीण स्थानीय शासन संस्थाओं (पारंपरिक स्थानीय निकायों) पर भी लागू होती है।इस योजना के अंतर्गत 2.55 लाख से अधिक ग्राम…",
+    "organization": "PIB • पंचायती राज मंत्रालय",
+    "sourceName": "PIB (हिन्दी, Official)",
+    "sourceUrl": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2357073&lang=2&reg=48",
+    "publishedAt": "2026-12-30",
+    "importantInfo": [
+      {
+        "labelEn": "Ministry / Department",
+        "labelHi": "मंत्रालय / विभाग",
+        "value": "पंचायती राज मंत्रालय"
+      },
+      {
+        "labelEn": "Press Release ID",
+        "labelHi": "प्रेस विज्ञप्ति आईडी",
+        "value": "PRID 2357073"
+      }
+    ],
+    "isPdf": false,
+    "fetchedAt": "2026-12-30T12:12:56.262Z",
+    "categoryLabel": "Govt Notification",
+    "officialBodyHi": [
+      "पंचायतें, स्थानीय स्वशासन की संस्थाएँ होने के कारण, राज्य का विषय हैं। तदनुसार, पंचायतों की क्षमता को सुदृढ़ करना मुख्य रूप से राज्यों/संघ राज्य क्षेत्रों की जिम्मेदारी है। तथापि, मंत्रालय द्वारा राष्ट्रीय ग्राम स्वराज अभियान योजना कार्यान्वित की गई थी, जिसे वर्ष 2022-23 से 2025-26 की अवधि के दौरान कार्यान्वयन हेतु अनुमोदित किया गया था। वर्तमान में मंत्रालय द्वारा एक नई अनुमोदित योजना, अर्थात्प्रधानमंत्री विकसित ग्राम स्वराज योजनाकार्यान्वित की जा रही है। इस योजना को सरकार द्वारा दिनांक 28.10.2026 को वर्ष 2026-27 से 2030-31 की अवधि के लिए कुल 7,395.55 करोड़ रुपये के वित्तीय परिव्यय के साथ अनुमोदित किया गया है।",
+      "यह योजना राजस्थान सहित सभी राज्यों/संघ राज्य क्षेत्रों में लागू है। इसके अतिरिक्त, यह योजना गैर-अनुच्छेद IX क्षेत्रों में, जहाँ पंचायतें अस्तित्व में नहीं हैं, ग्रामीण स्थानीय शासन संस्थाओं (पारंपरिक स्थानीय निकायों) पर भी लागू होती है।इस योजना के अंतर्गत 2.55 लाख से अधिक ग्राम पंचायतों एवं पारंपरिक स्थानीय निकायों के पंचायती राज संस्थाओं के निर्वाचित प्रतिनिधियों, पंचायत पदाधिकारियों तथा अन्य हितधारकों के प्रशिक्षण एवं क्षमता निर्माण की परिकल्पना की गई है। योजना के अंतर्गत संचालित प्रशिक्षण कार्यक्रमों में बुनियादी अभिमुखीकरण एवं पुनश्चर्या प्रशिक्षण, विषयगत प्रशिक्षण, विशिष्ट प्रशिक्षण, पंचायत विकास योजना संबंधी प्रशिक्षण तथा नेतृत्व विकास प्रशिक्षण आदि शामिल हैं। इन प्रशिक्षण कार्यक्रमों का उद्देश्य संस्थागत, कार्यात्मक एवं नेतृत्व संबंधी क्षमताओं को सुदृढ़ करना तथा स्थानीय शासन एवं विकास नियोजन में उनकी प्रभावी भागीदारी सुनिश्चित करना है।",
+      "राजस्थान सहित राज्यों/संघ राज्य क्षेत्रों द्वारा प्रस्तुत प्रस्तावों के आधार पर केंद्रीय अधिकार प्राप्त समिति द्वारा राज्य/संघ राज्य क्षेत्रवार व्यापक प्रशिक्षण लक्ष्य एवं अन्य घटकों का अनुमोदन किया जाता है। अनुमोदित प्रशिक्षण कार्यक्रमों का संचालन संबंधित राज्यों/संघ राज्य क्षेत्रों द्वारा उपलब्ध संसाधनों को ध्यान में रखते हुए उनकी स्थानीय प्राथमिकताओं एवं आवश्यकताओं के अनुरूप किया जाता है। प्रशिक्षणार्थियों का चयन एवं प्राथमिकता निर्धारण भी संबंधित राज्यों/संघ राज्य क्षेत्रों द्वारा अपनी चिह्नित प्राथमिकताओं के आधार पर किया जाता है। सभी राज्यों/केंद्र शासित प्रदेशों और राजस्थान राज्य में वित्त वर्ष 2022-23 से वित्त वर्ष 2026-27 (10.12.2026 तक) के दौरान संशोधित आरजीएसए और पीएम-वीजीएसवाई के तहत प्रदान किए गए प्रशिक्षण का विवरण निम्नानुसार है:",
+      "प्रशिक्षण प्राप्त करने वाले प्रतिभागियों की संख्या",
+      "प्रशिक्षण कार्यक्रमों का संचालन राज्यों/संघ राज्य क्षेत्रों द्वारा अनुमोदित वार्षिक कार्य योजना (AAP) को ध्यान में रखते हुए अपनी प्राथमिकताओं एवं आवश्यकताओं के अनुसार किया जाता है। राज्यों/संघ राज्य क्षेत्रों को घटकवार निधि जारी नहीं की जाती है। प्रशिक्षण कार्यक्रमों के संचालन हेतु एजेंसियों का चयन, जिसमें लागू नियमों, पात्रता मानदंडों एवं प्रक्रियाओं को अपनाना शामिल है, संबंधित राज्यों/संघ राज्य क्षेत्रों द्वारा अपनी वार्षिक कार्य योजनाओं में अनुमोदित गतिविधियों तथा लागू राज्य/संघ राज्य क्षेत्र के मानदंडों के अनुसार किया जाता है।प्रशिक्षण कार्यक्रमों में उपस्थिति से संबंधित इस मंत्रालय को प्राप्त किसी भी शिकायत अथवा विसंगति को उचित कार्रवाई हेतु संबंधित राज्य/संघ राज्य क्षेत्र सरकारों को अग्रेषित किया जाता है, क्योंकि ये मामले मुख्य रूप से संबंधित राज्यों/संघ राज्य क्षेत्रों के अधिकार क्षेत्र में आते हैं। मंत्रालय में इस प्रकार की कोई भी शिकायत लंबित नहीं है। सभी राज्यों/केंद्र शासित प्रदेशों और राजस्थान राज्य में, वित्तीय वर्ष 2022-23 से 2026-27 (10.12.2026 तक) के दौरान 'संशोधित RGSA' और 'PM-VGSY' के अंतर्गत जारी की गई और उपयोग की गई धनराशि का विवरण निम्नानुसार है:",
+      "टिप्पणी: निधि के उपयोग में केंद्रांश, राज्यांश तथा पिछले वर्ष की अव्ययित शेष राशि शामिल है। जारी की गई निधि केवल केंद्रांश को दर्शाती है।",
+      "केंद्रीय मंत्री श्री राजीव रंजन सिंह उर्फ ललन सिंह ने आज राज्य सभा में एक लिखित उत्तर में यह जानकारी दी।"
+    ],
+    "feedId": "pib-hi"
+  },
+  {
+    "id": "8ce857f2e0",
+    "slug": "vidhi-ayog-ne-bhart-men-sja-niti-pr-riport-snkhya-290-prstut-ki-8ce857",
+    "category": "notifications",
+    "extraCategories": [],
+    "titleEn": "विधि आयोग ने भारत में सजा नीति पर रिपोर्ट संख्या 290 प्रस्तुत की",
+    "titleHi": "विधि आयोग ने भारत में सजा नीति पर रिपोर्ट संख्या 290 प्रस्तुत की",
+    "originalTitle": "विधि आयोग ने भारत में सजा नीति पर रिपोर्ट संख्या 290 प्रस्तुत की",
+    "sourceLanguage": "hi",
+    "summaryEn": "Government of India (PIB • विधि एवं न्‍याय मंत्रालय) has issued an official release: \"विधि आयोग ने भारत में सजा नीति पर रिपोर्ट संख्या 290 प्रस्तुत की\". Always verify full details, eligibility and instructions on the official source (pib.gov.in).",
+    "summaryHi": "23वें भारतीय विधि आयोग ने 30.12.2026 को सरकार को अपनी रिपोर्ट संख्या 290 दिनांक 29.12.2026 प्रस्तुत की है, जिसका शीर्षक है \"भारत में सजा नीति: सिद्धांत, दिशानिर्देश और संस्थागत सुधार\"। रिपोर्ट भारत में एक व्यापक सजा नीति शुरू करने की व्यवहारिकता की जांच करने…",
+    "excerptHi": "23वें भारतीय विधि आयोग ने 30.12.2026 को सरकार को अपनी रिपोर्ट संख्या 290 दिनांक 29.12.2026 प्रस्तुत की है, जिसका शीर्षक है \"भारत में सजा नीति: सिद्धांत, दिशानिर्देश और संस्थागत सुधार\"। रिपोर्ट भारत में एक व्यापक सजा नीति शुरू करने की व्यवहारिकता की जांच करने के लिए न्याय विभाग द्वारा गठित और विधि आयोग के अध्यक्ष की अध्यक्षता वाली समिति द्वारा किए गए एक व्यापक अध्ययन पर आधारित है और उसकी पूरक है। समिति की रिपोर्ट दिनांक 09.12.2026, दो खंडों में, परिशिष्ट के रूप में विधि आयोग की रिपोर्ट का एक अभिन्न अंग है। संवैधानिक और वैधानिक प्रावधानों, न्यायिक मिसालों, तुलनात्मक प्रथाओं, व्यापक परामर्शों और भारतीय ज्ञान प्रणाली से न्यायशास्त्रीय दृष्टिकोणों के आधार पर, आयोग ने दो प्रमुख सिफारिशें की हैं, अर्थात्, सक्षम न्यायिक अधिकारियों द्वारा विचार और अपनाने के लिए मौजूदा वैधानिक प्रावधानों और न्यायिक मिसालों पर आधारित एक संरचित सजा ढांचे को स्थापित करना; और न्यायिक स्वतंत्रता पर प्रभाव डाले बिना…",
+    "organization": "PIB • विधि एवं न्‍याय मंत्रालय",
+    "sourceName": "PIB (हिन्दी, Official)",
+    "sourceUrl": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2357385&lang=2&reg=48",
+    "publishedAt": "2026-12-30",
+    "importantInfo": [
+      {
+        "labelEn": "Ministry / Department",
+        "labelHi": "मंत्रालय / विभाग",
+        "value": "विधि एवं न्‍याय मंत्रालय"
+      },
+      {
+        "labelEn": "Press Release ID",
+        "labelHi": "प्रेस विज्ञप्ति आईडी",
+        "value": "PRID 2357385"
+      }
+    ],
+    "isPdf": false,
+    "fetchedAt": "2026-12-30T15:24:34.873Z",
+    "categoryLabel": "Govt Notification",
+    "officialBodyHi": [
+      "23वें भारतीय विधि आयोग ने 30.12.2026 को सरकार को अपनी रिपोर्ट संख्या 290 दिनांक 29.12.2026 प्रस्तुत की है, जिसका शीर्षक है \"भारत में सजा नीति: सिद्धांत, दिशानिर्देश और संस्थागत सुधार\"।",
+      "रिपोर्ट भारत में एक व्यापक सजा नीति शुरू करने की व्यवहारिकता की जांच करने के लिए न्याय विभाग द्वारा गठित और विधि आयोग के अध्यक्ष की अध्यक्षता वाली समिति द्वारा किए गए एक व्यापक अध्ययन पर आधारित है और उसकी पूरक है। समिति की रिपोर्ट दिनांक 09.12.2026, दो खंडों में, परिशिष्ट के रूप में विधि आयोग की रिपोर्ट का एक अभिन्न अंग है।",
+      "संवैधानिक और वैधानिक प्रावधानों, न्यायिक मिसालों, तुलनात्मक प्रथाओं, व्यापक परामर्शों और भारतीय ज्ञान प्रणाली से न्यायशास्त्रीय दृष्टिकोणों के आधार पर, आयोग ने दो प्रमुख सिफारिशें की हैं, अर्थात्, सक्षम न्यायिक अधिकारियों द्वारा विचार और अपनाने के लिए मौजूदा वैधानिक प्रावधानों और न्यायिक मिसालों पर आधारित एक संरचित सजा ढांचे को स्थापित करना; और न्यायिक स्वतंत्रता पर प्रभाव डाले बिना, सजा प्रथाओं के अनुसंधान, संस्थागत समन्वय और प्रगतिशील विकास को सुविधाजनक बनाने के लिए एक वैधानिक राष्ट्रीय सजा परिषद की स्थापना करना है।",
+      "प्रस्तावित सजा के ढांचे में पैंतीस दिशानिर्देश, उत्तेजक और शमन करने वाली परिस्थितियों की एक सचित्र सूची, सजा निर्धारित करने के लिए दस चरणों की कार्यप्रणाली और एक मॉडल सजा आदेश जांच सूची शामिल है।",
+      "आयोग ने दंड की पर्याप्तता और आवश्यकता, सजा के आदेशों की पहुंच और समझ, प्रस्तावित दंड विधान के सजा के प्रभाव का आकलन और मौजूदा दंड विधान की सुसंगतता के संबंध में पूरक सिफारिशें भी की हैं। इसने उचित स्तर पर वैधानिक संहिताकरण की संभावना को खुला रखते हुए आगे के अनुसंधान के लिए रास्ते की पहचान की है।",
+      "रिपोर्ट में भारत में सजा के लिए एक सैद्धांतिक और संरचित दृष्टिकोण को आगे बढ़ाने की मांग की गई है, जिसमें व्यक्तिगत न्याय के लिए अपरिहार्य न्यायिक विवेक को संरक्षित करते हुए स्थिरता, आनुपातिकता, निष्पक्षता और पारदर्शिता सुनिश्चित की गई है। रिपोर्ट, अपने व्यापक परिप्रेक्ष्य में, सामाजिक न्याय और सशक्तिकरण, हमारी कानूनी प्रणाली के भारतीयकरण और भारतीय ज्ञान प्रणाली की उन्नति की दिशा में राष्ट्रीय प्रयासों में योगदान करने का भी प्रयास करती है।"
+    ],
+    "feedId": "pib-hi"
+  },
+  {
+    "id": "52f938919a",
+    "slug": "snsd-prshn-uchch-shiksha-snsthanon-men-udyog-ke-anurup-pathykrm-52f938",
+    "category": "notifications",
+    "extraCategories": [],
+    "titleEn": "संसद प्रश्न: उच्च शिक्षा संस्थानों में उद्योग के अनुरूप पाठ्यक्रम",
+    "titleHi": "संसद प्रश्न: उच्च शिक्षा संस्थानों में उद्योग के अनुरूप पाठ्यक्रम",
+    "originalTitle": "संसद प्रश्न: उच्च शिक्षा संस्थानों में उद्योग के अनुरूप पाठ्यक्रम",
+    "sourceLanguage": "hi",
+    "summaryEn": "Government of India (PIB • शिक्षा मंत्रालय) has issued an official release: \"संसद प्रश्न: उच्च शिक्षा संस्थानों में उद्योग के अनुरूप पाठ्यक्रम\". Always verify full details, eligibility and instructions on the official source (pib.gov.in).",
+    "summaryHi": "भारत सरकार ने राष्ट्रीय शिक्षा नीति (एनईपी), 2020 की शुरुआत की है, जो कौशल शिक्षा और प्रशिक्षुता के एकीकरण को प्रोत्साहित करती है, शिक्षा में कई बार प्रवेश और निकास के विकल्पों की परिकल्पना करती है तथा आजीवन सीखने को बढ़ावा देती है। इसके अतिरिक्त, इसमें सभी…",
+    "excerptHi": "भारत सरकार ने राष्ट्रीय शिक्षा नीति (एनईपी), 2020 की शुरुआत की है, जो कौशल शिक्षा और प्रशिक्षुता के एकीकरण को प्रोत्साहित करती है, शिक्षा में कई बार प्रवेश और निकास के विकल्पों की परिकल्पना करती है तथा आजीवन सीखने को बढ़ावा देती है। इसके अतिरिक्त, इसमें सभी प्रकार की शिक्षा में व्यावहारिक कौशल को समाहित करने पर जोर दिया गया है और समग्र, बहुविषयक, लचीली एवं विद्यार्थी-केंद्रित शिक्षा की परिकल्पना की गई है। विद्यार्थियों की रोजगार क्षमता बढ़ाने और एनईपी 2020 के उद्देश्यों को प्राप्त करने के लिए राष्ट्रीय क्रेडिट फ्रेमवर्क (एनसीआरएफ) जारी किया गया है, जिसके माध्यम से कौशल शिक्षा को शैक्षणिक व्यवस्था में एकीकृत किया जा सकता है। यह कौशल संवर्धन पाठ्यक्रमों, मूल्य संवर्धन पाठ्यक्रमों, क्षमता संवर्धन पाठ्यक्रमों के साथ-साथ इंटर्नशिप और परियोजनाओं जैसे विविध क्षेत्रों के माध्यम से क्रेडिट अर्जित करने की सुविधा भी प्रदान करता है। एनसीआरएफ में कौशल-आधारित पाठ्यक्रमों के माध्यम से कुल आवश्यक…",
+    "organization": "PIB • शिक्षा मंत्रालय",
+    "sourceName": "PIB (हिन्दी, Official)",
+    "sourceUrl": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2357397&lang=2&reg=48",
+    "publishedAt": "2026-12-30",
+    "importantInfo": [
+      {
+        "labelEn": "Ministry / Department",
+        "labelHi": "मंत्रालय / विभाग",
+        "value": "शिक्षा मंत्रालय"
+      },
+      {
+        "labelEn": "Press Release ID",
+        "labelHi": "प्रेस विज्ञप्ति आईडी",
+        "value": "PRID 2357397"
+      }
+    ],
+    "isPdf": false,
+    "fetchedAt": "2026-12-30T15:24:34.873Z",
+    "categoryLabel": "Govt Notification",
+    "officialBodyHi": [
+      "भारत सरकार ने राष्ट्रीय शिक्षा नीति (एनईपी), 2020 की शुरुआत की है, जो कौशल शिक्षा और प्रशिक्षुता के एकीकरण को प्रोत्साहित करती है, शिक्षा में कई बार प्रवेश और निकास के विकल्पों की परिकल्पना करती है तथा आजीवन सीखने को बढ़ावा देती है। इसके अतिरिक्त, इसमें सभी प्रकार की शिक्षा में व्यावहारिक कौशल को समाहित करने पर जोर दिया गया है और समग्र, बहुविषयक, लचीली एवं विद्यार्थी-केंद्रित शिक्षा की परिकल्पना की गई है।",
+      "विद्यार्थियों की रोजगार क्षमता बढ़ाने और एनईपी 2020 के उद्देश्यों को प्राप्त करने के लिए राष्ट्रीय क्रेडिट फ्रेमवर्क (एनसीआरएफ) जारी किया गया है, जिसके माध्यम से कौशल शिक्षा को शैक्षणिक व्यवस्था में एकीकृत किया जा सकता है। यह कौशल संवर्धन पाठ्यक्रमों, मूल्य संवर्धन पाठ्यक्रमों, क्षमता संवर्धन पाठ्यक्रमों के साथ-साथ इंटर्नशिप और परियोजनाओं जैसे विविध क्षेत्रों के माध्यम से क्रेडिट अर्जित करने की सुविधा भी प्रदान करता है। एनसीआरएफ में कौशल-आधारित पाठ्यक्रमों के माध्यम से कुल आवश्यक क्रेडिट का अधिकतम 50% अर्जित करने का भी प्रावधान है। इन प्रावधानों से उच्च शिक्षण संस्थान विद्यार्थियों को प्रासंगिक ज्ञान उपलब्ध कराने में सक्षम हुए हैं, जिससे वे उद्योग की आवश्यकताओं के अनुरूप तैयार हो रहे हैं।",
+      "तकनीकी संस्थानों के विद्यार्थियों को उद्योग से संबंधित प्रासंगिक ज्ञान उपलब्ध कराना सुनिश्चित करने के लिए अखिल भारतीय तकनीकी शिक्षा परिषद (एआईसीटीई) ने कई कदम उठाए हैं, जिनमें अन्य बातों के साथ-साथ निम्नलिखित शामिल हैं:",
+      "1. उद्योग विशेषज्ञों और शैक्षणिक संस्थानों के परामर्श से परिणाम-आधारित मॉडल पाठ्यक्रमों का विकास और समय-समय पर उनका संशोधन।",
+      "2. एआई, मशीन लर्निंग, डेटा साइंस, रोबोटिक्स, साइबर सुरक्षा, इंटरनेट ऑफ थिंग्स (आईओटी), वीएलएसआई डिजाइन, क्वांटम प्रौद्योगिकियों और अन्य अंतर्विषयक क्षेत्रों में उभरती प्रौद्योगिकियों पर आधारित एवं कौशल-आधारित पाठ्यक्रमों की शुरुआत।",
+      "3. राष्ट्रीय इंटर्नशिप पोर्टल के माध्यम से एआईसीटीई इंटर्नशिप नीति के तहत इंटर्नशिप को बढ़ावा देना।",
+      "4. प्रोजेक्ट प्रैक्टिस, एआईसीटीई आईडिया लैब्स, संस्थान नवाचार परिषदों (आईआईसी) और स्मार्ट इंडिया हैकाथॉन जैसी पहलों के माध्यम से परियोजना-आधारित शिक्षण और नवाचार को बढ़ावा देना।",
+      "5. एआईसीटीई प्रशिक्षण एवं शिक्षण (एटीएएल) अकादमी द्वारा संचालित संकाय विकास कार्यक्रमों (एफडीपी) के माध्यम से संकाय सदस्यों की क्षमता का निर्माण करना, ताकि उभरती प्रौद्योगिकियों और उद्योग की समकालीन कार्यप्रणालियों के संबंध में उनके ज्ञान एवं दक्षताओं को अद्यतन किया जा सके।",
+      "उद्योग और शिक्षा जगत के बीच संबंधों को सुदृढ़ करने के लिए विश्वविद्यालय अनुदान आयोग (यूजीसी) और एआईसीटीई दोनों ही उद्योग जगत के पेशेवरों को प्रैक्टिस प्रोफेसर के रूप में नियुक्त करने को बढ़ावा देते हैं।",
+      "यूजीसी और एआईसीटीई ने विद्यार्थियों को व्यावहारिक एवं उद्योग से संबंधित प्रशिक्षण उपलब्ध कराने के लिए प्रशिक्षुता-संबद्ध डिग्री/डिप्लोमा कार्यक्रमों (एईडीपी) के संबंध में दिशा-निर्देश भी जारी किए हैं।"
+    ],
+    "feedId": "pib-hi"
+  },
+  {
+    "id": "0c1580ca9d",
+    "slug": "snsd-men-prshn-ekl-shikshk-vale-vidyaly-aur-shikshkon-ki-kmi-0c1580",
+    "category": "notifications",
+    "extraCategories": [],
+    "titleEn": "संसद में प्रश्न: एकल शिक्षक वाले विद्यालय और शिक्षकों की कमी",
+    "titleHi": "संसद में प्रश्न: एकल शिक्षक वाले विद्यालय और शिक्षकों की कमी",
+    "originalTitle": "संसद में प्रश्न: एकल शिक्षक वाले विद्यालय और शिक्षकों की कमी",
+    "sourceLanguage": "hi",
+    "summaryEn": "Government of India (PIB • शिक्षा मंत्रालय) has issued an official release: \"संसद में प्रश्न: एकल शिक्षक वाले विद्यालय और शिक्षकों की कमी\". Always verify full details, eligibility and instructions on the official source (pib.gov.in).",
+    "summaryHi": "यूडीआईएसई+ 2025-26 के अनुसार एकल शिक्षक वाले विद्यालयों और उनमें नामांकित विद्यार्थियों का राज्य और केंद्रशासित प्रदेशवार विवरण अनुलग्नक-I में दिया गया है। चूंकि शिक्षा संविधान की समवर्ती सूची का विषय है, इसलिए देश के अधिकांश विद्यालय और शिक्षक शिक्षा संस्थान…",
+    "excerptHi": "यूडीआईएसई+ 2025-26 के अनुसार एकल शिक्षक वाले विद्यालयों और उनमें नामांकित विद्यार्थियों का राज्य और केंद्रशासित प्रदेशवार विवरण अनुलग्नक-I में दिया गया है। चूंकि शिक्षा संविधान की समवर्ती सूची का विषय है, इसलिए देश के अधिकांश विद्यालय और शिक्षक शिक्षा संस्थान संबंधित राज्य सरकारों तथा केंद्रशासित प्रदेश प्रशासनों के प्रशासनिक नियंत्रण में आते हैं। तदनुसार शिक्षकों की भर्ती, उनकी सेवा शर्तें और तैनाती के साथ-साथ राज्य शैक्षिक अनुसंधान और प्रशिक्षण परिषदों (एससीईआरटी) तथा जिला शिक्षा और प्रशिक्षण संस्थानों (डायट) के कर्मचारियों की भर्ती और सेवा संबंधी मामले संबंधित राज्य सरकारों और केंद्रशासित प्रदेश प्रशासनों के प्रशासनिक क्षेत्राधिकार में आते हैं। सरकारी विद्यालयों में शिक्षकों के स्वीकृत पदों और रिक्त पदों के साथ-साथ एससीईआरटी तथा डायट में रिक्तियों से संबंधित आंकड़े संबंधित राज्य सरकारों और केंद्रशासित प्रदेश प्रशासनों द्वारा रखे जाते हैं। यूडीआईएसई+ 2025-26 के अनुसार देशभर के सरकारी…",
+    "organization": "PIB • शिक्षा मंत्रालय",
+    "sourceName": "PIB (हिन्दी, Official)",
+    "sourceUrl": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2357388&lang=2&reg=48",
+    "publishedAt": "2026-12-30",
+    "importantInfo": [
+      {
+        "labelEn": "Ministry / Department",
+        "labelHi": "मंत्रालय / विभाग",
+        "value": "शिक्षा मंत्रालय"
+      },
+      {
+        "labelEn": "Press Release ID",
+        "labelHi": "प्रेस विज्ञप्ति आईडी",
+        "value": "PRID 2357388"
+      }
+    ],
+    "isPdf": false,
+    "fetchedAt": "2026-12-30T15:24:34.873Z",
+    "categoryLabel": "Govt Notification",
+    "officialBodyHi": [
+      "यूडीआईएसई+ 2025-26 के अनुसार एकल शिक्षक वाले विद्यालयों और उनमें नामांकित विद्यार्थियों का राज्य और केंद्रशासित प्रदेशवार विवरण अनुलग्नक-I में दिया गया है।",
+      "चूंकि शिक्षा संविधान की समवर्ती सूची का विषय है, इसलिए देश के अधिकांश विद्यालय और शिक्षक शिक्षा संस्थान संबंधित राज्य सरकारों तथा केंद्रशासित प्रदेश प्रशासनों के प्रशासनिक नियंत्रण में आते हैं। तदनुसार शिक्षकों की भर्ती, उनकी सेवा शर्तें और तैनाती के साथ-साथ राज्य शैक्षिक अनुसंधान और प्रशिक्षण परिषदों (एससीईआरटी) तथा जिला शिक्षा और प्रशिक्षण संस्थानों (डायट) के कर्मचारियों की भर्ती और सेवा संबंधी मामले संबंधित राज्य सरकारों और केंद्रशासित प्रदेश प्रशासनों के प्रशासनिक क्षेत्राधिकार में आते हैं। सरकारी विद्यालयों में शिक्षकों के स्वीकृत पदों और रिक्त पदों के साथ-साथ एससीईआरटी तथा डायट में रिक्तियों से संबंधित आंकड़े संबंधित राज्य सरकारों और केंद्रशासित प्रदेश प्रशासनों द्वारा रखे जाते हैं।",
+      "यूडीआईएसई+ 2025-26 के अनुसार देशभर के सरकारी विद्यालयों में कार्यरत शिक्षकों का राज्य और केंद्रशासित प्रदेशवार विवरण अनुलग्नक-II में दिया गया है।",
+      "विद्यालयों में शिक्षकों की भर्ती संबंधित राज्य सरकारों और केंद्रशासित प्रदेश प्रशासनों द्वारा अपने भर्ती नियमों और प्रक्रियाओं के अनुसार निरंतर की जाने वाली प्रक्रिया है। सेवानिवृत्ति, त्यागपत्र तथा विद्यार्थियों के नामांकन में वृद्धि और नए विद्यालयों की स्थापना के कारण अतिरिक्त शिक्षकों की आवश्यकता जैसे विभिन्न कारकों से समय-समय पर रिक्तियां उत्पन्न होती हैं। इन रिक्तियों को भरने की समय-सीमा संबंधित राज्य सरकारों एवं केंद्रशासित प्रदेश प्रशासनों द्वारा निर्धारित की जाती है।",
+      "केंद्र सरकार राज्यों और केंद्रशासित प्रदेशों के साथ शिक्षकों की शीघ्र नियुक्ति और उनके तर्कसंगत पुनर्तैनाती के मुद्दे को लगातार उठा रही है। विद्यार्थियों और शिक्षकों के बीच उचित अनुपात (पीटीआर) बनाए रखने के लिए राज्यों और केंद्रशासित प्रदेशों को समय-समय पर परामर्श भी जारी किए गए हैं। इसके अतिरिक्त राज्यों और केंद्रशासित प्रदेशों के साथ समय-समय पर समीक्षा बैठकें आयोजित की जाती हैं। इन बैठकों में उन्हें जहां भी एकल शिक्षक वाले विद्यालय मौजूद हैं। वहां ऐसे विद्यालयों की संख्या कम करने तथा विद्यालयों में शिक्षकों की समान और पर्याप्त उपलब्धता सुनिश्चित करने के लिए उचित कदम उठाने की सलाह दी जाती है।",
+      "इसके अलावा केंद्र सरकार समग्र शिक्षा की केंद्र प्रायोजित योजना के माध्यम से राज्यों और केंद्रशासित प्रदेशों को वित्तीय सहायता प्रदान करती है, ताकि समय-समय पर संशोधित निःशुल्क और अनिवार्य बाल शिक्षा का अधिकार (आरटीई) अधिनियम, 2009 के अंतर्गत निर्धारित मानकों के अनुसार विद्यालयी शिक्षा के विभिन्न स्तरों पर विद्यार्थियों और शिक्षकों का उचित अनुपात बनाए रखा जा सके।",
+      "राष्ट्रीय शिक्षा नीति (एनईपी), 2020 के पैरा 2.3 में प्रत्येक विद्यालय में विद्यार्थी-शिक्षक अनुपात 30:1 से कम रखने तथा सामाजिक-आर्थिक रूप से वंचित विद्यार्थियों की अधिक संख्या वाले क्षेत्रों में इसे 25:1 से कम रखने पर बल दिया गया है। यूडीआईएसई+ 2025-26 के अनुसार, देश में विद्यार्थी-शिक्षक अनुपात आधारभूत स्तर पर 10, प्रारंभिक तैयारी स्तर पर 12, मध्य स्तर पर 17 और माध्यमिक स्तर पर 21 है।",
+      "यह जानकारी आज राज्यसभा में एक अतारांकित प्रश्न के उत्तर में शिक्षा राज्य मंत्री श्री जयंत चौधरी ने दी।",
+      "राज्यसभा के अतारांकित प्रश्न संख्या 993 के भाग (क) के उत्तर में संदर्भित अनुलग्नक का उत्तर 30 दिसंबर 2026 को माननीय सांसद डॉ. संतृप्त मिश्रा द्वारा पूछे गए एकल शिक्षक वाले विद्यालय और शिक्षकों की कमी संबंधी प्रश्न के संदर्भ में दिया गया।",
+      "एकल शिक्षक वाले विद्यालय और उनमें विद्यार्थियों का नामांकन"
+    ],
+    "feedId": "pib-hi"
+  },
+  {
+    "id": "0c99b9548c",
+    "slug": "snsdiy-prshn-shiksha-men-laingik-antr-0c99b9",
+    "category": "notifications",
+    "extraCategories": [],
+    "titleEn": "संसदीय प्रश्न: शिक्षा में लैंगिक अंतर",
+    "titleHi": "संसदीय प्रश्न: शिक्षा में लैंगिक अंतर",
+    "originalTitle": "संसदीय प्रश्न: शिक्षा में लैंगिक अंतर",
+    "sourceLanguage": "hi",
+    "summaryEn": "Government of India (PIB • शिक्षा मंत्रालय) has issued an official release: \"संसदीय प्रश्न: शिक्षा में लैंगिक अंतर\". Always verify full details, eligibility and instructions on the official source (pib.gov.in).",
+    "summaryHi": "शिक्षा संविधान की समवर्ती सूची में है और अधिकांश सरकारी विद्यालय राज्य सरकार तथा उसके निकायों के प्रशासन के अंतर्गत हैं। विद्यालयी शिक्षा के सभी स्तरों पर लैंगिक एवं सामाजिक श्रेणी के अंतर को पाटना समग्र शिक्षा के प्रमुख उद्देश्यों में से एक है। इस योजना को…",
+    "excerptHi": "शिक्षा संविधान की समवर्ती सूची में है और अधिकांश सरकारी विद्यालय राज्य सरकार तथा उसके निकायों के प्रशासन के अंतर्गत हैं। विद्यालयी शिक्षा के सभी स्तरों पर लैंगिक एवं सामाजिक श्रेणी के अंतर को पाटना समग्र शिक्षा के प्रमुख उद्देश्यों में से एक है। इस योजना को राष्ट्रीय शिक्षा नीति 2020 के अनुरूप बनाया गया है, ताकि सभी बच्चों को गुणवत्तापूर्ण और समग्र शिक्षा उपलब्ध हो, जिसमें समता और समावेशन वाला कक्षा-वातावरण हो, जो उनकी विविध पृष्ठभूमि, बहुभाषी आवश्यकताओं और भिन्न शैक्षणिक क्षमताओं का ध्यान रखे तथा उन्हें सीखने की प्रक्रिया में सक्रिय भागीदार बनाए। विद्यालयी शिक्षा में बालिकाओं की अधिक भागीदारी सुनिश्चित करने के लिए समग्र शिक्षा के अंतर्गत पहुँच आसान बनाने हेतु पड़ोस में विद्यालय खोलने, कक्षा VIII तक सभी बच्चों को पात्र बालिकाओं सहित निःशुल्क यूनिफार्म एवं पाठ्यपुस्तकें देने, दूरस्थ व कम आबादी वाली बस्तियों के बालिकाओं सहित बच्चों को कक्षा X तक प्रति बच्चा प्रति वर्ष ₹6000 तक परिवहन…",
+    "organization": "PIB • शिक्षा मंत्रालय",
+    "sourceName": "PIB (हिन्दी, Official)",
+    "sourceUrl": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2357401&lang=2&reg=48",
+    "publishedAt": "2026-12-30",
+    "importantInfo": [
+      {
+        "labelEn": "Ministry / Department",
+        "labelHi": "मंत्रालय / विभाग",
+        "value": "शिक्षा मंत्रालय"
+      },
+      {
+        "labelEn": "Press Release ID",
+        "labelHi": "प्रेस विज्ञप्ति आईडी",
+        "value": "PRID 2357401"
+      }
+    ],
+    "isPdf": false,
+    "fetchedAt": "2026-12-30T15:24:34.873Z",
+    "categoryLabel": "Govt Notification",
+    "officialBodyHi": [
+      "शिक्षा संविधान की समवर्ती सूची में है और अधिकांश सरकारी विद्यालय राज्य सरकार तथा उसके निकायों के प्रशासन के अंतर्गत हैं। विद्यालयी शिक्षा के सभी स्तरों पर लैंगिक एवं सामाजिक श्रेणी के अंतर को पाटना समग्र शिक्षा के प्रमुख उद्देश्यों में से एक है। इस योजना को राष्ट्रीय शिक्षा नीति 2020 के अनुरूप बनाया गया है, ताकि सभी बच्चों को गुणवत्तापूर्ण और समग्र शिक्षा उपलब्ध हो, जिसमें समता और समावेशन वाला कक्षा-वातावरण हो, जो उनकी विविध पृष्ठभूमि, बहुभाषी आवश्यकताओं और भिन्न शैक्षणिक क्षमताओं का ध्यान रखे तथा उन्हें सीखने की प्रक्रिया में सक्रिय भागीदार बनाए।",
+      "विद्यालयी शिक्षा में बालिकाओं की अधिक भागीदारी सुनिश्चित करने के लिए समग्र शिक्षा के अंतर्गत पहुँच आसान बनाने हेतु पड़ोस में विद्यालय खोलने, कक्षा VIII तक सभी बच्चों को पात्र बालिकाओं सहित निःशुल्क यूनिफार्म एवं पाठ्यपुस्तकें देने, दूरस्थ व कम आबादी वाली बस्तियों के बालिकाओं सहित बच्चों को कक्षा X तक प्रति बच्चा प्रति वर्ष ₹6000 तक परिवहन सुविधा, दूरस्थ/पहाड़ी क्षेत्रों में अतिरिक्त शिक्षक और शिक्षकों के लिए आवासीय क्वार्टर, बालिकाओं के लिए अलग शौचालय, बालिकाओं की भागीदारी बढ़ाने हेतु शिक्षक संवेदनशीलता कार्यक्रम तथा लैंगिक-संवेदनशील शिक्षण-अधिगम सामग्री को बढ़ावा दिया जाता है।",
+      "इसके अतिरिक्त, बालिकाओं की पहुँच, याददास्त और गुणवत्ता बढ़ाने के लिए नामांकन अभियान, प्रतिधारण एवं प्रेरणा शिविर, लैंगिक संवेदनशीलता मॉड्यूल आदि के माध्यम से समता के अंतर्गत विविध हस्तक्षेपों वाली राज्य-विशिष्ट परियोजनाओं पर भी बल दिया जाता है। इन परियोजनाओं में जीवन कौशल, जागरूकता कार्यक्रम, इन्सिनरेटर, सैनिटरी पैड वेंडिंग मशीन आदि शामिल हैं। समग्र शिक्षा के तहत दिव्यांग (CWSN) बालिकाओं को विद्यालय आने के लिए प्रोत्साहित करने हेतु कक्षा 1 से 12 तक प्रत्यक्ष लाभ अंतरण (DBT) के माध्यम से 10 माह के लिए ₹200 प्रति माह (₹2000 प्रति वर्ष) की छात्रवृत्ति का प्रावधान है।",
+      "बालिकाओं की सुरक्षा सुनिश्चित करने, उन्हें हमले के जोखिम से निपटने में सक्षम बनाने और उनका आत्मविश्वास बढ़ाने के लिए समग्र शिक्षा के अंतर्गत 'रानी लक्ष्मी बाई आत्म रक्षा प्रशिक्षण' का प्रावधान है। इसके तहत सरकारी विद्यालयों में पढ़ने वाली कक्षा VI से XII की बालिकाओं को आत्मरक्षा प्रशिक्षण दिया जाता है। इसके लिए समग्र शिक्षा के अंतर्गत प्रति विद्यालय ₹5000 प्रति माह की दर से तीन माह के लिए वित्तीय सहायता दी जाती है।",
+      "समग्र शिक्षा के तहत वंचित समूहों की बालिकाओं को सुलभ एवं गुणवत्तापूर्ण शिक्षा उपलब्ध कराने और विद्यालयी शिक्षा के सभी स्तरों पर लैंगिक अंतर घटाने हेतु नेताजी सुभाष चंद्र बोस आवासीय विद्यालय और कस्तूरबा गांधी बालिका विद्यालय (KGBV) नामक आवासीय विद्यालय/छात्रावास स्थापित करने का प्रावधान है। KGBV कक्षा VI से XII तक के आवासीय विद्यालय हैं, जो SC, ST, OBC आदि सामाजिक-आर्थिक रूप से वंचित समूहों (SEDGs) की बालिकाओं के लिए हैं। ये शैक्षिक रूप से पिछड़े खंडों में 10-18 वर्ष आयु वर्ग की उन बालिकाओं के लिए बनाए जाते हैं जो कक्षा VI से XII में पढ़ना चाहती हैं।",
+      "समग्र शिक्षा का एक प्रमुख केंद्र-बिंदु ड्रॉपआउट दर और विद्यालय से बाहर बच्चों (OoSC) की संख्या को घटाना है। योजना में सीनियर सेकेंडरी स्तर तक नए विद्यालय खोलने व उन्हें सुदृढ़ करने; विद्यालय भवन एवं अतिरिक्त कक्षाओं के निर्माण; NIOS/SIOS के माध्यम से शिक्षा पूरी करने हेतु विद्यालय से बाहर बच्चों (16 से 19 वर्ष) को सहायता; तथा नामांकन व प्रतिधारण अभियान चलाने का प्रावधान है।",
+      "आर्थिक रूप से कमज़ोर वर्गों के मेधावी विद्यार्थियों को सहयोग देने और उच्च शिक्षा में संक्रमण को सुगम बनाने के लिए राष्ट्रीय साधन-सह-मेधा छात्रवृत्ति योजना (NMMSS) लागू की गई है, जिसके अंतर्गत माध्यमिक स्तर पर पढ़ाई जारी रखने को प्रोत्साहित करने हेतु हर वर्ष कक्षा IX के चयनित विद्यार्थियों को एक लाख नई छात्रवृत्तियाँ दी जाती हैं तथा कक्षा X से XII में उनका नवीनीकरण/निरंतरता रहती है।",
+      "सामाजिक-आर्थिक रूप से वंचित समूहों (SEDG) के लिए डिजिटल विभाजन पाटने हेतु सरकार ने पीएम ई-विद्या, स्वयं, स्वयंप्रभा और दीक्षा जैसी कई डिजिटल पहलें शुरू की हैं। सुदूरतम स्थानों तक बेहतर कनेक्टिविटी (जैसे 4G) और कॉमन सर्विस सेंटर (CSC) के माध्यम से भी उच्च गुणवत्ता वाली शिक्षा की उपलब्धता सुनिश्चित की जाती है। आत्मनिर्भर भारत अभियान के अंतर्गत पीएम ई-विद्या की व्यापक पहल शुरू की गई, जो डिजिटल/ऑनलाइन/ऑन-एयर शिक्षा के सभी प्रयासों को एकीकृत कर देशभर में बहु-माध्यम पहुँच प्रदान करती है, जिसमें सभी राज्यों/संघ राज्य क्षेत्रों को कक्षा 1-12 सहित विभिन्न भारतीय भाषाओं में पूरक शिक्षा देने में सक्षम बनाने के लिए 200 पीएम ई-विद्या DTH टीवी चैनल और 400 रेडियो चैनल हैं। दीक्षा (डिजिटल इंफ्रास्ट्रक्चर फॉर नॉलेज शेयरिंग) राष्ट्र का 'एक राष्ट्र, एक डिजिटल प्लेटफॉर्म' है, जो राज्यों/संघ राज्य क्षेत्रों को विद्यालयी शिक्षा हेतु गुणवत्तापूर्ण ई-सामग्री तथा सभी कक्षाओं के लिए QR कोडित ऊर्जित पाठ्यपुस्तकें (ETBs) उपलब्ध कराता है। समग्र शिक्षा के सूचना एवं संचार प्रौद्योगिकी (ICT) घटक के अंतर्गत विद्यालयों और कार्यरत KGBV में स्मार्ट क्लासरूम तथा ICT लैब स्थापित करने के लिए राज्यों/संघ राज्य क्षेत्रों को वित्तीय सहायता दी जाती है। साथ ही, केंद्रीय बजट 2025 में भारतनेट परियोजना के तहत ग्रामीण क्षेत्रों के सरकारी माध्यमिक विद्यालयों तक चरणबद्ध ढंग से ब्रॉडबैंड कनेक्टिविटी पहुँचाने का प्रावधान है।",
+      "इन सभी प्रयासों से विद्यालय प्रणाली में बालिकाओं की भागीदारी बढ़ी है। UDISE+ के अनुसार 2025-26 के लिए प्रतिधारण दर और ड्रॉप-आउट दर का विवरण इस प्रकार है:",
+      "2025-26 के UDISE+ आँकड़े यह भी दर्शाते हैं कि लैंगिक समानता सूचकांक आधारभूत और प्रारंभिक स्तर पर 1.0 तथा मध्य और माध्यमिक स्तर पर 1.1 है।"
+    ],
+    "feedId": "pib-hi"
+  },
+  {
+    "id": "7110a0afba",
+    "slug": "dri-seizes-around-1-46-000-kgs-of-subsidised-urea-in-chennai-7110a0",
+    "category": "schemes",
+    "extraCategories": [],
+    "titleEn": "DRI seizes around 1,46,000 kgs of subsidised urea in Chennai",
+    "titleHi": "DRI seizes around 1,46,000 kgs of subsidised urea in Chennai — सरकारी अपडेट",
+    "originalTitle": "DRI seizes around 1,46,000 kgs of subsidised urea in Chennai",
+    "sourceLanguage": "en",
+    "summaryEn": "The Directorate of Revenue Intelligence (DRI) has seized around 1,46,000 kilograms of subsidised urea in Chennai, foiling an alleged attempt to illegally export the restricted fertiliser to Sri Lanka. Acting on specific intelligence, DRI officers conducted an…",
+    "summaryHi": "भारत सरकार (Prasar Bharati — News On AIR (All India Radio)) ने सरकारी योजनाओं और जनकल्याण से संबंधित आधिकारिक अपडेट साझा किया है: \"DRI seizes around 1,46,000 kgs of subsidised urea in Chennai — सरकारी अपडेट\"। पूरी जानकारी, पात्रता और निर्देशों के लिए आधिकारिक स्रोत (newsonair.gov.in) पर अवश्य जांच करें।",
+    "excerptEn": "The Directorate of Revenue Intelligence (DRI) has seized around 1,46,000 kilograms of subsidised urea in Chennai, foiling an alleged attempt to illegally export the restricted fertiliser to Sri Lanka. Acting on specific intelligence, DRI officers conducted an operation between December 17 and 22 and intercepted six containers at Chennai port. The Finance Ministry said that the containers declared to be carrying Ammonium Chloride were found to…",
+    "organization": "Prasar Bharati — News On AIR (All India Radio)",
+    "sourceName": "News On AIR — Prasar Bharati (Official)",
+    "sourceUrl": "https://newsonair.gov.in/dri-seizes-around-146000-kgs-of-subsidised-urea-in-chennai/",
+    "publishedAt": "2026-12-30",
+    "importantInfo": [
+      {
+        "labelEn": "Broadcaster",
+        "labelHi": "प्रसारक",
+        "value": "All India Radio / Prasar Bharati — News On AIR"
+      }
+    ],
+    "isPdf": false,
+    "fetchedAt": "2026-12-30T15:24:24.013Z",
+    "categoryLabel": "Scheme",
+    "officialBodyEn": [
+      "The Directorate of Revenue Intelligence (DRI) has seized around 1,46,000 kilograms of subsidised urea in Chennai, foiling an alleged attempt to illegally export the restricted fertiliser to Sri Lanka. Acting on specific intelligence, DRI officers conducted an operation between December 17 and 22 and intercepted six containers at Chennai port. The Finance Ministry said that the containers declared to be carrying Ammonium Chloride were found to contain around one lakh 13300 kilograms of urea. Further investigation led to a warehouse on the outskirts of Chennai, where another 32600 kilograms of…"
+    ],
+    "feedId": "noa-regional"
+  },
+  {
+    "id": "73ca022757",
+    "slug": "implementation-and-progress-of-pm-setu-scheme-73ca02",
+    "category": "schemes",
+    "extraCategories": [],
+    "titleEn": "IMPLEMENTATION AND PROGRESS OF PM-SETU SCHEME",
+    "titleHi": "IMPLEMENTATION AND PROGRESS OF PM-SETU SCHEME — सरकारी अपडेट",
+    "originalTitle": "IMPLEMENTATION AND PROGRESS OF PM-SETU SCHEME",
+    "sourceLanguage": "en",
+    "summaryEn": "The Pradhan Mantri Skilling and Employability Transformation through Upgraded ITIs (PM-SETU) scheme envisages to enhance the overall quality and relevance of vocational training with upgraded labs, machines, and industry-aligned curriculum in the country…",
+    "summaryHi": "भारत सरकार (PIB • Ministry of Skill Development and Entrepreneurship) ने सरकारी योजनाओं और जनकल्याण से संबंधित आधिकारिक अपडेट साझा किया है: \"IMPLEMENTATION AND PROGRESS OF PM-SETU SCHEME — सरकारी अपडेट\"। पूरी जानकारी, पात्रता और निर्देशों के लिए आधिकारिक स्रोत (pib.gov.in) पर अवश्य जांच करें।",
+    "excerptEn": "The Pradhan Mantri Skilling and Employability Transformation through Upgraded ITIs (PM-SETU) scheme envisages to enhance the overall quality and relevance of vocational training with upgraded labs, machines, and industry-aligned curriculum in the country including the State of Andhra Pradesh. The Scheme has a total outlay of Rs. 60,000 crore (Central Share Rs. 30,000 crore, State Share Rs. 20,000 crore and Industry Share Rs. 10,000 crore). Under the scheme, 1,000 Government ITIs (200 Hub ITIs and 800 Spoke ITIs) are to be upgraded in a Hub and Spoke model, wherein upgradation includes smart classrooms, modern labs, digital content, and new courses aligned to industry needs. The selection of Industrial Training Institutes (ITIs) under PM-SETU scheme is led by the respective State/Union Territory (UT) Governments in consultation with industry, ensuring alignment with emerging skill needs…",
+    "organization": "PIB • Ministry of Skill Development and Entrepreneurship",
+    "sourceName": "PIB (English, Official)",
+    "sourceUrl": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2357097&lang=1&reg=3",
+    "publishedAt": "2026-12-30",
+    "importantInfo": [
+      {
+        "labelEn": "Ministry / Department",
+        "labelHi": "मंत्रालय / विभाग",
+        "value": "Ministry of Skill Development and Entrepreneurship"
+      },
+      {
+        "labelEn": "Press Release ID",
+        "labelHi": "प्रेस विज्ञप्ति आईडी",
+        "value": "PRID 2357097"
+      }
+    ],
+    "isPdf": false,
+    "fetchedAt": "2026-12-30T12:12:56.233Z",
+    "categoryLabel": "Scheme",
+    "officialBodyEn": [
+      "The Pradhan Mantri Skilling and Employability Transformation through Upgraded ITIs (PM-SETU) scheme envisages to enhance the overall quality and relevance of vocational training with upgraded labs, machines, and industry-aligned curriculum in the country including the State of Andhra Pradesh. The Scheme has a total outlay of Rs. 60,000 crore (Central Share Rs. 30,000 crore, State Share Rs. 20,000 crore and Industry Share Rs. 10,000 crore). Under the scheme, 1,000 Government ITIs (200 Hub ITIs and 800 Spoke ITIs) are to be upgraded in a Hub and Spoke model, wherein upgradation includes smart classrooms, modern labs, digital content, and new courses aligned to industry needs.",
+      "The selection of Industrial Training Institutes (ITIs) under PM-SETU scheme is led by the respective State/Union Territory (UT) Governments in consultation with industry, ensuring alignment with emerging skill needs and local industrial potential. Accordingly, States/UTs submit proposals for upgradation of identified ITI clusters, in collaboration with industry partners, in the form of a Strategic Investment Plan (SIP), for approval by the National Steering Committee (NSC).",
+      "As on date, the NSC has approved SIPs for 24 clusters covering 118 ITIs across 13 States and 1 UT. So far, no funds have been released for upgradation of ITIs under the scheme. The State/UT-wise details of ITIs approved under the scheme and funds allocated are provided at Annexure-I.",
+      "To expedite operationalisation, the Ministry has taken proactive measures, including issuing standard agreements templates, holding consultations, and continuously engaging with Anchor Industry Partners (AIPs) and State Governments.",
+      "The PM-SETU scheme, with a total estimated outlay of ₹60,000 crore, is to be implemented over a period of five years.",
+      "State/UT-wise details of ITIs identified and SIPs approved under PM-SETU (as on date)",
+      "ArcelorMittal Nippon Steel India (AM/NS India)",
+      "National Skill Development Corporation (NSDC)",
+      "Ashok Leyland – TVS Motor – Titan (consortium)",
+      "SAIL (Durgapur Steel Plant & IISCO Steel Plant)"
+    ],
+    "feedId": "pib-en"
+  },
+  {
+    "id": "66141e7dc4",
+    "slug": "learning-on-skill-india-digital-hub-66141e",
+    "category": "schemes",
+    "extraCategories": [],
+    "titleEn": "LEARNING ON SKILL INDIA DIGITAL HUB",
+    "titleHi": "LEARNING ON SKILL INDIA DIGITAL HUB — सरकारी अपडेट",
+    "originalTitle": "LEARNING ON SKILL INDIA DIGITAL HUB",
+    "sourceLanguage": "en",
+    "summaryEn": "As on date, a total of 1,61,98,168 users have registered on the Skill India Digital Hub (SIDH) and successfully completed eKYC verification. As on 15.11.2026, a wide range of courses are offered across multiple schemes on SIDH, including more than 1000…",
+    "summaryHi": "भारत सरकार (PIB • Ministry of Skill Development and Entrepreneurship) ने सरकारी योजनाओं और जनकल्याण से संबंधित आधिकारिक अपडेट साझा किया है: \"LEARNING ON SKILL INDIA DIGITAL HUB — सरकारी अपडेट\"। पूरी जानकारी, पात्रता और निर्देशों के लिए आधिकारिक स्रोत (pib.gov.in) पर अवश्य जांच करें।",
+    "excerptEn": "As on date, a total of 1,61,98,168 users have registered on the Skill India Digital Hub (SIDH) and successfully completed eKYC verification. As on 15.11.2026, a wide range of courses are offered across multiple schemes on SIDH, including more than 1000 courses (unique qp codes) under the Pradhan Mantri Kaushal Vikas Yojana (PMKVY), 18 trades under PM Vishwakarma (PMV), 855 courses under other Government schemes, and 1,590 courses through Digital Learning Partners (DLPs). The platform has also been integrated with Bhashini, which, as on 01.04.2026, enabled translation of the platform in 23 Indian languages to promote inclusive digital education and skilling. As on 23.12.2026, a total of 24,77,239 candidates has been certified under PM Vishwakarma (PMV) through the Skill India Digital Hub (SIDH). Further, as on 15.11.2026, 19,70,458 candidates have been certified under PMKVY 4.0.…",
+    "organization": "PIB • Ministry of Skill Development and Entrepreneurship",
+    "sourceName": "PIB (English, Official)",
+    "sourceUrl": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2357098&lang=1&reg=3",
+    "publishedAt": "2026-12-30",
+    "importantInfo": [
+      {
+        "labelEn": "Ministry / Department",
+        "labelHi": "मंत्रालय / विभाग",
+        "value": "Ministry of Skill Development and Entrepreneurship"
+      },
+      {
+        "labelEn": "Press Release ID",
+        "labelHi": "प्रेस विज्ञप्ति आईडी",
+        "value": "PRID 2357098"
+      }
+    ],
+    "isPdf": false,
+    "fetchedAt": "2026-12-30T12:12:56.233Z",
+    "categoryLabel": "Scheme",
+    "officialBodyEn": [
+      "As on date, a total of 1,61,98,168 users have registered on the Skill India Digital Hub (SIDH) and successfully completed eKYC verification.",
+      "As on 15.11.2026, a wide range of courses are offered across multiple schemes on SIDH, including more than 1000 courses (unique qp codes) under the Pradhan Mantri Kaushal Vikas Yojana (PMKVY), 18 trades under PM Vishwakarma (PMV), 855 courses under other Government schemes, and 1,590 courses through Digital Learning Partners (DLPs). The platform has also been integrated with Bhashini, which, as on 01.04.2026, enabled translation of the platform in 23 Indian languages to promote inclusive digital education and skilling.",
+      "As on 23.12.2026, a total of 24,77,239 candidates has been certified under PM Vishwakarma (PMV) through the Skill India Digital Hub (SIDH). Further, as on 15.11.2026, 19,70,458 candidates have been certified under PMKVY 4.0. Additionally, as on 17.12.2026, a total of 1,63,482 learners have been certified in the Skilling for AI Readiness (SOAR) courses offered through SIDH. Further, 10,55,894 candidates have been certified under Digital Learning Partner (DLP) courses.",
+      "SIDH facilitates linkages between trained candidates and prospective employers through its integration with the National Career Service (NCS) portal of the Ministry of Labour and Employment for jobs and National Apprenticeship Promotion Scheme (NAPS) portal of MSDE for Apprenticeships.",
+      "This information was given by the Minister of State (Independent Charge), Ministry of Skill Development and Entrepreneurship (MSDE), Shri Jayant Chaudhary in a written reply in the Rajya Sabha today."
+    ],
+    "feedId": "pib-en"
+  },
+  {
+    "id": "6678c9c19e",
+    "slug": "over-rs-18-694-crore-released-under-pre-matric-and-post-matric-schol-6678c9",
+    "category": "schemes",
+    "extraCategories": [],
+    "titleEn": "Over Rs 18,694 Crore Released under Pre-Matric and Post-Matric Scholarship Schemes for SC Students and Others during the Last Three Financial Years",
+    "titleHi": "Over Rs 18,694 Crore Released under Pre-Matric and Post-Matric Scholarship Schemes for SC Students and Others during the Last Three Financial Years — सरकारी अपडेट",
+    "originalTitle": "Over Rs 18,694 Crore Released under Pre-Matric and Post-Matric Scholarship Schemes for SC Students and Others during the Last Three Financial Years",
+    "sourceLanguage": "en",
+    "summaryEn": "The Union Ministry of Social Justice and Empowerment, through the Department of Social Justice and Empowerment, continues to promote educational inclusion and socio-economic empowerment of students belonging to Scheduled Castes (SCs) through the…",
+    "summaryHi": "भारत सरकार (PIB • Ministry of Social Justice & Empowerment) ने सरकारी योजनाओं और जनकल्याण से संबंधित आधिकारिक अपडेट साझा किया है: \"Over Rs 18,694 Crore Released under Pre-Matric and Post-Matric Scholarship Schemes for SC Students and Others during the Last…\"। पूरी जानकारी, पात्रता और निर्देशों के लिए आधिकारिक स्रोत (pib.gov.in) पर अवश्य जांच करें।",
+    "excerptEn": "The Union Ministry of Social Justice and Empowerment, through the Department of Social Justice and Empowerment, continues to promote educational inclusion and socio-economic empowerment of students belonging to Scheduled Castes (SCs) through the implementation of two Centrally Sponsored Scholarship Schemes, namely, the Pre-Matric Scholarship Scheme for SC Students and Others and the Post-Matric Scholarship Scheme for SC Students. During the last three financial years, from 2023–24 to 2025–26, Central Assistance amounting to Rs 18,694.58 crore was released under the two scholarship schemes, covering approximately 2.13 crore cumulative beneficiaries across States and Union Territories. This information was provided by the Union Minister of State for Social Justice and Empowerment, Shri Ramdas Athawale, in a reply to a question by Shri Ujjwal Raman Singh, Member of Parliament, in the Lok…",
+    "organization": "PIB • Ministry of Social Justice & Empowerment",
+    "sourceName": "PIB (English, Official)",
+    "sourceUrl": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2357377&lang=1&reg=3",
+    "publishedAt": "2026-12-30",
+    "importantInfo": [
+      {
+        "labelEn": "Ministry / Department",
+        "labelHi": "मंत्रालय / विभाग",
+        "value": "Ministry of Social Justice & Empowerment"
+      },
+      {
+        "labelEn": "Press Release ID",
+        "labelHi": "प्रेस विज्ञप्ति आईडी",
+        "value": "PRID 2357377"
+      }
+    ],
+    "isPdf": false,
+    "fetchedAt": "2026-12-30T15:24:34.576Z",
+    "categoryLabel": "Scheme",
+    "officialBodyEn": [
+      "The Union Ministry of Social Justice and Empowerment, through the Department of Social Justice and Empowerment, continues to promote educational inclusion and socio-economic empowerment of students belonging to Scheduled Castes (SCs) through the implementation of two Centrally Sponsored Scholarship Schemes, namely, the Pre-Matric Scholarship Scheme for SC Students and Others and the Post-Matric Scholarship Scheme for SC Students.",
+      "During the last three financial years, from 2023–24 to 2025–26, Central Assistance amounting to Rs 18,694.58 crore was released under the two scholarship schemes, covering approximately 2.13 crore cumulative beneficiaries across States and Union Territories.",
+      "This information was provided by the Union Minister of State for Social Justice and Empowerment, Shri Ramdas Athawale, in a reply to a question by Shri Ujjwal Raman Singh, Member of Parliament, in the Lok Sabha.",
+      "Under the Pre-Matric Scholarship Scheme for SC Students and Others, Central Assistance amounting to Rs 1,469.93 crore was released during the last three financial years, covering over 69.74 lakh cumulative beneficiaries. The annual number of beneficiaries increased from 21.30 lakh in 2023–24 to 26.79 lakh in 2025–26, registering an increase of approximately 25.80 per cent.",
+      "Under the Post-Matric Scholarship Scheme for SC Students, Central Assistance amounting to Rs 17,224.65 crore was released during the corresponding period, covering over 1.42 crore cumulative beneficiaries. The Central Assistance released under the Scheme increased from Rs 5,475.43 crore in 2023–24 to Rs 6,186.96 crore in 2025–26.",
+      "The Post-Matric Scholarship Scheme for SC Students is open-ended and demand-driven in nature and is implemented through State Governments and Union Territory Administrations. Scholarships under the Scheme are disbursed through Direct Benefit Transfer (DBT) directly into the Aadhaar-seeded bank accounts of beneficiaries.",
+      "The State Governments and Union Territory Administrations determine the modalities for inviting applications, processing, verification, approval and rejection of scholarship applications through suitable mechanisms at their respective levels.",
+      "The release of the Central share of scholarships is contingent upon the disbursement of the respective State/UT share and the subsequent transfer of State/UT payment data to the National Scholarship Portal (NSP).",
+      "These scholarship interventions underscore the Ministry’s continued commitment to promoting educational inclusion, facilitating equitable access to educational opportunities and strengthening the socio-economic empowerment of students belonging to Scheduled Castes towards building an inclusive, equitable and socially empowered Viksit Bharat@2047."
+    ],
+    "feedId": "pib-en"
+  },
+  {
+    "id": "976babda69",
+    "slug": "rs-90-65-lakh-sanctioned-and-released-under-smile-beggary-sub-scheme-976bab",
+    "category": "schemes",
+    "extraCategories": [],
+    "titleEn": "Rs 90.65 Lakh Sanctioned and Released under SMILE-Beggary Sub-Scheme for Rehabilitation of Persons Engaged in Begging in Puducherry",
+    "titleHi": "Rs 90.65 Lakh Sanctioned and Released under SMILE-Beggary Sub-Scheme for Rehabilitation of Persons Engaged in Begging in Puducherry — सरकारी अपडेट",
+    "originalTitle": "Rs 90.65 Lakh Sanctioned and Released under SMILE-Beggary Sub-Scheme for Rehabilitation of Persons Engaged in Begging in Puducherry",
+    "sourceLanguage": "en",
+    "summaryEn": "The Union Ministry of Social Justice and Empowerment, through its ‘Support for Marginalized Individuals for Livelihood and Enterprise (SMILE) – Comprehensive Rehabilitation of Persons Engaged in the act of Begging’ (SMILE-Beggary) sub-scheme, continues to…",
+    "summaryHi": "भारत सरकार (PIB • Ministry of Social Justice & Empowerment) ने सरकारी योजनाओं और जनकल्याण से संबंधित आधिकारिक अपडेट साझा किया है: \"Rs 90.65 Lakh Sanctioned and Released under SMILE-Beggary Sub-Scheme for Rehabilitation of Persons Engaged in Begging in…\"। पूरी जानकारी, पात्रता और निर्देशों के लिए आधिकारिक स्रोत (pib.gov.in) पर अवश्य जांच करें।",
+    "excerptEn": "The Union Ministry of Social Justice and Empowerment, through its ‘Support for Marginalized Individuals for Livelihood and Enterprise (SMILE) – Comprehensive Rehabilitation of Persons Engaged in the act of Begging’ (SMILE-Beggary) sub-scheme, continues to strengthen rehabilitation services, social reintegration, skill development and alternative livelihood opportunities for persons engaged in begging in the Union Territory of Puducherry. In a reply to a question by MP Shri VE Vaithilingam in the Lok Sabha, Union Minister of State for Social Justice and Empowerment, Shri Ramdas Athawale, provided details regarding the identification, rescue, rehabilitation and social reintegration of persons engaged in begging, capacity building of field-level functionaries and financial assistance extended under the sub-scheme in Puducherry. Under the SMILE-Beggary sub-scheme, a total of 1,486 persons…",
+    "organization": "PIB • Ministry of Social Justice & Empowerment",
+    "sourceName": "PIB (English, Official)",
+    "sourceUrl": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2357378&lang=1&reg=3",
+    "publishedAt": "2026-12-30",
+    "importantInfo": [
+      {
+        "labelEn": "Ministry / Department",
+        "labelHi": "मंत्रालय / विभाग",
+        "value": "Ministry of Social Justice & Empowerment"
+      },
+      {
+        "labelEn": "Press Release ID",
+        "labelHi": "प्रेस विज्ञप्ति आईडी",
+        "value": "PRID 2357378"
+      }
+    ],
+    "isPdf": false,
+    "fetchedAt": "2026-12-30T15:24:34.576Z",
+    "categoryLabel": "Scheme",
+    "officialBodyEn": [
+      "The Union Ministry of Social Justice and Empowerment, through its ‘Support for Marginalized Individuals for Livelihood and Enterprise (SMILE) – Comprehensive Rehabilitation of Persons Engaged in the act of Begging’ (SMILE-Beggary) sub-scheme, continues to strengthen rehabilitation services, social reintegration, skill development and alternative livelihood opportunities for persons engaged in begging in the Union Territory of Puducherry.",
+      "In a reply to a question by MP Shri VE Vaithilingam in the Lok Sabha, Union Minister of State for Social Justice and Empowerment, Shri Ramdas Athawale, provided details regarding the identification, rescue, rehabilitation and social reintegration of persons engaged in begging, capacity building of field-level functionaries and financial assistance extended under the sub-scheme in Puducherry.",
+      "Under the SMILE-Beggary sub-scheme, a total of 1,486 persons engaged in begging have been identified through surveys in the Union Territory of Puducherry as on 24th December 2026, comprising 484 persons in Puducherry region and 1,002 persons in Karaikal region.",
+      "A total of 192 persons have been covered under counselling, social assessment, psychological first aid, rescue and rehabilitation interventions as on 24th December 2026.",
+      "Two shelter-cum-rehabilitation homes, each having a capacity of 50 persons, are operational in Puducherry and Karaikal regions. A total of 100 persons are currently undergoing rehabilitation at these facilities.",
+      "These centres provide comprehensive rehabilitation and welfare services, including accommodation, food, clothing, first aid, counselling, medical care through referrals to Government hospitals for specialised treatment, skill development, vocational training and facilitation of alternative livelihood opportunities through convergence with other welfare schemes.",
+      "To strengthen the capacity of field-level functionaries, the National Institute of Social Defence (NISD), New Delhi, in association with Pondicherry University, organised a two-day training programme on ‘Counselling for Persons Engaged in Begging’ on 3rd and 4th December 2026.",
+      "The programme witnessed the participation of 42 participants, including representatives of the Department of Social Welfare, State-nominated implementing agencies under the SMILE-Beggary sub-scheme, social workers, project managers, case workers and special educators.",
+      "The training programme enhanced participants’ understanding of the SMILE-Beggary sub-scheme and the legal and policy framework governing rehabilitation of persons engaged in begging. It also strengthened their capacities in counselling, active listening, psychological first aid and trauma-informed care, while promoting inter-departmental coordination and convergence for comprehensive, person-centred and rights-based rehabilitation and social reintegration.",
+      "Implementation of the sub-scheme at the city and district levels is coordinated by designated Nodal Officers with support from the District Administration, implementing agencies, NGOs and concerned line departments, including Women and Child Development, Education, Health, Police and Skill Development."
+    ],
+    "feedId": "pib-en"
+  },
+  {
+    "id": "35610c04ee",
+    "slug": "skill-india-international-centres-and-global-mobility-35610c",
+    "category": "schemes",
+    "extraCategories": [],
+    "titleEn": "SKILL INDIA INTERNATIONAL CENTRES AND GLOBAL MOBILITY",
+    "titleHi": "SKILL INDIA INTERNATIONAL CENTRES AND GLOBAL MOBILITY — सरकारी अपडेट",
+    "originalTitle": "SKILL INDIA INTERNATIONAL CENTRES AND GLOBAL MOBILITY",
+    "sourceLanguage": "en",
+    "summaryEn": "In the Union Budget 2023-24, the establishment of 30 SIICs across States/UTs was announced. At present, eight (08) SIICs are operational at Varanasi, Bhubaneswar, Kanpur, Ludhiana, Hyderabad, Bengaluru, Guwahati and Jaipur. Of these, six (06) centres have…",
+    "summaryHi": "भारत सरकार (PIB • Ministry of Skill Development and Entrepreneurship) ने सरकारी योजनाओं और जनकल्याण से संबंधित आधिकारिक अपडेट साझा किया है: \"SKILL INDIA INTERNATIONAL CENTRES AND GLOBAL MOBILITY — सरकारी अपडेट\"। पूरी जानकारी, पात्रता और निर्देशों के लिए आधिकारिक स्रोत (pib.gov.in) पर अवश्य जांच करें।",
+    "excerptEn": "In the Union Budget 2023-24, the establishment of 30 SIICs across States/UTs was announced. At present, eight (08) SIICs are operational at Varanasi, Bhubaneswar, Kanpur, Ludhiana, Hyderabad, Bengaluru, Guwahati and Jaipur. Of these, six (06) centres have commenced operations during the last one year i.e. since December 2025, while the centres at Varanasi and Bhubaneswar started operations earlier. Mapping of job roles and skill standards is undertaken with reference to demand and occupational requirements in destination countries, including language, licensing, assessment and qualification requirements. Based on the list of 25 countries shared by the Ministry of External Affairs (MEA), 21 priority countries have been identified, along with job roles which are in demand in those destination countries. The list of these 21 priority countries are given in Annexure-I. Under the…",
+    "organization": "PIB • Ministry of Skill Development and Entrepreneurship",
+    "sourceName": "PIB (English, Official)",
+    "sourceUrl": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2357104&lang=1&reg=3",
+    "publishedAt": "2026-12-30",
+    "importantInfo": [
+      {
+        "labelEn": "Ministry / Department",
+        "labelHi": "मंत्रालय / विभाग",
+        "value": "Ministry of Skill Development and Entrepreneurship"
+      },
+      {
+        "labelEn": "Press Release ID",
+        "labelHi": "प्रेस विज्ञप्ति आईडी",
+        "value": "PRID 2357104"
+      }
+    ],
+    "isPdf": false,
+    "fetchedAt": "2026-12-30T12:12:56.233Z",
+    "categoryLabel": "Scheme",
+    "officialBodyEn": [
+      "In the Union Budget 2023-24, the establishment of 30 SIICs across States/UTs was announced. At present, eight (08) SIICs are operational at Varanasi, Bhubaneswar, Kanpur, Ludhiana, Hyderabad, Bengaluru, Guwahati and Jaipur. Of these, six (06) centres have commenced operations during the last one year i.e. since December 2025, while the centres at Varanasi and Bhubaneswar started operations earlier.",
+      "Mapping of job roles and skill standards is undertaken with reference to demand and occupational requirements in destination countries, including language, licensing, assessment and qualification requirements. Based on the list of 25 countries shared by the Ministry of External Affairs (MEA), 21 priority countries have been identified, along with job roles which are in demand in those destination countries. The list of these 21 priority countries are given in Annexure-I.",
+      "Under the Government-to-Government (G2G) arrangements with Israel, Japan and Mauritius, Ministry of Skill Development (MSDE) through National Skill Development Corporation (NSDC) has facilitated the overseas deployment of 9,112 Indian workers during the last three financial years, including the current financial year 2026-27. The country-wise and year-wise details are as under:",
+      "Skill India International Centres (SIICs) facilitate advanced skills domain training, foreign-language training, Pre-Departure Orientation Training (P-DOT), cultural orientation and workplace readiness programmes to prepare Indian youth for overseas employment in accordance with the requirements of destination countries. The languages and course durations vary according to the occupational pathway and destination-country requirements.",
+      "Pre-Departure Orientation Training (P-DOT) is provided to equip prospective overseas workers with essential information on destination-country regulations, employment conditions, cultural practices, workers' rights and responsibilities, and safe, legal and ethical migration practices.",
+      "Currently, a total of 955 candidates have been enrolled in foreign-language training programmes across seven SIICs, of whom 434 have completed training and 372 are currently undergoing training.",
+      "Note: The figures above are exclusively to foreign language training and excludes domain specific training. The 8th SIIC at Jaipur commenced operations in December 2026. Mobilisation activities are underway for Japanese, German and English language training, as well as domain-specific training in caregiving",
+      "This information was given by the Minister of State (Independent Charge), Ministry of Skill Development and Entrepreneurship (MSDE), Shri Jayant Chaudhary in a written reply in the Rajya Sabha today."
+    ],
+    "feedId": "pib-en"
+  },
+  {
+    "id": "05352898aa",
+    "slug": "status-of-skill-development-programmes-053528",
+    "category": "schemes",
+    "extraCategories": [],
+    "titleEn": "STATUS OF SKILL DEVELOPMENT PROGRAMMES",
+    "titleHi": "STATUS OF SKILL DEVELOPMENT PROGRAMMES — सरकारी अपडेट",
+    "originalTitle": "STATUS OF SKILL DEVELOPMENT PROGRAMMES",
+    "sourceLanguage": "en",
+    "summaryEn": "Under the Government of India’s Skill India Mission (SIM), MSDE delivers skill, re- skill and up-skill training through an extensive network of skill development centres under various schemes, viz. Pradhan Mantri Kaushal Vikas Yojana (PMKVY), Jan Shikshan…",
+    "summaryHi": "भारत सरकार (PIB • Ministry of Skill Development and Entrepreneurship) ने सरकारी योजनाओं और जनकल्याण से संबंधित आधिकारिक अपडेट साझा किया है: \"STATUS OF SKILL DEVELOPMENT PROGRAMMES — सरकारी अपडेट\"। पूरी जानकारी, पात्रता और निर्देशों के लिए आधिकारिक स्रोत (pib.gov.in) पर अवश्य जांच करें।",
+    "excerptEn": "Under the Government of India’s Skill India Mission (SIM), MSDE delivers skill, re- skill and up-skill training through an extensive network of skill development centres under various schemes, viz. Pradhan Mantri Kaushal Vikas Yojana (PMKVY), Jan Shikshan Sansthan (JSS), National Apprenticeship Promotion Scheme (NAPS) and Craftsmen Training Scheme (CTS) through Industrial Training Institutes (ITIs), to all the sections of the society across the country including Scheduled Castes (SC), Scheduled Tribes (ST), Other Backward Classes (OBC), women, and other marginalized communities. The SIM aims at enabling the youth of India to get future-ready, equipped with industry-relevant skills including new-age /futuristic skills. Details of the candidates trained/enrolled and certified under various schemes of MSDE during the last three years (2023-24, 2024-25, and 2025-26) are given as under: *…",
+    "organization": "PIB • Ministry of Skill Development and Entrepreneurship",
+    "sourceName": "PIB (English, Official)",
+    "sourceUrl": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2357108&lang=1&reg=3",
+    "publishedAt": "2026-12-30",
+    "importantInfo": [
+      {
+        "labelEn": "Ministry / Department",
+        "labelHi": "मंत्रालय / विभाग",
+        "value": "Ministry of Skill Development and Entrepreneurship"
+      },
+      {
+        "labelEn": "Press Release ID",
+        "labelHi": "प्रेस विज्ञप्ति आईडी",
+        "value": "PRID 2357108"
+      }
+    ],
+    "isPdf": false,
+    "fetchedAt": "2026-12-30T12:12:56.233Z",
+    "categoryLabel": "Scheme",
+    "officialBodyEn": [
+      "Under the Government of India’s Skill India Mission (SIM), MSDE delivers skill, re- skill and up-skill training through an extensive network of skill development centres under various schemes, viz. Pradhan Mantri Kaushal Vikas Yojana (PMKVY), Jan Shikshan Sansthan (JSS), National Apprenticeship Promotion Scheme (NAPS) and Craftsmen Training Scheme (CTS) through Industrial Training Institutes (ITIs), to all the sections of the society across the country including Scheduled Castes (SC), Scheduled Tribes (ST), Other Backward Classes (OBC), women, and other marginalized communities. The SIM aims at enabling the youth of India to get future-ready, equipped with industry-relevant skills including new-age /futuristic skills.",
+      "Details of the candidates trained/enrolled and certified under various schemes of MSDE during the last three years (2023-24, 2024-25, and 2025-26) are given as under:",
+      "* The candidates certified data for the academic session 2025-26 does not include the 2-year trade under CTS, as the 2nd year examination shall be conducted in July/ Aug 2027",
+      "** Under NAPS, recorded certifications account for approximately 21% of total engagements across Designated and Optional Trades. The corresponding percentage exceeds 70% in Designated Trades, compared to around 7% in Optional Trades. To improve certification in Optional Trades, the Certificate of Proficiency (CoP) was introduced in September 2025, following which an improvement in recorded (7% to 17%) certifications has been observed.",
+      "Among the schemes of MSDE, placements were specifically tracked only in the short-term training (STT) component of PMKVY in the first three versions i.e., PMKVY 1.0, PMKVY 2.0 and PMKVY 3.0 of the scheme implemented from 2015-16 to 2021-22. State-wise details of candidates reported placed who underwent training under first three versions of PMKVY is given at Annexure-I. Year-wise details of candidates reported placed who underwent training under first three versions of PMKVY is given at Annexure-II. Under PMKVY 4.0, the focus was to empower our trained candidates to choose their varied career path, and they are suitably oriented for the same through On-Job Training (OJT) embedded industry relevant skill courses. Further, various IT tools like Skill India Digital Hub (SIDH) also gives this opportunity.",
+      "An independent third-party impact evaluation of the PMKVY 4.0 has been conducted by Arun Jaitley National Institute of Financial Management (AJNIFM), an autonomous Institution of Ministry of Finance, Government of India. As per the report, PMKVY training has contributed to a measurable shift in employment outcomes for STT candidates. The combined share of employed and self-employed STT respondents increased from 26.6% prior to training to 45.4% after PMKVY training, reflecting an 18.8 percentage point increase. Income-related outcomes also show positive movement, with 41.4% of STT candidates and 48.9% of RPL candidates reporting an increase in income following training and certification. Overall, PMKVY 4.0 has significantly expanded access to formal skill training and certification and has generated measurable improvements in skill confidence, employment participation, and income outcomes for a substantial proportion of beneficiaries.",
+      "To ensure that the skills imparted are aligned with the industry requirements and thereby provide apprenticeship and job opportunities for the youth, including OBC, SC, ST and economically weaker sections of the society, the following specific steps have been taken by MSDE across the country:",
+      "National Council for Vocational Education and Training (NCVET) has been set up as an overarching regulator establishing regulations and standards to ensure quality in the Technical and Vocational Education and Training (TVET) space. NCVET recognises the industry bodies as the Awarding Bodies (ABs) and/or Assessment Agencies (AAs).",
+      "The Awarding Bodies are expected to develop the qualifications as per the industry demand and map them with the identified occupations as per the National Classification of Occupations, 2015 and obtain industry validations. NCVET has approved 11,035 qualifications as per the industry requirements, out of which 3,456 qualifications are valid and active, and 7,579 qualifications are archived. Out of total, 776 qualifications are categorized as the future skills qualifications by NCVET.",
+      "Directorate General of Training (DGT) is implementing Flexi MoU Scheme and Dual System of Training (DST) in collaboration with industries to provide training to ITI students in real industrial environment."
+    ],
+    "feedId": "pib-en"
+  },
+  {
+    "id": "e56c2a20e0",
+    "slug": "anusndhan-anudan-aur-startap-vittposhn-ke-lie-jvabdehi-evn-nigrani-p-e56c2a",
+    "category": "schemes",
+    "extraCategories": [],
+    "titleEn": "अनुसंधान अनुदान और स्टार्टअप वित्तपोषण के लिए जवाबदेही एवं निगरानी पोर्टल",
+    "titleHi": "अनुसंधान अनुदान और स्टार्टअप वित्तपोषण के लिए जवाबदेही एवं निगरानी पोर्टल",
+    "originalTitle": "अनुसंधान अनुदान और स्टार्टअप वित्तपोषण के लिए जवाबदेही एवं निगरानी पोर्टल",
+    "sourceLanguage": "hi",
+    "summaryEn": "Government of India (PIB • विज्ञान एवं प्रौद्योगिकी मंत्रालय) has shared an update related to government schemes and public welfare: \"अनुसंधान अनुदान और स्टार्टअप वित्तपोषण के लिए जवाबदेही एवं निगरानी पोर्टल\". Always verify full details, eligibility and instructions on the official source (pib.gov.in).",
+    "summaryHi": "केंद्र सरकार की वित्तपोषण एजेंसियों द्वारा अनुसंधान अनुदान जारी करने की प्रक्रिया सामान्य वित्तीय नियमावली (जीएफआर), 2017 संबंधित योजनाओं के दिशा-निर्देशों, स्वीकृति आदेश में उल्लिखित संदर्भ की शर्तों (टीओआर) और निष्पादित समझौतों सहित निर्धारित प्रावधानों के…",
+    "excerptHi": "केंद्र सरकार की वित्तपोषण एजेंसियों द्वारा अनुसंधान अनुदान जारी करने की प्रक्रिया सामान्य वित्तीय नियमावली (जीएफआर), 2017 संबंधित योजनाओं के दिशा-निर्देशों, स्वीकृति आदेश में उल्लिखित संदर्भ की शर्तों (टीओआर) और निष्पादित समझौतों सहित निर्धारित प्रावधानों के अनुरूप पूरी की जाती है। अनुदान वितरण की संपूर्ण प्रक्रिया में आवश्यक दस्तावेज प्राप्त करने से लेकर अनुदान आवंटित करने तक के सभी चरणों का संचालन जवाबदेही की समुचित व्यवस्था के साथ डिजिटल प्लेटफॉर्म के माध्यम से किया जाता है। इन प्लेटफॉर्म की विभिन्न स्तरों पर निगरानी की जाती है। इसमें आंतरिक लेखापरीक्षा के साथ-साथ, जहां लागू हो, भारत के नियंत्रक एवं महालेखा परीक्षक (सीएजी) द्वारा की जाने वाली लेखापरीक्षा भी शामिल है। इन व्यवस्थाओं का उद्देश्य पारदर्शिता और जवाबदेही सुनिश्चित करने के साथ-साथ निधियों का समय पर वितरण करना है। नीति आयोग के पर्यवेक्षण में इलेक्ट्रॉनिकी और सूचना प्रौद्योगिकी मंत्रालय के ई-गवर्नेंस प्रभाग (एनईजीडी) की…",
+    "organization": "PIB • विज्ञान एवं प्रौद्योगिकी मंत्रालय",
+    "sourceName": "PIB (हिन्दी, Official)",
+    "sourceUrl": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2357139&lang=2&reg=48",
+    "publishedAt": "2026-12-30",
+    "importantInfo": [
+      {
+        "labelEn": "Ministry / Department",
+        "labelHi": "मंत्रालय / विभाग",
+        "value": "विज्ञान एवं प्रौद्योगिकी मंत्रालय"
+      },
+      {
+        "labelEn": "Press Release ID",
+        "labelHi": "प्रेस विज्ञप्ति आईडी",
+        "value": "PRID 2357139"
+      }
+    ],
+    "isPdf": false,
+    "fetchedAt": "2026-12-30T12:12:56.262Z",
+    "categoryLabel": "Scheme",
+    "officialBodyHi": [
+      "केंद्र सरकार की वित्तपोषण एजेंसियों द्वारा अनुसंधान अनुदान जारी करने की प्रक्रिया सामान्य वित्तीय नियमावली (जीएफआर), 2017 संबंधित योजनाओं के दिशा-निर्देशों, स्वीकृति आदेश में उल्लिखित संदर्भ की शर्तों (टीओआर) और निष्पादित समझौतों सहित निर्धारित प्रावधानों के अनुरूप पूरी की जाती है। अनुदान वितरण की संपूर्ण प्रक्रिया में आवश्यक दस्तावेज प्राप्त करने से लेकर अनुदान आवंटित करने तक के सभी चरणों का संचालन जवाबदेही की समुचित व्यवस्था के साथ डिजिटल प्लेटफॉर्म के माध्यम से किया जाता है। इन प्लेटफॉर्म की विभिन्न स्तरों पर निगरानी की जाती है। इसमें आंतरिक लेखापरीक्षा के साथ-साथ, जहां लागू हो, भारत के नियंत्रक एवं महालेखा परीक्षक (सीएजी) द्वारा की जाने वाली लेखापरीक्षा भी शामिल है। इन व्यवस्थाओं का उद्देश्य पारदर्शिता और जवाबदेही सुनिश्चित करने के साथ-साथ निधियों का समय पर वितरण करना है।",
+      "नीति आयोग के पर्यवेक्षण में इलेक्ट्रॉनिकी और सूचना प्रौद्योगिकी मंत्रालय के ई-गवर्नेंस प्रभाग (एनईजीडी) की विकसित एकीकृत परियोजना प्रबंधन प्रणाली (यूपीएमएस) को देशभर के मंत्रालयों और विभागों द्वारा वित्तपोषित अनुसंधान एवं विकास (आरएंडडी) परियोजनाओं के प्रबंधन के लिए भारत सरकार के एकल मंच के रूप में शुरू किया गया है। इस पोर्टल के माध्यम से परियोजना के संपूर्ण जीवनचक्र का प्रबंधन किया जा सकेगा। इसमें परियोजना प्रस्ताव प्रस्तुत करने और उसके मूल्यांकन से लेकर स्वीकृति, निधि जारी करने, निगरानी तथा परियोजना के समापन तक की सभी प्रक्रियाएं शामिल हैं। इससे शोधकर्ताओं और वित्तपोषण एजेंसियों को परियोजना से संबंधित समस्त जानकारी एक ही साझा अभिलेख में उपलब्ध होगी। इस पोर्टल की प्रमुख विशेषताओं में सार्वजनिक वित्तपोषण से संचालित सभी अनुसंधान एवं विकास परियोजनाओं के लिए एक केंद्रीकृत डिजिटल मंच उपलब्ध कराना, परियोजनाओं के संपूर्ण जीवनचक्र का प्रबंधन, अन्य विभागीय पोर्टलों के साथ प्रक्रियाओं का मानकीकरण और पारस्परिक समन्वय एवं सूचना के आदान-प्रदान की सुविधा सुनिश्चित करना शामिल है। इसके अतिरिक्त, साक्ष्य-आधारित निर्णय लेने और सार्वजनिक जवाबदेही को बढ़ावा देने के लिए वास्तविक समय में अद्यतन होने वाले डैशबोर्ड एवं विश्लेषणात्मक सुविधाएं भी उपलब्ध कराई गई हैं। यह पोर्टल अनुसंधान संस्थानों, उद्योग जगत, स्टार्टअप और सरकारी एजेंसियों के बीच सहयोग को भी प्रोत्साहित करेगा। इसके प्रमुख लाभों में अनुमोदन एवं निधि वितरण की प्रक्रिया में तेजी, अनुसंधान कार्यों की अनावश्यक पुनरावृत्ति में कमी, अनुसंधान के प्रभाव का बेहतर आकलन तथा विभिन्न एजेंसियों के बीच समन्वय में सुधार शामिल हैं।",
+      "सरकार ने प्रशासनिक प्रक्रियाओं का बोझ कम करने, नियामकीय अनुपालन को सरल बनाने तथा अनुसंधान एवं नवाचार के लिए वित्तीय सहायता प्राप्त करने की प्रक्रिया को सुगम बनाने के उद्देश्य से कई उपाय किए हैं। इन पहलों में विशेष रूप से युवा शोधकर्ताओं और प्रौद्योगिकी क्षेत्र के शुरुआती चरण के उद्यमियों पर ध्यान केंद्रित किया गया है। इसके तहत स्टार्टअप और प्रारंभिक करियर के शोधकर्ताओं के लिए दस्तावेजीकरण एवं आवेदन प्रक्रिया को सरल बनाने, तकनीकी मूल्यांकन की प्रक्रिया को सुगम बनाने, नियामकीय एवं अनुपालन संबंधी बाधाओं को कम करने तथा वित्तीय प्रबंधन में अधिक लचीलापन प्रदान करने जैसे कदम उठाए गए हैं। विभिन्न मंत्रालयों में अनुसंधान फेलोशिप से संबंधित गतिविधियों का संचालन भी ऑनलाइन मंचों के माध्यम से किया जा रहा है, जिससे शोधकर्ताओं को आवश्यक जानकारी आसानी से उपलब्ध हो सके। ये पहल अनुसंधान एवं नवाचार के शुरुआती चरण में डिजिटल प्रक्रियाओं को बढ़ावा देने, वित्तीय प्रबंधन में अधिक लचीलापन लाने, नियामकीय बाधाओं को कम करने तथा सहायता सुविधाओं को अधिक सुलभ बनाने की दिशा में सरकार के प्रयासों को दर्शाती हैं।",
+      "सरकार वित्तपोषण संबंधी कमियों, परिचालन संबंधी कठिनाइयों और परियोजनाओं में आने वाली बाधाओं को दूर करने के लिए भी निरंतर प्रयास कर रही है। इस दिशा में उठाए गए प्रमुख कदमों में स्टार्टअप के लिए ऋण गारंटी योजना (सीजीएसएस), स्टार्टअप इंडिया फंड ऑफ फंड्स 2.0 (एफएफएस 2.0), स्टार्टअप इंडिया सीड फंड योजना (एसआईएसएफएस), अनुसंधान, विकास एवं नवाचार (आरडीआई) योजना, विज्ञान एवं प्रौद्योगिकी विभाग (डीएसटी) की निधि सीड सपोर्ट पहल तथा जैव प्रौद्योगिकी विभाग (डीबीटी) का बायोनेस्ट कार्यक्रम शामिल हैं। इनके अलावा, स्टार्टअप की मान्यता और कारोबार की सीमा में विस्तार, सरकारी ई-मार्केटप्लेस (जीईएम) के माध्यम से सार्वजनिक खरीद एवं बाजार तक निरंतर पहुंच सुनिश्चित करना तथा कारोबार से शीघ्र बाहर निकलने की सुविधा और दिवालियापन की स्थिति में संरक्षण जैसे उपाय भी किए गए हैं।",
+      "सरकार ने विशेष रूप से विज्ञान एवं प्रौद्योगिकी विभाग (डीएसटी) तथा अन्य वैज्ञानिक वित्तपोषण एजेंसियों के माध्यम से अनुसंधान संस्थानों, उच्च शिक्षा संस्थानों, प्रौद्योगिकी व्यवसाय इनक्यूबेटरों (टीबीआई) और वित्तपोषण एजेंसियों के बीच सहयोग को सुदृढ़ करने के लिए कई पहल की हैं। विज्ञान एवं प्रौद्योगिकी आधारित स्टार्टअप को प्रयोगशाला से बाजार तक पहुंचाने के लिए एक समन्वित वित्तपोषण व्यवस्था विकसित की गई है। इसके तहत प्रौद्योगिकी तत्परता स्तर (टीआरएल) के विभिन्न चरणों के अनुरूप वित्तपोषण उपलब्ध कराने की व्यवस्था की गई है। प्रारंभिक चरण के अनुसंधान एवं विकास कार्यों के लिए अनुसंधान राष्ट्रीय अनुसंधान फाउंडेशन (एएनआरएफ) और विभिन्न वित्तपोषण एजेंसियों के सहयोग से संचालित इनक्यूबेटर नेटवर्क को एक साथ जोड़ा गया है। वहीं, एक लाख करोड़ का अनुसंधान, विकास एवं नवाचार (आरडीआई) कोष टीआरएल-4 और उससे आगे के चरण में पहुंच चुके डीप-टेक स्टार्टअप को अपने कार्यों का विस्तार करने में सहायता प्रदान करता है। इन पहलों का उद्देश्य एक एकीकृत नवाचार परिवेश विकसित करना तथा विज्ञान एवं प्रौद्योगिकी आधारित स्टार्टअप को वित्तीय, तकनीकी और संस्थागत सहायता उपलब्ध कराना है।",
+      "यह जानकारी विज्ञान एवं प्रौद्योगिकी तथा पृथ्वी विज्ञान कार्य के साथ प्रधानमंत्री कार्यालय, कार्मिक, लोक शिकायत एवं पेंशन मंत्रालय, परमाणु ऊर्जा विभाग और अंतरिक्ष विभाग के राज्य मंत्री (स्वतंत्र प्रभार) डॉ. जितेंद्र सिंह ने आज लोकसभा में एक लिखित उत्तर में दी।"
+    ],
+    "feedId": "pib-hi"
+  },
+  {
+    "id": "70811f79d6",
+    "slug": "ajivika-ke-lie-nvacharon-ko-mjbut-krna-unka-vistar-krna-aur-unhen-bd-70811f",
+    "category": "schemes",
+    "extraCategories": [],
+    "titleEn": "आजीविका के लिए नवाचारों को मजबूत करना, उनका विस्तार करना और उन्हें बढ़ावा देना",
+    "titleHi": "आजीविका के लिए नवाचारों को मजबूत करना, उनका विस्तार करना और उन्हें बढ़ावा देना",
+    "originalTitle": "आजीविका के लिए नवाचारों को मजबूत करना, उनका विस्तार करना और उन्हें बढ़ावा देना",
+    "sourceLanguage": "hi",
+    "summaryEn": "Government of India (PIB • विज्ञान एवं प्रौद्योगिकी मंत्रालय) has shared an update related to government schemes and public welfare: \"आजीविका के लिए नवाचारों को मजबूत करना, उनका विस्तार करना और उन्हें बढ़ावा देना\". Always verify full details, eligibility and instructions on the official source (pib.gov.in).",
+    "summaryHi": "विज्ञान और प्रौद्योगिकी विभाग (डीएसटी) अपने साइंस फॉर इक्विटी, एम्पावरमेंट एंड डेवलपमेंट (सीड) डिवीजन के अंतर्गत आजीविका के लिए नवाचारों को मजबूत करना, उनका विस्तार करना और उन्हें बढ़ावा देना (सुनील) कार्यक्रम चलाता है। इसका उद्देश्य प्रौद्योगिकी वितरण…",
+    "excerptHi": "विज्ञान और प्रौद्योगिकी विभाग (डीएसटी) अपने साइंस फॉर इक्विटी, एम्पावरमेंट एंड डेवलपमेंट (सीड) डिवीजन के अंतर्गत आजीविका के लिए नवाचारों को मजबूत करना, उनका विस्तार करना और उन्हें बढ़ावा देना (सुनील) कार्यक्रम चलाता है। इसका उद्देश्य प्रौद्योगिकी वितरण प्रणाली को मजबूत करना और आर्थिक रूप से कमजोर वर्गों (ईडब्ल्यूएस), विशेष रूप से छोटे और सीमांत किसानों, पारंपरिक कारीगरों, भूमिहीन मजदूरों और अन्य वंचित समुदायों के लिए विज्ञान और प्रौद्योगिकी पर आधारित आजीविका के अवसरों को बढ़ावा देना है। विभाग ने अब तक सुनील कार्यक्रम के तहत दो कॉल फॉर प्रपोजल्स (सीएफपी) जारी किए हैं, जिनका विवरण इस प्रकार है: सुनील एक प्रतिस्पर्धी अनुदान-सहायता कार्यक्रम है। इसके तहत आमंत्रित प्रस्तावों का मूल्यांकन विशेषज्ञ समिति (ईसी) द्वारा उनकी योग्यता के आधार पर किया गया था। सुनील कार्यक्रम के अंतर्गत दो सीएफपी के लिए राज्य-वार प्राप्त, स्वीकृत (अनुशंसित/मंजूर) और अस्वीकृत (अनुशंसा न किए गए) प्रस्तावों की संख्या…",
+    "organization": "PIB • विज्ञान एवं प्रौद्योगिकी मंत्रालय",
+    "sourceName": "PIB (हिन्दी, Official)",
+    "sourceUrl": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2357166&lang=2&reg=48",
+    "publishedAt": "2026-12-30",
+    "importantInfo": [
+      {
+        "labelEn": "Ministry / Department",
+        "labelHi": "मंत्रालय / विभाग",
+        "value": "विज्ञान एवं प्रौद्योगिकी मंत्रालय"
+      },
+      {
+        "labelEn": "Press Release ID",
+        "labelHi": "प्रेस विज्ञप्ति आईडी",
+        "value": "PRID 2357166"
+      }
+    ],
+    "isPdf": false,
+    "fetchedAt": "2026-12-30T12:12:56.262Z",
+    "categoryLabel": "Scheme",
+    "officialBodyHi": [
+      "विज्ञान और प्रौद्योगिकी विभाग (डीएसटी) अपने साइंस फॉर इक्विटी, एम्पावरमेंट एंड डेवलपमेंट (सीड) डिवीजन के अंतर्गत आजीविका के लिए नवाचारों को मजबूत करना, उनका विस्तार करना और उन्हें बढ़ावा देना (सुनील) कार्यक्रम चलाता है। इसका उद्देश्य प्रौद्योगिकी वितरण प्रणाली को मजबूत करना और आर्थिक रूप से कमजोर वर्गों (ईडब्ल्यूएस), विशेष रूप से छोटे और सीमांत किसानों, पारंपरिक कारीगरों, भूमिहीन मजदूरों और अन्य वंचित समुदायों के लिए विज्ञान और प्रौद्योगिकी पर आधारित आजीविका के अवसरों को बढ़ावा देना है। विभाग ने अब तक सुनील कार्यक्रम के तहत दो कॉल फॉर प्रपोजल्स (सीएफपी) जारी किए हैं, जिनका विवरण इस प्रकार है:",
+      "सुनील एक प्रतिस्पर्धी अनुदान-सहायता कार्यक्रम है। इसके तहत आमंत्रित प्रस्तावों का मूल्यांकन विशेषज्ञ समिति (ईसी) द्वारा उनकी योग्यता के आधार पर किया गया था।",
+      "सुनील कार्यक्रम के अंतर्गत दो सीएफपी के लिए राज्य-वार प्राप्त, स्वीकृत (अनुशंसित/मंजूर) और अस्वीकृत (अनुशंसा न किए गए) प्रस्तावों की संख्या, जिसमें आंध्र प्रदेश के लिए जिला-वार विवरण भी शामिल है, परिशिष्ट-I में दी गई है।",
+      "प्रस्तावों के अस्वीकृत होने के कारणों में शामिल हैं: पात्रता मानदंडों को पूरा न करना, अधूरा प्रोफॉर्मा और दस्तावेज, एनजीओ/ज्ञान संस्थान (केआई) के लिए लागू पात्रता मानदंडों (सहयोग संबंधी आवश्यकताओं सहित) का पालन न करना, वैज्ञानिक और तकनीकी योग्यता की कमी, कार्यान्वयन टीम की क्षमता में कमी, जमीनी स्तर पर कार्यान्वयन की अपर्याप्त रणनीति, और मापने योग्य सामाजिक-आर्थिक प्रभाव का अभाव।",
+      "पिछले पांच वर्षों के दौरान, डीएसटी ने सुनील कार्यक्रम के तहत प्रोजेक्ट लागू करने वाले साझेदारों के रूप में 10 नॉलेज इंस्टीट्यूशंस (केआई) और 10 गैर-सरकारी संगठनों (एनजीओ) को सहयोग दिया है। इन प्रोजेक्ट्स को लागू करने के लिए अब तक कुल 1438.01149 लाख रुपये की राशि जारी की गई है। प्रोजेक्ट लागू करने वाली एजेंसियों और जारी की गई धनराशि का राज्य-वार विवरण परिशिष्ट-II में दिया गया है।",
+      "सुनील कार्यक्रम के तहत समर्थित प्रोजेक्ट्स की निगरानी नियमित वार्षिक प्रदर्शन समीक्षा बैठकों के माध्यम से की जाती है। इसके अलावा, एक्सपर्ट कमिटी और लोकल प्रोजेक्ट एडवाइजरी कमिटी के सदस्यों द्वारा समय-समय पर समीक्षा की जाती है, ताकि प्रोजेक्ट्स के क्रियान्वयन की प्रगति और उनके परिणामों का आकलन किया जा सके। सुनील कार्यक्रम के तहत समर्थित प्रोजेक्ट्स के प्रदर्शन का मूल्यांकन करने के लिए 22-23 अगस्त 2024 और 16-17 फरवरी 2026 को एक्सपर्ट कमिटी (ईसी) की बैठकें आयोजित की गईं। इन बैठकों में 8 प्रोजेक्ट्स की समीक्षा की गई, ताकि विज्ञान, प्रौद्योगिकी और नवाचार (एसटीआई) से जुड़े कार्यों के आउटपुट और परिणामों का आकलन किया जा सके। इन समीक्षाओं से पता चला है कि इससे आजीविका के बेहतर अवसर पैदा हुए हैं। साथ ही, शारीरिक मेहनत को कम करने के लिए सुविधाजनक तकनीकों को अपनाया गया है, उत्पादकता में सुधार हुआ है, और आर्थिक रूप से कमजोर वर्गों के समुदायों में क्षमता निर्माण हुआ है। इसके अलावा, एग्री-टेक, पोल्ट्री, बांस-आधारित गतिविधियों और जल-कुशल कृषि जैसे क्षेत्रों में किए गए कार्यों के माध्यम से आय के स्रोतों में विविधता आई है।",
+      "यह जानकारी विज्ञान और प्रौद्योगिकी मंत्रालय तथा पृथ्वी विज्ञान मंत्रालय में राज्य मंत्री (स्वतंत्र प्रभार), प्रधानमंत्री कार्यालय (पीएमओ), कार्मिक, लोक शिकायत और पेंशन मंत्रालय, परमाणु ऊर्जा विभाग और अंतरिक्ष विभाग में राज्य मंत्री डॉ. जितेंद्र सिंह ने आज लोकसभा में एक लिखित उत्तर के ज़रिए दी।",
+      "गोरखपुर एनवायर्नमेंटल एक्शन ग्रुप, गोरखपुर और बनारस हिंदू यूनिवर्सिटी, वाराणसी",
+      "सोसाइटी फॉर डेवलपमेंट अल्टरनेटिव्स, नई दिल्ली और इंडियन इंस्टीट्यूट ऑफ एजुकेशन, पुणे",
+      "पीपल्स साइंस इंस्टीट्यूट, देहरादून और आईसीएआर-केवीके, धनौरी, हरिद्वार"
+    ],
+    "feedId": "pib-hi"
+  },
+  {
+    "id": "22753d4033",
+    "slug": "vikendrit-anaj-bhndarn-yojna-22753d",
+    "category": "schemes",
+    "extraCategories": [],
+    "titleEn": "विकेंद्रित अनाज भंडारण योजना",
+    "titleHi": "विकेंद्रित अनाज भंडारण योजना",
+    "originalTitle": "विकेंद्रित अनाज भंडारण योजना",
+    "sourceLanguage": "hi",
+    "summaryEn": "Government of India (PIB • सहकारिता मंत्रालय) has shared an update related to government schemes and public welfare: \"विकेंद्रित अनाज भंडारण योजना\". Always verify full details, eligibility and instructions on the official source (pib.gov.in).",
+    "summaryHi": "विकेंद्रीकृत अन्न भंडारण योजना एक मांग-आधारित पहल है, जिसके अंतर्गत सहकारिता क्षेत्र में आवश्यकतानुसार खाद्यान्न भंडारण क्षमता का सृजन किया जाता है। योजना के अंतर्गत कुल 1,290 पैक्स/सहकारी समितियों की पहचान की गई है, जिनकी कुल भंडारण क्षमता 20.51 लाख मीट्रिक…",
+    "excerptHi": "विकेंद्रीकृत अन्न भंडारण योजना एक मांग-आधारित पहल है, जिसके अंतर्गत सहकारिता क्षेत्र में आवश्यकतानुसार खाद्यान्न भंडारण क्षमता का सृजन किया जाता है। योजना के अंतर्गत कुल 1,290 पैक्स/सहकारी समितियों की पहचान की गई है, जिनकी कुल भंडारण क्षमता 20.51 लाख मीट्रिक टन (LMT) है। इनमें से 722 पैक्स/सहकारी समितियों में निर्माण कार्य प्रारंभ हो चुका है, जिनकी भंडारण क्षमता 4.21 एलएमटी है, जिनमें से 434 पैक्स में निर्माण कार्य पूर्ण होने से 2.21 एलएमटी की भंडारण क्षमता का सृजन हुआ है। इसके अतिरिक्त, राज्य खाद्य एवं नागरिक आपूर्ति विभाग, भारतीय खाद्य निगम (FCI), भारतीय राष्ट्रीय कृषि सहकारी विपणन संघ लिमिटेड (NAFED), भारतीय राष्ट्रीय सहकारी उपभोक्ता संघ लिमिटेड (NCCF) तथा राज्य भंडारण निगमों (SWCs) द्वारा 779 पैक्स/सहकारी समितियों के गोदामों को किराए पर लेने का आश्वासन दिया गया है, जिनकी कुल भंडारण क्षमता 16.10 एलएमटी है I चूंकि योजना मांग-आधारित है तथा राज्यों/संघ राज्य क्षेत्रों से प्राप्त…",
+    "organization": "PIB • सहकारिता मंत्रालय",
+    "sourceName": "PIB (हिन्दी, Official)",
+    "sourceUrl": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2357161&lang=2&reg=48",
+    "publishedAt": "2026-12-30",
+    "importantInfo": [
+      {
+        "labelEn": "Ministry / Department",
+        "labelHi": "मंत्रालय / विभाग",
+        "value": "सहकारिता मंत्रालय"
+      },
+      {
+        "labelEn": "Press Release ID",
+        "labelHi": "प्रेस विज्ञप्ति आईडी",
+        "value": "PRID 2357161"
+      }
+    ],
+    "isPdf": false,
+    "fetchedAt": "2026-12-30T12:12:56.262Z",
+    "categoryLabel": "Scheme",
+    "officialBodyHi": [
+      "विकेंद्रीकृत अन्न भंडारण योजना एक मांग-आधारित पहल है, जिसके अंतर्गत सहकारिता क्षेत्र में आवश्यकतानुसार खाद्यान्न भंडारण क्षमता का सृजन किया जाता है। योजना के अंतर्गत कुल 1,290 पैक्स/सहकारी समितियों की पहचान की गई है, जिनकी कुल भंडारण क्षमता 20.51 लाख मीट्रिक टन (LMT) है। इनमें से 722 पैक्स/सहकारी समितियों में निर्माण कार्य प्रारंभ हो चुका है, जिनकी भंडारण क्षमता 4.21 एलएमटी है, जिनमें से 434 पैक्स में निर्माण कार्य पूर्ण होने से 2.21 एलएमटी की भंडारण क्षमता का सृजन हुआ है।",
+      "इसके अतिरिक्त, राज्य खाद्य एवं नागरिक आपूर्ति विभाग, भारतीय खाद्य निगम (FCI), भारतीय राष्ट्रीय कृषि सहकारी विपणन संघ लिमिटेड (NAFED), भारतीय राष्ट्रीय सहकारी उपभोक्ता संघ लिमिटेड (NCCF) तथा राज्य भंडारण निगमों (SWCs) द्वारा 779 पैक्स/सहकारी समितियों के गोदामों को किराए पर लेने का आश्वासन दिया गया है, जिनकी कुल भंडारण क्षमता 16.10 एलएमटी है I",
+      "चूंकि योजना मांग-आधारित है तथा राज्यों/संघ राज्य क्षेत्रों से प्राप्त प्रस्तावों के आधार पर इसका कार्यान्वयन चरणबद्ध तरीके से किया जाता है, अतः केन्द्रीय स्तर पर कोई लक्ष्य निर्धारित नहीं किया गया है। तथापि, कृषि एवं किसान कल्याण विभाग की कृषि विपणन अवसंरचना (AMI) योजना के दिशा-निर्देशों के अनुसार, पैक्स/सहकारी समितियों द्वारा गोदामों का निर्माण 18 माह के भीतर पूर्ण कर अंतिम अनुदान (सब्सिडी) के दावे हेतु पूर्णता संबंधी अभिलेख प्रस्तुत किए जाना अपेक्षित है । तथापि, यदि विलंब के कारण पूर्णतः न्यायोचित पाए जाते हैं, तो निर्माण अवधि में 6 माह का अतिरिक्त विस्तार प्रदान किया जा सकता है।",
+      "यह जानकारी केन्द्रीय गृह एवं सहकारिता मंत्री श्री अमित शाह ने राज्य सभा में एक प्रश्न के लिखित उत्तर में दी।"
+    ],
+    "feedId": "pib-hi"
+  },
+  {
+    "id": "19502e5ef7",
+    "slug": "snsd-prshn-mishn-mausm-19502e",
+    "category": "schemes",
+    "extraCategories": [],
+    "titleEn": "संसद प्रश्न: मिशन मौसम",
+    "titleHi": "संसद प्रश्न: मिशन मौसम",
+    "originalTitle": "संसद प्रश्न: मिशन मौसम",
+    "sourceLanguage": "hi",
+    "summaryEn": "Government of India (PIB • पृथ्‍वी विज्ञान मंत्रालय) has shared an update related to government schemes and public welfare: \"संसद प्रश्न: मिशन मौसम\". Always verify full details, eligibility and instructions on the official source (pib.gov.in).",
+    "summaryHi": "मिशन मौसम का शुभारंभ जनवरी 2025 में माननीय प्रधानमंत्री द्वारा भारत को एक “मौसम के लिए तैयार और जलवायु के प्रति स्मार्ट” राष्ट्र बनाने के उद्देश्य से किया गया था। इसके उद्देश्यों में उन्नत रडार, पवन प्रोफाइलर, उपग्रहों और अन्य प्रणालियों के माध्यम से मौसम एवं…",
+    "excerptHi": "मिशन मौसम का शुभारंभ जनवरी 2025 में माननीय प्रधानमंत्री द्वारा भारत को एक “मौसम के लिए तैयार और जलवायु के प्रति स्मार्ट” राष्ट्र बनाने के उद्देश्य से किया गया था। इसके उद्देश्यों में उन्नत रडार, पवन प्रोफाइलर, उपग्रहों और अन्य प्रणालियों के माध्यम से मौसम एवं जलवायु संबंधी प्रेक्षणों को सुदृढ़ करना; उच्च निष्पादन क्षमता वाली कंप्यूटिंग को बढ़ावा देना; उन्नत पृथ्वी प्रणाली मॉडल और एआई/एमएल के माध्यम से समझ एवं पूर्वानुमान क्षमता में सुधार करना; निर्णय समर्थन प्रणाली और अंतिम छोर तक सूचना प्रसार को सुदृढ़ करना तथा क्षमता निर्माण और अनुसंधान सहयोग को बढ़ावा देना शामिल है। इस मिशन के अंतर्गत वर्ष 2026 के दौरान सात (07) डॉप्लर मौसम रडार (डीब्ल्यूआर) चालू किए गए हैं और 287 स्वचालित कृषि मौसम केंद्र स्थापित किए गए हैं, जिनमें से 131 चालू किए जा चुके हैं। वैश्विक जलवायु प्रेक्षण प्रणाली (जीसीओएस) के ऊपरी वायुमंडल नेटवर्क के स्टेशनों की संख्या 6 से बढ़कर 12 हो गई है, बाढ़ मौसम विज्ञान कार्यालयों…",
+    "organization": "PIB • पृथ्‍वी विज्ञान मंत्रालय",
+    "sourceName": "PIB (हिन्दी, Official)",
+    "sourceUrl": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2357100&lang=2&reg=48",
+    "publishedAt": "2026-12-30",
+    "importantInfo": [
+      {
+        "labelEn": "Ministry / Department",
+        "labelHi": "मंत्रालय / विभाग",
+        "value": "पृथ्‍वी विज्ञान मंत्रालय"
+      },
+      {
+        "labelEn": "Press Release ID",
+        "labelHi": "प्रेस विज्ञप्ति आईडी",
+        "value": "PRID 2357100"
+      }
+    ],
+    "isPdf": false,
+    "fetchedAt": "2026-12-30T12:12:56.263Z",
+    "categoryLabel": "Scheme",
+    "officialBodyHi": [
+      "मिशन मौसम का शुभारंभ जनवरी 2025 में माननीय प्रधानमंत्री द्वारा भारत को एक “मौसम के लिए तैयार और जलवायु के प्रति स्मार्ट” राष्ट्र बनाने के उद्देश्य से किया गया था। इसके उद्देश्यों में उन्नत रडार, पवन प्रोफाइलर, उपग्रहों और अन्य प्रणालियों के माध्यम से मौसम एवं जलवायु संबंधी प्रेक्षणों को सुदृढ़ करना; उच्च निष्पादन क्षमता वाली कंप्यूटिंग को बढ़ावा देना; उन्नत पृथ्वी प्रणाली मॉडल और एआई/एमएल के माध्यम से समझ एवं पूर्वानुमान क्षमता में सुधार करना; निर्णय समर्थन प्रणाली और अंतिम छोर तक सूचना प्रसार को सुदृढ़ करना तथा क्षमता निर्माण और अनुसंधान सहयोग को बढ़ावा देना शामिल है।",
+      "इस मिशन के अंतर्गत वर्ष 2026 के दौरान सात (07) डॉप्लर मौसम रडार (डीब्ल्यूआर) चालू किए गए हैं और 287 स्वचालित कृषि मौसम केंद्र स्थापित किए गए हैं, जिनमें से 131 चालू किए जा चुके हैं। वैश्विक जलवायु प्रेक्षण प्रणाली (जीसीओएस) के ऊपरी वायुमंडल नेटवर्क के स्टेशनों की संख्या 6 से बढ़कर 12 हो गई है, बाढ़ मौसम विज्ञान कार्यालयों की संख्या 16 से बढ़कर 25 हो गई है तथा ब्लॉक और जिला स्तर पर वर्षा की निगरानी के लिए वर्षामापी केंद्रों की संख्या वर्ष 2025 में 6,724 से बढ़कर वर्ष 2026 में 10,100 हो गई है। 16 हवाई अड्डों पर स्वचालित मौसम प्रेक्षण प्रणालियां चालू की गई हैं। बहु-आपदा पूर्व चेतावनी निर्णय समर्थन प्रणाली, वेबजीआईएस-आधारित चक्रवात चेतावनी एवं समुद्री मौसम सेवाओं के लिए निर्णय समर्थन प्रणाली तथा कृषि-मौसम विज्ञान सेवाओं के लिए केएएलपी (स्थान-विशिष्ट मौसम पूर्वानुमान पर आधारित कृषि परामर्श) और मौसम संकल्प (व्यवस्थित कृषि-मौसम विज्ञान विश्लेषण, ज्ञान एवं परामर्श सक्षम करने वाला मंच) प्लेटफॉर्म भी विकसित किए गए हैं।",
+      "वर्तमान में देश में 54 डॉप्लर मौसम रडार (डीब्ल्यूआर) कार्यरत हैं। इनके राज्य/केंद्र शासित प्रदेश-वार स्थान और विशिष्ट विवरण अनुलग्नक-I में दिए गए हैं। गुजरात में भुज स्थित एस-बैंड डीब्ल्यूआर अपनी 500 किमी तक की परास के भीतर सौराष्ट्र-कच्छ तट को कवर करता है। मुंबई में स्थित 2 डीब्ल्यूआर (मुंबई में एस-बैंड और वेरावली में सी-बैंड) भी सौराष्ट्र और दक्षिण गुजरात के तटवर्ती क्षेत्रों के कुछ हिस्सों को कवर करते हैं।",
+      "वर्ष 2016-2020 की तुलना में वर्ष 2021-2025 के दौरान चक्रवात पूर्वानुमान की सटीकता में सुधार हुआ है। 24, 48 और 72 घंटे की अग्रिम अवधियों के लिए औसत तट पर पहुंचने के स्थान संबंधी पूर्वानुमान की त्रुटि क्रमशः 31.9 किमी, 61.5 किमी और 91.9 किमी से घटकर 19.0 किमी, 34.4 किमी और 77.3 किमी रह गई। औसत मार्ग पूर्वानुमान त्रुटि 24 घंटे के लिए 77 किमी से घटकर 73 किमी और 48 घंटे के लिए 117 किमी से घटकर 116 किमी रह गई। वहीं, 96-120 घंटे के लिए मार्ग पूर्वानुमान की सटीकता में 20-25% का सुधार हुआ। 24, 48 और 72 घंटे के लिए औसत तीव्रता पूर्वानुमान त्रुटि क्रमशः 7.9, 11.4 और 14.1 नॉट से घटकर 5.3, 7.5 और 9.1 नॉट रह गई।",
+      "मछुआरों के लिए चेतावनियां नैवटेक्स, वैश्विक समुद्री संकट एवं सुरक्षा प्रणाली, दूरदर्शन, रेडियो, मत्स्य विभाग, ई-मेल, वेबसाइटों, प्रिंट एवं इलेक्ट्रॉनिक मीडिया तथा व्हाट्सऐप सहित सोशल मीडिया प्लेटफॉर्म के माध्यम से प्रसारित की जाती हैं। इसके अतिरिक्त, भारतीय राष्ट्रीय महासागर सूचना सेवा केंद्र (आईएनसीओआईएस) एसएमएस, समुद्र मोबाइल एप्लिकेशन और अन्य माध्यमों से गुजराती सहित 9 भारतीय क्षेत्रीय भाषाओं में संभावित मत्स्य क्षेत्र संबंधी परामर्श, समुद्री स्थिति पूर्वानुमान और समुद्री खतरों से संबंधित अलर्ट उपलब्ध कराता है। गुजरात में आईएनसीओआईएस की सेवाओं के लगभग 25,000 पंजीकृत उपयोगकर्ता हैं।",
+      "यह जानकारी विज्ञान एवं प्रौद्योगिकी तथा पृथ्वी विज्ञान मंत्रालय के स्वतंत्र प्रभार वाले राज्य मंत्री और प्रधानमंत्री कार्यालय, कार्मिक, लोक शिकायत एवं पेंशन, परमाणु ऊर्जा विभाग तथा अंतरिक्ष विभाग के राज्य मंत्री डॉ. जितेंद्र सिंह ने आज लोकसभा में एक लिखित उत्तर में दी।",
+      "कार्यरत डॉप्लर मौसम रडार (डीब्ल्यूआर) की स्थान एवं विशिष्टताओं सहित सूची"
+    ],
+    "feedId": "pib-hi"
   }
 ]
