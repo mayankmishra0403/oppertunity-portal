@@ -377,8 +377,27 @@ node scripts/mcp/adsense-mcp.mjs cli adsense_get_site '{"domain":"oppertunity.xy
 node scripts/mcp/play-console-mcp.mjs cli play_get_review_status '{"packageName":"xyz.oppertunity.app"}'
 node scripts/mcp/play-console-mcp.mjs cli play_check_twa_links '{}'
 
-node --test scripts/mcp/google-product-mcp.test.mjs scripts/mcp/gsc-mcp.test.mjs scripts/mcp/gsc-daily-push.test.mjs
+node --test scripts/mcp/google-product-mcp.test.mjs scripts/mcp/play-open-testing-autopublish.test.mjs scripts/mcp/gsc-mcp.test.mjs scripts/mcp/gsc-daily-push.test.mjs
 ```
+
+### Open testing auto-publisher (waits for current review — never cancels it)
+
+The Play MCP server above stays strictly read-only. Separately, `scripts/mcp/play-open-testing-autopublish.mjs` is an explicit one-purpose publisher for promoting the already-uploaded `versionCode 1` AAB to Open testing (`beta`), scheduled via macOS LaunchAgent `xyz.oppertunity.play-open-testing-autopublish` (`StartInterval` = 1800s, every 30 min):
+
+- **Never cancels an active review:** Play API `edits.commit` *defaults* to `changesInReviewBehavior=CANCEL_IN_REVIEW_AND_SUBMIT` (which silently cancels in-review changes). This script hard-codes `ERROR_IF_IN_REVIEW` (guarded by unit test). While Google returns `CHANGES_ALREADY_IN_REVIEW`, it deletes its temporary draft edit (`edits.delete`) and exits 0 to retry on the next interval.
+- **Runs once review clears:** promotes `versionCode 1` to `beta` with `status: "completed"` and localized release notes (matching store listing languages), runs `edits.validate` first, commits with `changesNotSentForReview=false`, saves `0600` state to `~/.config/google-mcp/open-testing-autopublish-state.json`, and disables its own LaunchAgent (`launchctl disable`) so it never runs again. If `beta` already contains `versionCode 1` on the live track, it makes zero edits and just disables itself. Auto-expires after 72h.
+- **TWA App Links:** `public/.well-known/assetlinks.json` lists both the upload key (`AF:2C:...`) and Play App Signing (`27:AC:...`) SHA-256 fingerprints so Play Store installs verify fullscreen TWA without a browser URL bar.
+
+```bash
+# Check state + whether LaunchAgent is disabled (no API writes)
+node scripts/mcp/play-open-testing-autopublish.mjs --status
+# Validate-only dry run (never commits, always deletes draft edit)
+node scripts/mcp/play-open-testing-autopublish.mjs --dry-run
+# Stop auto-publisher manually at any time
+launchctl disable gui/$(id -u)/xyz.oppertunity.play-open-testing-autopublish
+```
+
+Logs: `~/.config/google-mcp/logs/play-open-testing-autopublish.{out,err}.log` (runs while Mac is powered on; missed intervals run after wake).
 
 **Play review reality:** Organization accounts skip the 12-testers/14-day closed testing requirement but **not** app review. Google can take up to ~7 days (occasionally longer) for first releases — cancelling review and resubmitting resets your queue position. Neither API checks nor MCPs can force approval or guarantee timing.
 
