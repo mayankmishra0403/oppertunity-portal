@@ -1,14 +1,14 @@
 {
-  "lastRunAt": "2026-12-30T08:32:50.412Z",
-  "durationMs": 77380,
-  "totalItems": 239,
+  "lastRunAt": "2026-12-30T08:56:11.419Z",
+  "durationMs": 14888,
+  "totalItems": 299,
   "categoryCounts": {
-    "jobs": 45,
-    "results": 26,
-    "admit-cards": 7,
-    "exams": 31,
-    "schemes": 26,
-    "notifications": 104
+    "jobs": 59,
+    "results": 28,
+    "admit-cards": 10,
+    "exams": 42,
+    "schemes": 28,
+    "notifications": 132
   },
   "sources": [
     {
@@ -20,8 +20,8 @@
       "official": true,
       "status": "ok",
       "itemsCount": 9,
-      "durationMs": 3080,
-      "fetchedAt": "2026-12-30T08:32:50.207Z",
+      "durationMs": 870,
+      "fetchedAt": "2026-12-30T08:56:05.538Z",
       "error": null
     },
     {
@@ -33,8 +33,8 @@
       "official": true,
       "status": "ok",
       "itemsCount": 10,
-      "durationMs": 3306,
-      "fetchedAt": "2026-12-30T08:32:50.207Z",
+      "durationMs": 1032,
+      "fetchedAt": "2026-12-30T08:56:05.538Z",
       "error": null
     },
     {
@@ -46,8 +46,8 @@
       "official": true,
       "status": "ok",
       "itemsCount": 40,
-      "durationMs": 2601,
-      "fetchedAt": "2026-12-30T08:32:50.207Z",
+      "durationMs": 729,
+      "fetchedAt": "2026-12-30T08:56:05.538Z",
       "error": null
     },
     {
@@ -59,8 +59,8 @@
       "official": true,
       "status": "ok",
       "itemsCount": 18,
-      "durationMs": 2437,
-      "fetchedAt": "2026-12-30T08:32:50.207Z",
+      "durationMs": 2660,
+      "fetchedAt": "2026-12-30T08:56:05.538Z",
       "error": null
     },
     {
@@ -70,10 +70,10 @@
       "domain": "sbi.co.in",
       "categoryHint": "Bank Jobs",
       "official": true,
-      "status": "empty",
-      "itemsCount": 0,
-      "durationMs": 6612,
-      "fetchedAt": "2026-12-30T08:32:50.207Z",
+      "status": "ok",
+      "itemsCount": 25,
+      "durationMs": 1015,
+      "fetchedAt": "2026-12-30T08:56:05.538Z",
       "error": null
     },
     {
@@ -83,10 +83,10 @@
       "domain": "sbi.co.in",
       "categoryHint": "Bank Results",
       "official": true,
-      "status": "empty",
-      "itemsCount": 0,
-      "durationMs": 9037,
-      "fetchedAt": "2026-12-30T08:32:50.207Z",
+      "status": "ok",
+      "itemsCount": 20,
+      "durationMs": 2917,
+      "fetchedAt": "2026-12-30T08:56:05.538Z",
       "error": null
     },
     {
@@ -98,8 +98,8 @@
       "official": true,
       "status": "ok",
       "itemsCount": 15,
-      "durationMs": 13186,
-      "fetchedAt": "2026-12-30T08:32:50.207Z",
+      "durationMs": 6643,
+      "fetchedAt": "2026-12-30T08:56:05.538Z",
       "error": null
     },
     {
@@ -111,8 +111,8 @@
       "official": true,
       "status": "ok",
       "itemsCount": 15,
-      "durationMs": 12216,
-      "fetchedAt": "2026-12-30T08:32:50.207Z",
+      "durationMs": 8961,
+      "fetchedAt": "2026-12-30T08:56:05.538Z",
       "error": null
     },
     {
@@ -122,11 +122,11 @@
       "domain": "information.up.gov.in",
       "categoryHint": "UP Schemes, Bharti & Official Press Releases (Hindi PDF)",
       "official": true,
-      "status": "error",
-      "itemsCount": 0,
-      "durationMs": 77157,
-      "fetchedAt": "2026-12-30T08:32:50.207Z",
-      "error": "Command failed: curl -sL --max-time 25 -A Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36 -H Accept-Language: en-IN,en;q=0.9,hi;q=0.8 https://information.up.gov.in/cm_press_release_details.aspx"
+      "status": "ok",
+      "itemsCount": 25,
+      "durationMs": 844,
+      "fetchedAt": "2026-12-30T08:56:05.538Z",
+      "error": null
     },
     {
       "id": "up-other-press",
@@ -135,11 +135,50 @@
       "domain": "information.up.gov.in",
       "categoryHint": "UP Govt Department Press Releases (Hindi PDF)",
       "official": true,
-      "status": "error",
-      "itemsCount": 0,
-      "durationMs": 52147,
-      "fetchedAt": "2026-12-30T08:32:50.207Z",
-      "error": "Command failed: curl -sL --max-time 25 -A Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36 -H Accept-Language: en-IN,en;q=0.9,hi;q=0.8 https://information.up.gov.in/other_press_release_details.aspx"
+      "status": "ok",
+      "itemsCount": 25,
+      "durationMs": 477,
+      "fetchedAt": "2026-12-30T08:56:05.538Z",
+      "error": null
+    },
+    {
+      "id": "upessc-teaching",
+      "name": "UPESSC — UP TGT/PGT/UPTET Official API",
+      "url": "https://upessc.up.gov.in/Home/Advertisment",
+      "domain": "upessc.up.gov.in",
+      "categoryHint": "UP TGT/PGT Teaching Jobs, Admit Cards & Results",
+      "official": true,
+      "status": "ok",
+      "itemsCount": 42,
+      "durationMs": 1336,
+      "fetchedAt": "2026-12-30T08:56:05.539Z",
+      "error": null
+    },
+    {
+      "id": "ctet-official",
+      "name": "CTET — CBSE Official Notices & Admit Cards",
+      "url": "https://ctet.nic.in/",
+      "domain": "ctet.nic.in",
+      "categoryHint": "CTET Exam, Admit Cards & Teacher Eligibility",
+      "official": true,
+      "status": "ok",
+      "itemsCount": 12,
+      "durationMs": 737,
+      "fetchedAt": "2026-12-30T08:56:05.539Z",
+      "error": null
+    },
+    {
+      "id": "dsssb-teaching",
+      "name": "DSSSB — Official Teaching Vacancies",
+      "url": "https://dsssb.delhi.gov.in/dsssb-vacancies",
+      "domain": "dsssb.delhi.gov.in",
+      "categoryHint": "Delhi Teaching Jobs (TGT/PGT/Assistant Teacher)",
+      "official": true,
+      "status": "ok",
+      "itemsCount": 3,
+      "durationMs": 2055,
+      "fetchedAt": "2026-12-30T08:56:05.539Z",
+      "error": null
     },
     {
       "id": "noa-national",
@@ -150,8 +189,8 @@
       "official": true,
       "status": "ok",
       "itemsCount": 10,
-      "durationMs": 9046,
-      "fetchedAt": "2026-12-30T08:32:50.207Z",
+      "durationMs": 445,
+      "fetchedAt": "2026-12-30T08:56:05.539Z",
       "error": null
     },
     {
@@ -163,8 +202,8 @@
       "official": true,
       "status": "ok",
       "itemsCount": 10,
-      "durationMs": 3620,
-      "fetchedAt": "2026-12-30T08:32:50.207Z",
+      "durationMs": 488,
+      "fetchedAt": "2026-12-30T08:56:05.539Z",
       "error": null
     },
     {
@@ -177,7 +216,7 @@
       "status": "ok",
       "itemsCount": 10,
       "durationMs": 0,
-      "fetchedAt": "2026-12-30T08:32:50.412Z",
+      "fetchedAt": "2026-12-30T08:56:11.419Z",
       "error": null
     }
   ]

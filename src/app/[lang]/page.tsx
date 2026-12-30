@@ -404,7 +404,7 @@ export default async function HomePage({ params }: { params: Promise<{ lang: str
     {
       titleHi: "भर्ती और परीक्षा की सरकारी वेबसाइटें",
       titleEn: "Recruitment & exam portals",
-      domains: ["ssc.gov.in", "upsc.gov.in", "nta.ac.in", "www.ibps.in", "www.rrbapply.gov.in", "www.sbi.co.in", "www.ncs.gov.in"],
+      domains: ["ssc.gov.in", "upsc.gov.in", "nta.ac.in", "upessc.up.gov.in", "ctet.nic.in", "www.ibps.in", "www.rrbapply.gov.in", "www.sbi.co.in", "www.ncs.gov.in"],
     },
     {
       titleHi: "योजना, छात्रवृत्ति और स्वास्थ्य पोर्टल",

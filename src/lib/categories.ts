@@ -110,9 +110,9 @@ export const CATEGORIES: CategoryDef[] = [
     shortEn: "Notifications",
     shortHi: "सूचनाएं",
     descEn:
-      "Official press releases and public announcements from the Press Information Bureau and Government of India ministries.",
+      "Official public notices from UPESSC (UP TGT/PGT/UPTET), CTET, PIB and government departments — linked to the original notice.",
     descHi:
-      "प्रेस सूचना ब्यूरो (PIB) और भारत सरकार के मंत्रालयों की आधिकारिक प्रेस विज्ञप्तियां व घोषणाएं।",
+      "UPESSC (UP TGT/PGT/UPTET), CTET, प्रेस सूचना ब्यूरो (PIB) और सरकारी विभागों की आधिकारिक सूचनाएं — मूल स्रोत लिंक के साथ।",
     badgeClass: "bg-rose-50 text-rose-700 ring-rose-200",
     accentBg: "from-rose-600 to-pink-600",
     iconBg: "bg-rose-600",

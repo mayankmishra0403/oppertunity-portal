@@ -1339,6 +1339,24 @@ export const OFFICIAL_PORTAL_LINKS = [
     domain: "upsc.gov.in",
   },
   {
+    name: "UPESSC (UP TGT/PGT & UPTET Board)",
+    nameHi: "UPESSC — यूपी शिक्षा सेवा चयन आयोग (TGT/PGT/UPTET)",
+    url: "https://upessc.up.gov.in/",
+    domain: "upessc.up.gov.in",
+  },
+  {
+    name: "CTET (CBSE Teacher Eligibility Test)",
+    nameHi: "CTET — केंद्रीय शिक्षक पात्रता परीक्षा (CBSE)",
+    url: "https://ctet.nic.in/",
+    domain: "ctet.nic.in",
+  },
+  {
+    name: "DSSSB (Delhi Teaching & Subordinate Vacancies)",
+    nameHi: "DSSSB — दिल्ली शिक्षक व उप-सेवा भर्ती बोर्ड",
+    url: "https://dsssb.delhi.gov.in/dsssb-vacancies",
+    domain: "dsssb.delhi.gov.in",
+  },
+  {
     name: "NTA (National Testing Agency)",
     nameHi: "NTA (राष्ट्रीय परीक्षण एजेंसी)",
     url: "https://nta.ac.in/",

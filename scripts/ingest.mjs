@@ -1063,7 +1063,7 @@ async function connectorNOA(feedUrl) {
 
 // ---------- PDF Facts Extraction (unpdf — verbatim clean lines, never invented) ----------
 
-const PDF_ALLOWED_HOSTS = /(^|\.)(nta\.ac\.in|cdnbbsr\.s3waas\.gov\.in|s3waas\.gov\.in|sbi\.co\.in|sbi\.bank\.in|upsc\.gov\.in|ibps\.in)$/i;
+const PDF_ALLOWED_HOSTS = /(^|\.)(nta\.ac\.in|cdnbbsr\.s3waas\.gov\.in|s3waas\.gov\.in|sbi\.co\.in|sbi\.bank\.in|upsc\.gov\.in|ibps\.in|upessc\.up\.gov\.in|dsssb\.delhi\.gov\.in)$/i;
 
 function pdfUrlForItem(item) {
   for (const u of [item.noticeUrl, item.sourceUrl]) {
@@ -1376,6 +1376,308 @@ async function fetchPIBVideos() {
 
 // ---------- Orchestration ----------
 
+
+// ---------- Teaching-line official connectors (UP TGT/PGT/UPTET via UPESSC, DSSSB teaching) ----------
+
+function parseLooseJsonPayload(raw) {
+  let data = raw;
+  for (let i = 0; i < 3 && typeof data === "string"; i++) {
+    try {
+      data = JSON.parse(data);
+    } catch {
+      break;
+    }
+  }
+  return Array.isArray(data) ? data : [];
+}
+
+async function postFormJson(url, fields, timeoutMs = 20000) {
+  const body = new URLSearchParams(fields).toString();
+  let lastErr;
+  for (let attempt = 0; attempt < 2; attempt++) {
+    try {
+      const res = await fetch(url, {
+        method: "POST",
+        headers: {
+          "User-Agent": USER_AGENT,
+          Accept: "application/json, text/javascript, */*; q=0.01",
+          "Content-Type": "application/x-www-form-urlencoded; charset=UTF-8",
+          "X-Requested-With": "XMLHttpRequest",
+        },
+        body,
+        signal: AbortSignal.timeout(timeoutMs),
+      });
+      if (!res.ok) throw new Error(`HTTP ${res.status}`);
+      return parseLooseJsonPayload(await res.text());
+    } catch (err) {
+      lastErr = err;
+      await new Promise((r) => setTimeout(r, 700));
+    }
+  }
+  throw lastErr || new Error("POST failed");
+}
+
+function stripHtml(html) {
+  return cleanText(cheerio.load(String(html || "")).text());
+}
+
+function firstHrefFromHtml(html, baseUrl) {
+  const $ = cheerio.load(String(html || ""));
+  const hrefs = $("a[href]")
+    .map((_, el) => $(el).attr("href") || "")
+    .get()
+    .filter(Boolean);
+  const pdf = hrefs.find((h) => /\.pdf(\?|$)/i.test(h));
+  const chosen = pdf || hrefs[0];
+  return chosen ? absUrl(chosen, baseUrl) : "";
+}
+
+function classifyTeachingItem(text) {
+  if (/admit\s*card|hall\s*ticket|city\s*slip|सिटी\s*स्लिप|प्रवेश[\s-]*पत्र|प्रवेश[\s-]*पत्रक/i.test(text)) return "admit-cards";
+  if (/result|merit\s*list|परिणाम|मेधा\s*सूची|cut[- ]?off|कटऑफ/i.test(text)) return "results";
+  if (/answer\s*key|final\s*key|उत्तरमाला|उत्तर[\s-]*कुंजी|syllabus|पाठ्यक्रम|परीक्षा\s*दिनांक|लिखित\s*परीक्षा|परीक्षा\s*तिथि|परीक्षा\s*कार्यक्रम|exam\s*date|exam\s*schedule/i.test(text)) return "exams";
+  if (/याचिका|विशेष\s*अपील|उच्च\s*न्यायालय|उच्चन्यायालय|court|corrigendum|संशोधन|आपत्ति\s*करने|प्रश्न\s*आपत्ति|भ्रामक\s*सूचना|spurious|clarification|स्पष्टीकरण|शपथ\s*पत्र|आहर्ता/i.test(text)) return "notifications";
+  if (/आवेदन\s*फॉर्म|ऑनलाइन\s*आवेदन|online\s*form|online\s*application|apply\s*online|online\s*registration|vacan|recruitment\s*of|भर्ती\s*पद|रिक्ति\s*पद/i.test(text)) return "jobs";
+  return "notifications";
+}
+
+function isTeachingRoleText(text) {
+  return /teacher|teaching|\btgt\b|\bpgt\b|assistant\s+teacher|trained\s+graduate|post\s+graduate\s+teacher|shikshak|vidyalaya|principal|headmaster|head\s*master|lecturer|शिक्षक|शिक्षकता|अध्यापक|अध्यापिका|प्रधानाचार्य|प्रधानाध्यापक|उ\.प्र\.?\s*टेट|up[\s-]?tet|प्रशिक्षित\s+स्नातक|सहायक\s+अध्यापक/i.test(text);
+}
+
+function extractDateFromLooseIso(value) {
+  const s = String(value || "");
+  const m = s.match(/(\d{4})-(\d{2})-(\d{2})/);
+  return m ? `${m[1]}-${m[2]}-${m[3]}` : "";
+}
+
+async function connectorUPESSCTeaching() {
+  const base = "https://upessc.up.gov.in";
+  const adOut = [];
+  const newsOut = [];
+  const [ads, news] = await Promise.allSettled([
+    postFormJson(`${base}/Home/Get_Advertisments`, { Action: "Get_Advertisment" }),
+    postFormJson(`${base}/Home/Get_WhatsNew`, { Action: "Get_WhatsNew" }),
+  ]);
+
+  if (ads.status === "fulfilled") {
+    for (const row of ads.value) {
+      const title = stripHtml(row.title);
+      if (!title || title.length < 8) continue;
+      const noticeUrl = firstHrefFromHtml(row.title, `${base}/Home/Advertisment`);
+      const applyRaw = firstHrefFromHtml(row.url, `${base}/`);
+      const applyUrl = /^https:\/\/apply\.upessc\.org\//i.test(applyRaw) ? applyRaw : undefined;
+      const publishedAt = extractDateFromLooseIso(row.date) || undefined;
+      const sourceUrl = noticeUrl || applyUrl || `${base}/Home/Advertisment`;
+      const category = classifyTeachingItem(title);
+      const effectiveApply = category === "jobs" ? applyUrl : undefined;
+      adOut.push(
+        makeBaseItem({
+          category,
+          originalTitle: title,
+          sourceLanguage: /[\u0900-\u097F]/.test(title) ? "hi" : "en",
+          organization: "Uttar Pradesh Education Service Selection Board (UPESSC)",
+          sourceName: "UPESSC — Official (UP TGT/PGT/UPTET)",
+          sourceUrl,
+          applyUrl: effectiveApply || undefined,
+          noticeUrl: noticeUrl || undefined,
+          publishedAt,
+          importantInfo: [
+            { labelEn: "Issuing Authority", labelHi: "जारी करने वाला प्राधिकरण", value: "Uttar Pradesh Education Service Selection Board (UPESSC)" },
+            ...(effectiveApply ? [{ labelEn: "Official Apply Portal", labelHi: "आधिकारिक आवेदन पोर्टल", value: effectiveApply }] : []),
+            { labelEn: "Official Notice Page", labelHi: "आधिकारिक विज्ञापन पेज", value: `${base}/Home/Advertisment` },
+            { labelEn: "Verify Details", labelHi: "विवरण सत्यापित करें", value: "Eligibility, dates and vacancy count are only as stated in the official PDF notice." },
+          ],
+          excerptEn: `Official UPESSC (UP TGT/PGT/UPTET board) notice: ${truncateAtWord(title, 170)}. Read the linked official PDF for exact eligibility, fee, dates and vacancy details.`,
+          excerptHi: `UPESSC (UP TGT/PGT/UPTET बोर्ड) का आधिकारिक विज्ञापन/सूचना: ${truncateAtWord(title, 170)}। सटीक पात्रता, शुल्क, तिथियां और रिक्ति संख्या जुड़े आधिकारिक PDF में देखें।`,
+        })
+      );
+    }
+  }
+
+  if (news.status === "fulfilled") {
+    for (const row of news.value) {
+      const title = cleanText(row.notice_title_english || row.title || "");
+      if (!title || title.length < 8) continue;
+      const noticeUrl = firstHrefFromHtml(row.notice_details, base);
+      const hasApply = /apply\.upessc\.org/i.test(String(row.notice_details || ""));
+      const publishedAt = extractDateFromLooseIso(row.created_date) || undefined;
+      const category = classifyTeachingItem(title);
+      const sourceUrl = noticeUrl || `${base}/`;
+      newsOut.push(
+        makeBaseItem({
+          category,
+          originalTitle: title,
+          sourceLanguage: /[\u0900-\u097F]/.test(title) ? "hi" : "en",
+          organization: "Uttar Pradesh Education Service Selection Board (UPESSC)",
+          sourceName: "UPESSC — Official (UP TGT/PGT/UPTET)",
+          sourceUrl,
+          applyUrl: hasApply && category === "jobs" ? "https://apply.upessc.org/" : undefined,
+          noticeUrl: noticeUrl || undefined,
+          publishedAt,
+          importantInfo: [
+            { labelEn: "Issuing Authority", labelHi: "जारी करने वाला प्राधिकरण", value: "Uttar Pradesh Education Service Selection Board (UPESSC)" },
+            ...(row.department_name ? [{ labelEn: "Department", labelHi: "विभाग", value: cleanText(row.department_name) }] : []),
+            { labelEn: "Official Portal", labelHi: "आधिकारिक पोर्टल", value: `${base}/` },
+          ],
+          excerptEn: `Latest official notice on UPESSC (UP TGT/PGT/UPTET board): ${truncateAtWord(title, 170)}. Check the official notice PDF for complete instructions.`,
+          excerptHi: `UPESSC (UP TGT/PGT/UPTET बोर्ड) का नवीनतम आधिकारिक सूचना: ${truncateAtWord(title, 170)}। पूरे निर्देश के लिए आधिकारिक सूचना PDF देखें।`,
+        })
+      );
+    }
+  }
+
+  if (adOut.length === 0 && newsOut.length === 0) {
+    throw new Error("UPESSC returned no advertisement or notice items");
+  }
+  const sortByDate = (arr) => arr.sort((a, b) => String(b.publishedAt || "").localeCompare(String(a.publishedAt || "")));
+  sortByDate(adOut);
+  sortByDate(newsOut);
+  return [...adOut, ...newsOut.slice(0, 28)];
+}
+
+async function connectorDSSSBTeaching() {
+  const pages = ["https://dsssb.delhi.gov.in/dsssb-vacancies", "https://dsssb.delhi.gov.in/dsssb-vacancies?page=1"];
+  const out = [];
+  const seen = new Set();
+  let fetchedAny = false;
+
+  for (const url of pages) {
+    try {
+      const html = await fetchText(url, 20000);
+      fetchedAny = true;
+      const $ = cheerio.load(html);
+      $("div.notification-view").each((_, el) => {
+        const $box = $(el);
+        const title = cleanText($box.find(".tab-title").first().text());
+        const dateText = cleanText($box.find(".tab-date").first().text());
+        if (!title || !isTeachingRoleText(title)) return;
+
+        const parent = $box.parent();
+        const hrefRaw = parent.find("a.tab-view[href]").first().attr("href") || $box.nextAll("a[href]").first().attr("href") || "";
+        const pdfUrl = hrefRaw ? absUrl(hrefRaw, url) : url;
+        if (seen.has(pdfUrl)) return;
+        seen.add(pdfUrl);
+
+        const dm = dateText.match(/(\d{1,2})-(\d{1,2})-(\d{4})/);
+        const publishedAt = dm ? `${dm[3]}-${dm[2].padStart(2, "0")}-${dm[1].padStart(2, "0")}` : undefined;
+        const category = classifyTeachingItem(title);
+        out.push(
+          makeBaseItem({
+            category,
+            originalTitle: `DSSSB Delhi: ${title}`,
+            sourceLanguage: "en",
+            organization: "Delhi Subordinate Services Selection Board (DSSSB)",
+            sourceName: "DSSSB Delhi — Official Teaching",
+            sourceUrl: pdfUrl,
+            noticeUrl: pdfUrl,
+            publishedAt,
+            importantInfo: [
+              { labelEn: "Issuing Authority", labelHi: "जारी करने वाला प्राधिकरण", value: "Delhi Subordinate Services Selection Board (DSSSB)" },
+              { labelEn: "Official Vacancy Page", labelHi: "आधिकारिक रिक्ति पेज", value: "https://dsssb.delhi.gov.in/dsssb-vacancies" },
+            ],
+            excerptEn: `Official DSSSB Delhi vacancy/recruitment update for teaching posts: ${truncateAtWord(title, 160)}. Check the official PDF for post codes, subject-wise vacancies, eligibility and dates.`,
+            excerptHi: `DSSSB Delhi की शिक्षक रिक्तियों का आधिकारिक अपडेट: ${truncateAtWord(title, 160)}। पद कोड, विषयवार रिक्तियां, पात्रता और तिथियां आधिकारिक PDF में देखें।`,
+          })
+        );
+      });
+    } catch {
+      // Keep going with remaining pages
+    }
+  }
+
+  if (!fetchedAny) throw new Error("DSSSB vacancies page unreachable");
+  out.sort((a, b) => String(b.publishedAt || "").localeCompare(String(a.publishedAt || "")));
+  return out.slice(0, 20);
+}
+
+async function connectorCTETTeaching() {
+  const homeUrl = "https://ctet.nic.in/";
+  const html = await fetchText(homeUrl, 20000);
+  const $ = cheerio.load(html);
+  const out = [];
+  const seen = new Set();
+
+  const parseExplicitLastDate = (text) => {
+    const m = text.match(/(?:last\s*date|closing\s*date)\s*[:.\s-]*(\d{1,2})[./-](\d{1,2})[./-](\d{2,4})/i);
+    if (!m) return { lastDate: undefined, deadlineIso: undefined };
+    let yyyy = Number(m[3]);
+    if (yyyy < 100) yyyy += 2000;
+    const mm = Number(m[2]);
+    const dd = Number(m[1]);
+    if (mm < 1 || mm > 12 || dd < 1 || dd > 31) return { lastDate: undefined, deadlineIso: undefined };
+    return {
+      lastDate: `${String(dd).padStart(2, "0")}.${String(mm).padStart(2, "0")}.${yyyy}`,
+      deadlineIso: `${yyyy}-${String(mm).padStart(2, "0")}-${String(dd).padStart(2, "0")}`,
+    };
+  };
+
+  const addItem = ({ title, url, publishedAt, isPdf }) => {
+    if (!title || title.length < 10 || seen.has(url)) return;
+    const host = hostOf(url).replace(/^www\./, "");
+    const okHost = host === "ctet.nic.in" || host === "cdnbbsr.s3waas.gov.in" || host.endsWith(".s3waas.gov.in") || host === "examinationservices.nic.in";
+    if (!okHost) return;
+    seen.add(url);
+    const category = classifyTeachingItem(title);
+    const { lastDate, deadlineIso } = parseExplicitLastDate(title);
+    out.push(
+      makeBaseItem({
+        category,
+        originalTitle: `CTET (CBSE): ${title}`,
+        sourceLanguage: "en",
+        organization: "Central Board of Secondary Education (CBSE) — CTET",
+        sourceName: "CTET Official (CBSE)",
+        sourceUrl: url,
+        noticeUrl: url,
+        publishedAt,
+        lastDate,
+        deadlineIso,
+        isPdf,
+        importantInfo: [
+          { labelEn: "Issuing Authority", labelHi: "जारी करने वाला प्राधिकरण", value: "Central Board of Secondary Education (CBSE) — CTET Unit" },
+          { labelEn: "Official CTET Website", labelHi: "आधिकारिक CTET वेबसाइट", value: "https://ctet.nic.in/" },
+        ],
+        excerptEn: `Official CBSE CTET update: ${truncateAtWord(title, 170)}. Refer to the linked official CTET notice for eligibility, exam pattern and instructions.`,
+        excerptHi: `CBSE CTET (केंद्रीय शिक्षक पात्रता परीक्षा) का आधिकारिक अपडेट: ${truncateAtWord(title, 170)}। पात्रता, परीक्षा पद्धति और निर्देश आधिकारिक CTET सूचना में देखें।`,
+      })
+    );
+  };
+
+  // 1) Public Notices tab first (dated PDFs on official S3WaaS CDN -> richer facts + real dates)
+  $(".vc_tta-panel").each((_, panel) => {
+    const heading = cleanText($(panel).find(".vc_tta-panel-title").first().text());
+    if (!/public notice/i.test(heading)) return;
+    $(panel).find(".gen-list li a[href], .vc_tta-panel-body li a[href]").each((__, el) => {
+      const title = cleanText($(el).text());
+      const href = absUrl($(el).attr("href"), homeUrl);
+      if (!/\.pdf(\?|$)/i.test(href)) return;
+      const fm = href.match(/uploads\/(\d{4})\/(\d{2})\/(\d{4})(\d{2})(\d{2})\d*/);
+      let publishedAt;
+      if (fm) {
+        const mm = Number(fm[4]);
+        const dd = Number(fm[5]);
+        if (mm >= 1 && mm <= 12 && dd >= 1 && dd <= 31) publishedAt = `${fm[3]}-${fm[4]}-${fm[5]}`;
+      }
+      addItem({ title, url: href, publishedAt, isPdf: true });
+    });
+  });
+
+  // 2) Latest News ticker (admit cards etc.) — skip login portal links & near-duplicates already covered above
+  const normTitles = new Set(out.map((it) => it.originalTitle.toLowerCase().replace(/[^a-z0-9\u0900-\u097f]+/g, "").slice(0, 70)));
+  $(".newsticker ul.slides li a[href], .newsticker a[href]").each((_, el) => {
+    const title = cleanText($(el).text());
+    const href = absUrl($(el).attr("href"), homeUrl);
+    if (!/ctet/i.test(title)) return;
+    if (/login|sign\s*in|information\s*bulletin|syllabus/i.test(title)) return;
+    const key = `ctetcbse${title}`.toLowerCase().replace(/[^a-z0-9\u0900-\u097f]+/g, "").slice(0, 70);
+    if (normTitles.has(key)) return;
+    normTitles.add(key);
+    addItem({ title, url: href, isPdf: /\.pdf(\?|$)/i.test(href) });
+  });
+
+  return out.slice(0, 20);
+}
+
 const CONNECTORS = [
   {
     id: "upsc-exams",
@@ -1446,6 +1748,27 @@ const CONNECTORS = [
     url: "https://information.up.gov.in/other_press_release_details.aspx",
     categoryHint: "UP Govt Department Press Releases (Hindi PDF)",
     run: () => connectorUPPress("other"),
+  },
+  {
+    id: "upessc-teaching",
+    name: "UPESSC — UP TGT/PGT/UPTET Official API",
+    url: "https://upessc.up.gov.in/Home/Advertisment",
+    categoryHint: "UP TGT/PGT Teaching Jobs, Admit Cards & Results",
+    run: connectorUPESSCTeaching,
+  },
+  {
+    id: "ctet-official",
+    name: "CTET — CBSE Official Notices & Admit Cards",
+    url: "https://ctet.nic.in/",
+    categoryHint: "CTET Exam, Admit Cards & Teacher Eligibility",
+    run: connectorCTETTeaching,
+  },
+  {
+    id: "dsssb-teaching",
+    name: "DSSSB — Official Teaching Vacancies",
+    url: "https://dsssb.delhi.gov.in/dsssb-vacancies",
+    categoryHint: "Delhi Teaching Jobs (TGT/PGT/Assistant Teacher)",
+    run: connectorDSSSBTeaching,
   },
   {
     id: "noa-national",
