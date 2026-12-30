@@ -1,6 +1,6 @@
 {
-  "lastRunAt": "2026-12-30T08:56:11.419Z",
-  "durationMs": 14888,
+  "lastRunAt": "2026-12-30T08:59:18.979Z",
+  "durationMs": 119181,
   "totalItems": 299,
   "categoryCounts": {
     "jobs": 59,
@@ -20,8 +20,8 @@
       "official": true,
       "status": "ok",
       "itemsCount": 9,
-      "durationMs": 870,
-      "fetchedAt": "2026-12-30T08:56:05.538Z",
+      "durationMs": 4158,
+      "fetchedAt": "2026-12-30T08:58:36.777Z",
       "error": null
     },
     {
@@ -33,8 +33,8 @@
       "official": true,
       "status": "ok",
       "itemsCount": 10,
-      "durationMs": 1032,
-      "fetchedAt": "2026-12-30T08:56:05.538Z",
+      "durationMs": 4174,
+      "fetchedAt": "2026-12-30T08:58:36.778Z",
       "error": null
     },
     {
@@ -46,8 +46,8 @@
       "official": true,
       "status": "ok",
       "itemsCount": 40,
-      "durationMs": 729,
-      "fetchedAt": "2026-12-30T08:56:05.538Z",
+      "durationMs": 3655,
+      "fetchedAt": "2026-12-30T08:58:36.778Z",
       "error": null
     },
     {
@@ -59,8 +59,8 @@
       "official": true,
       "status": "ok",
       "itemsCount": 18,
-      "durationMs": 2660,
-      "fetchedAt": "2026-12-30T08:56:05.538Z",
+      "durationMs": 5282,
+      "fetchedAt": "2026-12-30T08:58:36.778Z",
       "error": null
     },
     {
@@ -70,10 +70,10 @@
       "domain": "sbi.co.in",
       "categoryHint": "Bank Jobs",
       "official": true,
-      "status": "ok",
-      "itemsCount": 25,
-      "durationMs": 1015,
-      "fetchedAt": "2026-12-30T08:56:05.538Z",
+      "status": "empty",
+      "itemsCount": 0,
+      "durationMs": 10840,
+      "fetchedAt": "2026-12-30T08:58:36.778Z",
       "error": null
     },
     {
@@ -83,10 +83,10 @@
       "domain": "sbi.co.in",
       "categoryHint": "Bank Results",
       "official": true,
-      "status": "ok",
-      "itemsCount": 20,
-      "durationMs": 2917,
-      "fetchedAt": "2026-12-30T08:56:05.538Z",
+      "status": "empty",
+      "itemsCount": 0,
+      "durationMs": 8871,
+      "fetchedAt": "2026-12-30T08:58:36.778Z",
       "error": null
     },
     {
@@ -98,8 +98,8 @@
       "official": true,
       "status": "ok",
       "itemsCount": 15,
-      "durationMs": 6643,
-      "fetchedAt": "2026-12-30T08:56:05.538Z",
+      "durationMs": 12474,
+      "fetchedAt": "2026-12-30T08:58:36.778Z",
       "error": null
     },
     {
@@ -111,8 +111,8 @@
       "official": true,
       "status": "ok",
       "itemsCount": 15,
-      "durationMs": 8961,
-      "fetchedAt": "2026-12-30T08:56:05.538Z",
+      "durationMs": 12497,
+      "fetchedAt": "2026-12-30T08:58:36.778Z",
       "error": null
     },
     {
@@ -122,11 +122,11 @@
       "domain": "information.up.gov.in",
       "categoryHint": "UP Schemes, Bharti & Official Press Releases (Hindi PDF)",
       "official": true,
-      "status": "ok",
-      "itemsCount": 25,
-      "durationMs": 844,
-      "fetchedAt": "2026-12-30T08:56:05.538Z",
-      "error": null
+      "status": "error",
+      "itemsCount": 0,
+      "durationMs": 51938,
+      "fetchedAt": "2026-12-30T08:58:36.778Z",
+      "error": "Command failed: curl -sL --max-time 25 -A Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36 -H Accept-Language: en-IN,en;q=0.9,hi;q=0.8 https://information.up.gov.in/cm_press_release_details.aspx"
     },
     {
       "id": "up-other-press",
@@ -135,11 +135,11 @@
       "domain": "information.up.gov.in",
       "categoryHint": "UP Govt Department Press Releases (Hindi PDF)",
       "official": true,
-      "status": "ok",
-      "itemsCount": 25,
-      "durationMs": 477,
-      "fetchedAt": "2026-12-30T08:56:05.538Z",
-      "error": null
+      "status": "error",
+      "itemsCount": 0,
+      "durationMs": 76948,
+      "fetchedAt": "2026-12-30T08:58:36.778Z",
+      "error": "Command failed: curl -sL --max-time 25 -A Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36 -H Accept-Language: en-IN,en;q=0.9,hi;q=0.8 https://information.up.gov.in/other_press_release_details.aspx"
     },
     {
       "id": "upessc-teaching",
@@ -148,11 +148,11 @@
       "domain": "upessc.up.gov.in",
       "categoryHint": "UP TGT/PGT Teaching Jobs, Admit Cards & Results",
       "official": true,
-      "status": "ok",
-      "itemsCount": 42,
-      "durationMs": 1336,
-      "fetchedAt": "2026-12-30T08:56:05.539Z",
-      "error": null
+      "status": "error",
+      "itemsCount": 0,
+      "durationMs": 26220,
+      "fetchedAt": "2026-12-30T08:58:36.778Z",
+      "error": "UPESSC returned no advertisement or notice items"
     },
     {
       "id": "ctet-official",
@@ -163,8 +163,8 @@
       "official": true,
       "status": "ok",
       "itemsCount": 12,
-      "durationMs": 737,
-      "fetchedAt": "2026-12-30T08:56:05.539Z",
+      "durationMs": 4498,
+      "fetchedAt": "2026-12-30T08:58:36.778Z",
       "error": null
     },
     {
@@ -176,8 +176,8 @@
       "official": true,
       "status": "ok",
       "itemsCount": 3,
-      "durationMs": 2055,
-      "fetchedAt": "2026-12-30T08:56:05.539Z",
+      "durationMs": 5193,
+      "fetchedAt": "2026-12-30T08:58:36.778Z",
       "error": null
     },
     {
@@ -189,8 +189,8 @@
       "official": true,
       "status": "ok",
       "itemsCount": 10,
-      "durationMs": 445,
-      "fetchedAt": "2026-12-30T08:56:05.539Z",
+      "durationMs": 5431,
+      "fetchedAt": "2026-12-30T08:58:36.778Z",
       "error": null
     },
     {
@@ -202,8 +202,8 @@
       "official": true,
       "status": "ok",
       "itemsCount": 10,
-      "durationMs": 488,
-      "fetchedAt": "2026-12-30T08:56:05.539Z",
+      "durationMs": 5005,
+      "fetchedAt": "2026-12-30T08:58:36.778Z",
       "error": null
     },
     {
@@ -216,7 +216,7 @@
       "status": "ok",
       "itemsCount": 10,
       "durationMs": 0,
-      "fetchedAt": "2026-12-30T08:56:11.419Z",
+      "fetchedAt": "2026-12-30T08:59:18.979Z",
       "error": null
     }
   ]
