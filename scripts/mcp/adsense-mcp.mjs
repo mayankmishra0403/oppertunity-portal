@@ -35,12 +35,15 @@ const SERVER_NAME = "google-adsense";
 const SERVER_VERSION = "1.0.0";
 const ADSENSE_BASE = "https://adsense.googleapis.com/v2";
 
-const SITE_STATE_MEANING = {
-  READY: "Site is approved — ads are allowed to serve on this site.",
-  GETTING_READY: "Google has reviewed/accepted the site and is getting ads ready to serve.",
-  REQUIRES_REVIEW: "Site has NOT been reviewed/approved yet (or needs review submission) — ads will not serve.",
-  NEEDS_ATTENTION: "Site needs attention in AdSense — check policy issues, alerts, or site settings.",
-  STATE_UNSPECIFIED: "Google did not report a site state.",
+// Verbatim meanings from Google's official AdSense Management API v2 discovery `Site.state.enumDescriptions`.
+export const SITE_STATE_MEANING = {
+  STATE_UNSPECIFIED: "State unspecified.",
+  REQUIRES_REVIEW:
+    "Either: the site hasn't been checked yet, OR the site is inactive and needs another review before it can show ads again (AdSense UI 'Requires review').",
+  GETTING_READY:
+    "Google is running some checks on the site. This usually takes a few days, but in some cases it can take two to four weeks. (Google is still checking/reviewing the site — NOT approved to serve ads yet.)",
+  READY: "The site is ready to show ads.",
+  NEEDS_ATTENTION: "Publisher needs to fix some issues before the site is ready to show ads.",
 };
 
 // ---------------- Pure helpers (exported for unit tests) ----------------
@@ -383,9 +386,15 @@ export const TOOLS = [
         stateMeaning: SITE_STATE_MEANING[match.state] || match.state,
         adsAllowedToServe: match.state === "READY",
         autoAdsEnabled: match.autoAdsEnabled ?? null,
+        stateNote:
+          match.state === "GETTING_READY"
+            ? "Site review/checks are still running on Google's side. You do not need to change site code for Auto Ads — ads start serving once Google moves the site to READY."
+            : match.state === "REQUIRES_REVIEW"
+            ? "Site has not been checked yet (or is inactive). In AdSense -> Sites, click the site and submit/request review if you have not already."
+            : null,
         autoAdsNote:
           match.autoAdsEnabled === true
-            ? "Auto Ads is ON — Google can inject ads using only the adsbygoogle.js script (even without manual AdSlot units). Check earnings/impressions report to confirm ads are actually serving."
+            ? "Auto Ads is ON — once site state reaches READY, Google can inject ads automatically using only the adsbygoogle.js script already in <head> (no manual slot ID needed for Auto Ads). Check earnings/impressions report to confirm ads are actually serving."
             : match.autoAdsEnabled === false
             ? "Auto Ads is OFF — ads ONLY show inside manual ad units (<ins data-ad-slot=...>). If site code renders 0 <ins class=adsbygoogle> slots, NO ads will appear even if state is READY."
             : null,

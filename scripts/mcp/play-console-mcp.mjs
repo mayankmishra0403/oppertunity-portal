@@ -156,7 +156,7 @@ export function summarizeReleaseStates(releasesByTrack) {
   } else if (buckets.rejected.length) {
     headline = `REJECTED / NOT APPROVED in review on track(s): ${stateList(buckets.rejected)} — check Play Console Inbox & Policy status.`;
   } else if (buckets.published.length) {
-    headline = `PUBLISHED / LIVE on track(s): ${stateList(buckets.published)} (and no active release is currently in review).`;
+    headline = `PUBLISHED / LIVE on track(s): ${stateList(buckets.published)} (no non-obsolete track release is in IN_REVIEW state on queried tracks).`;
   } else if (buckets.notSentOrDraft.length) {
     headline = `Draft / not sent for review on track(s): ${stateList(buckets.notSentOrDraft)}.`;
   }
@@ -212,6 +212,26 @@ async function fetchReleasesForTracks(packageName, tracks) {
   };
 }
 
+async function reportingGet(path, params) {
+  try {
+    return await googleApiGet(`${PLAY_REPORTING_BASE}${path}`, {
+      requiredScopes: [SCOPES.playDeveloperReporting],
+      allowServiceAccount: true,
+      params,
+    });
+  } catch (e) {
+    if (e.code === "MISSING_SCOPE" || e.code === "ACCESS_TOKEN_SCOPE_INSUFFICIENT" || e.status === 403) {
+      throw new GoogleMcpError(redact(e.message), {
+        code: e.code || "MISSING_REPORTING_SCOPE",
+        status: 403,
+        hint:
+          "Play Developer Reporting API needs scope `https://www.googleapis.com/auth/playdeveloperreporting`. Re-run `node scripts/mcp/play-console-mcp.mjs login --force --scopes \"openid,https://www.googleapis.com/auth/userinfo.email,https://www.googleapis.com/auth/adsense.readonly,https://www.googleapis.com/auth/androidpublisher,https://www.googleapis.com/auth/playdeveloperreporting\"`. (Release review status tools use `androidpublisher` scope and do NOT need this scope.)",
+      });
+    }
+    throw e;
+  }
+}
+
 async function fetchReviewEmailsSafe({ packageName, appTitle, days, maxResults }) {
   try {
     const res = await searchGmailMessages({
@@ -258,8 +278,9 @@ export const TOOLS = [
         defaultPackageName: pkg,
         quotaProject: getQuotaProject(),
         serviceAccount: sa ? { configured: true, clientEmail: sa.client_email, file: PLAY_SERVICE_ACCOUNT_FILE } : { configured: false },
-        oauth: { tokenAvailable: false, grantedScopes: [], hasPlayScope: false, hasGmailScope: false },
+        oauth: { tokenAvailable: false, grantedScopes: [], hasPlayScope: false, hasGmailScope: false, hasReportingScope: false },
         playApiAccessible: false,
+        playReportingApiAccessible: false,
         gmailReviewEmailsAccessible: false,
         loginCommand: "node scripts/mcp/play-console-mcp.mjs login",
       };
@@ -270,33 +291,33 @@ export const TOOLS = [
         out.oauth.grantedScopes = String(t.scope || "").split(/\s+/).filter(Boolean);
         out.oauth.hasPlayScope = out.oauth.grantedScopes.includes(SCOPES.androidpublisher);
         out.oauth.hasGmailScope = out.oauth.grantedScopes.includes(SCOPES.gmailReadonly);
+        out.oauth.hasReportingScope = out.oauth.grantedScopes.includes(SCOPES.playDeveloperReporting);
       } catch (e) {
         out.oauth.error = redact(e.message);
       }
 
       if (out.serviceAccount.configured || out.oauth.hasPlayScope) {
         try {
-          const appsRes = await googleApiGet(`${PLAY_REPORTING_BASE}/apps:search`, {
+          const rel = await googleApiGet(`${ANDROID_PUBLISHER_BASE}/applications/${encodeURIComponent(pkg)}/tracks/production/releases`, {
             requiredScopes: [SCOPES.androidpublisher],
             allowServiceAccount: true,
-            params: { pageSize: 50 },
           });
           out.playApiAccessible = true;
+          out.productionReleasesProbeCount = (rel.releases || []).length;
+        } catch (e) {
+          out.playApiAccessible = false;
+          out.playApiError = { message: redact(e.message), code: e.code || null, status: e.status || null, hint: e.hint || null };
+        }
+      }
+
+      if (out.serviceAccount.configured || out.oauth.hasReportingScope) {
+        try {
+          const appsRes = await reportingGet("/apps:search", { pageSize: 50 });
+          out.playReportingApiAccessible = true;
           out.accessibleAppsViaReporting = (appsRes.apps || []).map((a) => ({ packageName: a.packageName, displayName: a.displayName, name: a.name }));
           out.targetAppVisibleInReporting = (appsRes.apps || []).some((a) => a.packageName === pkg);
         } catch (e) {
-          // Reporting apps:search can fail while androidpublisher works — probe tracks/releases directly.
-          try {
-            const rel = await googleApiGet(`${ANDROID_PUBLISHER_BASE}/applications/${encodeURIComponent(pkg)}/tracks/production/releases`, {
-              requiredScopes: [SCOPES.androidpublisher],
-              allowServiceAccount: true,
-            });
-            out.playApiAccessible = true;
-            out.productionReleasesProbeCount = (rel.releases || []).length;
-          } catch (e2) {
-            out.playApiAccessible = false;
-            out.playApiError = { message: redact(e2.message), code: e2.code || null, status: e2.status || null, hint: e2.hint || e.hint || null };
-          }
+          out.playReportingApiError = redact(e.message);
         }
       }
 
@@ -352,7 +373,7 @@ export const TOOLS = [
       const apiErrorsSummary = errors.length ? { count: errors.length, sample: errors.slice(0, 2) } : null;
       const apiUnavailableHint =
         !apiAccessible
-          ? "Live release status via Play Developer API is not available yet (see apiErrors). To enable direct IN_REVIEW tracking via API: link a GCP project in Play Console -> Setup -> API access and add a service account via `play-console-mcp.mjs service-account --file <key.json>` (see play_setup_guide). Until then, use Play review emails below + Play Console -> Publishing overview / Inbox."
+          ? "Live release status via Play Developer API failed (see apiErrors). Try re-running `node scripts/mcp/play-console-mcp.mjs login` with `androidpublisher` scope, or use a Play-linked service account via `play-console-mcp.mjs service-account --file <key.json>`."
           : null;
 
       return {
@@ -375,6 +396,8 @@ export const TOOLS = [
         apiErrors: apiErrorsSummary,
         apiUnavailableHint,
         reviewEmails: emails,
+        trackVsOtherReviewNote:
+          "IMPORTANT: `tracks/{track}/releases` returns track release objects (excluding obsolete ones). App/store-listing reviews (app title/description/graphics), App Content declarations (Data safety, Target audience, Content rating, Government apps declaration) and policy reviews appear in Play Console -> Publishing overview ('Changes in review'), Dashboard and Policy status — they can still show 'In review' in Play Console even when a track release is already PUBLISHED or no production release object exists yet.",
         authoritativeNote:
           "Google's release lifecycle API is authoritative for track release states (IN_REVIEW, APPROVED_NOT_PUBLISHED, NOT_APPROVED, PUBLISHED). Policy-specific messages/reasons appear in Play Console Inbox, Policy status page, and Google Play developer emails. Never cancel/resubmit just to speed up review — cancelling resets the review queue.",
       };
@@ -470,11 +493,7 @@ export const TOOLS = [
     handler: async (args) => {
       const params = { pageSize: args.pageSize || 100 };
       if (args.pageToken) params.pageToken = args.pageToken;
-      const j = await googleApiGet(`${PLAY_REPORTING_BASE}/apps:search`, {
-        requiredScopes: [SCOPES.androidpublisher],
-        allowServiceAccount: true,
-        params,
-      });
+      const j = await reportingGet("/apps:search", params);
       const apps = (j.apps || []).map((a) => ({ packageName: a.packageName, displayName: a.displayName, name: a.name }));
       return { count: apps.length, nextPageToken: j.nextPageToken || null, apps };
     },
@@ -496,11 +515,7 @@ export const TOOLS = [
       const params = { pageSize: args.pageSize || 50 };
       if (args.pageToken) params.pageToken = args.pageToken;
       if (args.filter) params.filter = args.filter;
-      const j = await googleApiGet(`${PLAY_REPORTING_BASE}/apps/${encodeURIComponent(packageName)}/anomalies`, {
-        requiredScopes: [SCOPES.androidpublisher],
-        allowServiceAccount: true,
-        params,
-      });
+      const j = await reportingGet(`/apps/${encodeURIComponent(packageName)}/anomalies`, params);
       return { packageName, count: (j.anomalies || []).length, nextPageToken: j.nextPageToken || null, anomalies: j.anomalies || [] };
     },
   },

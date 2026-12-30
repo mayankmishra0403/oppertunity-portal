@@ -31,6 +31,7 @@ export const SCOPES = {
   adsenseReadonly: "https://www.googleapis.com/auth/adsense.readonly",
   gmailReadonly: "https://www.googleapis.com/auth/gmail.readonly",
   androidpublisher: "https://www.googleapis.com/auth/androidpublisher",
+  playDeveloperReporting: "https://www.googleapis.com/auth/playdeveloperreporting",
 };
 
 // Default consent scopes (all non-restricted).

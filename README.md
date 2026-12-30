@@ -312,8 +312,12 @@ Zero-dependency read-only Play MCP server at `scripts/mcp/play-console-mcp.mjs`,
 
 **Tools (10):** `play_auth_status`, `play_get_review_status`, `play_list_review_notifications`, `play_get_notification`, `play_list_releases`, `play_list_apps`, `play_list_app_anomalies`, `play_list_store_reviews`, `play_check_twa_links`, `play_setup_guide`.
 
+Note: `play_list_apps` and `play_list_app_anomalies` use Play Developer Reporting API which requires scope `https://www.googleapis.com/auth/playdeveloperreporting` (pass via `login --scopes ...`); track release review-status tools need only `androidpublisher`.
+
 Two complementary ways to see review status:
-1. **Direct API (`play_list_releases` / `play_get_review_status`):** uses Play Developer API v3 `GET .../applications/{pkg}/tracks/{track}/releases` (`ReleaseSummary.releaseLifecycleState` — `RELEASE_LIFECYCLE_STATE_IN_REVIEW` = submitted and in review, `APPROVED_NOT_PUBLISHED` = passed review held for manual publish, `NOT_APPROVED` = rejected, `PUBLISHED` = live). **Requires Play-linked credentials:**
+1. **Direct API (`play_list_releases` / `play_get_review_status`):** uses Play Developer API v3 `GET .../applications/{pkg}/tracks/{track}/releases` (`ReleaseSummary.releaseLifecycleState` — `RELEASE_LIFECYCLE_STATE_IN_REVIEW` = submitted and in review, `APPROVED_NOT_PUBLISHED` = passed review held for manual publish, `NOT_APPROVED` = rejected, `PUBLISHED` = live). Works directly with interactive OAuth login (`androidpublisher` scope) when your Google account has access to the app in Play Console (verified live on `xyz.oppertunity.app`); for CI/headless or OAuth project-linking restrictions you can use a service account instead:
+
+   **Service-account setup (optional alternative):**
    - In Play Console → **Setup → API access**, link a Google Cloud project you own.
    - Create a service account, download its JSON key, and invite its `client_email` in Play Console → **Users and permissions** with **View app information (read-only)** on your app.
    - Run:
