@@ -268,5 +268,25 @@ node scripts/mcp/gsc-mcp.mjs cli gsc_publish_indexing '{"useSitemapJobUrls":true
 ```
 Run tests with `node --test scripts/mcp/gsc-mcp.test.mjs`.
 
+### Daily sitemap & fresh indexing automation
+`scripts/mcp/gsc-daily-push.mjs` automates daily GSC upkeep using the same MCP tool handlers:
+- **Sitemaps (`--mode=sitemaps`):** re-submits `sitemap.xml` and all child sitemaps to GSC so Google re-fetches them, then reports real `submitted`/`errors`/`warnings` from GSC.
+- **Fresh indexing (`--mode=indexing`):** pushes non-expired, non-guide `JobPosting` job URLs present in the live sitemap (and returning HTTP 200) via `Indexing API`. New or content-changed jobs are prioritized; already-pushed unchanged jobs are not re-pushed immediately. Capped at **190/day** (safety buffer under Google's 200/day project quota) tracked on **Pacific Time** (when Google resets daily quota).
+- **URL Inspection (`--mode=inspect`):** inspects never-inspected sitemap URLs first, then non-indexed URLs not checked in 3+ days. Capped at **1,500/day** (under Google's ~2,000/day site quota), with checkpointed partial saves.
+
+```bash
+node scripts/mcp/gsc-daily-push.mjs --dry-run                 # plan only, no GSC writes
+node scripts/mcp/gsc-daily-push.mjs                          # full run
+node scripts/mcp/gsc-daily-push.mjs --mode=sitemaps          # sitemaps only
+node scripts/mcp/gsc-daily-push.mjs --inspect-limit=100      # override batch size (capped by daily budget)
+```
+State (`daily-push-state.json`), run summaries (`reports/daily-summary-*.json`), and `logs/daily-history.jsonl` are stored under `~/.config/gsc-mcp/` (outside the repo). A PID lock file prevents overlapping runs.
+
+On macOS, two user LaunchAgents run this daily (files in `~/Library/LaunchAgents/`):
+- `xyz.oppertunity.gsc-sitemaps-am` — **06:30** local, sitemaps-only refresh.
+- `xyz.oppertunity.gsc-daily` — **14:30** local (after Pacific-midnight quota reset in both PST and PDT), full run (sitemaps + fresh indexing + URL Inspection).
+
+Logs: `~/.config/gsc-mcp/logs/gsc-daily.out.log`, `gsc-sitemaps-am.out.log`. Manage with `launchctl kickstart -k gui/$(id -u)/xyz.oppertunity.gsc-daily` (run now), `launchctl bootout gui/$(id -u)/xyz.oppertunity.gsc-daily` (disable).
+
 **Honest indexing note:** Google has no official public API for the Search Console "Request Indexing" button on arbitrary URLs. Sitemap submission (all pages) + internal links is the official discovery mechanism; the **Indexing API** is officially intended only for `JobPosting` and livestream `BroadcastEvent` URLs; and the **URL Inspection API** reports index status (subject to Google's per-site quotas). SEO and indexing requests cannot guarantee that every URL gets indexed or ranks #1.
 
