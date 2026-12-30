@@ -43,7 +43,7 @@ const DEFAULT_DOMAIN = process.env.GSC_DEFAULT_DOMAIN || "oppertunity.xyz";
 
 const WEBMASTERS_BASE = "https://www.googleapis.com/webmasters/v3";
 const INSPECTION_BASE = "https://searchconsole.googleapis.com/v1/urlInspection";
-const INDEXING_BASE = "https://www.googleapis.com/indexing/v3";
+const INDEXING_BASE = "https://indexing.googleapis.com/v3";
 const TOKEN_URL = "https://oauth2.googleapis.com/token";
 const OAUTH_AUTH_URL = "https://accounts.google.com/o/oauth2/v2/auth";
 const OAUTH_SCOPES = [
@@ -226,9 +226,19 @@ async function getAccessToken(forceRefresh = false) {
   throw new Error("Unsupported credential type");
 }
 
+function getQuotaProject() {
+  if (process.env.GSC_QUOTA_PROJECT || process.env.GOOGLE_CLOUD_QUOTA_PROJECT) {
+    return process.env.GSC_QUOTA_PROJECT || process.env.GOOGLE_CLOUD_QUOTA_PROJECT;
+  }
+  const saved = readJsonSafe(CREDENTIALS_FILE);
+  return saved?.quotaProject || saved?.quota_project_id || null;
+}
+
 async function googleFetch(url, { method = "GET", body, timeoutMs = 60000 } = {}) {
   const tokenInfo = await getAccessToken();
   const headers = { Authorization: `Bearer ${tokenInfo.accessToken}` };
+  const quotaProject = getQuotaProject();
+  if (quotaProject) headers["x-goog-user-project"] = quotaProject;
   let payload;
   if (body !== undefined && body !== null) {
     headers["Content-Type"] = "application/json; charset=UTF-8";
@@ -247,13 +257,23 @@ async function googleFetch(url, { method = "GET", body, timeoutMs = 60000 } = {}
   if (!res.ok) {
     const gerr = data?.error || {};
     const reason = gerr.details?.find((d) => d.reason)?.reason || gerr.errors?.[0]?.reason || gerr.status || "";
+    const msgText = `${gerr.message || ""} ${reason}`;
+    const missingQuotaProject = /requires a quota project|quota_project|x-goog-user-project/i.test(msgText);
+    const rateOrQuotaExceeded =
+      res.status === 429 ||
+      /^(rateLimitExceeded|userRateLimitExceeded|quotaExceeded|RATE_LIMIT_EXCEEDED|RESOURCE_EXHAUSTED)$/i.test(String(reason)) ||
+      /rate limit exceeded|quota exceeded|exceeded your.*quota|queries per day/i.test(msgText);
+
     let hint = "";
-    if (res.status === 401 || /insufficient/i.test(String(gerr.message || reason))) {
-      hint = "Token invalid or missing webmasters scope. Re-run `login` (for OAuth) so consent includes webmasters scope.";
-    } else if (res.status === 403 && /forbidden|permission|insufficient/i.test(`${gerr.message} ${reason}`)) {
+    if (missingQuotaProject) {
+      hint =
+        "This GCP project needs a quota project for ADC/OAuth calls. Set `quotaProject` in ~/.config/gsc-mcp/credentials.json (or GSC_QUOTA_PROJECT env) to a GCP project where Search Console API is enabled.";
+    } else if (res.status === 401 || /insufficient/i.test(msgText)) {
+      hint = "Token invalid or missing webmasters scope. Re-run OAuth login so consent includes webmasters scope.";
+    } else if (res.status === 403 && /forbidden|permission|insufficient/i.test(msgText)) {
       hint =
         "Permission denied on this GSC property. The authenticated Google account must be Owner/Full user of the property in Search Console. For a service account, add its client_email under GSC -> Settings -> Users and permissions.";
-    } else if (res.status === 429 || /quota|rateLimit/i.test(`${reason} ${gerr.message}`)) {
+    } else if (rateOrQuotaExceeded) {
       hint = "Google API quota/rate limit reached. Reduce batch size or retry after quota resets (daily quotas reset at midnight Pacific Time).";
     } else if (res.status === 404) {
       hint = "Resource not found — check exact property format (`sc-domain:example.com` or `https://example.com/`) and sitemap URL.";
@@ -263,7 +283,7 @@ async function googleFetch(url, { method = "GET", body, timeoutMs = 60000 } = {}
     err.status = res.status;
     err.reason = reason;
     err.hint = hint;
-    err.isQuotaError = res.status === 429 || /quota|rateLimit/i.test(`${reason} ${gerr.message}`);
+    err.isQuotaError = rateOrQuotaExceeded;
     throw err;
   }
 
@@ -624,7 +644,9 @@ export const TOOLS = [
         limit: { type: "number", description: "Max URLs to inspect in this batch (default 100, max 2000)." },
         offset: { type: "number", description: "Skip first N matching URLs from sitemap (default 0) — for paging through large batches." },
         filterSubstring: { type: "string", description: "Only include URLs containing this substring (e.g. '/hi/' or '/jobs/')." },
-        requestsPerSecond: { type: "number", description: "Max requests per second (default 8, capped at 10)." },
+        requestsPerSecond: { type: "number", description: "Max requests per second (default 8, capped at 10 = 600/min Google limit)." },
+        concurrency: { type: "number", description: "Parallel in-flight requests (default 8, max 20) — paced by requestsPerSecond." },
+        maxDurationMs: { type: "number", description: "Soft time budget in ms (default 180000 = 3 min, 0 disables). Partial results and pendingUrls are always checkpointed to reportFile." },
         siteUrl: { type: "string", description: "GSC property. Auto-detected if omitted." },
         reportPath: { type: "string", description: "Optional custom file path to save full JSON results." },
       },
@@ -647,37 +669,106 @@ export const TOOLS = [
       }
 
       const rps = Math.min(Math.max(1, Number(args.requestsPerSecond || 8)), 10);
+      const concurrency = Math.min(Math.max(1, Number(args.concurrency || 8)), 20);
+      const maxDurationMs = Math.max(0, Number(args.maxDurationMs ?? 180_000));
       const intervalMs = Math.ceil(1000 / rps);
-      const rows = [];
+      const rows = new Array(targets.length);
+      let nextIndex = 0;
+      let doneCount = 0;
+      let consecutiveErrors = 0;
       let stoppedReason = null;
       const startedAt = Date.now();
+      const targetReportPath =
+        args.reportPath || path.join(CONFIG_DIR, "reports", `url-inspection-${new Date().toISOString().replace(/[:.]/g, "-")}.json`);
 
-      for (let i = 0; i < targets.length; i++) {
-        const u = targets[i];
-        const itemStart = Date.now();
+      const writeCheckpoint = () => {
         try {
-          const data = await googleFetch(`${INSPECTION_BASE}/index:inspect`, {
-            method: "POST",
-            body: { inspectionUrl: u, siteUrl, languageCode: "en-US" },
-            timeoutMs: 45_000,
-          });
-          rows.push(summarizeInspection(u, data));
-        } catch (e) {
-          const msg = redact(e.message);
-          rows.push({ url: u, error: msg, status: e.status || null });
-          if (e.isQuotaError) {
-            stoppedReason = `Stopped at item ${i + 1}/${targets.length} due to Google API quota/rate limit. Resume later with offset=${(pagination.offset || 0) + i + 1}.`;
-            break;
+          saveReport(
+            "url-inspection",
+            {
+              siteUrl,
+              startedAt: new Date(startedAt).toISOString(),
+              updatedAt: new Date().toISOString(),
+              pagination,
+              requested: targets.length,
+              completedCount: doneCount,
+              pendingUrls: targets.filter((_, idx) => !rows[idx]),
+              stoppedReason,
+              results: rows.filter(Boolean),
+            },
+            targetReportPath
+          );
+        } catch {
+          // best-effort checkpoint — never fail the batch on checkpoint I/O
+        }
+      };
+
+      let slotChain = Promise.resolve();
+      let lastSlotTime = 0;
+      const takeSlot = () => {
+        const p = slotChain.then(async () => {
+          const now = Date.now();
+          const target = Math.max(now, lastSlotTime + intervalMs);
+          lastSlotTime = target;
+          if (target > now) await sleep(target - now);
+        });
+        slotChain = p.catch(() => {});
+        return p;
+      };
+
+      const inspectWithRetry = async (u) => {
+        for (let attempt = 0; ; attempt++) {
+          try {
+            return await googleFetch(`${INSPECTION_BASE}/index:inspect`, {
+              method: "POST",
+              body: { inspectionUrl: u, siteUrl, languageCode: "en-US" },
+              timeoutMs: 45_000,
+            });
+          } catch (e) {
+            const transient = (e.status === 429 && !/per day|daily/i.test(e.message)) || (e.status >= 500 && e.status < 600);
+            if (transient && attempt < 2) {
+              await sleep(2000 * (attempt + 1) * (attempt + 1));
+              continue;
+            }
+            throw e;
           }
         }
-        const elapsed = Date.now() - itemStart;
-        if (elapsed < intervalMs) await sleep(intervalMs - elapsed);
-      }
+      };
+
+      const worker = async () => {
+        while (!stoppedReason) {
+          if (maxDurationMs > 0 && Date.now() - startedAt >= maxDurationMs) {
+            stoppedReason = `Time budget (${maxDurationMs}ms) reached after inspecting part of the batch. Remaining URLs are saved in pendingUrls in reportFile — pass them as \`urls\` to continue.`;
+            break;
+          }
+          const i = nextIndex++;
+          if (i >= targets.length) return;
+          const u = targets[i];
+          await takeSlot();
+          try {
+            const data = await inspectWithRetry(u);
+            rows[i] = summarizeInspection(u, data);
+            consecutiveErrors = 0;
+          } catch (e) {
+            consecutiveErrors++;
+            rows[i] = { url: u, error: redact(e.message), status: e.status || null };
+            if (e.isQuotaError || e.status === 429) {
+              stoppedReason = `Stopped near item ${i + 1}/${targets.length} due to Google URL Inspection quota/rate limit. Remaining URLs are saved in pendingUrls in reportFile.`;
+            } else if (consecutiveErrors >= 15) {
+              stoppedReason = `Stopped after ${consecutiveErrors} consecutive errors (last HTTP ${e.status || "unknown"}). Remaining URLs are in pendingUrls.`;
+            }
+          }
+          doneCount++;
+          if (doneCount % 20 === 0) writeCheckpoint();
+        }
+      };
+      await Promise.all(Array.from({ length: Math.min(concurrency, Math.max(1, targets.length)) }, () => worker()));
+      const finalRows = rows.filter(Boolean);
 
       const byVerdict = {};
       const byCoverage = {};
       let errors = 0;
-      for (const r of rows) {
+      for (const r of finalRows) {
         if (r.error) {
           errors++;
           continue;
@@ -687,23 +778,36 @@ export const TOOLS = [
         byCoverage[c] = (byCoverage[c] || 0) + 1;
       }
 
+      const pendingUrls = targets.filter((_, idx) => !rows[idx]);
       const reportFile = saveReport(
         "url-inspection",
-        { siteUrl, startedAt: new Date(startedAt).toISOString(), pagination, totalReturned: rows.length, stoppedReason, results: rows },
-        args.reportPath
+        {
+          siteUrl,
+          startedAt: new Date(startedAt).toISOString(),
+          finishedAt: new Date().toISOString(),
+          pagination,
+          requested: targets.length,
+          completedCount: doneCount,
+          pendingUrls,
+          stoppedReason,
+          results: finalRows,
+        },
+        targetReportPath
       );
 
       return {
         siteUrl,
         ...pagination,
         requested: targets.length,
-        inspected: rows.length - errors,
+        completedCount: doneCount,
+        inspected: finalRows.length - errors,
         errors,
         byVerdict,
         byCoverage,
         stoppedReason,
         reportFile,
-        sampleResults: rows.slice(0, 30),
+        pendingUrlsSample: pendingUrls.slice(0, 10),
+        sampleResults: finalRows.slice(0, 30),
         note: "URL Inspection reports the last known index status from Google. It does NOT push URLs into the index. New pages may show 'URL is unknown to Google' until Googlebot crawls the sitemap or discovers internal links.",
       };
     },
@@ -731,7 +835,8 @@ export const TOOLS = [
     },
     handler: async (args) => {
       const type = args.type === "URL_DELETED" ? "URL_DELETED" : "URL_UPDATED";
-      const limit = Math.min(Math.max(1, Number(args.limit || 100)), 200);
+      const defaultLimit = Array.isArray(args.urls) && args.urls.length > 0 ? Math.min(args.urls.length, 200) : 100;
+      const limit = Math.min(Math.max(1, Number(args.limit || defaultLimit)), 200);
       let targets = [];
       let pagination = {};
       if (Array.isArray(args.urls) && args.urls.length > 0) {
@@ -752,6 +857,7 @@ export const TOOLS = [
       const intervalMs = Math.ceil(1000 / rps);
       const results = [];
       let stoppedReason = null;
+      let consecutiveErrors = 0;
 
       for (let i = 0; i < targets.length; i++) {
         const u = targets[i];
@@ -762,10 +868,16 @@ export const TOOLS = [
             body: { url: u, type },
           });
           results.push({ url: u, ok: true, publishTime: data?.urlNotificationMetadata?.latestUpdate?.publishTime || null });
+          consecutiveErrors = 0;
         } catch (e) {
+          consecutiveErrors++;
           results.push({ url: u, ok: false, status: e.status || null, error: redact(e.message) });
           if (e.isQuotaError || e.status === 429 || /quota|daily|limit/i.test(e.message)) {
             stoppedReason = `Stopped at item ${i + 1}/${targets.length} due to Indexing API quota/rate limit. Resume later (next offset if from sitemap: ${(pagination.offset || 0) + i + 1}).`;
+            break;
+          }
+          if (consecutiveErrors >= 10) {
+            stoppedReason = `Stopped after 10 consecutive API errors (last HTTP ${e.status || "unknown"}). Fix the underlying error before retrying.`;
             break;
           }
         }

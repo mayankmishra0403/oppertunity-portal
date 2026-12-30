@@ -243,7 +243,14 @@ Credentials are saved to `~/.config/gsc-mcp/credentials.json` with `0600` permis
      ```bash
      node scripts/mcp/gsc-mcp.mjs login --client-id <CLIENT_ID> --client-secret <CLIENT_SECRET>
      ```
-  3. Sign in and click **Allow** in the browser tab that opens.
+  3. Sign in and click **Allow** (on Google's granular consent screen, click **Select all** so `webmasters` and `indexing` scopes are both granted) in the browser tab that opens.
+
+- **Google Cloud SDK (`gcloud`) Application Default Credentials (no GCP OAuth client setup needed):**
+  ```bash
+  gcloud auth application-default login \
+    --scopes=https://www.googleapis.com/auth/cloud-platform,openid,https://www.googleapis.com/auth/userinfo.email,https://www.googleapis.com/auth/webmasters,https://www.googleapis.com/auth/indexing
+  ```
+  With `gcloud`/user OAuth credentials, Google APIs backed by `searchconsole.googleapis.com` may require a **quota project** where Search Console API is enabled. Set `quotaProject` in `~/.config/gsc-mcp/credentials.json` or export `GSC_QUOTA_PROJECT=<project-id>` — the MCP server sends it as the `x-goog-user-project` header automatically.
 
 - **Service account:**
   ```bash
