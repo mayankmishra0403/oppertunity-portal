@@ -2,8 +2,10 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { RefreshCw } from "lucide-react";
-import { CATEGORIES, getCategoryBySlug, catDesc, catName, catSeoTitle, catSeoDesc } from "@/lib/categories";
-import { INGEST_META, getItemsByCategory } from "@/lib/data";
+import { CATEGORIES, getCategoryBySlug, catDesc, catName, catSeoTitle, catSeoDesc, catKeywords } from "@/lib/categories";
+import type { CategoryId } from "@/lib/types";
+import { ALL_ITEMS, INGEST_META, getItemsByCategory } from "@/lib/data";
+import { getValidHubs } from "@/lib/keywords";
 import { SITE_URL, formatDateTime } from "@/lib/i18n";
 import { buildPageMetadata, cleanItemTitle } from "@/lib/seo";
 import type { Lang } from "@/lib/types";
@@ -32,11 +34,21 @@ export async function generateMetadata({
     suffix: `/${cat.slug}`,
     title: catSeoTitle(cat, lang),
     description: catSeoDesc(cat, lang),
+    keywords: catKeywords(cat),
     ogType: "website",
   });
 }
 
-const SOURCE_CANDIDATES = ["NTA", "UPSC", "IBPS", "SBI", "PIB", "Canara", "PFRDA"];
+const SOURCE_CANDIDATES = ["Sarkari Result", "SSC", "Railway", "UPSC", "NTA", "IBPS", "SBI", "UPSSSC", "PIB", "Canara", "PFRDA"];
+
+const CAT_FEATURED_HUBS: Record<CategoryId, string[]> = {
+  jobs: ["ssc", "railway-rrb", "upsc", "bank-jobs", "upsssc", "10th-pass", "12th-pass", "graduate-jobs", "iti-pass", "police-bharti", "free-job-alert", "sarkari-jobs-2026", "last-date"],
+  results: ["sarkari-result-2026", "merit-list", "cut-off", "scorecard", "ssc", "upsc", "railway-rrb", "nta", "bihar", "uttar-pradesh", "answer-key"],
+  "admit-cards": ["sarkari-admit-card-2026", "hall-ticket", "exam-city", "ssc", "railway-rrb", "nta", "police-bharti", "defence-jobs", "exam-date"],
+  schemes: ["ayushman-card", "scholarship-yojana", "pension-yojana", "awas-yojana", "solar-udaan-others", "cm-yojana-state", "eshram-voter-pan"],
+  exams: ["exam-date", "answer-key", "syllabus", "correction-window", "exam-city", "nta", "cbse-board", "ssc", "admission"],
+  notifications: ["exam-date", "answer-key", "last-date", "correction-window", "admission", "sarkari-jobs-2026", "sarkari-result-2026"],
+};
 
 export default async function CategoryPage({
   params,
@@ -137,7 +149,10 @@ export default async function CategoryPage({
       </div>
 
       <div className="grid grid-cols-1 lg:grid-cols-[1fr_320px] gap-8 items-start">
-        <CategoryBrowser lang={lang} items={liveItems} guides={guides} sources={sources} />
+        <div className="min-w-0 space-y-8">
+          <CategoryBrowser lang={lang} items={liveItems} guides={guides} sources={sources} />
+          <RelatedHubsSection lang={lang} catId={cat.id} />
+        </div>
         <aside className="space-y-5 lg:sticky lg:top-32">
           <OfficialPortalsCard lang={lang} filterCategory={cat.id} />
           <AdSlot minHeight={250} />
@@ -146,5 +161,38 @@ export default async function CategoryPage({
         </aside>
       </div>
     </div>
+  );
+}
+
+function RelatedHubsSection({ lang, catId }: { lang: Lang; catId: CategoryId }) {
+  const hi = lang === "hi";
+  const valid = getValidHubs(ALL_ITEMS);
+  const bySlug = new Map(valid.map((h) => [h.slug, h]));
+  const featured = CAT_FEATURED_HUBS[catId].map((s) => bySlug.get(s)).filter((h): h is NonNullable<typeof h> => Boolean(h));
+  const extra = valid.filter((h) => !CAT_FEATURED_HUBS[catId].includes(h.slug)).slice(0, 18);
+  const shown = [...featured, ...extra];
+
+  return (
+    <section className="bg-white rounded-2xl border border-slate-200 p-5 sm:p-6 shadow-sm">
+      <div className="flex items-center justify-between gap-3 mb-3">
+        <h2 className="text-base font-bold text-slate-900">
+          {hi ? "संबंधित सरकारी हब और टॉप खोजें" : "Related Sarkari Hubs & Top Searches"}
+        </h2>
+        <Link href={`/${lang}/keywords`} className="text-xs font-semibold text-blue-700 hover:underline shrink-0">
+          {hi ? "सभी हब →" : "All hubs →"}
+        </Link>
+      </div>
+      <div className="flex flex-wrap gap-2">
+        {shown.map((h) => (
+          <Link
+            key={h.slug}
+            href={`/${lang}/hub/${h.slug}`}
+            className="text-xs font-medium px-3 py-1.5 rounded-full bg-slate-50 hover:bg-blue-50 text-slate-700 hover:text-blue-700 border border-slate-200 hover:border-blue-200 transition"
+          >
+            {hi ? h.shortHi : h.shortEn}
+          </Link>
+        ))}
+      </div>
+    </section>
   );
 }

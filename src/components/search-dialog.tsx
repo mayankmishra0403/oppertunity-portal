@@ -165,7 +165,7 @@ export function SearchProvider({ lang, children }: { lang: Lang; children: React
             </div>
 
             <div className="px-4 py-2.5 bg-slate-50 border-t border-slate-200 flex items-center justify-between text-xs text-slate-500">
-              <span>{lang === "hi" ? "सीधे आधिकारिक स्रोतों से" : "Verified official sources only"}</span>
+              <span>{lang === "hi" ? "सरकारी पोर्टल + Sarkari Result अपडेट" : "Govt portals + Sarkari Result updates"}</span>
               <div className="flex items-center gap-3">
                 <button
                   type="button"

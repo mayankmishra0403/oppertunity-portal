@@ -26,6 +26,7 @@ export function SiteHeader({ lang }: { lang: Lang }) {
     { href: `/${lang}/schemes`, label: hi ? "योजनाएँ" : "Schemes", exact: false },
     { href: `/${lang}/exams`, label: hi ? "परीक्षा तिथि" : "Exams", exact: false },
     { href: `/${lang}/notifications`, label: hi ? "सूचनाएँ" : "Notices", exact: false },
+    { href: `/${lang}/keywords`, label: hi ? "कीवर्ड हब" : "Hubs", exact: false },
   ];
 
   return (
@@ -36,11 +37,11 @@ export function SiteHeader({ lang }: { lang: Lang }) {
         <div className="max-w-7xl mx-auto px-4 py-1.5 flex items-center justify-between gap-3">
           <p className="min-w-0 truncate">
             <span className="inline-block w-1.5 h-1.5 bg-[#B4341B] mr-2 align-middle" aria-hidden="true" />
-            <strong className="font-semibold text-[#17191C]">
-              {hi ? "यह सरकारी वेबसाइट नहीं है — स्वतंत्र जानकारी पोर्टल" : "Not an official govt website — independent info portal"}
-            </strong>
+            <Link href={`/${lang}/keywords`} className="font-semibold text-[#12315B] hover:underline">
+              {hi ? "Sarkari Result • नौकरी भर्ती • एडमिट कार्ड • उत्तर कुंजी" : "Sarkari Result • Govt Jobs • Admit Card • Answer Key"}
+            </Link>
             <span className="hidden md:inline text-[#57534A]">
-              {hi ? " • जानकारी केवल आधिकारिक सरकारी स्रोतों से" : " • Sourced only from official government portals"}
+              {hi ? " • हर 30 मिनट ऑटो-अपडेट (सरकारी पोर्टल + Sarkari Result)" : " • Auto-updated every 30 min (Govt portals + Sarkari Result)"}
             </span>
           </p>
           <div className="flex items-center gap-3 shrink-0">
@@ -141,8 +142,8 @@ export function SiteHeader({ lang }: { lang: Lang }) {
             <Link href={`/${lang}/about`} onClick={() => setMobileOpen(false)} className="underline">
               {hi ? "हमारे बारे में" : "About us"}
             </Link>
-            <Link href={`/${lang}/disclaimer`} onClick={() => setMobileOpen(false)} className="underline">
-              {hi ? "अस्वीकरण" : "Disclaimer"}
+            <Link href={`/${lang}/keywords`} onClick={() => setMobileOpen(false)} className="underline font-semibold text-[#12315B]">
+              {hi ? "सभी कीवर्ड हब" : "All Keyword Hubs"}
             </Link>
           </div>
         </div>

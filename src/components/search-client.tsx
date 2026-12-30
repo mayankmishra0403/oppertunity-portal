@@ -162,12 +162,12 @@ export function SearchClient({ lang }: { lang: Lang }) {
           <div className="rounded-2xl border border-blue-200 bg-blue-50/60 p-5">
             <h2 className="text-sm font-bold text-blue-950 mb-2 flex items-center gap-2">
               <ExternalLink className="w-4 h-4 text-blue-700" />
-              {lang === "hi" ? "सीधे आधिकारिक पोर्टल पर भी जांचें" : "Also check official portals directly"}
+              {lang === "hi" ? "परिणाम से जुड़े मुख्य पोर्टल" : "Related Exam & Recruitment Portals"}
             </h2>
             <p className="text-xs text-blue-900/75 leading-relaxed">
               {lang === "hi"
-                ? "हर सरकारी संगठन (जैसे SSC या Railway) की वेबसाइट हमारे स्वचालित फ़ीड में नहीं होती। वास्तविक समय की सूचना के लिए आधिकारिक वेबसाइट भी देखें।"
-                : "Not every recruiting body's website allows automated fetching. For real-time notices from SSC or Railways, open their official portals directly."}
+                ? "खोज में SSC, Railway या परीक्षा संबंधी नतीजे मिले हैं — इन संगठनों के पोर्टल पर नवीनतम सूचना और लॉगिन सेवाएं भी देख सकते हैं।"
+                : "Your search relates to SSC, Railway or exam updates — you can also check these organizations' portals for notices and candidate login services."}
             </p>
             <div className="mt-3 flex flex-wrap gap-2">
               <a

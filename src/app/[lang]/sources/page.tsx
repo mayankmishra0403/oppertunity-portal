@@ -19,11 +19,12 @@ export async function generateMetadata({
   return buildPageMetadata({
     lang,
     suffix: "/sources",
-    title: lang === "hi" ? "आधिकारिक स्रोत और लाइव अपडेट स्थिति" : "Official Sources & Live Fetch Status",
+    title: lang === "hi" ? "स्रोत और लाइव अपडेट स्थिति" : "Sources & Live Sync Status",
     description:
       lang === "hi"
-        ? "Opportunity द्वारा लाइव फ़ेच किए जाने वाले प्रत्येक आधिकारिक स्रोत की स्थिति — UPSC, NTA, IBPS, SBI और PIB का लाइव सिंक स्टेटस और डोमेन विवरण।"
-        : "Live status of every official source automatically fetched by Opportunity (oppertunity.xyz), including UPSC, NTA, IBPS, SBI and PIB.",
+        ? "Opportunity द्वारा लाइव फ़ेच किए जाने वाले सभी स्रोतों की स्थिति — UPSC, NTA, IBPS, SBI, PIB और Sarkari Result का लाइव सिंक स्टेटस।"
+        : "Live sync status of every source fetched by Opportunity (oppertunity.xyz), including UPSC, NTA, IBPS, SBI, PIB and Sarkari Result.",
+    keywords: ["sarkari result sources", "sarkari feed status", "UPSC NTA Sarkari Result sync"],
   });
 }
 
@@ -42,8 +43,8 @@ export default async function SourcesPage({ params }: { params: Promise<{ lang: 
         <h1 className="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight">{t.sourcesStatus}</h1>
         <p className="mt-3 text-sm sm:text-base text-slate-600 leading-relaxed max-w-3xl">
           {lang === "hi"
-            ? "पारदर्शिता हमारी सबसे बड़ी प्राथमिकता है। Opportunity पर प्रकाशित प्रत्येक लाइव अपडेट नीचे दिए गए आधिकारिक स्रोतों से स्वचालित रूप से लाया जाता है — किसी अन्य जॉब पोर्टल से कॉपी नहीं किया जाता।"
-            : "Transparency is our top priority. Every live update on Opportunity is fetched automatically from the official sources listed below — never copied from other job portals."}
+            ? "Opportunity पर लाइव अपडेट नीचे दिए गए सरकारी/संस्थागत पोर्टल और SarkariResult.com फ़ीड से हर 30 मिनट में स्वचालित रूप से एकत्र किए जाते हैं। नीचे हर स्रोत का वास्तविक डोमेन और सिंक स्थिति दी गई है।"
+            : "Live updates on Opportunity are fetched automatically every 30 minutes from the government/institutional portals and the SarkariResult.com feed listed below. Each source's real domain and sync status is shown here."}
         </p>
 
         <div className="mt-6 grid grid-cols-2 sm:grid-cols-4 gap-3">
@@ -59,7 +60,7 @@ export default async function SourcesPage({ params }: { params: Promise<{ lang: 
           </div>
           <div className="rounded-2xl bg-purple-50 border border-purple-100 p-4">
             <div className="text-2xl font-extrabold text-purple-700">{(INGEST_META.durationMs / 1000).toFixed(1)}s</div>
-            <div className="text-xs text-purple-900/80 font-medium mt-1">{lang === "hi" ? "अंतिम सिंक समय" : "Last fetch duration"}</div>
+            <div className="text-xs text-purple-900/80 font-medium mt-1">{lang === "hi" ? "कुल फ़ेच अवधि" : "Last fetch duration"}</div>
           </div>
           <div className="rounded-2xl bg-slate-50 border border-slate-200 p-4">
             <div className="text-sm font-bold text-slate-800 pt-1">{formatDateTime(INGEST_META.lastRunAt, lang)}</div>
@@ -78,6 +79,11 @@ export default async function SourcesPage({ params }: { params: Promise<{ lang: 
                   <div>
                     <h2 className="font-bold text-slate-900 text-sm sm:text-base">{s.name}</h2>
                     <p className="text-xs text-slate-500 font-mono mt-0.5">{s.domain || s.url}</p>
+                    <span className={`inline-block mt-1.5 text-[10px] font-semibold px-2 py-0.5 rounded ${s.official ? "bg-blue-50 text-blue-700" : "bg-amber-50 text-amber-800"}`}>
+                      {s.official
+                        ? lang === "hi" ? "सरकारी / संस्था पोर्टल" : "Govt / Institutional portal"
+                        : lang === "hi" ? "बाहरी फ़ीड / ट्रेंड स्रोत" : "External feed / Trend source"}
+                    </span>
                   </div>
                   <span
                     className={`inline-flex items-center gap-1 text-xs font-semibold px-2.5 py-1 rounded-full ${
@@ -103,7 +109,7 @@ export default async function SourcesPage({ params }: { params: Promise<{ lang: 
                   rel="noopener noreferrer nofollow"
                   className="inline-flex items-center gap-1 font-semibold text-blue-700 hover:underline"
                 >
-                  {lang === "hi" ? "आधिकारिक स्रोत खोलें" : "Open official page"} <ExternalLink className="w-3 h-3" />
+                  {lang === "hi" ? "स्रोत पेज खोलें" : "Open source page"} <ExternalLink className="w-3 h-3" />
                 </a>
               </div>
             </div>
@@ -120,8 +126,8 @@ export default async function SourcesPage({ params }: { params: Promise<{ lang: 
           <div className="rounded-xl bg-slate-50 p-4 border border-slate-100">
             <strong className="block text-slate-900 mb-1.5">1. {lang === "hi" ? "निर्धारित समय पर स्क्रैप" : "Scheduled fetch"}</strong>
             {lang === "hi"
-              ? "हर 30 मिनट में स्वचालित जॉब (GitHub Actions) आधिकारिक पेजों से नई सूचनाएं पढ़ती है।"
-              : "Every 30 minutes, a scheduled job (GitHub Actions) checks official pages for new notices."}
+              ? "हर 30 मिनट में स्वचालित जॉब (GitHub Actions) सरकारी पोर्टलों और Sarkari Result से नई सूचनाएं पढ़ती है।"
+              : "Every 30 minutes, a scheduled job (GitHub Actions) checks government portals and Sarkari Result for new notices."}
           </div>
           <div className="rounded-xl bg-slate-50 p-4 border border-slate-100">
             <strong className="block text-slate-900 mb-1.5">2. {lang === "hi" ? "श्रेणीकरण व सारांश" : "Categorization"}</strong>
@@ -136,10 +142,10 @@ export default async function SourcesPage({ params }: { params: Promise<{ lang: 
               : "If a source is temporarily down, its previous verified items are preserved rather than wiped."}
           </div>
           <div className="rounded-xl bg-slate-50 p-4 border border-slate-100">
-            <strong className="block text-slate-900 mb-1.5">4. {lang === "hi" ? "सीधे आधिकारिक लिंक" : "Direct links"}</strong>
+            <strong className="block text-slate-900 mb-1.5">4. {lang === "hi" ? "सीधे स्रोत लिंक" : "Direct source links"}</strong>
             {lang === "hi"
-              ? "हर आइटम पर मूल शीर्षक, स्रोत लिंक और समय स्पष्ट रूप से दर्ज होता है।"
-              : "Every item carries its verbatim official title, source URL and fetch timestamp."}
+              ? "हर आइटम पर मूल शीर्षक, स्रोत/रेफ़रेंस लिंक और समय स्पष्ट रूप से दर्ज होता है।"
+              : "Every item carries its original title, source/reference URL and fetch timestamp."}
           </div>
         </div>
 

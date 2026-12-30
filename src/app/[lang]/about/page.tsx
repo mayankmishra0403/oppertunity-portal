@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Link from "next/link";
 import { ProsePage } from "@/components/prose-page";
 import { buildPageMetadata } from "@/lib/seo";
 import type { Lang } from "@/lib/types";
@@ -9,11 +10,15 @@ export async function generateMetadata({ params }: { params: Promise<{ lang: str
   return buildPageMetadata({
     lang,
     suffix: "/about",
-    title: lang === "hi" ? "हमारे बारे में (About Opportunity)" : "About Us",
+    title: lang === "hi" ? "हमारे बारे में (About Opportunity)" : "About Opportunity — Sarkari Result, Jobs & Yojana",
     description:
       lang === "hi"
-        ? "Opportunity (oppertunity.xyz) के बारे में जानें — छात्रों और अभ्यर्थियों के लिए स्वतंत्र द्विभाषी सरकारी सूचना पोर्टल, जहाँ जानकारी सीधे आधिकारिक स्रोतों से ली जाती है।"
-        : "Learn about Opportunity (oppertunity.xyz) — an independent bilingual portal bringing sarkari jobs, results, admit cards and schemes directly from official sources.",
+        ? "Opportunity (oppertunity.xyz) के बारे में जानें — सरकारी नौकरी, सरकारी रिजल्ट, प्रवेश पत्र, उत्तर कुंजी और योजनाओं के अपडेट हिन्दी और English में, हर 30 मिनट ऑटो-सिंक।"
+        : "Learn about Opportunity (oppertunity.xyz) — bilingual Sarkari Result, govt jobs, admit cards, answer keys and scheme updates from official portals and Sarkari Result.",
+    keywords: [
+      "about Opportunity", "oppertunity.xyz", "sarkari result hindi", "sarkari naukri hindi english",
+      "sarkari bharti portal", "सरकारी नौकरी वेबसाइट हिन्दी",
+    ],
   });
 }
 
@@ -28,50 +33,62 @@ export default async function AboutPage({ params }: { params: Promise<{ lang: st
       title={lang === "hi" ? "Opportunity (oppertunity.xyz) के बारे में" : "About Opportunity (oppertunity.xyz)"}
       subtitle={
         lang === "hi"
-          ? "भारत के छात्रों, अभ्यर्थियों और नागरिकों के लिए स्वतंत्र, द्विभाषी सरकारी सूचना पोर्टल।"
-          : "An independent, bilingual information portal for India's students, job aspirants and citizens."
+          ? "भारत के छात्रों और अभ्यर्थियों के लिए Sarkari Result, नौकरी भर्ती, रिजल्ट और योजनाओं का द्विभाषी अपडेट हब।"
+          : "A bilingual hub for Sarkari Result, government jobs, admit cards, answer keys and welfare scheme updates."
       }
     >
       {lang === "hi" ? (
         <>
           <h2>हमारा उद्देश्य</h2>
           <p>
-            भारत में रोज़ सैकड़ों सरकारी परीक्षा सूचनाएं, रिजल्ट, प्रवेश पत्र और कल्याणकारी योजनाओं के अपडेट अलग-अलग आधिकारिक वेबसाइटों पर जारी होते हैं। अक्सर अभ्यर्थियों को सही जानकारी तक पहुँचने में देरी होती है या उन्हें तीसरे पक्ष की वेबसाइटों पर भ्रामक लिंक देखने को मिलते हैं।
+            भारत में रोज़ सैकड़ों सरकारी परीक्षा सूचनाएं, रिजल्ट, प्रवेश पत्र (Admit Card), उत्तर कुंजी (Answer Key) और कल्याणकारी योजनाओं के अपडेट जारी होते हैं। <strong>Opportunity (oppertunity.xyz)</strong> इन्हीं अपडेट को एक जगह, साफ श्रेणियों और सीधे लिंक के साथ हिन्दी व English दोनों भाषाओं में पेश करता है ताकि अभ्यर्थी को भर्ती तिथि, अंतिम तारीख, शुल्क और आवेदन लिंक जल्दी मिल सके।
           </p>
+          <h2>जानकारी कहाँ से आती है?</h2>
           <p>
-            <strong>Opportunity (oppertunity.xyz)</strong> इसी समस्या को सरल बनाने के लिए बनाया गया है — सूचना सीधे आधिकारिक स्रोतों से स्वचालित रूप से प्राप्त करके, हिन्दी और English दोनों भाषाओं में स्पष्ट और सीधे आधिकारिक लिंक के साथ पेश करना।
+            हमारा ऑटोमेटेड इंजन हर 30 मिनट में दो प्रकार के स्रोतों से लाइव अपडेट एकत्र करता है:
           </p>
-          <h2>हम क्या करते हैं और क्या नहीं</h2>
           <ul>
-            <li>हम केवल सरकारी और संगठनात्मक आधिकारिक स्रोतों (जैसे UPSC, NTA, IBPS, SBI, PIB) से सार्वजनिक सूचनाएं लेते हैं।</li>
-            <li>हम किसी अन्य सरकारी नौकरी वेबसाइट (जैसे Sarkari Result) से डेटा कॉपी या स्क्रैप नहीं करते।</li>
-            <li>हम किसी योजना के लाभ या आवेदन का दावा नहीं करते — सभी आवेदन संबंधित सरकारी विभाग की आधिकारिक वेबसाइट पर ही होते हैं।</li>
-            <li>हम किसी भी तरह से भारत सरकार या किसी सरकारी संगठन से संबद्ध नहीं हैं।</li>
+            <li><strong>सरकारी और संस्थागत पोर्टल:</strong> UPSC (<code>upsc.gov.in</code>), NTA (<code>nta.ac.in</code>), SSC, IBPS, SBI, रेलवे भर्ती पोर्टल, PIB (<code>pib.gov.in</code>) और अन्य सरकारी विभागों की वेबसाइटें।</li>
+            <li><strong>SarkariResult.com फ़ीड:</strong> Sarkari Result की नवीनतम भर्ती, रिजल्ट, एडमिट कार्ड और परीक्षा सूची — ताकि उन राज्य भर्तियों और परीक्षा अपडेट की भी जानकारी मिले जो मुख्य पोर्टल फ़ीड में शामिल न हों। इससे आए आइटम पर <Link href={`/${lang}/sources`}>स्रोत</Link> और SarkariResult.com रेफ़रेंस लिंक दिखाया जाता है।</li>
+            <li><strong>संपादकीय गाइड:</strong> PM Kisan, Ayushman Card, Kanya Sumangala जैसी प्रमुख योजनाओं की सरल भाषा में विस्तृत गाइड।</li>
+          </ul>
+          <h2>हम क्या प्रदान करते हैं</h2>
+          <ul>
+            <li><strong>छह मुख्य श्रेणियाँ:</strong> नौकरी भर्ती (Jobs), सरकारी रिजल्ट (Results), एडमिट कार्ड (Admit Cards), सरकारी योजनाएँ (Schemes), परीक्षा तिथि व उत्तर कुंजी (Exams) और सूचनाएँ (Notifications)।</li>
+            <li><strong>100+ कीवर्ड हब और टैग पेज:</strong> SSC, UPSC, Railway, 10th Pass, 12th Pass, राज्यवार भर्ती, उत्तर कुंजी, सिलेबस, अंतिम तिथि जैसे हब एक क्लिक में। पूरी सूची <Link href={`/${lang}/keywords`}>कीवर्ड हब डायरेक्टरी</Link> में देखें।</li>
+            <li><strong>सीधे लिंक और मूल विवरण:</strong> हर पेज पर आवेदन/डाउनलोड लिंक, नोटिफिकेशन PDF, शुल्क, आयु सीमा, योग्यता और लिंक के बाहरी डोमेन नाम स्पष्ट रूप से दिखाए जाते हैं।</li>
+            <li><strong>सार्वजनिक JSON API:</strong> डेवलपर्स <code>/api/sarkari/latest.json</code> और <code>/api/sarkari/search?q=ssc</code> से लाइव डेटा प्राप्त कर सकते हैं।</li>
           </ul>
           <h2>द्विभाषी पहुंच (Hindi + English)</h2>
           <p>
-            हमारा पूरा इंटरफ़ेस हिन्दी और English में उपलब्ध है। PIB (प्रेस सूचना ब्यूरो) की हिन्दी प्रेस विज्ञप्तियां मूल हिन्दी रूप में दिखाई जाती हैं, जबकि अन्य सूचनाओं में मूल आधिकारिक शीर्षक भी स्पष्ट रूप से सुरक्षित रखा जाता है ताकि कोई जानकारी बदलने का आरोप न लगे।
+            हमारा पूरा इंटरफ़ेस हिन्दी और English में उपलब्ध है। PIB की हिन्दी प्रेस विज्ञप्तियाँ मूल हिन्दी में दिखाई जाती हैं, और अन्य अपडेट में मूल शीर्षक (`originalTitle`) भी सुरक्षित रखा जाता है ताकि संगठन, पदनाम और परीक्षा का सटीक नाम कभी अधूरा न हो।
           </p>
         </>
       ) : (
         <>
           <h2>Our Mission</h2>
           <p>
-            Every day, hundreds of exam notices, results, admit cards and welfare scheme announcements are published across dozens of separate government websites in India. Aspirants often struggle to find accurate information on time or end up on third-party pages with confusing download buttons.
+            Every day, hundreds of exam notices, results, admit cards, answer keys and welfare scheme updates are published across India. <strong>Opportunity (oppertunity.xyz)</strong> brings them together into one fast, bilingual (English + हिन्दी) portal organized around the categories job seekers check every day — Sarkari Jobs, Sarkari Result, Admit Cards, Schemes, Exam Dates &amp; Answer Keys, and Notifications.
           </p>
+          <h2>Where Our Data Comes From</h2>
           <p>
-            <strong>Opportunity (oppertunity.xyz)</strong> was built to solve that: fetch updates directly from official government and public-sector portals, organize them into familiar categories, and present them in both English and Hindi with transparent links back to the original source.
+            Our automated engine syncs every 30 minutes from two main streams plus original editorial guides:
           </p>
-          <h2>What We Do — and Don&apos;t Do</h2>
           <ul>
-            <li>We source facts only from official domains (such as UPSC, NTA, IBPS, SBI, and the Press Information Bureau).</li>
-            <li>We never scrape or copy other job aggregator websites like Sarkari Result.</li>
-            <li>We do not process applications ourselves. Every application link on our pages takes you directly to the official recruiting organization.</li>
-            <li>We are completely independent and not affiliated with, endorsed by, or operated by any government body.</li>
+            <li><strong>Government &amp; institutional portals:</strong> UPSC (<code>upsc.gov.in</code>), NTA (<code>nta.ac.in</code>), SSC, IBPS, SBI, railway recruitment portals, the Press Information Bureau (<code>pib.gov.in</code>) and other department websites.</li>
+            <li><strong>SarkariResult.com listings:</strong> Latest job, result, admit card and exam postings from SarkariResult.com so state-level recruitments and niche exam updates are covered alongside direct portal feeds. Items from this feed carry a <Link href={`/${lang}/sources`}>Sarkari Result</Link> source label and a reference link to the SarkariResult.com listing.</li>
+            <li><strong>Editorial guides:</strong> Plain-language step-by-step guides for major schemes such as PM Kisan, Ayushman Card and UP Kanya Sumangala.</li>
+          </ul>
+          <h2>What You Can Do Here</h2>
+          <ul>
+            <li><strong>Browse 6 categories:</strong> Jobs, Results, Admit Cards, Schemes, Exams (dates &amp; answer keys) and Notifications.</li>
+            <li><strong>Explore 100+ keyword hubs &amp; tags:</strong> SSC, UPSC, Railway RRB, 10th pass, 12th pass, state-wise bharti, answer key, syllabus, last date and more — see the full <Link href={`/${lang}/keywords`}>Keyword Hubs directory</Link>.</li>
+            <li><strong>See real links and details:</strong> Every detail page shows apply/download links, notification PDFs, fees, age limits, qualifications and the actual target domain of external links.</li>
+            <li><strong>Use the public JSON API:</strong> Developers can query <code>/api/sarkari/latest.json</code>, <code>/api/sarkari/all.json</code> and <code>/api/sarkari/search?q=ssc</code>.</li>
           </ul>
           <h2>Built for Hindi &amp; English Readers</h2>
           <p>
-            Our entire interface is available in English and हिन्दी. Native Hindi press releases from PIB are shown verbatim in Hindi, and for other notices we preserve the exact official English title alongside clear bilingual summaries so there is never confusion about what the source actually published.
+            Our entire interface is available in English and हिन्दी. Native Hindi releases from PIB are shown in Hindi, and for other updates we preserve the exact original title (`originalTitle`) alongside bilingual summaries so organization names and post titles stay accurate.
           </p>
         </>
       )}

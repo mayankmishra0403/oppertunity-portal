@@ -1,7 +1,8 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { ArrowRight, ExternalLink } from "lucide-react";
-import { INGEST_META, getItemsByCategory } from "@/lib/data";
+import { ALL_ITEMS, INGEST_META, getItemsByCategory } from "@/lib/data";
+import { getHubItems, getTopTags, getValidHubs } from "@/lib/keywords";
 import { GUIDES, OFFICIAL_PORTAL_LINKS } from "@/lib/guides";
 import { SITE_URL, formatDate, ui } from "@/lib/i18n";
 import { buildPageMetadata, cleanItemTitle } from "@/lib/seo";
@@ -24,13 +25,23 @@ export async function generateMetadata({
     title: {
       absolute:
         lang === "hi"
-          ? "Opportunity — सरकारी नौकरी, रिजल्ट, प्रवेश पत्र और योजनाएं"
-          : "Opportunity — Sarkari Jobs, Sarkari Result, Admit Card & Schemes",
+          ? "Sarkari Result 2026 — सरकारी नौकरी व Admit Card | Opportunity"
+          : "Sarkari Result 2026 — Sarkari Jobs, Admit Card & Answer Key",
     },
     description:
       lang === "hi"
-        ? "सरकारी नौकरी भर्ती, सरकारी रिजल्ट, प्रवेश पत्र (Admit Card), परीक्षा तिथि और सरकारी योजनाओं की नवीनतम सूचनाएं — सीधे सरकारी आधिकारिक पोर्टल से हर 30 मिनट में अपडेट।"
-        : "Latest Sarkari jobs, results, admit cards, exam dates and government scheme updates — fetched every 30 minutes directly from official Indian government portals.",
+        ? "Sarkari Result 2026: सरकारी नौकरी भर्ती, रिजल्ट, Admit Card, Answer Key, परीक्षा तिथि और Sarkari Yojana — SSC, UPSC, Railway, 10th/12th पास अपडेट हर 30 मिनट में हिन्दी में।"
+        : "Sarkari Result 2026: Latest Sarkari Jobs, exam results, admit cards, answer keys, syllabus & govt yojana — SSC, UPSC, Railway, 10th/12th pass updates every 30 min.",
+    keywords: [
+      "sarkari result", "sarkari result 2026", "sarkari result online", "sarkari result com", "sarkari naukri",
+      "sarkari job", "sarkari jobs 2026", "sarkari bharti", "sarkari admit card", "sarkari answer key",
+      "admit card", "answer key", "exam date", "syllabus", "sarkari yojana", "sarkari exam",
+      "latest jobs", "free job alert", "ssc result", "ssc jobs", "railway jobs", "rrb admit card",
+      "upsc result", "ibps result", "bank jobs", "upsssc pet", "10th pass jobs", "12th pass jobs",
+      "graduate jobs", "up sarkari result", "bihar sarkari result", "sarkari result hindi me",
+      "सरकारी नौकरी", "सरकारी रिजल्ट", "सरकारी भर्ती", "प्रवेश पत्र", "उत्तर कुंजी", "सरकारी योजना",
+      "oppertunity.xyz", "oppertunity", "opportunity sarkari",
+    ],
   });
 }
 
@@ -443,29 +454,29 @@ export default async function HomePage({ params }: { params: Promise<{ lang: str
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10 items-start">
             <div className="lg:col-span-8">
               <div className="flex items-center gap-3 text-xs font-semibold text-[#12315B] pb-3 border-b border-[#CFC9BE]">
-                <span>{hi ? "सरकारी काम की जानकारी, सीधी भाषा में" : "Government information, explained plainly"}</span>
+                <span>{hi ? "Sarkari Result • भर्ती • प्रवेश पत्र • योजनाएँ" : "Sarkari Result • Jobs • Admit Card • Yojana"}</span>
                 <span className="text-[#A39C8F]" aria-hidden="true">|</span>
                 <span className="font-medium text-[#57534A]">
-                  {hi ? "भर्ती • रिजल्ट • प्रवेश पत्र • योजनाएँ" : "Jobs • Results • Admit Cards • Schemes"}
+                  {hi ? "हर 30 मिनट लाइव अपडेट" : "Live updates every 30 min"}
                 </span>
               </div>
 
-              <h1 className="serif-heading mt-5 text-[31px] sm:text-[42px] lg:text-[48px] leading-[1.2] text-[#17191C] max-w-3xl">
+              <h1 className="serif-heading mt-5 text-[29px] sm:text-[38px] lg:text-[44px] leading-[1.2] text-[#17191C] max-w-3xl">
                 {hi
-                  ? "आपको सरकारी काम में क्या चाहिए?"
-                  : "What government work do you want to get done?"}
+                  ? "Sarkari Result 2026 — सरकारी नौकरी, Admit Card और Answer Key"
+                  : "Sarkari Result 2026 — Sarkari Jobs, Admit Card & Answer Key"}
               </h1>
 
               <div className="mt-4 space-y-2 max-w-2xl text-[15px] sm:text-[16px] leading-relaxed text-[#3F3B34]">
                 <p>
                   {hi
-                    ? "फॉर्म कहाँ भरना है, कितना पैसा या लाभ मिलेगा और किस तारीख तक करना है — हम यह सब आधिकारिक सरकारी स्रोत पढ़कर सरल भाषा में समझाते हैं।"
-                    : "Where to fill the form, how much benefit you get and the last date to do it — we read official sources and explain it in plain language."}
+                    ? "भर्ती फॉर्म कहाँ भरना है, अंतिम तारीख क्या है, कितना शुल्क लगेगा और रिजल्ट कब आएगा — SSC, UPSC, Railway, बैंक और राज्य परीक्षाओं का ताज़ा अपडेट सरल भाषा में देखें।"
+                    : "Where to apply, last dates, application fees and result schedules — track fresh SSC, UPSC, Railway, banking and state exam updates in plain language."}
                 </p>
                 <p className="text-[#17191C] font-medium">
                   {hi
-                    ? "हम कोई सरकारी वेबसाइट नहीं हैं। यहाँ से नियम समझें, और फॉर्म भरने या पैसा जमा करने के लिए सीधे सरकार की असली वेबसाइट पर जाएँ।"
-                    : "We are not a government website. Understand the rules here, then go straight to the official government website to apply or pay."}
+                    ? "सरकारी पोर्टल (UPSC, NTA, PIB, IBPS) और Sarkari Result दोनों के नवीनतम अपडेट एक जगह — हिन्दी और English में, सीधे लिंक के साथ।"
+                    : "Latest updates from both government portals (UPSC, NTA, PIB, IBPS) and Sarkari Result in one place — Hindi & English with direct links."}
                 </p>
               </div>
 
@@ -727,7 +738,7 @@ export default async function HomePage({ params }: { params: Promise<{ lang: str
           <div className="lg:col-span-8 bg-white border border-[#C9C3B8] rounded-[3px]">
             <div className="px-4 py-3 bg-[#EFECE5] border-b border-[#C9C3B8] flex items-center justify-between">
               <h3 className="text-sm font-bold text-[#17191C]">
-                {hi ? "नवीनतम सूचनाएँ (आधिकारिक स्रोत के साथ)" : "Newest notices (with official source)"}
+                {hi ? "नवीनतम सरकारी अपडेट (स्रोत लिंक के साथ)" : "Latest Sarkari Updates (with source links)"}
               </h3>
               <Link href={`/${lang}/notifications`} className="text-xs font-semibold text-[#12315B] hover:underline">
                 {hi ? "सभी विज्ञप्तियाँ" : "All notices"}
@@ -920,6 +931,9 @@ export default async function HomePage({ params }: { params: Promise<{ lang: str
         <OfficialSocialVideos lang={lang} />
       </section>
 
+      {/* 6.5 POPULAR SARKARI HUBS & KEYWORD TAGS — programmatic SEO directory */}
+      <HomeHubDirectory lang={lang} />
+
       {/* 7. HOW WE WORK — honest, plain editorial colophon */}
       <section id="how-we-work" className="max-w-7xl mx-auto px-4 pt-10 pb-4">
         <div className="bg-[#EFECE5] border border-[#C9C3B8] rounded-[3px] p-5 sm:p-7">
@@ -931,12 +945,12 @@ export default async function HomePage({ params }: { params: Promise<{ lang: str
           <div className="mt-5 grid grid-cols-1 md:grid-cols-3 gap-6 text-[13px] leading-relaxed text-[#3F3B34]">
             <div>
               <h3 className="font-bold text-[#17191C] mb-1.5">
-                1. {hi ? "स्रोत सिर्फ सरकारी" : "Only official sources"}
+                1. {hi ? "सरकारी पोर्टल + Sarkari Result" : "Govt portals + Sarkari Result"}
               </h3>
               <p>
                 {hi
-                  ? "हम PIB (प्रेस सूचना ब्यूरो), SSC, UPSC, NTA, राज्य सरकारी विभागों और आधिकारिक शासनादेशों से सूचना लेते हैं। किसी दूसरी जॉब वेबसाइट से कॉपी नहीं करते और कोई आँकड़ा, तारीख या आयु सीमा अपनी तरफ से नहीं बनाते।"
-                  : "We pull from PIB, SSC, UPSC, NTA, state department portals and official government orders. We do not copy from other job portals or invent dates, figures or age limits."}
+                  ? "हम PIB, SSC, UPSC, NTA, IBPS और राज्य सरकारी पोर्टलों के साथ-साथ SarkariResult.com की लेटेस्ट लिस्टिंग से भी अपडेट लेते हैं। दोनों जगह आने वाली एक ही भर्ती को मिलाकर डुप्लिकेट हटाए जाते हैं और हर पेज पर स्रोत दिखाया जाता है।"
+                  : "We pull from PIB, SSC, UPSC, NTA, IBPS and state portals alongside fresh SarkariResult.com listings. Matching cross-source postings are deduplicated and every page labels its source."}
               </p>
             </div>
             <div>
@@ -945,18 +959,18 @@ export default async function HomePage({ params }: { params: Promise<{ lang: str
               </h3>
               <p>
                 {hi
-                  ? "हमारी प्रणाली हर 30 मिनट में स्रोतों को जांचती है, इसलिए आपके Mac या मोबाइल बंद होने पर भी पोर्टल अपडेट रहता है। पेज पर लिखा 'सिंक समय' वह समय है जब हमने स्रोत जांचा — यह सरकारी सूचना जारी करने की तारीख नहीं है।"
-                  : "Our system checks sources every 30 minutes in the cloud, so updates continue even when your phone or computer is off. 'Sync time' is when we checked the source — not when the government issued the notice."}
+                  ? "हमारी प्रणाली हर 30 मिनट में क्लाउड पर स्रोतों को जांचती है, इसलिए आपके मोबाइल या कंप्यूटर बंद होने पर भी पोर्टल ताज़ा रहता है। पेज पर दिखने वाला 'सिंक समय' वह समय है जब हमने सबसे आख़िरी बार स्रोत जांचा।"
+                  : "Our cloud pipeline checks sources every 30 minutes, so the portal stays fresh even when your device is off. The 'sync time' shown on pages is the timestamp of our last source fetch."}
               </p>
             </div>
             <div>
               <h3 className="font-bold text-[#17191C] mb-1.5">
-                3. {hi ? "तथ्य और सलाह का साफ अंतर" : "Clear line between fact and guidance"}
+                3. {hi ? "साफ तिथि, शुल्क और सीधे लिंक" : "Clear dates, fees and direct links"}
               </h3>
               <p>
                 {hi
-                  ? "हम पात्रता, तारीख और दस्तावेज़ों के आधिकारिक तथ्यों को सामान्य मार्गदर्शन और सलाह से अलग दिखाते हैं। अंतिम और मान्य नियम हमेशा सरकार का मूल नोटिस PDF या शासनादेश ही होता है — हर पेज पर उसका सीधा लिंक दिया है।"
-                  : "We separate official facts on eligibility, dates and documents from general guidance. The original government notice PDF or order is always final — every page links straight to it."}
+                  ? "पात्रता, अंतिम तारीख, आयु सीमा और आवेदन शुल्क अलग-अलग कार्ड में दिखाए जाते हैं, और साथ में नोटिफिकेशन PDF व आवेदन लिंक दिए जाते हैं। हर बाहरी लिंक के साथ उसका असली वेबसाइट डोमेन लिखा होता है।"
+                  : "Eligibility, last dates, age limits and application fees are shown in dedicated cards alongside notification PDF and apply links. Every external link displays its actual target domain."}
               </p>
             </div>
           </div>
@@ -965,7 +979,7 @@ export default async function HomePage({ params }: { params: Promise<{ lang: str
             <Link href={`/${lang}/about`} className="text-[#12315B] hover:underline">{t.about}</Link>
             <Link href={`/${lang}/editorial-policy`} className="text-[#12315B] hover:underline">{t.editorialPolicy}</Link>
             <Link href={`/${lang}/sources`} className="text-[#12315B] hover:underline">{t.sourcesStatus}</Link>
-            <Link href={`/${lang}/disclaimer`} className="text-[#12315B] hover:underline">{t.disclaimer}</Link>
+            <Link href={`/${lang}/keywords`} className="text-[#12315B] hover:underline">{hi ? "सभी कीवर्ड हब" : "All Keyword Hubs"}</Link>
             <Link href={`/${lang}/privacy`} className="text-[#12315B] hover:underline">{t.privacy}</Link>
             <Link href={`/${lang}/contact`} className="text-[#12315B] hover:underline">{t.contact}</Link>
           </div>
@@ -974,3 +988,111 @@ export default async function HomePage({ params }: { params: Promise<{ lang: str
     </div>
   );
 }
+
+const FEATURED_HUB_GROUPS: { hi: string; en: string; slugs: string[] }[] = [
+  {
+    hi: "परीक्षा बोर्ड और भर्ती संस्थाएं",
+    en: "Exam Boards & Recruiters",
+    slugs: ["ssc", "upsc", "railway-rrb", "ibps", "sbi", "bank-jobs", "nta", "neet", "ctet", "upsssc", "uppsc", "bpsc"],
+  },
+  {
+    hi: "योग्यता अनुसार सरकारी नौकरी",
+    en: "Jobs by Qualification",
+    slugs: ["10th-pass", "12th-pass", "graduate-jobs", "post-graduate", "iti-pass", "diploma-jobs", "police-bharti", "teaching-jobs"],
+  },
+  {
+    hi: "राज्य अनुसार भर्ती और रिजल्ट",
+    en: "State-wise Sarkari Updates",
+    slugs: ["uttar-pradesh", "bihar", "madhya-pradesh", "rajasthan", "delhi", "haryana", "maharashtra", "uttarakhand"],
+  },
+  {
+    hi: "उत्तर कुंजी, तिथि, सिलेबस और अन्य विषय",
+    en: "Answer Key, Dates, Syllabus & More",
+    slugs: ["answer-key", "exam-date", "syllabus", "last-date", "admission", "merit-list", "cut-off", "offline-form"],
+  },
+];
+
+function HomeHubDirectory({ lang }: { lang: Lang }) {
+  const hi = lang === "hi";
+  const validSlugs = new Set(getValidHubs(ALL_ITEMS).map((h) => h.slug));
+  const tags = getTopTags(ALL_ITEMS, 32);
+
+  return (
+    <section id="sarkari-hubs" className="max-w-7xl mx-auto px-4 pt-10">
+      <div className="bg-white border border-[#C9C3B8] rounded-[3px] overflow-hidden">
+        <div className="px-5 py-4 bg-[#12315B] text-white flex flex-wrap items-center justify-between gap-3">
+          <div>
+            <h2 className="text-lg sm:text-xl font-bold">
+              {hi ? "लोकप्रिय सरकारी हब और कीवर्ड खोज" : "Popular Sarkari Hubs & Keyword Searches"}
+            </h2>
+            <p className="text-xs text-[#D5E0F0] mt-0.5">
+              {hi
+                ? "SSC, Railway, उत्तर कुंजी, 10वीं/12वीं नौकरी, राज्यवार रिजल्ट — सीधे विषय पेज खोलें"
+                : "Jump straight to SSC, Railway, Answer Key, 10th/12th Pass jobs, state results and more"}
+            </p>
+          </div>
+          <Link
+            href={`/${lang}/keywords`}
+            className="inline-flex items-center gap-1.5 text-xs font-semibold bg-white text-[#12315B] px-3 py-1.5 rounded hover:bg-[#EFECE5] transition"
+          >
+            {hi ? "सभी हब और टैग देखें" : "View all hubs & tags"} <ArrowRight className="w-3.5 h-3.5" />
+          </Link>
+        </div>
+
+        <div className="p-5 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-5">
+          {FEATURED_HUB_GROUPS.map((group) => {
+            const links = group.slugs.filter((s) => validSlugs.has(s));
+            return (
+              <div key={group.en}>
+                <h3 className="text-xs font-bold uppercase tracking-wider text-[#12315B] pb-2 mb-2.5 border-b border-[#E7E2D8]">
+                  {hi ? group.hi : group.en}
+                </h3>
+                <ul className="space-y-1.5">
+                  {links.map((slug) => (
+                    <li key={slug}>
+                      <HubLinkItem lang={lang} slug={slug} />
+                    </li>
+                  ))}
+                </ul>
+              </div>
+            );
+          })}
+        </div>
+
+        <div className="px-5 pb-5 pt-1 border-t border-[#E7E2D8]">
+          <h3 className="text-xs font-bold uppercase tracking-wider text-[#57534A] mb-3">
+            {hi ? "ट्रेंडिंग सरकारी टैग" : "Trending Sarkari Tags"}
+          </h3>
+          <div className="flex flex-wrap gap-1.5">
+            {tags.map((t) => (
+              <Link
+                key={t.slug}
+                href={`/${lang}/tag/${t.slug}`}
+                className="text-xs px-2.5 py-1 rounded bg-[#F7F5F0] border border-[#DDD8CE] text-[#17191C] hover:border-[#12315B] hover:text-[#12315B] transition"
+              >
+                {t.label} <span className="text-[10px] text-[#7A756B] tabular-nums">({t.count})</span>
+              </Link>
+            ))}
+          </div>
+        </div>
+      </div>
+    </section>
+  );
+}
+
+function HubLinkItem({ lang, slug }: { lang: Lang; slug: string }) {
+  const hub = ALL_HUB_MAP.get(slug);
+  const count = getHubItems(slug, ALL_ITEMS).length;
+  if (!hub) return null;
+  return (
+    <Link
+      href={`/${lang}/hub/${slug}`}
+      className="flex items-center justify-between gap-2 text-[13px] text-[#17191C] hover:text-[#12315B] group py-0.5"
+    >
+      <span className="group-hover:underline font-medium">{lang === "hi" ? hub.shortHi : hub.shortEn}</span>
+      <span className="text-[10px] text-[#7A756B] tabular-nums">{count}</span>
+    </Link>
+  );
+}
+
+const ALL_HUB_MAP = new Map(getValidHubs(ALL_ITEMS).map((h) => [h.slug, h]));

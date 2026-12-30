@@ -45,6 +45,7 @@ export interface UpdateItem {
   slug: string;
   category: CategoryId;
   extraCategories?: CategoryId[];
+  feedId?: string;
   titleEn: string;
   titleHi: string;
   originalTitle: string;
@@ -58,12 +59,20 @@ export interface UpdateItem {
   sourceUrl: string;
   applyUrl?: string;
   noticeUrl?: string;
+  /** Aggregator listing URL (e.g. SarkariResult.com post page) shown as a reference link */
+  referenceUrl?: string;
+  referenceName?: string;
   publishedAt?: string;
   lastDate?: string;
   deadlineIso?: string;
   examDate?: string;
   importantInfo: KeyValueInfo[];
   isPdf?: boolean;
+  totalPosts?: number;
+  payScale?: string;
+  salaryText?: string;
+  ageLimit?: string;
+  qualifications?: string[];
   fetchedAt: string;
   categoryLabel?: string;
   // Present on curated evergreen official guides

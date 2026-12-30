@@ -48,7 +48,7 @@ export function GET(): Response {
     <title>${xmlEscape(SITE_NAME)} — सरकारी अपडेट / Sarkari Updates</title>
     <link>${SITE_URL}/hi</link>
     <atom:link href="${SITE_URL}/feed.xml" rel="self" type="application/rss+xml" />
-    <description>नवीनतम सरकारी नौकरी, रिजल्ट, प्रवेश पत्र और योजनाएं — सीधे आधिकारिक स्रोतों से।</description>
+    <description>नवीनतम सरकारी नौकरी, सरकारी रिजल्ट, प्रवेश पत्र, उत्तर कुंजी और योजनाएं — सरकारी पोर्टल और Sarkari Result से ऑटो-अपडेट।</description>
     <language>hi-IN</language>
     <lastBuildDate>${nowRfc}</lastBuildDate>
     <ttl>30</ttl>

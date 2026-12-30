@@ -1,4 +1,4 @@
-import { existsSync, writeFileSync } from "node:fs";
+import { existsSync, mkdirSync, writeFileSync } from "node:fs";
 import path from "node:path";
 
 const OUT = path.join(process.cwd(), "out");
@@ -14,11 +14,11 @@ const ROUTES = [
   "notifications",
   "about",
   "sources",
-  "disclaimer",
   "privacy",
   "contact",
   "editorial-policy",
   "search",
+  "keywords",
 ];
 
 function redirectHtml(suffix, labelHi) {
@@ -71,6 +71,46 @@ for (const route of ROUTES) {
   count++;
 }
 
+// Static-host fallbacks for the removed Disclaimer page (Cloudflare Worker also 301s these).
+// Note: Next export may emit out/hi/disclaimer/index.html depending on html handling; write
+// both .html and directory index forms only where Next did not emit a real page.
+function legacyRedirectHtml(targetPath) {
+  const fullUrl = `https://oppertunity.xyz${targetPath}`;
+  return `<!DOCTYPE html>
+<html lang="hi">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="robots" content="noindex, follow" />
+    <meta http-equiv="refresh" content="0; url=${targetPath}" />
+    <title>About Opportunity — पेज स्थानांतरित किया गया</title>
+    <link rel="canonical" href="${fullUrl}" />
+  </head>
+  <body>
+    <p>यह पेज स्थानांतरित कर दिया गया है। <a href="${targetPath}">About / हमारे बारे में</a> पेज खोलें।</p>
+    <script>window.location.replace(${JSON.stringify(targetPath)});</script>
+  </body>
+</html>
+`;
+}
+
+const LEGACY_REDIRECTS = [
+  { rel: "disclaimer", target: "/hi/about" },
+  { rel: "hi/disclaimer", target: "/hi/about" },
+  { rel: "en/disclaimer", target: "/en/about" },
+];
+
+for (const item of LEGACY_REDIRECTS) {
+  const htmlFile = path.join(OUT, `${item.rel}.html`);
+  writeFileSync(htmlFile, legacyRedirectHtml(item.target), "utf8");
+  const dirIndex = path.join(OUT, item.rel, "index.html");
+  if (!existsSync(dirIndex)) {
+    mkdirSync(path.dirname(dirIndex), { recursive: true });
+    writeFileSync(dirIndex, legacyRedirectHtml(item.target), "utf8");
+  }
+  count++;
+}
+
 const requiredPaths = [
   "index.html",
   "404.html",
@@ -78,6 +118,8 @@ const requiredPaths = [
   "robots.txt",
   "en.html",
   "hi.html",
+  "api/sarkari/latest.json",
+  "api/sarkari/all.json",
 ];
 
 for (const required of requiredPaths) {

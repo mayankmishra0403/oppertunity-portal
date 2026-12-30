@@ -560,20 +560,20 @@ export function buildDetailContent(item: UpdateItem, lang: Lang): DetailContent 
 
   // ---------- Overview context ----------
   const overviewContextHiMap: Record<CategoryId, string> = {
-    jobs: `यह अपडेट ${item.organization} द्वारा जारी भर्ती/रिक्ति संबंधी सूचना है। अभ्यर्थियों को आवेदन करने से पहले आधिकारिक विज्ञप्ति में निर्धारित पदों की संख्या, शैक्षणिक योग्यता, आयु सीमा, शुल्क और चयन प्रक्रिया पढ़ लेनी चाहिए। इस पेज पर दिए गए सभी लिंक सीधे ${domain} जैसे आधिकारिक स्रोत पर जाते हैं।`,
-    results: `यह अपडेट ${item.organization} द्वारा घोषित परिणाम संबंधी सूचना है। अभ्यर्थी अपना परिणाम/स्कोरकार्ड या चयन सूची केवल आधिकारिक पोर्टल (${domain}) से देखें। कृपया स्कोरकार्ड PDF सुरक्षित कर लें और अगली प्रक्रिया (दस्तावेज़ सत्यापन/साक्षात्कार/काउंसलिंग) की तारीखों पर नज़र रखें।`,
-    "admit-cards": `यह अपडेट ${item.organization} द्वारा जारी प्रवेश पत्र (Admit Card) या परीक्षा सूचना संबंधी अपडेट है। अभ्यर्थी आधिकारिक पोर्टल (${domain}) से अपना प्रवेश पत्र डाउनलोड करें और उस पर अंकित नाम, फोटो, परीक्षा केंद्र, तारीख, शिफ्ट और रिपोर्टिंग समय को ध्यान से जांचें।`,
-    schemes: `यह अपडेट ${item.organization} / ${item.sourceName} से जुड़ी सरकारी योजना या कल्याणकारी कार्यक्रम की जानकारी है। किसी भी योजना का लाभ उठाने के लिए पात्रता, आवेदन पद्धति और अंतिम तिथि की पुष्टि केवल संबंधित सरकारी पोर्टल/विज्ञप्ति (${domain}) से करें। आवेदन के दौरान किसी बिचौलिए को अनधिकृत रिश्वत या अतिरिक्त शुल्क कभी न दें।`,
-    exams: `यह अपडेट ${item.organization} द्वारा जारी परीक्षा सूचना, समय-सारणी, उत्तर कुंजी या संशोधन (Corrigendum) संबंधी अपडेट है। परीक्षा से जुड़े अंतिम समय और निर्देश आधिकारिक स्रोत (${domain}) पर उपलब्ध मूल PDF और उसके शुद्धिपत्रों में दिए गए होते हैं।`,
-    notifications: `यह अपडेट ${item.organization} / ${item.sourceName} द्वारा जारी आधिकारिक प्रेस विज्ञप्ति या सार्वजनिक सूचना है। इसका मूल स्रोत ${domain} है। नीचे दिए गए बिंदुओं को पढ़ें और निर्धारित कार्रवाई (आवेदन, सुधार, दस्तावेज़ सत्यापन या जानकारी डाउनलोड) के लिए आधिकारिक लिंक का ही उपयोग करें।`,
+    jobs: `यह अपडेट ${item.organization} की भर्ती/रिक्ति संबंधी जानकारी है (स्रोत फ़ीड: ${item.sourceName})। आवेदन करने से पहले पदों की संख्या, शैक्षणिक योग्यता, आयु सीमा, शुल्क और चयन प्रक्रिया के लिए ऊपर दिए गए मुख्य विवरण, तिथि तालिका और नोटिफिकेशन/आवेदन लिंक देखें। लिंक मुख्य रूप से ${domain} और संबंधित पोर्टल पर खुलते हैं।`,
+    results: `यह अपडेट ${item.organization} के परिणाम / मेरिट लिस्ट / स्कोरकार्ड से जुड़ा है (स्रोत फ़ीड: ${item.sourceName})। ऊपर दिए गए Result / Admit Card या वेबसाइट लिंक से परिणाम पोर्टल (${domain}) खोलकर Roll Number या Application Number से स्कोरकार्ड देखें। स्कोरकार्ड PDF सेव कर लें और अगली प्रक्रिया (DV/साक्षात्कार/काउंसलिंग) की तारीखों पर नज़र रखें।`,
+    "admit-cards": `यह अपडेट ${item.organization} के प्रवेश पत्र (Admit Card / Hall Ticket) या परीक्षा सूचना से जुड़ा है (स्रोत फ़ीड: ${item.sourceName})। ऊपर दिए गए लिंक से पोर्टल (${domain}) खोलें, लॉगिन कर प्रवेश पत्र डाउनलोड करें और अपना नाम, फोटो, परीक्षा केंद्र, तारीख, शिफ्ट और रिपोर्टिंग समय जांच लें।`,
+    schemes: `यह अपडेट ${item.organization} / ${item.sourceName} से जुड़ी सरकारी योजना या कल्याणकारी कार्यक्रम की जानकारी है। योजना की पात्रता, आवेदन प्रक्रिया और लागू अंतिम तिथि के लिए इस पेज के विवरण और दिए गए पोर्टल/विज्ञप्ति लिंक (${domain}) देखें।`,
+    exams: `यह अपडेट ${item.organization} की परीक्षा सूचना, समय-सारणी, उत्तर कुंजी (Answer Key) या संशोधन (Corrigendum) से जुड़ा है (स्रोत फ़ीड: ${item.sourceName})। परीक्षा तिथि, आपत्ति विंडो और निर्देशों के लिए ऊपर दिए गए नोटिफिकेशन लिंक और संबंधित पोर्टल (${domain}) देखें।`,
+    notifications: `यह अपडेट ${item.organization} / ${item.sourceName} द्वारा जारी सूचना या प्रेस विज्ञप्ति है। संबंधित विवरण, संलग्न दस्तावेज़ और निर्धारित कार्रवाई (आवेदन, सुधार, आपत्ति या दस्तावेज़ डाउनलोड) के लिए ऊपर दिए गए लिंक (${domain}) खोलें।`,
   };
   const overviewContextEnMap: Record<CategoryId, string> = {
-    jobs: `This is an official recruitment/vacancy update issued by ${item.organization}. Candidates should read the full official notification for post-wise vacancies, educational qualification, age limits, application fee and selection procedure before applying. All official action links on this page lead directly to ${domain} and other official domains.`,
-    results: `This is an official result notice published by ${item.organization}. Candidates should check and download their result or scorecard only from the official portal (${domain}). Save your official PDF scorecard and track upcoming dates for document verification, interview or counselling.`,
-    "admit-cards": `This is an official admit card / examination notice update from ${item.organization}. Download your admit card only from the official portal (${domain}) and verify your name, photo, exam centre, date, shift and reporting time carefully.`,
-    schemes: `This update relates to a government welfare scheme or public programme from ${item.organization} / ${item.sourceName}. Always confirm eligibility, application mode and any closing date on the official government portal or release (${domain}). Never pay unauthorised bribes or extra charges to middlemen.`,
-    exams: `This is an official examination update from ${item.organization} (exam schedule, notice, answer key or corrigendum). Final timings and rules are published in the original PDF notice and corrigenda on ${domain}.`,
-    notifications: `This is an official press release or public notice issued via ${item.sourceName} (${item.organization}). Always verify on the official source (${domain}) and complete the relevant action — applying, correcting details, submitting objections or downloading documents — only through official links.`,
+    jobs: `This is a recruitment/vacancy update related to ${item.organization} (source feed: ${item.sourceName}). Review the Key Details cards, Important Dates and Fee tables above, then open the Notification PDF and Apply Online links to check post-wise vacancies, eligibility, age limits, fee and selection stages. Links open ${domain} and related portals.`,
+    results: `This update covers a result, merit list or scorecard release related to ${item.organization} (source feed: ${item.sourceName}). Use the Result / Download links above to open the concerned portal (${domain}) and check your result with Roll Number or Application Number. Save your scorecard PDF and track upcoming DV, interview or counselling dates.`,
+    "admit-cards": `This is an admit card / hall ticket / exam notice update from ${item.organization} (source feed: ${item.sourceName}). Open the admit card link above to reach the portal (${domain}), log in with your registration credentials and verify your name, photo, exam centre, date, shift and reporting time.`,
+    schemes: `This update relates to a government welfare scheme or public programme from ${item.organization} (source feed: ${item.sourceName}). Check the eligibility, application process and key dates above and open the linked scheme page or guidelines (${domain}) for full terms.`,
+    exams: `This update covers an exam schedule, answer key, syllabus or corrigendum related to ${item.organization} (source feed: ${item.sourceName}). Check the dates table above and open the notification links to view objection windows and exam instructions on ${domain} and linked pages.`,
+    notifications: `This is a public notice / press release update via ${item.sourceName} (${item.organization}). Use the links above (${domain}) to read the full text, download attachments and complete any prescribed action such as applying, corrections, objections or registration.`,
   };
 
   // ---------- Curated guide facts or PDF/importantInfo official facts ----------
@@ -591,7 +591,9 @@ export function buildDetailContent(item: UpdateItem, lang: Lang): DetailContent 
     ? hi
       ? curated.eligibilityHi
       : curated.eligibilityEn
-    : dedupeStrings([...pdfElig, ...infoElig]).slice(0, 6);
+    : item.referenceUrl && infoElig.length
+      ? dedupeStrings(infoElig).slice(0, 6)
+      : dedupeStrings([...pdfElig, ...infoElig]).slice(0, 6);
 
   const eligibilityOfficialSource = curated
     ? curated.verifiedDirect
@@ -599,11 +601,15 @@ export function buildDetailContent(item: UpdateItem, lang: Lang): DetailContent 
         ? "सीधे आधिकारिक पोर्टल, शासनादेश और सरकारी विज्ञप्तियों से सत्यापित शर्तें"
         : "Verified directly from official portal, government orders and official releases"
       : hi
-        ? "योजना/पोर्टल के प्रकाशित नियमों के अनुसार मुख्य पात्रता बिंदु (नवीनतम सूचना से पुष्टि करें)"
-        : "Key eligibility points under published scheme/portal rules (confirm latest cut-offs on official notice)"
-    : hi
-      ? `आधिकारिक PDF / सूचना से सीधे निकाली गई मूल पंक्तियाँ (${noticeHost})`
-      : `Verbatim lines from the official notice / PDF (${noticeHost})`;
+        ? "योजना/पोर्टल के प्रकाशित नियमों के अनुसार मुख्य पात्रता बिंदु"
+        : "Key eligibility points under published scheme/portal rules"
+    : item.referenceUrl
+      ? hi
+        ? `स्रोत विवरण तालिका से जानकारी (${item.referenceName || "Sarkari Result"} / ${noticeHost})`
+        : `From source information tables (${item.referenceName || "Sarkari Result"} / ${noticeHost})`
+      : hi
+        ? `नोटिफिकेशन / PDF से निकाली गई मूल पंक्तियाँ (${noticeHost})`
+        : `Lines extracted from notification / PDF (${noticeHost})`;
 
   const documentsOfficial = curated
     ? hi
@@ -618,8 +624,12 @@ export function buildDetailContent(item: UpdateItem, lang: Lang): DetailContent 
       : undefined
     : pdfDocs.length
       ? hi
-        ? "ऊपर की पंक्तियाँ आधिकारिक PDF से मूल अंग्रेज़ी में हैं — दस्तावेज़ के सटीक प्रारूप व साइज़ के लिए संबंधित PDF पढ़ें।"
-        : "Lines above are verbatim from the official PDF — read the PDF for exact format and size specifications."
+        ? item.referenceUrl
+          ? "ऊपर की पंक्तियाँ स्रोत विवरण से ली गई हैं — प्रारूप व साइज़ के लिए लिंक किया गया नोटिफिकेशन देखें।"
+          : "ऊपर की पंक्तियाँ PDF से मूल रूप में ली गई हैं — सटीक प्रारूप व साइज़ के लिए संबंधित PDF पढ़ें।"
+        : item.referenceUrl
+          ? "Lines above are listed on the source detail page — open the linked notification for exact file format and size."
+          : "Lines above are extracted verbatim from the PDF — read it for exact format and size specifications."
       : undefined;
 
   // ---------- General (clearly labelled) eligibility & documents ----------
@@ -892,12 +902,12 @@ export function buildDetailContent(item: UpdateItem, lang: Lang): DetailContent 
   }
 
   const processNotesHi = [
-    `केवल इस पेज पर दिए गए आधिकारिक डोमेन लिंक (${domain} आदि) का उपयोग करें — किसी नकली या लुक-अलाइक वेबसाइट पर पैसा या OTP साझा न करें।`,
-    "पात्रता, आयु सीमा, शुल्क और दस्तावेज़ों के सटीक आकार के लिए ऊपर दिया गया मूल आधिकारिक PDF / विज्ञप्ति ही अंतिम स्रोत है।",
+    `लिंक खोलने पर ब्राउज़र में दिखने वाला डोमेन नाम जांच लें — मुख्य लिंक ${domain} पर जाता है, अन्य लिंक अलग-अलग वेबसाइट होस्ट पर हो सकते हैं।`,
+    "शुल्क भुगतान या OTP किसी भी चरण में तभी करें जब आप संबंधित आवेदन/परीक्षा पोर्टल के आधिकारिक भुगतान पेज पर हों।",
   ];
   const processNotesEn = [
-    `Use only the official domain links provided on this page (${domain} etc.) — never share money, passwords or OTPs on unofficial or look-alike websites.`,
-    "For exact eligibility, age limits, fee amounts and file-size requirements, the original official PDF / notice linked above is the final authority.",
+    `Check the domain shown in your browser address bar after clicking — the main link goes to ${domain}, while additional links may open other hosts.`,
+    "Only enter payment details or OTPs when you are on the payment page reached through the application/exam portal flow.",
   ];
 
   // ---------- Dates & fee (real only) ----------
@@ -932,13 +942,13 @@ export function buildDetailContent(item: UpdateItem, lang: Lang): DetailContent 
   }
   const extraInfoDates = (item.importantInfo || []).filter(
     (kv) =>
-      /date|तिथि|schedule|timeline|window|opening|closing|release date|intimation/i.test(
+      /date|begin|start|commencement|तिथि|शुरू|schedule|timeline|window|opening|closing|release date|intimation/i.test(
         kv.labelEn + " " + kv.labelHi
       ) &&
       kv.value &&
       kv.value.length < 110
   );
-  for (const kv of extraInfoDates.slice(0, 4)) {
+  for (const kv of extraInfoDates.slice(0, 5)) {
     const val = kv.value.trim();
     if (!val || datesRows.some((r) => norm(r.value) === norm(val))) continue;
     datesRows.push({
@@ -951,7 +961,9 @@ export function buildDetailContent(item: UpdateItem, lang: Lang): DetailContent 
   const infoFee = (item.importantInfo || [])
     .filter((kv) => /fee|शुल्क|payment/i.test(kv.labelEn + " " + kv.labelHi))
     .map((kv) => `${hi ? kv.labelHi : kv.labelEn}: ${kv.value}`);
-  const feeLines = dedupeStrings([...infoFee, ...(item.pdfFacts?.fee || []).slice(0, 4)]);
+  const feeLines = infoFee.length
+    ? dedupeStrings(infoFee)
+    : dedupeStrings((item.pdfFacts?.fee || []).slice(0, 4));
 
   // ---------- Stages flow (general process flow) ----------
   const stagesFlowMapHi: Record<CategoryId, string[]> = {
@@ -999,13 +1011,19 @@ export function buildDetailContent(item: UpdateItem, lang: Lang): DetailContent 
   const pdfProcessAndHelp: PdfBucketView[] = [];
   if (pdfProcess.length) {
     pdfProcessAndHelp.push({
-      title: hi ? "PDF में उल्लिखित प्रक्रिया / निर्देश (मूल शब्दों में)" : "Process instructions stated in the PDF (verbatim)",
+      title: hi
+        ? item.referenceUrl
+          ? "स्रोत विवरण में दिया गया प्रक्रिया / निर्देश"
+          : "नोटिफिकेशन / PDF में उल्लिखित प्रक्रिया व निर्देश"
+        : item.referenceUrl
+          ? "Process / instructions listed in the source details"
+          : "Process instructions stated in the notification",
       items: pdfProcess,
     });
   }
   if (pdfContacts.length) {
     pdfProcessAndHelp.push({
-      title: hi ? "आधिकारिक PDF में दिए गए संपर्क / सहायता विवरण" : "Helpdesk / contact details stated in the official PDF",
+      title: hi ? "संपर्क / सहायता विवरण (Helpdesk Details)" : "Contact / Helpdesk Details",
       items: pdfContacts,
     });
   }

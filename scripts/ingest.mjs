@@ -1,15 +1,19 @@
 #!/usr/bin/env node
 /**
- * Opportunity (oppertunity.xyz) — Automated Official-Source Ingestion Engine
+ * Opportunity (oppertunity.xyz) — Automated Sarkari Data Ingestion Engine
  *
- * Pulls live data ONLY from whitelisted official government domains + Google Trends India RSS.
- * - Never scrapes third-party aggregators (e.g. sarkariresult.com).
- * - Deduplicates by canonical URL/title and generates stable slugs.
- * - Produces bilingual UI fields (native official text preserved verbatim in `originalTitle`).
+ * Pulls live data from:
+ *   - Official government portals (.gov.in, .nic.in, UPSC, NTA, IBPS, SBI, PIB, etc.)
+ *   - SarkariResult.com (WP REST + board feed + detail tables via scripts/sarkariresult-api.mjs)
+ *   - Google Trends India RSS (topic discovery)
+ *
+ * - Deduplicates by canonical URL/title (official feed items preferred on overlap).
+ * - Produces bilingual UI fields (native text preserved verbatim in `originalTitle`).
  * - Writes:
  *     src/data/updates.json
  *     src/data/trends.json
  *     src/data/meta.json
+ *   (SR detail cache is maintained at src/data/sr-cache.json)
  *
  * Run:  node scripts/ingest.mjs
  * Schedule automatically with .github/workflows/auto-ingest.yml (every 30 min) or local cron.
@@ -20,6 +24,7 @@ import { mkdirSync, readFileSync, writeFileSync, existsSync } from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
 import * as cheerio from "cheerio";
+import { fetchSarkariResultItems } from "./sarkariresult-api.mjs";
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const ROOT = path.resolve(__dirname, "..");
@@ -245,6 +250,14 @@ function makeHindiTitle(title) {
   return out;
 }
 
+function isSarkariResultUrl(url) {
+  try {
+    return new URL(url).hostname.replace(/^www\./, "").toLowerCase() === "sarkariresult.com";
+  } catch {
+    return false;
+  }
+}
+
 function hostOf(url) {
   try {
     return new URL(url).hostname.replace(/^www\./, "");
@@ -297,9 +310,7 @@ function makeSummaries({ category, organization, titleEn, titleHi, sourceUrl, la
     summaryHi += ` परीक्षा तिथि: ${examDate}।`;
   }
 
-  summaryEn += ` Always verify full details, eligibility and instructions on the official source (${domain}).`;
-  summaryHi += ` पूरी जानकारी, पात्रता और निर्देशों के लिए आधिकारिक स्रोत (${domain}) पर अवश्य जांच करें।`;
-
+  void domain;
   return { summaryEn, summaryHi };
 }
 
@@ -1784,6 +1795,20 @@ const CONNECTORS = [
     categoryHint: "Official State / Regional Government News",
     run: () => connectorNOA("https://newsonair.gov.in/category/regional-news/feed/"),
   },
+  {
+    id: "sarkariresult-api",
+    name: "Sarkari Result — SarkariResult.com Feed",
+    url: "https://www.sarkariresult.com/",
+    categoryHint: "Latest Jobs, Results, Admit Cards, Answer Keys, Syllabus, Admissions",
+    official: false,
+    timeoutMs: 190000,
+    run: () =>
+      fetchSarkariResultItems({
+        limit: 750,
+        detailBudget: 240,
+        timeoutBudgetMs: 150000,
+      }),
+  },
 ];
 
 async function main() {
@@ -1797,8 +1822,9 @@ async function main() {
     CONNECTORS.map(async (c) => {
       const t0 = Date.now();
       try {
+        const limitMs = c.timeoutMs || 45000;
         const timeoutGuard = new Promise((_, reject) =>
-          setTimeout(() => reject(new Error("Connector timed out after 45s")), 45000).unref()
+          setTimeout(() => reject(new Error(`Connector timed out after ${Math.round(limitMs / 1000)}s`)), limitMs).unref()
         );
         const items = await Promise.race([c.run(), timeoutGuard]);
         return { c, ok: true, items, ms: Date.now() - t0 };
@@ -1820,7 +1846,7 @@ async function main() {
         url: c?.url || "",
         domain: hostOf(c?.url || ""),
         categoryHint: c?.categoryHint || "",
-        official: true,
+        official: c?.official !== false,
         status: "error",
         itemsCount: 0,
         durationMs: r?.ms || 0,
@@ -1837,7 +1863,7 @@ async function main() {
       url: r.c.url,
       domain: hostOf(r.c.url),
       categoryHint: r.c.categoryHint,
-      official: true,
+      official: r.c.official !== false,
       status: r.items.length > 0 ? "ok" : "empty",
       itemsCount: r.items.length,
       durationMs: r.ms,
@@ -1867,7 +1893,80 @@ async function main() {
     bySlug.set(idKey, item);
   }
 
-  const deduped = Array.from(bySlug.values());
+  const dedupedAll = Array.from(bySlug.values());
+
+  // Cross-source dedupe: official connectors win over SarkariResult items when they point
+  // to the exact same notice/result document or have near-identical titles in the same category.
+  const canonicalUrlKey = (u) => {
+    if (!u || typeof u !== "string") return "";
+    try {
+      const parsed = new URL(u);
+      if (!/^https?:$/.test(parsed.protocol)) return "";
+      parsed.hash = "";
+      parsed.hostname = parsed.hostname.replace(/^www\./, "").toLowerCase();
+      parsed.pathname = parsed.pathname.replace(/\/+$/, "").toLowerCase();
+      const genericPaths = new Set(["", "/", "/allnotifications.aspx", "/latest-announcements", "/home", "/index.html"]);
+      if (genericPaths.has(parsed.pathname)) return "";
+      return parsed.toString();
+    } catch {
+      return "";
+    }
+  };
+  const STOP_TITLE_WORDS = new Set([
+    "the", "and", "for", "with", "from", "online", "form", "apply", "post", "posts", "vacancy",
+    "vacancies", "notification", "recruitment", "download", "sarkari", "result", "advt", "exam",
+    "examination", "2024", "2025", "2026", "2027", "various", "official", "www", "com",
+  ]);
+  const titleTokens = (s) =>
+    new Set(
+      String(s || "")
+        .toLowerCase()
+        .replace(/[^a-z0-9\u0900-\u097f\s]/g, " ")
+        .split(/\s+/)
+        .filter((w) => w.length >= 2 && !STOP_TITLE_WORDS.has(w) && !/^\d+$/.test(w))
+    );
+  const jaccard = (a, b) => {
+    if (!a.size || !b.size) return 0;
+    let inter = 0;
+    for (const x of a) if (b.has(x)) inter++;
+    return inter / (a.size + b.size - inter);
+  };
+
+  const officialNoticeKeys = new Set();
+  const officialByCat = new Map();
+  for (const it of dedupedAll) {
+    if (it.feedId === "sarkariresult-api") continue;
+    for (const u of [it.noticeUrl, it.sourceUrl]) {
+      const k = canonicalUrlKey(u);
+      if (k) officialNoticeKeys.add(k);
+    }
+    if (!officialByCat.has(it.category)) officialByCat.set(it.category, []);
+    officialByCat.get(it.category).push({ item: it, tokens: titleTokens(it.originalTitle || it.titleEn) });
+  }
+
+  let srCrossDropped = 0;
+  const deduped = dedupedAll.filter((it) => {
+    if (it.feedId !== "sarkariresult-api") return true;
+    for (const u of [it.noticeUrl, it.sourceUrl]) {
+      const k = canonicalUrlKey(u);
+      if (k && officialNoticeKeys.has(k)) {
+        srCrossDropped++;
+        return false;
+      }
+    }
+    const sTokens = titleTokens(it.originalTitle || it.titleEn);
+    const peers = officialByCat.get(it.category) || [];
+    for (const p of peers) {
+      if (jaccard(sTokens, p.tokens) >= 0.82) {
+        srCrossDropped++;
+        return false;
+      }
+    }
+    return true;
+  });
+  if (srCrossDropped > 0) {
+    console.log(`ℹ Cross-source dedupe: ${srCrossDropped} SR items merged into existing official-feed items`);
+  }
 
   // Preserve previous fetch data ONLY for feeds that failed entirely this run (matched by connector feedId)
   const LEGACY_SOURCE_FEEDS = {
@@ -1935,6 +2034,7 @@ async function main() {
 
         // Standard outage preservation for non-PIB feeds that failed this run
         for (const rawP of prevItems) {
+          if (rawP.feedId === "sarkariresult-api") continue; // handled in bounded SR archive below
           const p = { ...rawP, sourceUrl: fixPibUrl(rawP.sourceUrl), noticeUrl: fixPibUrl(rawP.noticeUrl) };
           const feeds = p.feedId ? [p.feedId] : (LEGACY_SOURCE_FEEDS[p.sourceName] || null);
           if (!feeds || PIB_FEEDS.has(feeds[0])) continue;
@@ -1944,6 +2044,41 @@ async function main() {
           existingSlugs.add(p.slug);
           finalItems.push({ ...p, feedId: feeds[0] });
         }
+
+        // Bounded SarkariResult archive retention (keeps cloud & local feeder SR snapshots converged,
+        // and preserves still-relevant SR items that rotated off the current discovery window).
+        const SR_MAX_TOTAL = 800;
+        const SR_ARCHIVE_MS = 35 * 24 * 60 * 60 * 1000;
+        let srCount = finalItems.filter((x) => x.feedId === "sarkariresult-api").length;
+        const srRefSeen = new Set(finalItems.map((x) => x.referenceUrl).filter(Boolean));
+        const retainedSr = prevItems
+          .filter((p) => p && (p.feedId === "sarkariresult-api" || (p.referenceUrl && String(p.sourceName || "").includes("Sarkari Result"))))
+          .map((p) => ({
+            ...p,
+            feedId: "sarkariresult-api",
+            referenceUrl: p.referenceUrl || (isSarkariResultUrl(p.sourceUrl) ? p.sourceUrl : undefined),
+            pdfFactsChecked: true,
+          }))
+          .filter((p) => {
+            if (existingIdentities.has(identityOf(p)) || existingSlugs.has(p.slug)) return false;
+            if (p.referenceUrl && srRefSeen.has(p.referenceUrl)) return false;
+            const pub = Date.parse(p.publishedAt || "") || Date.parse(p.fetchedAt || "") || 0;
+            const futureDeadline = p.deadlineIso ? Date.parse(p.deadlineIso) >= nowMs - 86400000 : false;
+            return (pub > 0 && nowMs - pub <= SR_ARCHIVE_MS) || futureDeadline;
+          })
+          .sort((a, b) => String(b.publishedAt || "").localeCompare(String(a.publishedAt || "")));
+
+        let srRetained = 0;
+        for (const p of retainedSr) {
+          if (srCount >= SR_MAX_TOTAL) break;
+          existingIdentities.add(identityOf(p));
+          existingSlugs.add(p.slug);
+          if (p.referenceUrl) srRefSeen.add(p.referenceUrl);
+          finalItems.push(p);
+          srCount++;
+          srRetained++;
+        }
+        if (srRetained > 0) console.log(`ℹ SarkariResult archive: retained ${srRetained} recent SR items from previous snapshot`);
       }
     } catch (retErr) {
       console.warn(`⚠ Previous snapshot retention warning: ${retErr instanceof Error ? retErr.message : String(retErr)}`);

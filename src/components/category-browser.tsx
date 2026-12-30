@@ -129,9 +129,9 @@ export function CategoryBrowser({
         </div>
         <div className="flex items-center justify-between text-xs text-slate-500 pt-1">
           <span>
-            {filtered.length} {lang === "hi" ? "आधिकारिक अपडेट मिले" : "official updates found"}
+            {filtered.length} {lang === "hi" ? "अपडेट मिले" : "updates found"}
           </span>
-          <span>{lang === "hi" ? "नोट: तारीख व स्टेटस की पुष्टि आधिकारिक सूचना से करें।" : "Always verify dates on the official notice."}</span>
+          <span>{lang === "hi" ? "हर कार्ड पर अंतिम तिथि और स्रोत लिंक देखें" : "Open any card for last date and source links"}</span>
         </div>
       </div>
 

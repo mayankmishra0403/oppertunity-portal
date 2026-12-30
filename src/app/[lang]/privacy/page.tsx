@@ -48,7 +48,7 @@ export default async function PrivacyPage({ params }: { params: Promise<{ lang: 
           </p>
           <h2>3. बाहरी वेबसाइटों की गोपनीयता</h2>
           <p>
-            जब आप हमारे पोर्टल/app से किसी आधिकारिक सरकारी वेबसाइट या PDF पर जाते हैं, तब से आपकी गोपनीयता उस संबंधित वेबसाइट की अपनी गोपनीयता नीति के अंतर्गत आती है।
+            जब आप हमारे पोर्टल/app से किसी बाहरी सरकारी वेबसाइट, Sarkari Result पेज या PDF पर जाते हैं, तब से आपकी गोपनीयता उस संबंधित वेबसाइट की अपनी गोपनीयता नीति के अंतर्गत आती है।
           </p>
           <h2>4. डेटा हटाने का अनुरोध (Data Deletion Request)</h2>
           <p>
@@ -79,7 +79,7 @@ export default async function PrivacyPage({ params }: { params: Promise<{ lang: 
           </p>
           <h2>3. Third-Party &amp; Government Websites</h2>
           <p>
-            When you click through to an external official portal or PDF from our pages/app, you leave oppertunity.xyz. Any data you submit there is governed by that organization&apos;s own privacy policy.
+            When you click through to an external government portal, reference site (such as SarkariResult.com) or PDF from our pages/app, you leave oppertunity.xyz. Any data you submit there is governed by that website&apos;s own privacy policy.
           </p>
           <h2>4. Data Deletion Request</h2>
           <p>

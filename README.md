@@ -1,47 +1,99 @@
 # Opportunity — oppertunity.xyz
 
-A bilingual (**Hindi** `/hi` + **English** `/en`) government information portal inspired by Sarkari Result's category-board UX, built with **Next.js 16 (App Router, static export)**, **Tailwind CSS 4**, and **TypeScript**, hosted on **Cloudflare Workers Static Assets**.
+A bilingual (**Hindi** `/hi` + **English** `/en`) Sarkari Result, Jobs, Admit Card and Yojana portal with a fast category-board UX, built with **Next.js 16 (App Router, static export)**, **Tailwind CSS 4**, and **TypeScript**, hosted on **Cloudflare Workers Static Assets**.
 
 🌐 **Live:** <https://oppertunity.xyz> and <https://www.oppertunity.xyz> (also <https://oppertunity.mayankmishra7296.workers.dev>)
 
 > **Brand spelling:** domain is `oppertunity.xyz` (double `p`), brand text is **Opportunity**.
 
-**Every live update comes directly from official sources — never scraped or copied from `sarkariresult.com`.**
+Live updates are aggregated automatically from **15 government / institutional feeds** and **SarkariResult.com** (`sarkariresult.com`), deduplicated across sources, and published alongside **22 curated evergreen guides**.
 
 ## Features
 
 - **6 categories:** Jobs (`/en/jobs`), Results (`/en/results`), Admit Cards (`/en/admit-cards`), Schemes (`/en/schemes`), Exams (`/en/exams`), Notifications (`/en/notifications`), all in Hindi (`/hi/...`) and English (`/en/...`).
-- **Sarkari 4-column board** on the homepage (Latest Jobs | Results | Admit Cards | Schemes), plus Exams & Notifications boards.
-- **Automatic data ingestion** (`scripts/ingest.mjs`) from 8 official feeds + Google Trends India:
+- **Sarkari 4-column board** on the homepage (Latest Jobs | Results | Admit Cards | Schemes), plus Exams & Notifications boards and a keyword-hub directory.
+- **Automatic data ingestion** (`scripts/ingest.mjs`) from 16 content connectors + Google Trends India:
   - UPSC Active Examinations & Results (`upsc.gov.in`)
   - NTA Latest Notices, Admit Cards, Answer Keys & Results (`nta.ac.in`)
-  - IBPS Official Recruitment / CRP updates (`ibps.in`)
+  - IBPS Recruitment / CRP updates (`ibps.in`)
   - SBI Careers Current Openings & Results Archive (`sbi.co.in`)
   - PIB Press Releases — English & हिन्दी (`pib.gov.in`)
-  - Google Trends India RSS (`trends.google.com`) — **topic discovery & trending widget only**, never a factual source.
-- **Outage & dedupe protection:** items are deduplicated by `sourceUrl` + title and tagged with connector `feedId`; if a specific feed fails during a run, only that feed's previously verified items are preserved.
-- **19 curated evergreen official guides** (PM-KISAN, Ayushman Bharat PM-JAY, PMAY, PM Ujjwala, Atal Pension, MUDRA, NSP Scholarships, e-Shram, MGNREGA, PM Surya Ghar, PM Vishwakarma, PMJDY, myScheme, Sukanya Samriddhi, UPSC/NTA/IBPS/NCS how-to guides) clearly badged as **Official Guide** and never mixed into live counters.
-- **Instant client-side search** (⌘K / Ctrl+K modal, hero suggestions, `/[lang]/search` page) in Hindi & English — runs locally in the browser over verified official items, with zero server dependency.
-- **Hindi-first default:** visiting `/` (or bare `/jobs`, `/results`, etc.) 302-redirects straight to `/hi...` so users always land in Hindi first and switch to English via the header `English` link. `/hi` and `/en` remain 100% indexable and cross-linked with reciprocal `hreflang` (`hi`, `en`, `x-default` → `/hi...`).
-- **SEO stack:** shared complete-metadata builder (`src/lib/seo.ts`) — self-referencing canonicals, `hreflang` (`hi`, `en`, `x-default` → Hindi), `sitemap.xml` with `xhtml:link` alternates and dedupe, `robots.txt` (allows AdSense `Mediapartners-Google`; `/search` is `noindex, follow` and crawlable so `noindex` is read), Open Graph 16:9 + 4:3 + 1:1 images, Twitter cards, `googlebot` `max-image-preview:large`/`max-snippet:-1`, `manifest.webmanifest` (`start_url: /hi`), RSS 2.0 feed `/feed.xml`, and JSON-LD (`Organization` with 512×512 logo, `WebSite`, `CollectionPage` + `ItemList`, `BreadcrumbList` with full item URLs, `Article` with publisher logo and multi-ratio images, `FAQPage`). All category items render directly in static HTML (no hidden behind JS-only Load More) plus Prev/Next internal links on detail pages.
-- **AdSense-ready** `AdSlot` component — ads are clearly labelled and never placed deceptively near Apply/Download buttons.
-- **Transparency & trust pages:** `/[lang]/sources` (per-source fetch status), About, Disclaimer ("NOT an official government website"), Privacy, Contact, Editorial Policy.
+  - UP Information Department (CM & Department press releases), UPESSC teaching API, CTET (CBSE), DSSSB, News On AIR (Prasar Bharati)
+  - **Sarkari Result — SarkariResult.com Feed** (`scripts/sarkariresult-api.mjs`) — Job, Result, Admit Card, Answer Key, Syllabus, Admission, and scheme boards with full detail-table parsing and direct apply/notice links.
+  - Google Trends India RSS (`trends.google.com`) — **topic discovery & trending widget only**, never a factual item source.
+- **Cross-source dedupe & outage protection:** items are deduplicated by normalized `noticeUrl` / `sourceUrl` and by title-token similarity (Jaccard ≥ 0.82) so the same recruitment appearing on both an institutional feed and Sarkari Result produces one rich page. Items carry connector `feedId`; if a feed fails during a run, previously synced items for that feed are retained (with bounded SR pool retention).
+- **22 curated evergreen guides** (PM-KISAN, Ayushman Bharat PM-JAY, PMAY, PM Ujjwala, Atal Pension, MUDRA, NSP Scholarships, e-Shram, MGNREGA, PM Surya Ghar, PM Vishwakarma, PMJDY, myScheme, Sukanya Samriddhi, UPSC/NTA/IBPS/NCS how-to guides) clearly badged as **Guide** (`isGuide: true`) and kept out of live counters.
+- **Instant client-side search** (⌘K / Ctrl+K modal, hero suggestions, `/[lang]/search` page) in Hindi & English — runs locally in the browser over tags, titles, organizations and summaries.
+- **Public JSON API + CORS:**
+  - Static JSON endpoints (served with `Access-Control-Allow-Origin: *`):
+    - `/api/sarkari/latest.json` (newest 100 non-guide updates)
+    - `/api/sarkari/all.json` (all live items + guides, newest first)
+    - `/api/sarkari/jobs.json`, `/results.json`, `/admit-cards.json`, `/schemes.json`, `/exams.json`, `/notifications.json`
+  - Dynamic edge endpoints in `worker/index.js`:
+    - `GET /api/sarkari` — JSON index listing all available static and search endpoints
+    - `GET /api/sarkari/search?q=ssc&category=jobs&limit=25` (params: `q`/`query`, `category`/`type`, `limit` 1–100, default 25) — searches titles, organization, tags and summaries in Hindi & English and returns `{ success, query, category, count, returned, data }`.
+  - Static endpoint response envelope: `{ success: true, endpoint, count, updatedAt, source, sourceUrl, data: [...] }` where each item includes `titleEn`, `titleHi`, `organization`, `category`, `extraCategories`, `publishedAt`, `lastDate`, `deadlineIso`, `examDate`, `totalPosts`, `payScale`, `ageLimit`, `qualifications`, `summaryEn`, `summaryHi`, `applyUrl`, `noticeUrl`, `sourceUrl`, `referenceUrl`, `tags`, `urlHi`, `urlEn`, and `isGuide`.
+
+---
+
+## SarkariResult.com Integration
+
+The Sarkari Result connector lives in `scripts/sarkariresult-api.mjs` and plugs into `scripts/ingest.mjs` as the `sarkariresult-api` connector (`official: false`).
+
+- **Discovery:** WordPress REST API posts (`wp-json/wp/v2/posts`) plus homepage `p.gb-headline` board links, classified into jobs / results / admit-cards / exams / schemes / notifications (answer keys & admissions are cross-tagged via `extraCategories` and tags).
+- **Detail parsing:** parses top-level detail `<table>` blocks (`Name Of Post`, dates, application fees, age limit, vacancies, qualifications, salary, exam date) and "Important Links" rows (apply online, download admit card / result / answer key / notification PDF, official website).
+- **Link rules:**
+  - `applyUrl` and `sourceUrl` always point to real external application/institution pages — never to sarkariresult mirror hosts (`sarkariresult.com` itself is kept in `referenceUrl` with `referenceName: "SarkariResult.com"`, and a visible **SarkariResult.com listing** link is rendered on the detail page).
+  - `doc.sarkariresults.org.in` PDFs may be used as `noticeUrl` fallback only when no institutional PDF exists.
+- **Rich fields:** deterministic slug, `originalTitle` / `titleEn`, rule-based Hindi `titleHi`, `organization`, `lastDate` / `deadlineIso`, `examDate`, `totalPosts`, `payScale`, `ageLimit`, `qualifications`, `importantInfo`, `resourceLinks`, `pdfFacts`, and connector `tags`.
+- **Cache (`src/data/sr-cache.json`):** Node-only cache (`fs`, atomic `.tmp` write + rename; never imported into `src/` client bundles) with `parserVersion: 2`, `staleMs` of 12 hours for board items without WP `modified`, and a rolling 25-day / max 3,500-item detail pool so subsequent runs only fetch new/changed detail pages.
+- **Standalone CLI (optional debugging):**
+  ```bash
+  node scripts/sarkariresult-api.mjs --limit 750 --fetch-budget 240 --budget-ms 150000
+  ```
+  Normal full ingestion is via `npm run ingest` (runs all connectors, merges with previous SR items, and writes `src/data/updates.json` + `meta.json`).
+
+---
+
+## Programmatic SEO & Keyword Architecture
+
+- **Keyword hubs (`src/lib/keywords.ts`):** ~100 curated hub definitions across 5 groups (`board`, `qualification`, `state`, `topic`, `scheme`). A hub is only published when it matches `MIN_HUB_ITEMS` (3) or more live items (`getValidHubs(ALL_ITEMS)`). Typical hubs: `/hi/hub/ssc`, `/hub/upsc`, `/hub/railway-rrb`, `/hub/ibps`, `/hub/sarkari-result-2026`, `/hub/10th-pass`, `/hub/12th-pass`, `/hub/graduate-jobs`, `/hub/uttar-pradesh`, `/hub/bihar`, `/hub/answer-key`, `/hub/syllabus`, `/hub/admit-card-2026` (exact slug list is data-driven).
+- **Tag pages:** built from `getTagIndex(ALL_ITEMS)` — curated tag rules + item tags merged with `getItemTags` (word-boundary matching; pure year/numeric tags skipped), with tags under `MIN_TAG_ITEMS` (4) excluded from static params, directories, internal links, and sitemaps.
+- **Directory page:** `/[lang]/keywords` lists every valid hub grouped by topic group (with live counts) and every valid tag.
+- **Hub & tag pages:** `generateStaticParams` over valid slugs for `hi` and `en` only (`dynamicParams = false`), tailored `<title>`, meta description, `keywords` meta, `hreflang` alternates, `<Breadcrumbs>` (emits `BreadcrumbList` JSON-LD once), `CollectionPage` + `ItemList` (top 30) JSON-LD, top 40 `UpdateCard`s, compact crawlable link lists for up to 200 more matching items, related valid hubs/tags, and visible FAQ accordions + `FAQPage` JSON-LD on hubs.
+- **Detail pages:** canonical URL is always `/${lang}/${item.category}/${item.slug}` (primary category only — `extraCategories` never appear in outbound detail URLs). Include up to 32 item-specific keywords (`keywords` meta), `Article` + `FAQPage` JSON-LD, `JobPosting` JSON-LD (`jobPostingLd`) for non-expired non-guide jobs (`validThrough` only for future deadlines, `baseSalary` only for numeric monthly pay, no fake logo/`directApply`), related hub & tag chips, and visible external links showing real target hostnames.
+- **Sitemap index:**
+  - `/sitemap.xml` (`src/app/sitemap.xml/route.ts`) → `<sitemapindex>` pointing to:
+    - `/sitemaps/pages.xml` (home, 6 categories, `/keywords`, About, Sources, Editorial Policy, Privacy, Contact — both locales)
+    - `/sitemaps/hubs.xml` (valid hubs only)
+    - `/sitemaps/tags.xml` (valid tags only)
+    - `/sitemaps/items-0.xml`, `items-1.xml`, … (max 2,500 items = 5,000 `<url>` nodes per file; primary-category URLs only)
+  - Every `<url>` entry includes reciprocal `xhtml:link` `hreflang="hi"`, `hreflang="en"`, and `hreflang="x-default"` (→ Hindi), plus a safe `YYYY-MM-DD` `<lastmod>`.
+- **Other metadata/SEO:** `metadataBase` = `SITE_URL`, Open Graph 16:9 + 4:3 + 1:1 images, Twitter cards, `googlebot` `max-image-preview:large`/`max-snippet:-1`, `manifest.webmanifest` (`start_url: /hi`), RSS 2.0 `/feed.xml`, `robots.txt` (allows AdSense `Mediapartners-Google`, points to `https://oppertunity.xyz/sitemap.xml`; `/search` is `noindex, follow`), `Organization` + `WebSite` JSON-LD.
+- **Honest SEO note:** metadata, structured data, internal linking and fresh content improve crawlability and relevance, but no site can guarantee a #1 Google ranking for competitive keywords like "sarkari result".
+
+### Policy & Information Pages (AdSense-friendly)
+
+- `/[lang]/about`, `/[lang]/sources` (live per-source fetch status), `/[lang]/editorial-policy`, `/[lang]/privacy`, `/[lang]/contact`.
+- The old Disclaimer page has been removed: `/disclaimer`, `/hi/disclaimer` and `/en/disclaimer` **301-redirect** to `/[lang]/about` at the Cloudflare edge, and `post-export.mjs` emits `noindex, follow` meta-refresh redirect stubs for static-only fallback.
 
 ---
 
 ## Hosting Architecture (Cloudflare)
 
-The site uses **Next.js static export** (`output: "export"` in `next.config.ts`) into `./out`, deployed as a **pure static-assets Worker** (`wrangler.toml` — `name = "oppertunity"`):
+The site uses **Next.js static export** (`output: "export"` in `next.config.ts`) into `./out`, deployed as a **Cloudflare Workers Static Assets** site (`wrangler.toml` — `name = "oppertunity"`):
 
-- Static HTML/CSS/JS/images are served directly from Cloudflare's global CDN edge — **no SSR runtime, no cold starts, unlimited free static asset requests**.
-- A tiny `worker/index.js` wrapper (`main`, `[assets] binding = "ASSETS"`, `run_worker_first = true`) serves static files directly while sending `Cloudflare-CDN-Cache-Control: no-store` on HTML pages — so new 30-minute deployments and AdSense verification crawlers always get fresh HTML immediately, never stale edge-cache copies.
-- Routing uses Worker Routes `oppertunity.xyz/*` and `www.oppertunity.xyz/*` on the existing Cloudflare-proxied zone, so SSL and DNS work automatically without deleting external DNS records.
-- `worker/index.js` handles locale/host redirects at the edge (single hop, no splash screen):
+- Static HTML/CSS/JS/images/JSON/XML are served from Cloudflare's global CDN edge.
+- `worker/index.js` (`main`, `[assets] binding = "ASSETS"`, `run_worker_first = true`) runs before asset lookup and handles redirects, headers, and the dynamic JSON endpoints above.
+- Routing uses Worker Routes `oppertunity.xyz/*` and `www.oppertunity.xyz/*` on the existing Cloudflare-proxied zone.
+- `worker/index.js` routing rules:
   - `https://www.oppertunity.xyz/*` → **301** to `https://oppertunity.xyz/...` (canonical host consolidation).
-  - `/` (and `/index.html`) and non-locale paths (`/jobs`, `/results`, `/search?q=...`, etc.) → **302** to `/hi...` (query string preserved; 302 keeps both `/hi` and `/en` independently indexable).
-  - `/sitemap.xml`, `/robots.txt`, `/feed.xml`, `/manifest.webmanifest` get short, explicit cache headers (`max-age=120`) so new URLs appear quickly after each 30-minute deploy.
-- `public/index.html` and `scripts/post-export.mjs` also provide Hindi-first static fallbacks (AdSense `<head>` script preserved on both).
-- `src/app/[lang]/` is the root layout; unmatched URLs serve a localized 404 (`out/404.html`) with HTTP 404 status via `not_found_handling = "404-page"`.
+  - `/` (and `/index.html`), non-locale paths (`/jobs`, `/search?q=...`, `/keywords`), and non-locale `/hub/...` or `/tag/...` → **302** to `/hi...` (query string preserved; 302 keeps both `/hi` and `/en` independently indexable).
+  - Legacy `/disclaimer` variants → **301** to `/hi/about` (and `/en/disclaimer` → `/en/about`).
+  - `/sitemap.xml` and `/sitemaps/*` served with `Content-Type: application/xml; charset=utf-8`; `/api/sarkari/*.json` served with JSON headers, `Access-Control-Allow-Origin: *`, and `max-age=120`; `/robots.txt`, `/feed.xml`, `/manifest.webmanifest` get short cache headers.
+  - HTML responses get `Cloudflare-CDN-Cache-Control: no-store` so new 30-minute deployments show up immediately.
+- `public/index.html` and `scripts/post-export.mjs` also provide Hindi-first static fallbacks (`out/keywords.html`, category redirects, `/disclaimer` redirect stubs) and verify required export files (`api/sarkari/latest.json`, `api/sarkari/all.json`, `sitemap.xml`) exist after build.
+- Unmatched URLs serve the localized 404 (`out/404.html`) with HTTP 404 status via `not_found_handling = "404-page"`.
 
 ---
 
@@ -51,11 +103,11 @@ Requirements: Node 22, Wrangler CLI (`wrangler login` with your Cloudflare accou
 
 ```bash
 npm install
-npm run ingest      # fetch fresh official data into src/data/*.json
+npm run ingest      # fetch fresh data from govt feeds + Sarkari Result into src/data/*.json
 npm run dev         # Next dev server (component development)
 
 # Production-like local check (exact static output):
-npm run build       # next build -> out/ + post-export redirect pages
+npm run build       # next build -> out/ + post-export redirect pages (~2,400 static pages)
 npm start           # serves ./out on http://localhost:3000
 
 # Build fresh + deploy straight to Cloudflare:
@@ -70,16 +122,16 @@ npm run deploy:cf
 
 The site updates **every 30 minutes 24/7 even when your Mac is shut down, asleep, or offline** via **GitHub Actions** building and deploying directly to your Cloudflare Worker `oppertunity`.
 
-- **Repository:** <https://github.com/mayankmishra0403/oppertunity-portal> (public — GitHub Actions is free and unlimited on public repos; each run takes ~1 minute).
-- **Workflow:** `.github/workflows/auto-ingest.yml` — triggers on `schedule` (`*/30 * * * *` UTC) and manual `workflow_dispatch`. Runs with `concurrency.group = auto-ingest` (`cancel-in-progress: false`) so deploys never overlap.
-- **Steps:** checkout `main` → `npm ci` → `node scripts/ingest.mjs` → `npm run build` (with `NEXT_PUBLIC_ADSENSE_CLIENT` / `NEXT_PUBLIC_ADSENSE_SLOT` Variables) → `npm exec -- wrangler deploy` (uses pinned `wrangler@4.156.0` from `devDependencies`) → non-blocking commit of `src/data/*` snapshot back to `main` (`git pull --rebase` first).
+- **Repository:** <https://github.com/mayankmishra0403/oppertunity-portal>
+- **Workflow:** `.github/workflows/auto-ingest.yml` — triggers on `schedule` (`*/30 * * * *` UTC) and manual `workflow_dispatch`, with `timeout-minutes: 15` and `concurrency.group = auto-ingest` (`cancel-in-progress: false`) so deploys never overlap.
+- **Steps:** checkout `main` → `npm ci` → `node scripts/ingest.mjs` (uses warm `src/data/sr-cache.json` so SR detail fetches stay fast) → `npm run build` (with `NEXT_PUBLIC_ADSENSE_*` and site-verification Variables) → `npm exec -- wrangler deploy` → non-blocking commit of `src/data/updates.json`, `trends.json`, `meta.json`, `videos.json`, and `sr-cache.json` back to `main` (`git pull --rebase` first).
 - **Configured on GitHub:**
-  - Secrets: `CLOUDFLARE_API_TOKEN` (Workers Scripts Edit + Zone Workers Routes), `CLOUDFLARE_ACCOUNT_ID` (`0d94e3a4450b6285ae0f5841fbc2938a`).
-  - Variables: `NEXT_PUBLIC_ADSENSE_CLIENT` (`ca-pub-1350030335514411`).
+  - Secrets: `CLOUDFLARE_API_TOKEN` (Workers Scripts Edit + Zone Workers Routes), `CLOUDFLARE_ACCOUNT_ID`.
+  - Variables: `NEXT_PUBLIC_ADSENSE_CLIENT`, optional `NEXT_PUBLIC_ADSENSE_SLOT`, `NEXT_PUBLIC_GOOGLE_SITE_VERIFICATION`, `NEXT_PUBLIC_BING_SITE_VERIFICATION`.
   - Actions workflow permissions: **Read and write**.
-- **Source behaviour from GitHub cloud IPs (verified by live CI test):**
-  - `ok` from cloud: UPSC exams, UPSC results, NTA notices, IBPS, PIB English & Hindi (via `indexd.aspx` release list + `PressReleseDetailm.aspx` detail pages, merged with a 7-day rolling PIB archive), and Google Trends IN.
-  - Intermittent WAF blocks on datacenter IPs (`empty`): SBI Careers (`sbi-jobs`, `sbi-results` sometimes return a WAF page to cloud IPs). `scripts/ingest.mjs` outage-preservation **keeps all previously known items** for any feed not `ok`, so SBI items never disappear. The local feeder below refreshes SBI from a residential IP whenever the Mac is on.
+- **Source behaviour from GitHub cloud IPs:**
+  - Most institutional feeds and SarkariResult.com respond normally from GitHub runners.
+  - SBI Careers (`sbi-jobs`, `sbi-results`) intermittently serves WAF/challenge pages to datacenter IPs. `scripts/ingest.mjs` outage-preservation **keeps all previously known items** for any feed not `ok`, so SBI items never disappear. The local feeder below refreshes SBI from a residential IP whenever the Mac is on.
 
 Useful commands (from any terminal):
 ```bash
@@ -95,12 +147,12 @@ gh workflow run auto-ingest.yml -R mayankmishra0403/oppertunity-portal --ref mai
 
 ### 2) Local Residential-IP Enrichment Feeder (Mac LaunchAgent — helper while Mac is ON)
 
-SBI Careers intermittently serves WAF/challenge pages to datacenter IPs, but returns full official data to a normal Indian residential connection (and residential PIB fetches also add Hindi/English scheme coverage). So while this Mac is ON, LaunchAgent **`xyz.oppertunity.autoingest`** (`StartInterval = 1800`) enriches the cloud snapshot:
+SBI Careers intermittently serves WAF/challenge pages to datacenter IPs, but returns full data to a normal Indian residential connection. So while this Mac is ON, LaunchAgent **`xyz.oppertunity.autoingest`** (`StartInterval = 1800`) enriches the cloud snapshot:
 
 1. macOS `launchd` runs `~/.local/share/oppertunity-auto/run.sh` (outside `~/Desktop` to avoid macOS TCC restrictions), which executes `scripts/local-feeder-run.sh` from the mirror at `~/.local/share/oppertunity-auto/project`.
-2. It downloads the latest `src/data/updates.json` from GitHub `main` (so feed-preservation merges on the newest data), runs `npm run ingest` locally, then `node scripts/local-enrich-push.mjs`.
-3. `local-enrich-push.mjs` pushes `src/data/updates.json` to GitHub via the GitHub Contents API (blob-SHA skip when unchanged, retry on 409 conflicts, sanity guards so failed local ingests never push) and triggers `workflow_dispatch` — the next cloud build picks up both cloud-fresh jobs feeds and Mac-fresh PIB/SBI-results data.
-4. **The Mac does not run `wrangler deploy` in this mode** — GitHub Actions is the single deployer to Cloudflare, so Mac and cloud never race on deployments or flip-flop content. When the Mac is off, cloud continues updating all cloud-reachable sources on schedule.
+2. It downloads the latest `src/data/updates.json` from GitHub `main` (so feed-preservation and SR retention merge on the newest data), runs `npm run ingest` locally, then `node scripts/local-enrich-push.mjs`.
+3. `local-enrich-push.mjs` pushes `src/data/updates.json` to GitHub via the GitHub Contents API (blob-SHA skip when unchanged, retry on 409 conflicts, sanity guards `items.length >= 50` and `okOfficial > 0` so failed local ingests never push) and triggers `workflow_dispatch` — the next cloud build picks up both cloud-fresh feeds and Mac-fresh SBI/PIB data.
+4. **The Mac does not run `wrangler deploy` in this mode** — GitHub Actions is the single deployer to Cloudflare, so Mac and cloud never race on deployments.
 
 Useful commands:
 ```bash
@@ -123,7 +175,7 @@ launchctl bootstrap gui/$(id -u) ~/Library/LaunchAgents/xyz.oppertunity.autoinge
 ## Domain & Google Search Console
 
 - `https://oppertunity.xyz` is the canonical host — `https://www.oppertunity.xyz` 301-redirects to it, and `/` 302-redirects to `https://oppertunity.xyz/hi` (Hindi-first default).
-- Canonical URLs, `hreflang` (`hi`, `en`, `x-default` → `/hi...`) and `sitemap.xml` all point to `https://oppertunity.xyz`.
+- Canonical URLs, `hreflang` (`hi`, `en`, `x-default` → `/hi...`) and the sitemap index point to `https://oppertunity.xyz`.
 - **Verify ownership in Google Search Console (HTML tag method — zero code changes needed):**
   1. In Search Console → Add property → `https://oppertunity.xyz` → choose **HTML tag** and copy only the `content="..."` value (the verification token).
   2. Save it as a GitHub Actions Variable (picked up by `.github/workflows/auto-ingest.yml` on every cloud build) and trigger a deploy:
@@ -131,20 +183,20 @@ launchctl bootstrap gui/$(id -u) ~/Library/LaunchAgents/xyz.oppertunity.autoinge
      gh variable set NEXT_PUBLIC_GOOGLE_SITE_VERIFICATION -R mayankmishra0403/oppertunity-portal --body "YOUR_GOOGLE_TOKEN"
      gh workflow run auto-ingest.yml -R mayankmishra0403/oppertunity-portal --ref main
      ```
-  3. Once the run goes green, click **Verify** in Search Console (the tag renders on `/hi` after following `/` → `/hi`; Google follows HTTP redirects). Alternatively, drop Google's `googleXXXXXXXX.html` file into `public/` to verify by file.
+  3. Once the run goes green, click **Verify** in Search Console. Alternatively, drop Google's `googleXXXXXXXX.html` file into `public/` to verify by file.
   4. Bing Webmaster Tools supports `NEXT_PUBLIC_BING_SITE_VERIFICATION` (`msvalidate.01`) the same way.
-- After verification, submit sitemap: `https://oppertunity.xyz/sitemap.xml` (and optionally RSS feed `https://oppertunity.xyz/feed.xml`).
+- After verification, submit the sitemap index: `https://oppertunity.xyz/sitemap.xml` (and optionally RSS feed `https://oppertunity.xyz/feed.xml`).
 
 ---
 
 ## Monetization — Google AdSense Setup
 
 **Ownership verification & publisher script are already live:**
-- Publisher ID **`ca-pub-1350030335514411`** loader script is rendered directly inside `<head>` of every page (root `/`, `/en`, `/hi`, categories, detail pages, policy pages).
+- Publisher ID **`ca-pub-1350030335514411`** loader script is rendered directly inside `<head>` of every page (root `/`, `/en`, `/hi`, categories, hubs, tags, detail pages, policy pages).
 - `https://oppertunity.xyz/ads.txt` is live with `google.com, pub-1350030335514411, DIRECT, f08c47fec0942fa0`.
-- Only clean placeholders are shown until an Ad Slot ID is configured — so after AdSense approves the site and gives you a Slot ID, add just `NEXT_PUBLIC_ADSENSE_SLOT` (the Publisher ID is already the default in `layout.tsx` and `ad-slot.tsx`).
+- Only clean placeholders are shown until an Ad Slot ID is configured — so after AdSense approves the site and gives you a Slot ID, add just `NEXT_PUBLIC_ADSENSE_SLOT`.
 
-1. Apply for AdSense using your live domain `https://oppertunity.xyz` (About, Contact, Privacy, Disclaimer, and Editorial Policy pages are all live and linked in the footer — good for review).
+1. Apply for AdSense using your live domain `https://oppertunity.xyz` (About, Sources, Contact, Privacy, and Editorial Policy pages are all live and linked in the footer).
 2. Once approved, get a Slot ID by creating a Display Ad Unit in AdSense.
 3. Because pages are **prebuilt static HTML**, AdSense variables are read **at build time**:
    - **Cloud auto-updates (24/7 deployer):** add `NEXT_PUBLIC_ADSENSE_SLOT` (and `NEXT_PUBLIC_ADSENSE_CLIENT` if overriding default) under **Settings → Secrets and variables → Actions → Variables**, or via CLI:
@@ -152,7 +204,6 @@ launchctl bootstrap gui/$(id -u) ~/Library/LaunchAgents/xyz.oppertunity.autoinge
      gh variable set NEXT_PUBLIC_ADSENSE_SLOT -R mayankmishra0403/oppertunity-portal --body "1234567890"
      gh workflow run auto-ingest.yml -R mayankmishra0403/oppertunity-portal --ref main
      ```
-     The next cloud build (within 30 minutes, or immediately via `workflow_dispatch` above) builds live `<ins class="adsbygoogle">` units into every page and deploys to Cloudflare.
    - One-off manual local deploy: put `NEXT_PUBLIC_ADSENSE_SLOT` in `.env.local` and run `npm run deploy:cf`.
 4. Until set, clean non-clickable dashed placeholders labelled **Advertisement** render so layout never shifts.
 
@@ -160,19 +211,55 @@ launchctl bootstrap gui/$(id -u) ~/Library/LaunchAgents/xyz.oppertunity.autoinge
 
 ## Analytics — PostHog (Project 756801, US Cloud)
 
-PostHog is preconfigured with default project values in `src/lib/posthog.ts` so every build (local, scheduler mirror, and CI) sends analytics out of the box:
+PostHog is preconfigured with default project values in `src/lib/posthog.ts` so every build sends analytics out of the box:
 - **Ingestion host (US Cloud):** `https://us.i.posthog.com` (`NEXT_PUBLIC_POSTHOG_HOST` overrides at build time).
 - **Project API key:** public write-only `phc_...` token (`NEXT_PUBLIC_POSTHOG_KEY` overrides at build time). Project ID: `756801`.
-- `src/components/posthog-analytics.tsx` (`<Suspense>`-wrapped in `src/app/[lang]/layout.tsx`) initializes `posthog-js` once and captures `$pageview` on initial load and on every App Router client-side navigation (`usePathname` + `useSearchParams`). Autocapture, pageleave, and `person_profiles: 'identified_only'` are enabled.
+- `src/components/posthog-analytics.tsx` captures `$pageview` on initial load and on every App Router client-side navigation.
 - Privacy Policy (`/en/privacy`, `/hi/privacy`) discloses PostHog analytics and Cloudflare hosting.
 
 ---
 
-## Adding More Official Sources Later
+## Adding More Sources or Connectors
 
-1. Open `scripts/ingest.mjs` and write a small connector function that fetches the official listing page using `fetchText(url)` and parses rows/cards with `cheerio`.
-2. Return `makeBaseItem({...})` objects with the real `sourceUrl`, `originalTitle`, `organization` and only extracted dates/numbers (items automatically get tagged with the connector `feedId`).
-3. Add the connector to the `CONNECTORS` array with a unique `id`, `name`, `url` and `categoryHint`.
-4. Run `npm run ingest` to verify counts before deploying with `npm run deploy:cf`.
+1. Open `scripts/ingest.mjs` and write a connector function that fetches the listing/API using `fetchText(url)` (or `fetch` with timeouts) and parses rows/cards with `cheerio` (or JSON).
+2. Return `makeBaseItem({...})` objects with a real `sourceUrl`, `originalTitle`, `organization` and only extracted dates/numbers (items automatically get tagged with the connector `feedId`).
+3. Add the connector to the `CONNECTORS` array with a unique `id`, `name`, `url`, `categoryHint`, `official` flag (`true` for institutional/government sources, `false` for third-party listings), and optional budgets (`timeoutMs`, `limit`, `detailBudget`, `timeoutBudgetMs`).
+4. Cross-source dedupe and per-feed `prevItems` retention run automatically in `main()`. Run `npm run ingest` to verify counts and `npm run build` to confirm static export before deploying.
 
-> Keep the whitelist strict: only official `.gov.in`, `.nic.in`, or verified PSU/regulator domains. Never add third-party aggregators.
+---
+
+## Google Search Console MCP Server
+
+A zero-dependency Node.js MCP server lives at `scripts/mcp/gsc-mcp.mjs` and is registered in OpenCode (`~/.config/opencode/opencode.json` under `mcp.servers["google-search-console"]`).
+
+Tools: `gsc_auth_status`, `gsc_list_sites`, `gsc_list_sitemaps`, `gsc_submit_sitemap`, `gsc_submit_sitemap_index`, `gsc_delete_sitemap`, `gsc_inspect_url`, `gsc_inspect_urls`, `gsc_publish_indexing`, `gsc_search_analytics`.
+
+### Authentication (credentials stay outside the repo)
+Credentials are saved to `~/.config/gsc-mcp/credentials.json` with `0600` permissions (never committed).
+
+- **OAuth browser login (recommended for site owners):**
+  1. Enable **Google Search Console API** (and optionally **Indexing API**) in Google Cloud Console and create an OAuth 2.0 **Desktop app** client.
+  2. Run:
+     ```bash
+     node scripts/mcp/gsc-mcp.mjs login --client-id <CLIENT_ID> --client-secret <CLIENT_SECRET>
+     ```
+  3. Sign in and click **Allow** in the browser tab that opens.
+
+- **Service account:**
+  ```bash
+  node scripts/mcp/gsc-mcp.mjs service-account --file /path/to/service-account-key.json
+  ```
+  Then add the service account `client_email` in Search Console → **Settings → Users and permissions** (Full permission).
+
+### CLI usage (same tool handlers as MCP)
+```bash
+node scripts/mcp/gsc-mcp.mjs tools
+node scripts/mcp/gsc-mcp.mjs cli gsc_auth_status '{}'
+node scripts/mcp/gsc-mcp.mjs cli gsc_submit_sitemap_index '{}'
+node scripts/mcp/gsc-mcp.mjs cli gsc_inspect_urls '{"limit":100}'
+node scripts/mcp/gsc-mcp.mjs cli gsc_publish_indexing '{"useSitemapJobUrls":true,"filterSubstring":"/jobs/","limit":100}'
+```
+Run tests with `node --test scripts/mcp/gsc-mcp.test.mjs`.
+
+**Honest indexing note:** Google has no official public API for the Search Console "Request Indexing" button on arbitrary URLs. Sitemap submission (all pages) + internal links is the official discovery mechanism; the **Indexing API** is officially intended only for `JobPosting` and livestream `BroadcastEvent` URLs; and the **URL Inspection API** reports index status (subject to Google's per-site quotas). SEO and indexing requests cannot guarantee that every URL gets indexed or ranks #1.
+

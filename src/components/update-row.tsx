@@ -66,9 +66,9 @@ export function CompactUpdateRow({ item, lang }: { item: UpdateItem; lang: Lang 
           href={item.applyUrl || item.sourceUrl}
           target="_blank"
           rel="noopener noreferrer nofollow"
-          title={lang === "hi" ? "सीधे आधिकारिक लिंक खोलें" : "Open official link directly"}
+          title={lang === "hi" ? "बाहरी लिंक खोलें" : "Open external link"}
           className="mt-1 p-1.5 rounded-lg text-slate-400 hover:text-blue-700 hover:bg-blue-50 shrink-0 transition"
-          aria-label="Official link"
+          aria-label="Open link"
         >
           <ExternalLink className="w-3.5 h-3.5" />
         </a>
@@ -126,7 +126,7 @@ export function UpdateCard({ item, lang }: { item: UpdateItem; lang: Lang }) {
           className="inline-flex items-center gap-1 text-xs font-semibold text-emerald-700 bg-emerald-50 hover:bg-emerald-100 border border-emerald-200 px-2.5 py-1.5 rounded-lg transition"
         >
           <ExternalLink className="w-3.5 h-3.5" />
-          {lang === "hi" ? "Official" : "Official"}
+          {lang === "hi" ? "लिंक" : "Link"}
         </a>
         <Link
           href={href}

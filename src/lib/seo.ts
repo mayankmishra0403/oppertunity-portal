@@ -64,6 +64,7 @@ interface PageMetaOptions {
   modifiedTime?: string;
   section?: string;
   index?: boolean;
+  keywords?: string[];
 }
 
 /**
@@ -82,13 +83,18 @@ export function buildPageMetadata(opts: PageMetaOptions): Metadata {
     modifiedTime,
     section,
     index = true,
+    keywords,
   } = opts;
 
   const ogTitle = typeof title === "string" ? `${title} | ${SITE_NAME}` : title.absolute;
+  const cleanKeywords = keywords
+    ? Array.from(new Set(keywords.map((k) => k.trim()).filter((k) => k.length > 1))).slice(0, 60)
+    : undefined;
 
   return {
     title,
     description,
+    ...(cleanKeywords && cleanKeywords.length ? { keywords: cleanKeywords } : {}),
     alternates: buildAlternates(lang, suffix),
     openGraph: {
       type: ogType,
@@ -213,14 +219,106 @@ export function itemMetaDescription(item: UpdateItem, lang: Lang): string {
           : `, dated ${pubShort}`
         : "";
 
+  const noticeIsPdf = Boolean(item.noticeUrl && /\.pdf($|\?)/i.test(item.noticeUrl));
+
   if (lang === "hi") {
-    const tail = ` | ${catLabel} सूचना${datePart} — आधिकारिक PDF: ${host}`;
+    const tail = noticeIsPdf
+      ? ` | ${catLabel} अपडेट${datePart} — नोटिफिकेशन PDF (${host})`
+      : ` | ${catLabel} अपडेट${datePart} — तिथि, योग्यता और लिंक (${host})`;
     const budget = Math.max(50, 158 - tail.length);
     return truncateMiddle(titleClean, budget) + tail;
   }
-  const tail = ` | Official ${catLabel} notice${datePart} — PDF: ${host}`;
+  const tail = noticeIsPdf
+    ? ` | ${catLabel} Update${datePart} — Notification PDF (${host})`
+    : ` | ${catLabel} Update${datePart} — Dates, Eligibility & Links (${host})`;
   const budget = Math.max(50, 158 - tail.length);
   return truncateMiddle(titleClean, budget) + tail;
+}
+
+/** Build schema.org JobPosting JSON-LD for active (non-expired) recruitment items. */
+export function jobPostingLd(item: UpdateItem, lang: Lang, canonicalUrl: string): Record<string, unknown> | null {
+  if (item.isGuide || item.category !== "jobs") return null;
+
+  const nowMs = Date.now();
+  if (item.deadlineIso) {
+    const dlMs = Date.parse(`${item.deadlineIso}T23:59:59+05:30`);
+    if (!Number.isNaN(dlMs) && dlMs < nowMs) return null; // expired jobs must not carry JobPosting markup
+  }
+
+  const infoValue = (re: RegExp) => item.importantInfo.find((kv) => re.test(kv.labelEn) || re.test(kv.labelHi))?.value;
+
+  const title = cleanWordTruncate(cleanItemTitle(item, lang), 110, false).replace(/\s*[:|–—-]\s*Sarkari.*$/i, "");
+  const summary = lang === "hi" ? item.summaryHi || item.summaryEn : item.summaryEn || item.summaryHi;
+
+  const lines: string[] = [summary || item.originalTitle];
+  if (item.totalPosts) lines.push(`Total Vacancies: ${item.totalPosts}`);
+  const qual = infoValue(/qualification|eligibility|योग्यता|पात्रता/i) || item.qualifications?.[0];
+  if (qual) lines.push(`${lang === "hi" ? "शैक्षणिक योग्यता" : "Qualification"}: ${qual}`);
+  const age = infoValue(/age limit|आयु/i) || item.ageLimit;
+  if (age) lines.push(`${lang === "hi" ? "आयु सीमा" : "Age Limit"}: ${age}`);
+  const fee = infoValue(/fee|शुल्क/i);
+  if (fee) lines.push(`${lang === "hi" ? "आवेदन शुल्क" : "Application Fee"}: ${fee}`);
+  if (item.lastDate) lines.push(`${lang === "hi" ? "आवेदन की अंतिम तिथि" : "Last Date to Apply"}: ${item.lastDate}`);
+  if (item.examDate && item.examDate !== "NA") lines.push(`Exam Date: ${item.examDate}`);
+  lines.push(`${lang === "hi" ? "संगठन" : "Organization"}: ${item.organization}`);
+
+  const descText = lines.filter(Boolean).join("\n");
+  if (descText.length < 120) return null;
+
+  const stateMatch = (item.titleEn + " " + item.organization).match(
+    /uttar pradesh|bihar|rajasthan|madhya pradesh|maharashtra|haryana|punjab|delhi|uttarakhand|jharkhand|west bengal|odisha|chhattisgarh|karnataka|tamil nadu|gujarat|assam|kerala|telangana|andhra pradesh/i
+  );
+
+  const posting: Record<string, unknown> = {
+    "@context": "https://schema.org",
+    "@type": "JobPosting",
+    title,
+    description: descText.slice(0, 4000),
+    url: canonicalUrl,
+    hiringOrganization: {
+      "@type": "Organization",
+      name: item.organization,
+      ...(item.sourceUrl ? { sameAs: item.sourceUrl } : {}),
+    },
+    jobLocation: {
+      "@type": "Place",
+      address: {
+        "@type": "PostalAddress",
+        addressCountry: "IN",
+        ...(stateMatch ? { addressRegion: stateMatch[0] } : {}),
+      },
+    },
+  };
+
+  const posted = toIsoWithTz(item.publishedAt);
+  if (posted) posting.datePosted = posted;
+
+  if (item.deadlineIso) {
+    const validThrough = `${item.deadlineIso}T23:59:59+05:30`;
+    if (Date.parse(validThrough) > nowMs) posting.validThrough = validThrough;
+  }
+
+  const salaryRaw = infoValue(/pay scale|salary|stipend|remuneration|वेतन/i) || item.payScale;
+  if (salaryRaw) {
+    const nums = salaryRaw.replace(/,/g, "").match(/\d{4,6}/g)?.map(Number).filter((n) => n >= 1000 && n <= 1000000) || [];
+    const unitIsMonth = /month|pm\b|per month|माह|मासिक/i.test(salaryRaw);
+    if (nums.length && unitIsMonth) {
+      const min = Math.min(...nums);
+      const max = Math.max(...nums);
+      posting.baseSalary = {
+        "@type": "MonetaryAmount",
+        currency: "INR",
+        value: {
+          "@type": "QuantitativeValue",
+          minValue: min,
+          ...(max > min ? { maxValue: max } : {}),
+          unitText: "MONTH",
+        },
+      };
+    }
+  }
+
+  return posting;
 }
 
 /** Shared Organization / publisher JSON-LD reference with valid logo dimensions. */

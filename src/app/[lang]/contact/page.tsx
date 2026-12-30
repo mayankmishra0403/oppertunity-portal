@@ -47,7 +47,7 @@ export default async function ContactPage({ params }: { params: Promise<{ lang: 
         <>
           <h2>जानकारी में सुधार (Corrections)</h2>
           <p>
-            यदि आपको किसी पोस्ट की तारीख, विवरण या आधिकारिक लिंक में त्रुटि दिखे, तो कृपया पोस्ट का लिंक और संबंधित आधिकारिक नोटिस का लिंक भेजें। हम प्राप्त स्रोत से मिलान कर जल्द ही सुधार करते हैं।
+            यदि आपको किसी पोस्ट की तारीख, विवरण या लिंक में त्रुटि दिखे, तो कृपया पोस्ट का लिंक और संबंधित नोटिस/स्रोत पेज का लिंक भेजें। हम स्रोत से मिलान कर जल्द ही सुधार करते हैं।
           </p>
           <div className="rounded-xl bg-emerald-50 border border-emerald-100 p-4 text-sm text-emerald-900">
             <div className="flex items-center gap-2 font-bold mb-1">
@@ -59,7 +59,7 @@ export default async function ContactPage({ params }: { params: Promise<{ lang: 
           <div className="rounded-xl bg-amber-50 border border-amber-200 p-4 text-sm text-amber-950 flex gap-3">
             <ShieldAlert className="w-5 h-5 shrink-0 text-amber-600" />
             <span>
-              हम कोई सरकारी भर्ती या परीक्षा संस्था नहीं हैं — इसलिए आवेदन स्थिति, प्रवेश पत्र या परिणाम से जुड़े व्यक्तिगत प्रश्नों का उत्तर देने की हमारी संस्थागत हैसियत नहीं है। कृपया संबंधित विभाग की आधिकारिक हेल्पलाइन पर संपर्क करें।
+              आवेदन स्थिति, प्रवेश पत्र डाउनलोड या अंक-सत्यापन जैसे व्यक्तिगत खाता प्रश्नों के लिए संबंधित भर्ती/परीक्षा नोटिफिकेशन में दी गई हेल्पलाइन नंबर या ईमेल आईडी का उपयोग करना सबसे तेज़ तरीका है।
             </span>
           </div>
         </>
@@ -67,7 +67,7 @@ export default async function ContactPage({ params }: { params: Promise<{ lang: 
         <>
           <h2>Corrections &amp; Feedback</h2>
           <p>
-            Found an incorrect date, broken link, or missing detail on a listing? Email us the URL of the page on oppertunity.xyz along with a link to the official notice showing the correct detail. Verified corrections are prioritized.
+            Found an incorrect date, broken link, or missing detail on a listing? Email us the URL of the page on oppertunity.xyz along with a link to the source page or notice showing the correct detail. Source-backed corrections are prioritized.
           </p>
           <div className="rounded-xl bg-emerald-50 border border-emerald-100 p-4 text-sm text-emerald-900">
             <div className="flex items-center gap-2 font-bold mb-1">
@@ -79,7 +79,7 @@ export default async function ContactPage({ params }: { params: Promise<{ lang: 
           <div className="rounded-xl bg-amber-50 border border-amber-200 p-4 text-sm text-amber-950 flex gap-3">
             <ShieldAlert className="w-5 h-5 shrink-0 text-amber-600" />
             <span>
-              We are not the recruiting authority, exam board, or scheme administrator. For personal queries about your application status, admit card, marks or scheme eligibility, please use the helpline published in the official notification.
+              For candidate-specific queries such as application status, admit card login issues or marks verification, the fastest route is the helpline number or email address published inside the concerned recruitment/exam notification.
             </span>
           </div>
         </>

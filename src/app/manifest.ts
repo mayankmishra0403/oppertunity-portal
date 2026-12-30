@@ -8,7 +8,7 @@ export default function manifest(): MetadataRoute.Manifest {
     name: "Opportunity — Sarkari Naukri, Result aur Yojana",
     short_name: "Opportunity",
     description:
-      "सरकारी नौकरी, रिजल्ट, एडमिट कार्ड और योजनाओं की जानकारी — सीधे आधिकारिक सरकारी स्रोतों से, हिन्दी और English में। Independent info portal, govt website nahi hai.",
+      "सरकारी नौकरी, सरकारी रिजल्ट, एडमिट कार्ड, उत्तर कुंजी और सरकारी योजनाओं की ताज़ा जानकारी — हिन्दी और English में, हर 30 मिनट अपडेट।",
     start_url: "/hi",
     scope: "/",
     display: "standalone",
@@ -73,7 +73,7 @@ export default function manifest(): MetadataRoute.Manifest {
       {
         name: "Kanya Sumangala Yojana",
         short_name: "Kanya Yojana",
-        description: "UP Kanya Sumangala guide — official sources",
+        description: "UP Kanya Sumangala Yojana complete guide in Hindi",
         url: "/hi/schemes/mukhyamantri-kanya-sumangala-yojana-guide",
         icons: [{ src: "/icon-192.png", sizes: "192x192", type: "image/png" }],
       },

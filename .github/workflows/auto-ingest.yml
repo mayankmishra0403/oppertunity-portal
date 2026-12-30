@@ -1,4 +1,4 @@
-name: Auto-sync Official Sources → Cloudflare
+name: Auto-sync Sarkari Sources → Cloudflare
 
 on:
   schedule:
@@ -33,7 +33,7 @@ jobs:
       - name: Install dependencies
         run: npm ci --no-audit --no-fund
 
-      - name: Fetch latest official notices
+      - name: Fetch latest Sarkari updates
         run: node scripts/ingest.mjs
 
       - name: Build static site
@@ -70,11 +70,11 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          if git diff --quiet src/data/updates.json src/data/trends.json src/data/meta.json src/data/videos.json; then
+          if [ -z "$(git status --porcelain -- src/data/updates.json src/data/trends.json src/data/meta.json src/data/videos.json src/data/sr-cache.json)" ]; then
             echo "No data changes to commit."
             exit 0
           fi
-          git add src/data/updates.json src/data/trends.json src/data/meta.json src/data/videos.json
-          git commit -m "chore(data): auto-sync official sources $(date -u +'%Y-%m-%d %H:%M UTC')"
+          git add src/data/updates.json src/data/trends.json src/data/meta.json src/data/videos.json src/data/sr-cache.json
+          git commit -m "chore(data): auto-sync Sarkari sources $(date -u +'%Y-%m-%d %H:%M UTC')"
           git pull --rebase origin ${{ github.event.repository.default_branch }}
           git push

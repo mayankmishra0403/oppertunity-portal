@@ -8,7 +8,6 @@ import {
   Clock,
   Building2,
   ShieldCheck,
-  AlertTriangle,
   Database,
   CheckCircle2,
   Info,
@@ -19,9 +18,10 @@ import {
   Users,
   BookOpenCheck,
 } from "lucide-react";
-import { CATEGORIES, getCategoryBySlug, catName, catShort } from "@/lib/categories";
+import { CATEGORIES, getCategoryBySlug, catName, catShort, catKeywords } from "@/lib/categories";
 import { ALL_ITEMS, INGEST_META, buildFaqs, getItemBySlug, getItemsByCategory, getRelatedItems } from "@/lib/data";
 import { buildDetailContent } from "@/lib/detail-content";
+import { getItemTags, getRelatedHubsForItem, getTagIndex, slugifyTag } from "@/lib/keywords";
 import { SITE_NAME, SITE_URL, formatDate, formatDateTime, ui } from "@/lib/i18n";
 import {
   LOGO_PNG_URL,
@@ -29,6 +29,7 @@ import {
   cleanItemTitle,
   cleanWordTruncate,
   itemMetaDescription,
+  jobPostingLd,
   toIsoWithTz,
 } from "@/lib/seo";
 import type { Lang, UpdateItem } from "@/lib/types";
@@ -100,11 +101,29 @@ export async function generateMetadata({
   const description = itemMetaDescription(item, lang);
   const primaryCat = getCategoryBySlug(item.category);
 
+  const kwSet = new Set<string>();
+  const rawKeywords = [
+    cleanItemTitle(item, "en"),
+    item.organization,
+    ...getItemTags(item).slice(0, 10),
+    ...getRelatedHubsForItem(item, ALL_ITEMS, 6).flatMap((h) => [h.shortEn, h.shortHi]),
+    ...(primaryCat ? catKeywords(primaryCat) : []),
+    item.originalTitle,
+    lang === "hi" ? item.titleHi : item.titleEn,
+    `${item.organization} ${new Date().getFullYear()}`,
+  ];
+  for (const k of rawKeywords) {
+    const v = String(k || "").replace(/\s+/g, " ").trim();
+    if (v && v.length >= 2 && v.length <= 90) kwSet.add(v);
+    if (kwSet.size >= 32) break;
+  }
+
   return buildPageMetadata({
     lang,
     suffix: `/${item.category}/${item.slug}`,
     title,
     description,
+    keywords: Array.from(kwSet),
     ogType: "article",
     publishedTime: toIsoWithTz(item.publishedAt),
     modifiedTime: toIsoWithTz(item.fetchedAt || INGEST_META.lastRunAt) || toIsoWithTz(item.publishedAt),
@@ -212,6 +231,9 @@ export default async function DetailPage({
     })),
   };
 
+  const jobLd = jobPostingLd(item, lang, canonicalUrl);
+  const isSrItem = item.feedId === "sarkariresult-api" || item.sourceName === "Sarkari Result";
+
   const body = lang === "hi" ? item.bodyHi || item.bodyEn : item.bodyEn || item.bodyHi;
 
   const processTitleMap: Record<string, string> = hi
@@ -252,6 +274,9 @@ export default async function DetailPage({
     <div className="max-w-7xl mx-auto px-4 pb-8">
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(articleLd).replace(/</g, "\\u003c") }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqLd).replace(/</g, "\\u003c") }} />
+      {jobLd && (
+        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jobLd).replace(/</g, "\\u003c") }} />
+      )}
 
       <Breadcrumbs
         lang={lang}
@@ -282,9 +307,9 @@ export default async function DetailPage({
                     {hi ? "शोध-आधारित योजना गाइड" : "Researched Scheme Guide"}
                   </span>
                 )}
-                <span className="inline-flex items-center gap-1 text-[11px] font-semibold bg-emerald-50 text-emerald-700 border border-emerald-200 px-2.5 py-1 rounded-full">
-                  <ShieldCheck className="w-3.5 h-3.5" />
-                  {t.officialSource}: {hostOf(item.sourceUrl)}
+                <span className="inline-flex items-center gap-1 text-[11px] font-semibold bg-blue-50 text-blue-700 border border-blue-200 px-2.5 py-1 rounded-full">
+                  <Database className="w-3.5 h-3.5" />
+                  {t.sourceLabel}: {isSrItem ? "Sarkari Result" : hostOf(item.sourceUrl)}
                 </span>
               </div>
 
@@ -328,26 +353,35 @@ export default async function DetailPage({
                     </div>
                   </div>
                 )}
-                {syncTime && (
+                {(item.sourceUrl || syncTime) && (
                   <div className="flex items-start gap-2 sm:col-span-2 pt-2 border-t border-slate-200/70 text-[11px] text-slate-500">
                     <Database className="w-3.5 h-3.5 text-slate-400 mt-0.5 shrink-0" />
                     <span>
-                      {hi ? "आधिकारिक स्रोत:" : "Official source:"}{" "}
-                      <a
-                        href={item.sourceUrl}
-                        target="_blank"
-                        rel="nofollow noopener noreferrer"
-                        className="font-semibold text-blue-700 underline break-all"
-                      >
-                        {item.sourceUrl}
-                      </a>{" "}
-                      • {hi ? "सिंक समय" : "Sync time"} ({t.lastChecked}): {formatDateTime(syncTime, lang)}
+                      {item.sourceUrl && (
+                        <>
+                          {hi ? "मूल स्रोत लिंक:" : "Source link:"}{" "}
+                          <a
+                            href={item.sourceUrl}
+                            target="_blank"
+                            rel="nofollow noopener noreferrer"
+                            className="font-semibold text-blue-700 underline break-all"
+                          >
+                            {item.sourceUrl}
+                          </a>
+                          {syncTime ? " • " : ""}
+                        </>
+                      )}
+                      {syncTime && (
+                        <>
+                          {hi ? "अंतिम सिंक" : "Last sync"}: {formatDateTime(syncTime, lang)}
+                        </>
+                      )}
                     </span>
                   </div>
                 )}
               </div>
 
-              {/* Important Official Links — prominent, clearly labelled with exact domains */}
+              {/* Important Links — prominent, clearly labelled with exact target domains */}
               {links.length > 0 && (
                 <section className="mt-6 rounded-2xl border-2 border-emerald-200 bg-emerald-50/40 p-5">
                   <h2 className="text-sm font-bold text-emerald-900 uppercase tracking-wider flex items-center gap-2 mb-4">
@@ -390,12 +424,32 @@ export default async function DetailPage({
                 </section>
               )}
 
-              {/* Researched direct official sub-links (verified portal pages, PIB releases, status links) */}
+              {/* SarkariResult.com reference listing link (shown separately from apply/download links) */}
+              {item.referenceUrl && (
+                <div className="mt-4 rounded-xl border border-slate-200 bg-slate-50 px-4 py-3 flex flex-wrap items-center justify-between gap-2 text-xs">
+                  <span className="text-slate-600">
+                    {hi ? "संदर्भ सूची (Reference Listing):" : "Reference listing:"}{" "}
+                    <strong className="text-slate-900">{item.referenceName || "SarkariResult.com"}</strong>
+                  </span>
+                  <a
+                    href={item.referenceUrl}
+                    target="_blank"
+                    rel="nofollow noopener noreferrer"
+                    className="font-semibold text-blue-700 hover:underline inline-flex items-center gap-1.5"
+                  >
+                    {hi ? "Sarkari Result स्रोत पेज खोलें" : "Open SarkariResult.com listing"}
+                    <span className="font-mono font-normal text-[11px] text-slate-500">({hostOf(item.referenceUrl)})</span>
+                    <ExternalLink className="w-3 h-3" />
+                  </a>
+                </div>
+              )}
+
+              {/* Additional source links & documents */}
               {extraResources.length > 0 && (
                 <section className="mt-4 rounded-2xl border border-slate-200 bg-slate-50/60 p-5">
                   <h2 className="text-xs font-bold uppercase tracking-wider text-slate-600 mb-3 flex items-center gap-1.5">
                     <FileText className="w-3.5 h-3.5 text-blue-600" />
-                    {hi ? "संबंधित सीधे आधिकारिक लिंक और दस्तावेज़" : "Direct Official Sub-Pages & Source Documents"}
+                    {hi ? "अतिरिक्त स्रोत लिंक और दस्तावेज़" : "Additional Source Links & Documents"}
                   </h2>
                   <div className="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
                     {extraResources.map((r) => (
@@ -403,12 +457,12 @@ export default async function DetailPage({
                         key={r.url}
                         href={r.url}
                         target="_blank"
-                        rel="noopener noreferrer"
+                        rel="nofollow noopener noreferrer"
                         className="group rounded-xl bg-white border border-slate-200 hover:border-blue-400 hover:shadow-sm p-3 transition flex items-start justify-between gap-2"
                       >
                         <span className="min-w-0">
                           <span className="block text-xs font-bold text-slate-800 group-hover:text-blue-700 leading-snug">
-                            {hi ? r.labelHi : r.labelEn}
+                            {isSrItem ? r.labelEn : hi ? r.labelHi : r.labelEn}
                           </span>
                           <span className="block text-[10px] font-mono text-slate-500 mt-1 break-all">{hostOf(r.url)}</span>
                         </span>
@@ -574,8 +628,8 @@ export default async function DetailPage({
                   <SectionHeader
                     num="02"
                     id="official-excerpts"
-                    title={hi ? "आधिकारिक सूचना के मूल अंश (Excerpts)" : "Official Notice Excerpts"}
-                    subtitle={hi ? "ये पंक्तियाँ स्रोत विज्ञप्ति/PDF से सीधे ली गई हैं — इनका भाषा-रूप मूल स्रोत जैसा है।" : "Taken directly from the source release/PDF in its original language."}
+                    title={hi ? "मूल सूचना के अंश (Excerpts)" : "Source Notice Excerpts"}
+                    subtitle={hi ? "ये पंक्तियाँ स्रोत विज्ञप्ति/PDF या सूचना तालिका से ली गई हैं — भाषा-रूप मूल स्रोत जैसा है।" : "Taken directly from the source release, PDF or information table in its original language."}
                   />
                   <div className="space-y-4">
                     {excerpt && !item.isGuide && (
@@ -589,7 +643,13 @@ export default async function DetailPage({
                     {content.overviewExtra.length > 0 && (
                       <div className="rounded-2xl bg-slate-50 border border-slate-200 p-4">
                         <div className="text-xs font-bold text-slate-700 mb-2.5">
-                          {hi ? "PDF से निकाली गई मुख्य पंक्तियाँ (मूल अंग्रेज़ी में)" : "Key Lines Extracted from Official PDF (verbatim)"}
+                          {item.pdfFacts?.overview?.length
+                            ? hi
+                              ? "PDF से निकाली गई मुख्य पंक्तियाँ (मूल भाषा में)"
+                              : "Key Lines Extracted from PDF (verbatim)"
+                            : hi
+                              ? "स्रोत सूचना से निकाली गई मुख्य पंक्तियाँ"
+                              : "Key Lines from Source Listing (verbatim)"}
                         </div>
                         <ul className="space-y-2 text-xs sm:text-sm text-slate-700 leading-relaxed">
                           {content.overviewExtra.map((line, i) => (
@@ -746,11 +806,11 @@ export default async function DetailPage({
                   subtitle={
                     content.processIsGeneral
                       ? hi
-                        ? "नीचे सामान्य क्रम-वार प्रक्रिया दी गई है — किसी भी बटन/शुल्क के लिए ऊपर दिए गए आधिकारिक लिंक और मूल नोटिस ही मान्य है।"
-                        : "Steps below are standard general guidance — use the official links above and the original notice for exact buttons and fees."
+                        ? "नीचे सामान्य क्रम-वार प्रक्रिया दी गई है — सटीक बटन और शुल्क के लिए ऊपर दिए गए स्रोत लिंक और नोटिस खोलें।"
+                        : "Steps below are standard general guidance — use the source links above and the notice for exact buttons and fees."
                       : hi
-                        ? "ये चरण संबंधित आधिकारिक पोर्टल के प्रकाशित क्रम के अनुसार हैं।"
-                        : "These steps follow the official workflow published on the concerned government portal."
+                        ? "ये चरण संबंधित पोर्टल या स्रोत पेज पर प्रकाशित प्रक्रिया के अनुसार हैं।"
+                        : "These steps follow the workflow published on the concerned portal or source page."
                   }
                 />
 
@@ -762,7 +822,7 @@ export default async function DetailPage({
                       </span>
                     ) : (
                       <span className="text-[10px] font-semibold bg-emerald-50 text-emerald-700 border border-emerald-200 px-2.5 py-1 rounded-full">
-                        {hi ? "आधिकारिक पोर्टल/नियम-आधारित क्रम" : "Official Portal / Rules-Based Steps"}
+                        {hi ? "पोर्टल / नोटिस-आधारित क्रम" : "Portal / Notice-Based Steps"}
                       </span>
                     )}
                   </div>
@@ -915,8 +975,8 @@ export default async function DetailPage({
                     <p className="text-[11px] text-slate-500 flex items-center gap-1.5">
                       <Database className="w-3 h-3 text-slate-400 shrink-0" />
                       {hi
-                        ? `नोट: ${formatDateTime(syncTime, lang)} केवल हमारे सर्वर द्वारा स्रोत जांच (sync check) का समय है — यह सरकारी सूचना की जारी तिथि नहीं है।`
-                        : `Note: ${formatDateTime(syncTime, lang)} is our sync-check timestamp, not an official government issue date.`}
+                        ? `नोट: ${formatDateTime(syncTime, lang)} स्रोत की अंतिम जांच (last sync check) का समय है — विज्ञप्ति की मूल जारी तिथि ऊपर Published Date में देखें।`
+                        : `Note: ${formatDateTime(syncTime, lang)} is the last source sync-check time — see Published Date above for the notice release date.`}
                     </p>
                   )}
                 </div>
@@ -1019,14 +1079,8 @@ export default async function DetailPage({
                 </div>
               </section>
 
-              {/* Disclaimer */}
-              <div className="mt-8 rounded-2xl bg-amber-50/80 border border-amber-200 p-4 flex gap-3">
-                <AlertTriangle className="w-5 h-5 text-amber-600 shrink-0 mt-0.5" />
-                <div className="text-xs leading-relaxed text-amber-900">
-                  <strong className="block mb-1">{t.notGovt}</strong>
-                  {t.disclaimerShort}
-                </div>
-              </div>
+              {/* Keyword Hubs & Tags — internal link graph for related topics */}
+              <ItemTaxonomySection item={item} lang={lang} />
             </div>
           </article>
 
@@ -1153,5 +1207,72 @@ export default async function DetailPage({
         </aside>
       </div>
     </div>
+  );
+}
+
+function ItemTaxonomySection({ item, lang }: { item: UpdateItem; lang: Lang }) {
+  const hi = lang === "hi";
+  const hubs = getRelatedHubsForItem(item, ALL_ITEMS, 12);
+  const tagIndex = getTagIndex(ALL_ITEMS);
+  const tagMap = new Map<string, { slug: string; label: string }>();
+  for (const label of getItemTags(item)) {
+    const slug = slugifyTag(label);
+    const entry = tagIndex.get(slug);
+    if (entry && !tagMap.has(slug)) {
+      tagMap.set(slug, { slug, label: entry.label });
+    }
+    if (tagMap.size >= 20) break;
+  }
+  const tags = Array.from(tagMap.values());
+
+  if (hubs.length === 0 && tags.length === 0) return null;
+
+  return (
+    <section className="mt-8 rounded-3xl border border-slate-200 bg-slate-50/80 p-5 sm:p-6">
+      <div className="flex items-center justify-between gap-3 mb-4">
+        <h2 className="text-sm sm:text-base font-extrabold text-slate-900">
+          {hi ? "संबंधित कीवर्ड हब और टैग" : "Related Keyword Hubs & Tags"}
+        </h2>
+        <Link href={`/${lang}/keywords`} className="text-xs font-semibold text-blue-700 hover:underline shrink-0">
+          {hi ? "सभी हब देखें →" : "Browse all hubs →"}
+        </Link>
+      </div>
+      {hubs.length > 0 && (
+        <div className="mb-4">
+          <div className="text-[11px] font-bold uppercase tracking-wider text-slate-500 mb-2">
+            {hi ? "टॉपिक हब" : "Topic Hubs"}
+          </div>
+          <div className="flex flex-wrap gap-2">
+            {hubs.map((h) => (
+              <Link
+                key={h.slug}
+                href={`/${lang}/hub/${h.slug}`}
+                className="text-xs font-semibold px-3 py-1.5 rounded-full bg-white hover:bg-blue-600 hover:text-white text-blue-700 border border-blue-200 transition"
+              >
+                {hi ? h.shortHi : h.shortEn}
+              </Link>
+            ))}
+          </div>
+        </div>
+      )}
+      {tags.length > 0 && (
+        <div>
+          <div className="text-[11px] font-bold uppercase tracking-wider text-slate-500 mb-2">
+            {hi ? "टैग" : "Tags"}
+          </div>
+          <div className="flex flex-wrap gap-1.5">
+            {tags.map((t) => (
+              <Link
+                key={t.slug}
+                href={`/${lang}/tag/${t.slug}`}
+                className="text-xs px-2.5 py-1 rounded-lg bg-white hover:bg-slate-900 hover:text-white text-slate-700 border border-slate-200 transition"
+              >
+                #{t.label}
+              </Link>
+            ))}
+          </div>
+        </div>
+      )}
+    </section>
   );
 }
