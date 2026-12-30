@@ -7,7 +7,8 @@
       "namespace": "android_app",
       "package_name": "xyz.oppertunity.app",
       "sha256_cert_fingerprints": [
-        "AF:2C:2D:F1:FE:C0:CE:2F:6E:B0:EC:FA:9F:17:92:16:3C:42:62:2F:D3:80:1F:A3:0A:9D:D0:AA:EE:BD:4A:21"
+        "AF:2C:2D:F1:FE:C0:CE:2F:6E:B0:EC:FA:9F:17:92:16:3C:42:62:2F:D3:80:1F:A3:0A:9D:D0:AA:EE:BD:4A:21",
+        "27:AC:7B:8E:0C:45:91:08:97:A8:F1:4F:BB:AD:DB:F2:3D:34:C8:04:33:DC:30:23:57:35:F6:25:26:91:2C:06"
       ]
     }
   }
