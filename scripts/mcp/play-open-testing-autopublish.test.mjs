@@ -139,6 +139,7 @@ test("runOnce waits cleanly on CHANGES_ALREADY_IN_REVIEW without committing succ
   assert.equal(disabledCalls.length, 0, "agent must stay enabled while waiting");
   const saved = JSON.parse(fs.readFileSync(stateFile, "utf8"));
   assert.equal(saved.status, "waiting_for_current_review");
+  assert.equal(saved.attempts, 1, "first run should record attempts = 1");
   assert.equal(fs.statSync(stateFile).mode & 0o777, 0o600, "state file must be 0600");
 
   // Second run must not finish while still in review
@@ -158,6 +159,9 @@ test("runOnce waits cleanly on CHANGES_ALREADY_IN_REVIEW without committing succ
     log: () => {},
   });
   assert.equal(res2.action, "waiting_for_current_review");
+  const saved2 = JSON.parse(fs.readFileSync(stateFile, "utf8"));
+  assert.equal(saved2.attempts, 2, "second run must increment attempts");
+  assert.ok(Date.parse(saved2.lastRunAt) >= Date.parse(saved.lastRunAt), "lastRunAt must refresh");
 });
 
 test("runOnce commits Open testing and disables itself once current review has cleared", async () => {

@@ -211,10 +211,10 @@ export async function runOnce({
       track,
       versionCode: String(versionCode),
       releaseName,
+      ...prev,
       firstSeenAt,
       lastRunAt: new Date().toISOString(),
       attempts: attempts + 1,
-      ...prev,
       ...patch,
     };
     atomicWriteJson(stateFile, next, 0o600);
