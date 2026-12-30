@@ -329,12 +329,22 @@ Two complementary ways to see review status:
 Shared by both servers via `scripts/mcp/google-mcp-auth.mjs` (OAuth 2.0 PKCE loopback flow, credentials in `~/.config/google-mcp/credentials.json` with `0600`, outside repo):
 
 ```bash
-# One browser Allow authorizes BOTH MCP servers (AdSense readonly + Gmail readonly + androidpublisher scopes).
-# If all required scopes are already granted, exits immediately without opening a browser.
+# One browser Allow authorizes BOTH MCP servers (non-restricted `adsense.readonly` + `androidpublisher` scopes).
+# If all requested scopes are already granted, exits immediately without opening a browser.
 node scripts/mcp/adsense-mcp.mjs login
 # or
 node scripts/mcp/play-console-mcp.mjs login
 ```
+
+**Why `gmail.readonly` is NOT in the default login:** `gmail.readonly` is a Google **restricted** OAuth scope. Requesting it on Google Cloud SDK's built-in OAuth client (`764086051850-...`) makes Google show **"This app is blocked" (`Error 403: restricted_client`)** — it does **not** mean your Google account has a problem. All AdSense Management API tools (sites approval, Auto Ads, ad units, `policyIssues`, `alerts`, earnings reports) and Play Developer API / service-account tools (`play_list_releases` direct `IN_REVIEW` status) work **without Gmail**.
+
+The optional Gmail email-notification tools (`adsense_list_notifications`, `play_list_review_notifications`) need `gmail.readonly`. To enable them, use your **own OAuth Desktop client** from a GCP project with Gmail API enabled, OAuth consent screen in **Testing** mode, and your Gmail added as a **Test user**:
+```bash
+node scripts/mcp/play-console-mcp.mjs login \
+  --client-id "<YOUR_DESKTOP_CLIENT_ID>" --client-secret "<YOUR_CLIENT_SECRET>" \
+  --scopes "openid,https://www.googleapis.com/auth/userinfo.email,https://www.googleapis.com/auth/adsense.readonly,https://www.googleapis.com/auth/androidpublisher,https://www.googleapis.com/auth/gmail.readonly"
+```
+On Google's consent screen click **Advanced → Go to ... (unsafe)** and check all boxes (Google shows "unverified app" for your own Testing-mode client — normal and expected for test users).
 
 Both MCP servers send `x-goog-user-project` automatically when `quotaProject` is set (inherited from `~/.config/gsc-mcp/credentials.json` or `GOOGLE_MCP_QUOTA_PROJECT` env). Required Google Cloud APIs (`adsense.googleapis.com`, `gmail.googleapis.com`, `androidpublisher.googleapis.com`, `playdeveloperreporting.googleapis.com`) must be enabled in that quota project.
 

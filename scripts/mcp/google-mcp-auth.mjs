@@ -33,12 +33,14 @@ export const SCOPES = {
   androidpublisher: "https://www.googleapis.com/auth/androidpublisher",
 };
 
-// One consent grants everything both MCP servers can use.
+// Default consent scopes (all non-restricted).
+// NOTE: `gmail.readonly` is a Google RESTRICTED scope — Google rejects it on Cloud SDK's default
+// OAuth client with Error 403 `restricted_client` ("This app is blocked"). Keep it OUT of defaults;
+// opt in via `login --scopes ...` together with `--client-id`/`--client-secret` of your own OAuth client.
 export const SHARED_LOGIN_SCOPES = [
   SCOPES.openid,
   SCOPES.email,
   SCOPES.adsenseReadonly,
-  SCOPES.gmailReadonly,
   SCOPES.androidpublisher,
 ];
 
@@ -315,10 +317,17 @@ export async function getAccessToken({ requiredScopes = [], allowServiceAccount 
 
 function missingScopeError(missing, grantedScope) {
   const label = missing.map((s) => s.split("/").pop()).join(", ");
+  let hint = "Run `node scripts/mcp/adsense-mcp.mjs login` (or play-console-mcp.mjs login) and click 'Select all' -> Allow to grant AdSense/Play permissions.";
+  if (missing.includes(SCOPES.gmailReadonly)) {
+    hint =
+      "Gmail scope `gmail.readonly` is RESTRICTED and Google blocks it (`restricted_client`) on Cloud SDK's default OAuth client. Use AdSense API tools (sites/alerts/policyIssues) or Play service-account tools (`play_list_releases`) which do NOT need Gmail. To enable Gmail email tools, run `login --client-id <your-desktop-client-id> --client-secret <secret> --scopes \"openid," +
+      SCOPES.gmailReadonly +
+      "\"` using an OAuth client in your own GCP project (Gmail API enabled, consent screen Testing + your Gmail as Test user).";
+  }
   return new GoogleMcpError(`Current Google OAuth token is missing required scope(s): ${label}`, {
     code: "MISSING_SCOPE",
     status: 403,
-    hint: "Run `node scripts/mcp/adsense-mcp.mjs login` and click 'Select all' -> Allow to grant AdSense/Gmail/Play permissions.",
+    hint,
     details: { missingScopes: missing, grantedScopes: scopeList(grantedScope) },
   });
 }
@@ -796,13 +805,16 @@ export async function runCliMain({ tools, defaultLoginScopes = SHARED_LOGIN_SCOP
   const args = process.argv.slice(2);
   if (args[0] === "login") {
     const flags = parseCliFlags(args.slice(1));
+    const scopes = flags.scopes
+      ? String(flags.scopes).split(/[\s,]+/).map((s) => s.trim()).filter(Boolean)
+      : defaultLoginScopes;
     const res = await runSharedOAuthLogin({
-      scopes: defaultLoginScopes,
+      scopes,
       clientId: flags["client-id"],
       clientSecret: flags["client-secret"],
       force: Boolean(flags.force),
       onUrl: (url, redirectUri) => {
-        console.log("\nOpening Google sign-in in your browser (AdSense + Gmail + Google Play permissions)...");
+        console.log("\nOpening Google sign-in in your browser (AdSense + Google Play API permissions)...");
         console.log("If the browser does not open automatically, open this URL:\n");
         console.log(url);
         console.log(`\nWaiting for Google callback on ${redirectUri} ...`);
