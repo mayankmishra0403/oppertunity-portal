@@ -192,12 +192,13 @@ launchctl bootstrap gui/$(id -u) ~/Library/LaunchAgents/xyz.oppertunity.autoinge
 ## Monetization — Google AdSense Setup
 
 **Ownership verification & publisher script are already live:**
-- Publisher ID **`ca-pub-1350030335514411`** loader script is rendered directly inside `<head>` of every page (root `/`, `/en`, `/hi`, categories, hubs, tags, detail pages, policy pages).
+- Publisher ID **`ca-pub-1350030335514411`** loader script **and** `<meta name="google-adsense-account" content="ca-pub-1350030335514411">` are rendered directly inside `<head>` of every page.
 - `https://oppertunity.xyz/ads.txt` is live with `google.com, pub-1350030335514411, DIRECT, f08c47fec0942fa0`.
-- Only clean placeholders are shown until an Ad Slot ID is configured — so after AdSense approves the site and gives you a Slot ID, add just `NEXT_PUBLIC_ADSENSE_SLOT`.
+- `robots.txt` explicitly allows `Mediapartners-Google` (`Allow: /`).
+- **Manual `AdSlot` components render nothing until a Slot ID is set:** `src/components/ad-slot.tsx` returns `null` when `slotId` is empty (no `<ins class="adsbygoogle">` is emitted). If **Auto Ads** is ON in AdSense (`autoAdsEnabled: true`), ads can still be injected from the loader script alone; if Auto Ads is OFF, you must configure at least one Slot ID below.
 
-1. Apply for AdSense using your live domain `https://oppertunity.xyz` (About, Sources, Contact, Privacy, and Editorial Policy pages are all live and linked in the footer).
-2. Once approved, get a Slot ID by creating a Display Ad Unit in AdSense.
+1. Make sure `oppertunity.xyz` is added and approved under AdSense → **Sites** (`state: READY` — check with `adsense_get_site` via the AdSense MCP below). About, Sources, Contact, Privacy, and Editorial Policy pages are linked in the footer for policy readiness.
+2. Create a Display Ad Unit in AdSense → **Ads → By ad unit** (or list existing ones with `adsense_list_ad_units` — it returns each unit's exact numeric `slotId`).
 3. Because pages are **prebuilt static HTML**, AdSense variables are read **at build time**:
    - **Cloud auto-updates (24/7 deployer):** add `NEXT_PUBLIC_ADSENSE_SLOT` (and `NEXT_PUBLIC_ADSENSE_CLIENT` if overriding default) under **Settings → Secrets and variables → Actions → Variables**, or via CLI:
      ```bash
@@ -205,7 +206,8 @@ launchctl bootstrap gui/$(id -u) ~/Library/LaunchAgents/xyz.oppertunity.autoinge
      gh workflow run auto-ingest.yml -R mayankmishra0403/oppertunity-portal --ref main
      ```
    - One-off manual local deploy: put `NEXT_PUBLIC_ADSENSE_SLOT` in `.env.local` and run `npm run deploy:cf`.
-4. Until set, clean non-clickable dashed placeholders labelled **Advertisement** render so layout never shifts.
+
+**App monetization note:** AdSense is for websites. Inside an Android WebView / Trusted Web Activity (TWA) app, serving AdSense ads can violate Google ad placement policies — use **AdMob** for in-app ads (or hide ad slots for app WebView / `android-app://` traffic).
 
 ---
 
@@ -289,4 +291,80 @@ On macOS, two user LaunchAgents run this daily (files in `~/Library/LaunchAgents
 Logs: `~/.config/gsc-mcp/logs/gsc-daily.out.log`, `gsc-sitemaps-am.out.log`. Manage with `launchctl kickstart -k gui/$(id -u)/xyz.oppertunity.gsc-daily` (run now), `launchctl bootout gui/$(id -u)/xyz.oppertunity.gsc-daily` (disable).
 
 **Honest indexing note:** Google has no official public API for the Search Console "Request Indexing" button on arbitrary URLs. Sitemap submission (all pages) + internal links is the official discovery mechanism; the **Indexing API** is officially intended only for `JobPosting` and livestream `BroadcastEvent` URLs; and the **URL Inspection API** reports index status (subject to Google's per-site quotas). SEO and indexing requests cannot guarantee that every URL gets indexed or ranks #1.
+
+---
+
+## Google AdSense MCP Server
+
+Zero-dependency read-only AdSense MCP server at `scripts/mcp/adsense-mcp.mjs`, registered in OpenCode as `mcp.servers["google-adsense"]`. All tools use HTTP `GET` (plus Gmail reads) — nothing modifies AdSense settings.
+
+**Tools (11):** `adsense_auth_status`, `adsense_list_accounts`, `adsense_list_sites`, `adsense_get_site`, `adsense_list_policy_issues`, `adsense_list_alerts`, `adsense_list_ad_units`, `adsense_report_earnings`, `adsense_check_site_setup`, `adsense_list_notifications`, `adsense_get_notification`.
+
+- `adsense_get_site` reports the exact Google review state for `oppertunity.xyz` (`READY`, `GETTING_READY`, `REQUIRES_REVIEW`, `NEEDS_ATTENTION`) and whether `autoAdsEnabled` is ON.
+- `adsense_list_ad_units` returns real ad units and their numeric `slotId` (value for `data-ad-slot` / `NEXT_PUBLIC_ADSENSE_SLOT`).
+- `adsense_list_policy_issues` / `adsense_list_alerts` return enforcement actions (`AD_SERVING_RESTRICTED`, `AD_SERVING_DISABLED`, etc.) and account warnings (`SEVERE`, `WARNING`).
+- `adsense_report_earnings` queries `accounts.reports:generate` (default last 28 finalized days, optional `SITE_DOMAIN_NAME` or `DATE` dimensions).
+- `adsense_check_site_setup` needs **no authentication** — checks live `ads.txt`, script/meta tags, `<ins>` slot count, and `robots.txt` rules.
+
+## Google Play Console MCP Server
+
+Zero-dependency read-only Play MCP server at `scripts/mcp/play-console-mcp.mjs`, registered in OpenCode as `mcp.servers["google-play-console"]`. Strictly HTTP `GET` (never creates edits, uploads AABs, or changes publishing).
+
+**Tools (10):** `play_auth_status`, `play_get_review_status`, `play_list_review_notifications`, `play_get_notification`, `play_list_releases`, `play_list_apps`, `play_list_app_anomalies`, `play_list_store_reviews`, `play_check_twa_links`, `play_setup_guide`.
+
+Two complementary ways to see review status:
+1. **Direct API (`play_list_releases` / `play_get_review_status`):** uses Play Developer API v3 `GET .../applications/{pkg}/tracks/{track}/releases` (`ReleaseSummary.releaseLifecycleState` — `RELEASE_LIFECYCLE_STATE_IN_REVIEW` = submitted and in review, `APPROVED_NOT_PUBLISHED` = passed review held for manual publish, `NOT_APPROVED` = rejected, `PUBLISHED` = live). **Requires Play-linked credentials:**
+   - In Play Console → **Setup → API access**, link a Google Cloud project you own.
+   - Create a service account, download its JSON key, and invite its `client_email` in Play Console → **Users and permissions** with **View app information (read-only)** on your app.
+   - Run:
+     ```bash
+     node scripts/mcp/play-console-mcp.mjs service-account --file /path/to/service-account-key.json
+     ```
+     The key is copied to `~/.config/google-mcp/play-service-account.json` (`0600`) and used via RS256 JWT OAuth automatically.
+2. **Official Gmail notifications (works right after OAuth login, no Play API linking needed):** Google Play emails review/policy/declaration updates to the developer Gmail. `play_list_review_notifications` and `play_get_review_status` search those emails via read-only Gmail API and extract review signals.
+
+`play_check_twa_links` needs no login — it verifies `/.well-known/assetlinks.json` package + SHA-256 fingerprints (reminds you to include **Play App Signing SHA-256**, not just upload key, to avoid browser URL bars in production) and `manifest.webmanifest`.
+
+### Shared OAuth login for AdSense + Play MCPs
+Shared by both servers via `scripts/mcp/google-mcp-auth.mjs` (OAuth 2.0 PKCE loopback flow, credentials in `~/.config/google-mcp/credentials.json` with `0600`, outside repo):
+
+```bash
+# One browser Allow authorizes BOTH MCP servers (AdSense readonly + Gmail readonly + androidpublisher scopes).
+# If all required scopes are already granted, exits immediately without opening a browser.
+node scripts/mcp/adsense-mcp.mjs login
+# or
+node scripts/mcp/play-console-mcp.mjs login
+```
+
+Both MCP servers send `x-goog-user-project` automatically when `quotaProject` is set (inherited from `~/.config/gsc-mcp/credentials.json` or `GOOGLE_MCP_QUOTA_PROJECT` env). Required Google Cloud APIs (`adsense.googleapis.com`, `gmail.googleapis.com`, `androidpublisher.googleapis.com`, `playdeveloperreporting.googleapis.com`) must be enabled in that quota project.
+
+### OpenCode config (`~/.config/opencode/opencode.json`)
+```json
+{
+  "mcp": {
+    "servers": {
+      "google-adsense": {
+        "type": "local",
+        "command": ["node", "/absolute/path/to/scripts/mcp/adsense-mcp.mjs"]
+      },
+      "google-play-console": {
+        "type": "local",
+        "command": ["node", "/absolute/path/to/scripts/mcp/play-console-mcp.mjs"]
+      }
+    }
+  }
+}
+```
+
+### CLI usage & tests
+```bash
+node scripts/mcp/adsense-mcp.mjs cli adsense_check_site_setup '{"url":"https://oppertunity.xyz/hi"}'
+node scripts/mcp/adsense-mcp.mjs cli adsense_get_site '{"domain":"oppertunity.xyz"}'
+node scripts/mcp/play-console-mcp.mjs cli play_get_review_status '{"packageName":"xyz.oppertunity.app"}'
+node scripts/mcp/play-console-mcp.mjs cli play_check_twa_links '{}'
+
+node --test scripts/mcp/google-product-mcp.test.mjs scripts/mcp/gsc-mcp.test.mjs scripts/mcp/gsc-daily-push.test.mjs
+```
+
+**Play review reality:** Organization accounts skip the 12-testers/14-day closed testing requirement but **not** app review. Google can take up to ~7 days (occasionally longer) for first releases — cancelling review and resubmitting resets your queue position. Neither API checks nor MCPs can force approval or guarantee timing.
 
