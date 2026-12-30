@@ -82,12 +82,15 @@ test("isExpired triggers only after maxWaitHours", () => {
 
 function mockClient(behavior, counters = { deleted: 0, committed: 0, editsCreated: 0 }) {
   return async () => ({
-    getLiveTrackReleases: async () => ({ ok: true, status: 200, json: behavior.liveReleases || {} }),
     insertEdit: async () => {
       counters.editsCreated += 1;
       return { ok: true, status: 200, json: { id: `edit-${counters.editsCreated}` } };
     },
-    getTrackInEdit: async () => ({ ok: true, status: 200, json: { track: "beta" } }),
+    getTrackInEdit: async () => ({
+      ok: true,
+      status: 200,
+      json: behavior.existingBetaTrack || { track: "beta" },
+    }),
     listListingsInEdit: async () => ({ ok: true, status: 200, json: { listings: [{ language: "en-GB" }] } }),
     updateTrack: async (_id, body) => ({ ok: true, status: 200, json: body }),
     validateEdit: async () => ({ ok: true, status: 200, json: { id: "ok" } }),
@@ -193,16 +196,38 @@ test("runOnce commits Open testing and disables itself once current review has c
   assert.equal(counters.editsCreated, beforeEdits);
 });
 
-test("runOnce skips without creating any edit if versionCode is already on live beta track", async () => {
+test("runOnce skips commit and disables agent if versionCode is already configured on beta track (ignores empty draft)", async () => {
   const dir = makeTempDir();
   const stateFile = path.join(dir, "state.json");
   const counters = { deleted: 0, committed: 0, editsCreated: 0 };
   const disabledCalls = [];
 
+  // An empty draft with versionCodes: [] must NOT be mistaken for published release
+  const emptyDraftRes = await runOnce({
+    stateFile: path.join(dir, "empty-draft.json"),
+    clientFactory: mockClient(
+      {
+        existingBetaTrack: { track: "beta", releases: [{ status: "draft", versionCodes: [] }] },
+        commitResult: {
+          ok: false,
+          status: 400,
+          json: { error: { status: "FAILED_PRECONDITION", message: "You already have changes in review." } },
+        },
+      },
+      { deleted: 0, committed: 0, editsCreated: 0 },
+    ),
+    disableAgent: () => {},
+    log: () => {},
+  });
+  assert.equal(emptyDraftRes.action, "waiting_for_current_review");
+
   const res = await runOnce({
     stateFile,
     clientFactory: mockClient(
-      { liveReleases: { releases: [{ name: "1 (1.0.0)", versionCodes: ["1"] }] } },
+      {
+        existingBetaTrack: { track: "beta", releases: [{ name: "1 (1.0.0)", status: "completed", versionCodes: ["1"] }] },
+        commitResult: { ok: true, status: 200, json: { id: "should-not-run" } },
+      },
       counters,
     ),
     disableAgent: () => disabledCalls.push(1),
@@ -210,7 +235,7 @@ test("runOnce skips without creating any edit if versionCode is already on live 
   });
 
   assert.equal(res.action, "already_on_beta");
-  assert.equal(counters.editsCreated, 0);
-  assert.equal(counters.committed, 0);
+  assert.equal(counters.committed, 0, "must not commit again when versionCode already on beta");
+  assert.equal(counters.deleted, 1, "temporary read-only edit must be cleaned up");
   assert.equal(disabledCalls.length, 1);
 });

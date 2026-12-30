@@ -243,29 +243,9 @@ export async function runOnce({
     return { action: "auth_error", error: message };
   }
 
-  // 1. Read-only live check: is this versionCode already on the target track?
-  try {
-    const live = await client.getLiveTrackReleases();
-    if (live.ok && trackHasVersionCode(live.json, versionCode)) {
-      const releases = live.json?.releases || [];
-      const state = saveState({
-        status: dryRun ? "dry_run_would_skip" : "already_on_beta",
-        completedAt: new Date().toISOString(),
-        betaReleases: releases,
-        lastError: null,
-      });
-      if (!dryRun) disableAgent();
-      log(
-        `ALREADY ON ${track.toUpperCase()}: versionCode ${versionCode} found in live track releases. Auto-publisher done; disabling LaunchAgent.`,
-      );
-      return { action: "already_on_beta", state };
-    }
-    log(`Live ${track} track check: target versionCode ${versionCode} not present yet (HTTP ${live.status}).`);
-  } catch (err) {
-    log(`Live track pre-check warning (continuing with transactional edit): ${String(err?.message || err)}`);
-  }
-
-  // 2. Transactional edit: insert -> update beta -> validate -> commit (ERROR_IF_IN_REVIEW) -> cleanup on non-commit
+  // Transactional edit: insert -> inspect beta inside edit -> update -> validate -> commit (ERROR_IF_IN_REVIEW) -> cleanup on non-commit
+  // Note: deliberately avoids GET /tracks/{track}/releases ("Listing releases" API has a strict burst quota);
+  // reading Track inside our own transactional edit uses standard edits.tracks.get quota instead.
   const ins = await client.insertEdit();
   if (!ins.ok) {
     const msg = `edits.insert failed: ${formatGoogleError(ins)}`;
@@ -280,6 +260,23 @@ export async function runOnce({
 
   try {
     const existing = await client.getTrackInEdit(editId);
+
+    // If beta track config already has our versionCode (e.g. prior commit or user promoted it in UI),
+    // nothing left to publish: disable LaunchAgent and let `finally` delete this read-only draft edit.
+    if (existing.ok && trackHasVersionCode(existing.json, versionCode)) {
+      const state = saveState({
+        status: "already_on_beta",
+        completedAt: new Date().toISOString(),
+        betaTrackReleases: existing.json?.releases || [],
+        lastError: null,
+      });
+      if (!dryRun) disableAgent();
+      log(
+        `ALREADY ON ${track.toUpperCase()}: versionCode ${versionCode} found in track releases config. Auto-publisher done; disabling LaunchAgent.`,
+      );
+      return { action: "already_on_beta", state };
+    }
+
     const existingCountryTargeting = existing.ok
       ? existing.json?.releases?.[0]?.countryTargeting
       : undefined;
@@ -336,18 +333,10 @@ export async function runOnce({
 
     if (commit.ok) {
       committed = true;
-      let postCommitLive = null;
-      try {
-        const after = await client.getLiveTrackReleases();
-        postCommitLive = after.json || { httpStatus: after.status };
-      } catch {
-        // best-effort verification
-      }
       const state = saveState({
         status: "committed",
         completedAt: new Date().toISOString(),
         commitResult: commit.json || { httpStatus: commit.status },
-        liveTrackAfterCommit: postCommitLive,
         lastError: null,
       });
       disableAgent();
