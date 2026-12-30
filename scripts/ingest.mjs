@@ -2062,9 +2062,9 @@ async function main() {
           .filter((p) => {
             if (existingIdentities.has(identityOf(p)) || existingSlugs.has(p.slug)) return false;
             if (p.referenceUrl && srRefSeen.has(p.referenceUrl)) return false;
-            const pub = Date.parse(p.publishedAt || "") || Date.parse(p.fetchedAt || "") || 0;
+            const seenMs = Date.parse(p.fetchedAt || "") || Date.parse(p.publishedAt || "") || 0;
             const futureDeadline = p.deadlineIso ? Date.parse(p.deadlineIso) >= nowMs - 86400000 : false;
-            return (pub > 0 && nowMs - pub <= SR_ARCHIVE_MS) || futureDeadline;
+            return (seenMs > 0 && nowMs - seenMs <= SR_ARCHIVE_MS) || futureDeadline;
           })
           .sort((a, b) => String(b.publishedAt || "").localeCompare(String(a.publishedAt || "")));
 

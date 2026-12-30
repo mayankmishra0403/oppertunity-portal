@@ -1198,8 +1198,8 @@ export async function fetchSarkariResultItems(opts = {}) {
   const archiveWindowMs = 25 * 86400000;
   for (const [u, entry] of Object.entries(cache.items)) {
     if (candidateMap.has(u) || !entry?.detail?.slug) continue;
-    const pubMs = Date.parse(entry.detail.publishedAt || "") || Date.parse(entry.fetchedAt || "") || 0;
-    if (now - pubMs <= archiveWindowMs) {
+    const seenMs = Date.parse(entry.fetchedAt || "") || Date.parse(entry.detail.publishedAt || "") || 0;
+    if (seenMs > 0 && now - seenMs <= archiveWindowMs) {
       candidateMap.set(u, { url: u, boardHints: [], categoriesWp: [] });
     }
   }
