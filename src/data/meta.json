@@ -1,6 +1,6 @@
 {
-  "lastRunAt": "2026-12-30T18:05:40.316Z",
-  "durationMs": 77588,
+  "lastRunAt": "2026-12-30T18:28:46.592Z",
+  "durationMs": 73640,
   "totalItems": 1012,
   "categoryCounts": {
     "jobs": 393,
@@ -20,8 +20,8 @@
       "official": true,
       "status": "ok",
       "itemsCount": 9,
-      "durationMs": 5518,
-      "fetchedAt": "2026-12-30T18:05:40.028Z",
+      "durationMs": 3899,
+      "fetchedAt": "2026-12-30T18:28:46.336Z",
       "error": null
     },
     {
@@ -33,8 +33,8 @@
       "official": true,
       "status": "ok",
       "itemsCount": 10,
-      "durationMs": 5516,
-      "fetchedAt": "2026-12-30T18:05:40.028Z",
+      "durationMs": 3312,
+      "fetchedAt": "2026-12-30T18:28:46.336Z",
       "error": null
     },
     {
@@ -46,8 +46,8 @@
       "official": true,
       "status": "ok",
       "itemsCount": 40,
-      "durationMs": 2470,
-      "fetchedAt": "2026-12-30T18:05:40.028Z",
+      "durationMs": 2033,
+      "fetchedAt": "2026-12-30T18:28:46.336Z",
       "error": null
     },
     {
@@ -59,8 +59,8 @@
       "official": true,
       "status": "ok",
       "itemsCount": 18,
-      "durationMs": 2545,
-      "fetchedAt": "2026-12-30T18:05:40.028Z",
+      "durationMs": 5949,
+      "fetchedAt": "2026-12-30T18:28:46.336Z",
       "error": null
     },
     {
@@ -70,10 +70,10 @@
       "domain": "sbi.co.in",
       "categoryHint": "Bank Jobs",
       "official": true,
-      "status": "empty",
-      "itemsCount": 0,
-      "durationMs": 7717,
-      "fetchedAt": "2026-12-30T18:05:40.028Z",
+      "status": "ok",
+      "itemsCount": 25,
+      "durationMs": 4993,
+      "fetchedAt": "2026-12-30T18:28:46.337Z",
       "error": null
     },
     {
@@ -83,10 +83,10 @@
       "domain": "sbi.co.in",
       "categoryHint": "Bank Results",
       "official": true,
-      "status": "empty",
-      "itemsCount": 0,
-      "durationMs": 12312,
-      "fetchedAt": "2026-12-30T18:05:40.028Z",
+      "status": "ok",
+      "itemsCount": 20,
+      "durationMs": 4676,
+      "fetchedAt": "2026-12-30T18:28:46.337Z",
       "error": null
     },
     {
@@ -98,8 +98,8 @@
       "official": true,
       "status": "ok",
       "itemsCount": 14,
-      "durationMs": 12562,
-      "fetchedAt": "2026-12-30T18:05:40.028Z",
+      "durationMs": 7806,
+      "fetchedAt": "2026-12-30T18:28:46.337Z",
       "error": null
     },
     {
@@ -111,8 +111,8 @@
       "official": true,
       "status": "ok",
       "itemsCount": 15,
-      "durationMs": 12860,
-      "fetchedAt": "2026-12-30T18:05:40.028Z",
+      "durationMs": 9313,
+      "fetchedAt": "2026-12-30T18:28:46.337Z",
       "error": null
     },
     {
@@ -124,8 +124,8 @@
       "official": true,
       "status": "error",
       "itemsCount": 0,
-      "durationMs": 77276,
-      "fetchedAt": "2026-12-30T18:05:40.028Z",
+      "durationMs": 48351,
+      "fetchedAt": "2026-12-30T18:28:46.337Z",
       "error": "Command failed: curl -sL --max-time 25 -A Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36 -H Accept-Language: en-IN,en;q=0.9,hi;q=0.8 https://information.up.gov.in/cm_press_release_details.aspx"
     },
     {
@@ -137,8 +137,8 @@
       "official": true,
       "status": "error",
       "itemsCount": 0,
-      "durationMs": 52261,
-      "fetchedAt": "2026-12-30T18:05:40.028Z",
+      "durationMs": 73360,
+      "fetchedAt": "2026-12-30T18:28:46.337Z",
       "error": "Command failed: curl -sL --max-time 25 -A Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36 -H Accept-Language: en-IN,en;q=0.9,hi;q=0.8 https://information.up.gov.in/other_press_release_details.aspx"
     },
     {
@@ -150,8 +150,8 @@
       "official": true,
       "status": "error",
       "itemsCount": 0,
-      "durationMs": 26545,
-      "fetchedAt": "2026-12-30T18:05:40.028Z",
+      "durationMs": 22630,
+      "fetchedAt": "2026-12-30T18:28:46.337Z",
       "error": "UPESSC returned no advertisement or notice items"
     },
     {
@@ -163,8 +163,8 @@
       "official": true,
       "status": "ok",
       "itemsCount": 12,
-      "durationMs": 4501,
-      "fetchedAt": "2026-12-30T18:05:40.028Z",
+      "durationMs": 3620,
+      "fetchedAt": "2026-12-30T18:28:46.337Z",
       "error": null
     },
     {
@@ -176,8 +176,8 @@
       "official": true,
       "status": "ok",
       "itemsCount": 3,
-      "durationMs": 5909,
-      "fetchedAt": "2026-12-30T18:05:40.028Z",
+      "durationMs": 4429,
+      "fetchedAt": "2026-12-30T18:28:46.337Z",
       "error": null
     },
     {
@@ -187,11 +187,11 @@
       "domain": "newsonair.gov.in",
       "categoryHint": "Official Government & National News",
       "official": true,
-      "status": "error",
-      "itemsCount": 0,
-      "durationMs": 77270,
-      "fetchedAt": "2026-12-30T18:05:40.028Z",
-      "error": "Connector timed out after 45s"
+      "status": "ok",
+      "itemsCount": 10,
+      "durationMs": 2936,
+      "fetchedAt": "2026-12-30T18:28:46.337Z",
+      "error": null
     },
     {
       "id": "noa-regional",
@@ -200,11 +200,11 @@
       "domain": "newsonair.gov.in",
       "categoryHint": "Official State / Regional Government News",
       "official": true,
-      "status": "error",
-      "itemsCount": 0,
-      "durationMs": 77269,
-      "fetchedAt": "2026-12-30T18:05:40.028Z",
-      "error": "Connector timed out after 45s"
+      "status": "ok",
+      "itemsCount": 10,
+      "durationMs": 3479,
+      "fetchedAt": "2026-12-30T18:28:46.337Z",
+      "error": null
     },
     {
       "id": "sarkariresult-api",
@@ -215,8 +215,8 @@
       "official": false,
       "status": "ok",
       "itemsCount": 714,
-      "durationMs": 9272,
-      "fetchedAt": "2026-12-30T18:05:40.028Z",
+      "durationMs": 6990,
+      "fetchedAt": "2026-12-30T18:28:46.337Z",
       "error": null
     },
     {
@@ -229,7 +229,7 @@
       "status": "ok",
       "itemsCount": 10,
       "durationMs": 0,
-      "fetchedAt": "2026-12-30T18:05:40.316Z",
+      "fetchedAt": "2026-12-30T18:28:46.592Z",
       "error": null
     }
   ]
