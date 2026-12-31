@@ -1,6 +1,6 @@
 {
-  "lastRunAt": "2026-12-31T18:03:04.261Z",
-  "durationMs": 152032,
+  "lastRunAt": "2026-12-31T18:37:27.060Z",
+  "durationMs": 118745,
   "totalItems": 1022,
   "categoryCounts": {
     "jobs": 400,
@@ -20,8 +20,8 @@
       "official": true,
       "status": "ok",
       "itemsCount": 9,
-      "durationMs": 3820,
-      "fetchedAt": "2026-12-31T18:03:03.769Z",
+      "durationMs": 4395,
+      "fetchedAt": "2026-12-31T18:37:26.749Z",
       "error": null
     },
     {
@@ -33,8 +33,8 @@
       "official": true,
       "status": "ok",
       "itemsCount": 10,
-      "durationMs": 3501,
-      "fetchedAt": "2026-12-31T18:03:03.770Z",
+      "durationMs": 4417,
+      "fetchedAt": "2026-12-31T18:37:26.749Z",
       "error": null
     },
     {
@@ -46,8 +46,8 @@
       "official": true,
       "status": "ok",
       "itemsCount": 40,
-      "durationMs": 1957,
-      "fetchedAt": "2026-12-31T18:03:03.770Z",
+      "durationMs": 2388,
+      "fetchedAt": "2026-12-31T18:37:26.749Z",
       "error": null
     },
     {
@@ -59,8 +59,8 @@
       "official": true,
       "status": "ok",
       "itemsCount": 21,
-      "durationMs": 2203,
-      "fetchedAt": "2026-12-31T18:03:03.770Z",
+      "durationMs": 2010,
+      "fetchedAt": "2026-12-31T18:37:26.749Z",
       "error": null
     },
     {
@@ -70,10 +70,10 @@
       "domain": "sbi.co.in",
       "categoryHint": "Bank Jobs",
       "official": true,
-      "status": "empty",
-      "itemsCount": 0,
-      "durationMs": 9224,
-      "fetchedAt": "2026-12-31T18:03:03.770Z",
+      "status": "ok",
+      "itemsCount": 25,
+      "durationMs": 6781,
+      "fetchedAt": "2026-12-31T18:37:26.749Z",
       "error": null
     },
     {
@@ -83,10 +83,10 @@
       "domain": "sbi.co.in",
       "categoryHint": "Bank Results",
       "official": true,
-      "status": "empty",
-      "itemsCount": 0,
-      "durationMs": 7091,
-      "fetchedAt": "2026-12-31T18:03:03.770Z",
+      "status": "ok",
+      "itemsCount": 20,
+      "durationMs": 6032,
+      "fetchedAt": "2026-12-31T18:37:26.749Z",
       "error": null
     },
     {
@@ -98,8 +98,8 @@
       "official": true,
       "status": "ok",
       "itemsCount": 15,
-      "durationMs": 11996,
-      "fetchedAt": "2026-12-31T18:03:03.770Z",
+      "durationMs": 10032,
+      "fetchedAt": "2026-12-31T18:37:26.749Z",
       "error": null
     },
     {
@@ -111,8 +111,8 @@
       "official": true,
       "status": "ok",
       "itemsCount": 15,
-      "durationMs": 12636,
-      "fetchedAt": "2026-12-31T18:03:03.770Z",
+      "durationMs": 10611,
+      "fetchedAt": "2026-12-31T18:37:26.749Z",
       "error": null
     },
     {
@@ -124,8 +124,8 @@
       "official": true,
       "status": "error",
       "itemsCount": 0,
-      "durationMs": 77150,
-      "fetchedAt": "2026-12-31T18:03:03.770Z",
+      "durationMs": 48206,
+      "fetchedAt": "2026-12-31T18:37:26.749Z",
       "error": "Command failed: curl -sL --max-time 25 -A Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36 -H Accept-Language: en-IN,en;q=0.9,hi;q=0.8 https://information.up.gov.in/cm_press_release_details.aspx"
     },
     {
@@ -137,8 +137,8 @@
       "official": true,
       "status": "error",
       "itemsCount": 0,
-      "durationMs": 52137,
-      "fetchedAt": "2026-12-31T18:03:03.770Z",
+      "durationMs": 73217,
+      "fetchedAt": "2026-12-31T18:37:26.749Z",
       "error": "Command failed: curl -sL --max-time 25 -A Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36 -H Accept-Language: en-IN,en;q=0.9,hi;q=0.8 https://information.up.gov.in/other_press_release_details.aspx"
     },
     {
@@ -150,8 +150,8 @@
       "official": true,
       "status": "error",
       "itemsCount": 0,
-      "durationMs": 26425,
-      "fetchedAt": "2026-12-31T18:03:03.770Z",
+      "durationMs": 22488,
+      "fetchedAt": "2026-12-31T18:37:26.749Z",
       "error": "UPESSC returned no advertisement or notice items"
     },
     {
@@ -163,8 +163,8 @@
       "official": true,
       "status": "ok",
       "itemsCount": 12,
-      "durationMs": 3787,
-      "fetchedAt": "2026-12-31T18:03:03.770Z",
+      "durationMs": 4310,
+      "fetchedAt": "2026-12-31T18:37:26.749Z",
       "error": null
     },
     {
@@ -176,8 +176,8 @@
       "official": true,
       "status": "ok",
       "itemsCount": 3,
-      "durationMs": 4608,
-      "fetchedAt": "2026-12-31T18:03:03.770Z",
+      "durationMs": 6288,
+      "fetchedAt": "2026-12-31T18:37:26.749Z",
       "error": null
     },
     {
@@ -187,11 +187,11 @@
       "domain": "newsonair.gov.in",
       "categoryHint": "Official Government & National News",
       "official": true,
-      "status": "error",
-      "itemsCount": 0,
-      "durationMs": 77153,
-      "fetchedAt": "2026-12-31T18:03:03.770Z",
-      "error": "Connector timed out after 45s"
+      "status": "ok",
+      "itemsCount": 10,
+      "durationMs": 3869,
+      "fetchedAt": "2026-12-31T18:37:26.749Z",
+      "error": null
     },
     {
       "id": "noa-regional",
@@ -200,11 +200,11 @@
       "domain": "newsonair.gov.in",
       "categoryHint": "Official State / Regional Government News",
       "official": true,
-      "status": "error",
-      "itemsCount": 0,
-      "durationMs": 77152,
-      "fetchedAt": "2026-12-31T18:03:03.770Z",
-      "error": "Connector timed out after 45s"
+      "status": "ok",
+      "itemsCount": 10,
+      "durationMs": 4572,
+      "fetchedAt": "2026-12-31T18:37:26.749Z",
+      "error": null
     },
     {
       "id": "sarkariresult-api",
@@ -215,8 +215,8 @@
       "official": false,
       "status": "ok",
       "itemsCount": 714,
-      "durationMs": 151520,
-      "fetchedAt": "2026-12-31T18:03:03.770Z",
+      "durationMs": 118410,
+      "fetchedAt": "2026-12-31T18:37:26.749Z",
       "error": null
     },
     {
@@ -229,7 +229,7 @@
       "status": "ok",
       "itemsCount": 10,
       "durationMs": 0,
-      "fetchedAt": "2026-12-31T18:03:04.261Z",
+      "fetchedAt": "2026-12-31T18:37:27.060Z",
       "error": null
     }
   ]
