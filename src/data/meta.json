@@ -1,6 +1,6 @@
 {
-  "lastRunAt": "2027-01-01T00:40:06.991Z",
-  "durationMs": 85958,
+  "lastRunAt": "2027-01-01T02:59:10.396Z",
+  "durationMs": 123061,
   "totalItems": 1020,
   "categoryCounts": {
     "jobs": 397,
@@ -20,8 +20,8 @@
       "official": true,
       "status": "ok",
       "itemsCount": 9,
-      "durationMs": 3522,
-      "fetchedAt": "2027-01-01T00:40:02.521Z",
+      "durationMs": 5670,
+      "fetchedAt": "2027-01-01T02:59:06.594Z",
       "error": null
     },
     {
@@ -33,8 +33,8 @@
       "official": true,
       "status": "ok",
       "itemsCount": 10,
-      "durationMs": 2921,
-      "fetchedAt": "2027-01-01T00:40:02.521Z",
+      "durationMs": 5635,
+      "fetchedAt": "2027-01-01T02:59:06.594Z",
       "error": null
     },
     {
@@ -46,8 +46,8 @@
       "official": true,
       "status": "ok",
       "itemsCount": 40,
-      "durationMs": 2296,
-      "fetchedAt": "2027-01-01T00:40:02.521Z",
+      "durationMs": 2669,
+      "fetchedAt": "2027-01-01T02:59:06.594Z",
       "error": null
     },
     {
@@ -59,8 +59,8 @@
       "official": true,
       "status": "ok",
       "itemsCount": 17,
-      "durationMs": 3008,
-      "fetchedAt": "2027-01-01T00:40:02.521Z",
+      "durationMs": 2468,
+      "fetchedAt": "2027-01-01T02:59:06.594Z",
       "error": null
     },
     {
@@ -72,8 +72,8 @@
       "official": true,
       "status": "error",
       "itemsCount": 0,
-      "durationMs": 4862,
-      "fetchedAt": "2027-01-01T00:40:02.521Z",
+      "durationMs": 6754,
+      "fetchedAt": "2027-01-01T02:59:06.594Z",
       "error": "Command failed: curl -sL --max-time 25 -A Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36 -H Accept-Language: en-IN,en;q=0.9,hi;q=0.8 https://www.sbi.co.in/web/careers/current-openings"
     },
     {
@@ -85,8 +85,8 @@
       "official": true,
       "status": "error",
       "itemsCount": 0,
-      "durationMs": 5430,
-      "fetchedAt": "2027-01-01T00:40:02.521Z",
+      "durationMs": 7328,
+      "fetchedAt": "2027-01-01T02:59:06.594Z",
       "error": "Command failed: curl -sL --max-time 25 -A Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36 -H Accept-Language: en-IN,en;q=0.9,hi;q=0.8 https://www.sbi.co.in/web/careers/recruitment-results-archive"
     },
     {
@@ -98,8 +98,8 @@
       "official": true,
       "status": "ok",
       "itemsCount": 15,
-      "durationMs": 9090,
-      "fetchedAt": "2027-01-01T00:40:02.521Z",
+      "durationMs": 11697,
+      "fetchedAt": "2027-01-01T02:59:06.594Z",
       "error": null
     },
     {
@@ -111,8 +111,8 @@
       "official": true,
       "status": "ok",
       "itemsCount": 15,
-      "durationMs": 8946,
-      "fetchedAt": "2027-01-01T00:40:02.522Z",
+      "durationMs": 12424,
+      "fetchedAt": "2027-01-01T02:59:06.594Z",
       "error": null
     },
     {
@@ -124,8 +124,8 @@
       "official": true,
       "status": "error",
       "itemsCount": 0,
-      "durationMs": 48892,
-      "fetchedAt": "2027-01-01T00:40:02.522Z",
+      "durationMs": 48757,
+      "fetchedAt": "2027-01-01T02:59:06.594Z",
       "error": "Command failed: curl -sL --max-time 25 -A Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36 -H Accept-Language: en-IN,en;q=0.9,hi;q=0.8 https://information.up.gov.in/cm_press_release_details.aspx"
     },
     {
@@ -137,8 +137,8 @@
       "official": true,
       "status": "error",
       "itemsCount": 0,
-      "durationMs": 73902,
-      "fetchedAt": "2027-01-01T00:40:02.522Z",
+      "durationMs": 73766,
+      "fetchedAt": "2027-01-01T02:59:06.594Z",
       "error": "Command failed: curl -sL --max-time 25 -A Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36 -H Accept-Language: en-IN,en;q=0.9,hi;q=0.8 https://information.up.gov.in/other_press_release_details.aspx"
     },
     {
@@ -150,8 +150,8 @@
       "official": true,
       "status": "error",
       "itemsCount": 0,
-      "durationMs": 23177,
-      "fetchedAt": "2027-01-01T00:40:02.522Z",
+      "durationMs": 23043,
+      "fetchedAt": "2027-01-01T02:59:06.594Z",
       "error": "UPESSC returned no advertisement or notice items"
     },
     {
@@ -163,8 +163,8 @@
       "official": true,
       "status": "ok",
       "itemsCount": 12,
-      "durationMs": 3577,
-      "fetchedAt": "2027-01-01T00:40:02.522Z",
+      "durationMs": 4568,
+      "fetchedAt": "2027-01-01T02:59:06.594Z",
       "error": null
     },
     {
@@ -176,8 +176,8 @@
       "official": true,
       "status": "ok",
       "itemsCount": 3,
-      "durationMs": 5456,
-      "fetchedAt": "2027-01-01T00:40:02.522Z",
+      "durationMs": 5816,
+      "fetchedAt": "2027-01-01T02:59:06.594Z",
       "error": null
     },
     {
@@ -189,8 +189,8 @@
       "official": true,
       "status": "ok",
       "itemsCount": 10,
-      "durationMs": 2903,
-      "fetchedAt": "2027-01-01T00:40:02.522Z",
+      "durationMs": 4510,
+      "fetchedAt": "2027-01-01T02:59:06.594Z",
       "error": null
     },
     {
@@ -202,8 +202,8 @@
       "official": true,
       "status": "ok",
       "itemsCount": 10,
-      "durationMs": 2894,
-      "fetchedAt": "2027-01-01T00:40:02.522Z",
+      "durationMs": 4634,
+      "fetchedAt": "2027-01-01T02:59:06.594Z",
       "error": null
     },
     {
@@ -215,8 +215,8 @@
       "official": false,
       "status": "ok",
       "itemsCount": 719,
-      "durationMs": 81465,
-      "fetchedAt": "2027-01-01T00:40:02.522Z",
+      "durationMs": 119234,
+      "fetchedAt": "2027-01-01T02:59:06.594Z",
       "error": null
     },
     {
@@ -229,7 +229,7 @@
       "status": "ok",
       "itemsCount": 10,
       "durationMs": 0,
-      "fetchedAt": "2027-01-01T00:40:06.991Z",
+      "fetchedAt": "2027-01-01T02:59:10.396Z",
       "error": null
     }
   ]
