@@ -1,14 +1,14 @@
 {
-  "lastRunAt": "2027-01-01T13:54:44.032Z",
-  "durationMs": 123721,
+  "lastRunAt": "2027-01-01T20:03:39.948Z",
+  "durationMs": 123708,
   "totalItems": 1022,
   "categoryCounts": {
     "jobs": 400,
     "results": 200,
     "admit-cards": 70,
     "exams": 165,
-    "schemes": 65,
-    "notifications": 122
+    "schemes": 66,
+    "notifications": 121
   },
   "sources": [
     {
@@ -20,8 +20,8 @@
       "official": true,
       "status": "ok",
       "itemsCount": 9,
-      "durationMs": 4972,
-      "fetchedAt": "2027-01-01T13:54:43.705Z",
+      "durationMs": 5342,
+      "fetchedAt": "2027-01-01T20:03:39.580Z",
       "error": null
     },
     {
@@ -33,8 +33,8 @@
       "official": true,
       "status": "ok",
       "itemsCount": 10,
-      "durationMs": 5246,
-      "fetchedAt": "2027-01-01T13:54:43.705Z",
+      "durationMs": 5500,
+      "fetchedAt": "2027-01-01T20:03:39.580Z",
       "error": null
     },
     {
@@ -46,8 +46,8 @@
       "official": true,
       "status": "ok",
       "itemsCount": 40,
-      "durationMs": 2823,
-      "fetchedAt": "2027-01-01T13:54:43.705Z",
+      "durationMs": 2367,
+      "fetchedAt": "2027-01-01T20:03:39.580Z",
       "error": null
     },
     {
@@ -59,8 +59,8 @@
       "official": true,
       "status": "ok",
       "itemsCount": 17,
-      "durationMs": 2441,
-      "fetchedAt": "2027-01-01T13:54:43.705Z",
+      "durationMs": 2721,
+      "fetchedAt": "2027-01-01T20:03:39.580Z",
       "error": null
     },
     {
@@ -70,10 +70,10 @@
       "domain": "sbi.co.in",
       "categoryHint": "Bank Jobs",
       "official": true,
-      "status": "empty",
-      "itemsCount": 0,
-      "durationMs": 8429,
-      "fetchedAt": "2027-01-01T13:54:43.705Z",
+      "status": "ok",
+      "itemsCount": 25,
+      "durationMs": 11376,
+      "fetchedAt": "2027-01-01T20:03:39.580Z",
       "error": null
     },
     {
@@ -85,8 +85,8 @@
       "official": true,
       "status": "empty",
       "itemsCount": 0,
-      "durationMs": 11065,
-      "fetchedAt": "2027-01-01T13:54:43.705Z",
+      "durationMs": 8276,
+      "fetchedAt": "2027-01-01T20:03:39.580Z",
       "error": null
     },
     {
@@ -98,8 +98,8 @@
       "official": true,
       "status": "ok",
       "itemsCount": 15,
-      "durationMs": 15271,
-      "fetchedAt": "2027-01-01T13:54:43.705Z",
+      "durationMs": 25255,
+      "fetchedAt": "2027-01-01T20:03:39.580Z",
       "error": null
     },
     {
@@ -111,8 +111,8 @@
       "official": true,
       "status": "ok",
       "itemsCount": 15,
-      "durationMs": 14336,
-      "fetchedAt": "2027-01-01T13:54:43.705Z",
+      "durationMs": 12056,
+      "fetchedAt": "2027-01-01T20:03:39.580Z",
       "error": null
     },
     {
@@ -124,8 +124,8 @@
       "official": true,
       "status": "error",
       "itemsCount": 0,
-      "durationMs": 52159,
-      "fetchedAt": "2027-01-01T13:54:43.706Z",
+      "durationMs": 53281,
+      "fetchedAt": "2027-01-01T20:03:39.580Z",
       "error": "Command failed: curl -sL --max-time 25 -A Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36 -H Accept-Language: en-IN,en;q=0.9,hi;q=0.8 https://information.up.gov.in/cm_press_release_details.aspx"
     },
     {
@@ -137,8 +137,8 @@
       "official": true,
       "status": "error",
       "itemsCount": 0,
-      "durationMs": 77170,
-      "fetchedAt": "2027-01-01T13:54:43.706Z",
+      "durationMs": 78290,
+      "fetchedAt": "2027-01-01T20:03:39.580Z",
       "error": "Command failed: curl -sL --max-time 25 -A Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36 -H Accept-Language: en-IN,en;q=0.9,hi;q=0.8 https://information.up.gov.in/other_press_release_details.aspx"
     },
     {
@@ -150,8 +150,8 @@
       "official": true,
       "status": "error",
       "itemsCount": 0,
-      "durationMs": 26446,
-      "fetchedAt": "2027-01-01T13:54:43.706Z",
+      "durationMs": 27567,
+      "fetchedAt": "2027-01-01T20:03:39.580Z",
       "error": "UPESSC returned no advertisement or notice items"
     },
     {
@@ -163,8 +163,8 @@
       "official": true,
       "status": "ok",
       "itemsCount": 12,
-      "durationMs": 5262,
-      "fetchedAt": "2027-01-01T13:54:43.706Z",
+      "durationMs": 4850,
+      "fetchedAt": "2027-01-01T20:03:39.580Z",
       "error": null
     },
     {
@@ -176,8 +176,8 @@
       "official": true,
       "status": "ok",
       "itemsCount": 3,
-      "durationMs": 6100,
-      "fetchedAt": "2027-01-01T13:54:43.706Z",
+      "durationMs": 5155,
+      "fetchedAt": "2027-01-01T20:03:39.580Z",
       "error": null
     },
     {
@@ -189,8 +189,8 @@
       "official": true,
       "status": "ok",
       "itemsCount": 10,
-      "durationMs": 4935,
-      "fetchedAt": "2027-01-01T13:54:43.706Z",
+      "durationMs": 4227,
+      "fetchedAt": "2027-01-01T20:03:39.580Z",
       "error": null
     },
     {
@@ -202,8 +202,8 @@
       "official": true,
       "status": "ok",
       "itemsCount": 10,
-      "durationMs": 4946,
-      "fetchedAt": "2027-01-01T13:54:43.706Z",
+      "durationMs": 4502,
+      "fetchedAt": "2027-01-01T20:03:39.580Z",
       "error": null
     },
     {
@@ -215,8 +215,8 @@
       "official": false,
       "status": "ok",
       "itemsCount": 721,
-      "durationMs": 123375,
-      "fetchedAt": "2027-01-01T13:54:43.706Z",
+      "durationMs": 123321,
+      "fetchedAt": "2027-01-01T20:03:39.580Z",
       "error": null
     },
     {
@@ -229,7 +229,7 @@
       "status": "ok",
       "itemsCount": 10,
       "durationMs": 0,
-      "fetchedAt": "2027-01-01T13:54:44.032Z",
+      "fetchedAt": "2027-01-01T20:03:39.948Z",
       "error": null
     }
   ]
