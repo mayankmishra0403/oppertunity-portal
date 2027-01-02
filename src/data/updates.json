@@ -120,6 +120,29 @@
     "feedId": "sarkariresult-api"
   },
   {
+    "id": "69d902adb0",
+    "slug": "extension-of-last-date-for-empanelment-of-city-coordinator-observers-69d902",
+    "category": "exams",
+    "extraCategories": [],
+    "titleEn": "Extension of last date for Empanelment of City Coordinator, Observers, Invigilator, Scribe and Examination Centres for NTA Examinations",
+    "titleHi": "Extension of last date for Empanelment of City Coordinator, Observers, Invigilator, Scribe and परीक्षा Centres for NTA Examinations",
+    "originalTitle": "Extension of last date for Empanelment of City Coordinator, Observers, Invigilator, Scribe and Examination Centres for NTA Examinations",
+    "sourceLanguage": "en",
+    "summaryEn": "National Testing Agency (NTA) has published an official examination notice: \"Extension of last date for Empanelment of City Coordinator, Observers, Invigilator, Scribe and Examination Centres for NTA…\".",
+    "summaryHi": "National Testing Agency (NTA) ने परीक्षा संबंधी आधिकारिक सूचना जारी की है: \"Extension of last date for Empanelment of City Coordinator, Observers, Invigilator, Scribe and परीक्षा Centres for NTA…\"।",
+    "organization": "National Testing Agency (NTA)",
+    "sourceName": "NTA (Official)",
+    "sourceUrl": "https://nta.ac.in/Download/Notice/Notice_20270102135904.pdf",
+    "noticeUrl": "https://nta.ac.in/Download/Notice/Notice_20270102135904.pdf",
+    "publishedAt": "2027-01-02",
+    "importantInfo": [],
+    "isPdf": true,
+    "fetchedAt": "2027-01-02T09:28:20.867Z",
+    "categoryLabel": "Exam",
+    "feedId": "nta-notices",
+    "pdfFactsChecked": true
+  },
+  {
     "id": "07350fae93",
     "slug": "opportunity-for-candidates-not-allotted-their-first-or-second-prefer-07350f",
     "category": "exams",
@@ -137,7 +160,7 @@
     "publishedAt": "2027-01-02",
     "importantInfo": [],
     "isPdf": true,
-    "fetchedAt": "2027-01-02T08:24:01.654Z",
+    "fetchedAt": "2027-01-02T09:28:20.868Z",
     "categoryLabel": "Exam",
     "feedId": "nta-notices",
     "pdfFactsChecked": true
@@ -166,7 +189,7 @@
       }
     ],
     "isPdf": false,
-    "fetchedAt": "2027-01-02T08:24:02.881Z",
+    "fetchedAt": "2027-01-02T09:28:22.892Z",
     "categoryLabel": "Job",
     "officialBodyEn": [
       "Prime Minister Narendra today distributed more than 71 thousand appointment letters to newly appointed youth in various Government Departments and Organisations under the 21st Rozgar Mela through video conferencing. The newly recruited candidates will join various Ministries and Departments of the Government of India, including the Department of Posts, Ministry of Railways, Ministry of Home Affairs, Department of School Education and Literacy, Department of Financial Services and Ministry of Defence, among others. Speaking on the occasion, Prime Minister Modi said, that efforts have been made…"
@@ -202,7 +225,7 @@
       }
     ],
     "isPdf": false,
-    "fetchedAt": "2027-01-02T08:24:08.365Z",
+    "fetchedAt": "2027-01-02T09:28:31.939Z",
     "categoryLabel": "Govt Notification",
     "officialBodyEn": [
       "The growing integration of digital services into everyday life has made online safety an important concern. As more people rely on digital platforms for communication, information and other everyday activities, harmful behaviour and information online require greater attention.",
@@ -238,7 +261,7 @@
       }
     ],
     "isPdf": false,
-    "fetchedAt": "2027-01-02T08:24:02.883Z",
+    "fetchedAt": "2027-01-02T09:28:22.893Z",
     "categoryLabel": "Govt Notification",
     "officialBodyEn": [
       "Air India has issued a travel advisory in view of fresh escalations in West Asia and the resulting airspace restrictions. The airline said that some of its international flights may be delayed, rerouted or cancelled due to the evolving situation in the region.",
@@ -248,6 +271,51 @@
       "Indigo said that its teams are closely monitoring the situation and making necessary adjustments to flight schedules, with the safety of passengers and crew remaining its top priority. The airline has advised passengers to check their flight status on its official website or mobile application before proceeding to the airport."
     ],
     "feedId": "noa-national"
+  },
+  {
+    "id": "d59e220b5f",
+    "slug": "bis-introduces-first-indian-standard-for-school-shoes-sets-quality-a-d59e22",
+    "category": "notifications",
+    "extraCategories": [],
+    "titleEn": "BIS Introduces First Indian Standard for School Shoes, Sets Quality and Safety Benchmarks for Children’s Footwear",
+    "titleHi": "BIS Introduces First Indian Standard for School Shoes, Sets Quality and Safety Benchmarks for Children’s Footwear — सरकारी अपडेट",
+    "originalTitle": "BIS Introduces First Indian Standard for School Shoes, Sets Quality and Safety Benchmarks for Children’s Footwear",
+    "sourceLanguage": "en",
+    "summaryEn": "The Bureau of Indian Standards (BIS), the National Standards Body of India, has published IS 20256:2026 – School Shoes for Boys and Girls Specification, establishing India's first dedicated national standard for the quality and safety of school footwear.…",
+    "summaryHi": "भारत सरकार (PIB • Ministry of Consumer Affairs, Food & Public Distribution) ने एक आधिकारिक प्रेस विज्ञप्ति जारी की है: \"BIS Introduces First Indian Standard for School Shoes, Sets Quality and Safety Benchmarks for Children’s Footwear — सरकारी अपडेट\"।",
+    "excerptEn": "The Bureau of Indian Standards (BIS), the National Standards Body of India, has published IS 20256:2026 – School Shoes for Boys and Girls Specification, establishing India's first dedicated national standard for the quality and safety of school footwear. Published in December 2026, the standard lays down comprehensive physical and chemical requirements for school shoes, providing a common benchmark for manufacturers, consumers, testing laboratories and public procurement agencies. With 24.72 crore students enrolled across 14.67 lakh schools in India, as per the UDISE+ 2025-26 report, the new standard addresses the quality requirements of a widely used category of children's footwear. School shoes are worn for several hours every day, making their durability, comfort and safety important considerations for children's well-being and consumer protection. The standard also assumes…",
+    "organization": "PIB • Ministry of Consumer Affairs, Food & Public Distribution",
+    "sourceName": "PIB (English, Official)",
+    "sourceUrl": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2358469&lang=1&reg=3",
+    "publishedAt": "2027-01-02",
+    "importantInfo": [
+      {
+        "labelEn": "Ministry / Department",
+        "labelHi": "मंत्रालय / विभाग",
+        "value": "Ministry of Consumer Affairs, Food & Public Distribution"
+      },
+      {
+        "labelEn": "Press Release ID",
+        "labelHi": "प्रेस विज्ञप्ति आईडी",
+        "value": "PRID 2358469"
+      }
+    ],
+    "isPdf": false,
+    "fetchedAt": "2027-01-02T09:28:31.939Z",
+    "categoryLabel": "Govt Notification",
+    "officialBodyEn": [
+      "The Bureau of Indian Standards (BIS), the National Standards Body of India, has published IS 20256:2026 – School Shoes for Boys and Girls Specification, establishing India's first dedicated national standard for the quality and safety of school footwear. Published in December 2026, the standard lays down comprehensive physical and chemical requirements for school shoes, providing a common benchmark for manufacturers, consumers, testing laboratories and public procurement agencies.",
+      "With 24.72 crore students enrolled across 14.67 lakh schools in India, as per the UDISE+ 2025-26 report, the new standard addresses the quality requirements of a widely used category of children's footwear. School shoes are worn for several hours every day, making their durability, comfort and safety important considerations for children's well-being and consumer protection.",
+      "The standard also assumes significance for public procurement, particularly as over 12 crore students, accounting for about half of the total student population, study in government schools, as per the UDISE+ 2024-25 report. State Governments are among the largest procurers of school shoes through tenders. Illustratively, assuming one pair per student annually, the requirement would exceed 24 crore pairs, equivalent to approximately 8% of India's annual footwear production of around 3 billion pairs.",
+      "Until now, there was no common national benchmark for specifying and assessing the quality of school shoes. The publication of IS 20256:2026 fills this gap by providing defined requirements to assess the quality, durability and safety of footwear used by school-going children and youth. It is intended to support informed purchasing decisions, improve quality assurance and ensure value for money for families and public buyers.",
+      "The standard covers two categories based on the approximate age groups of users:",
+      "Category 1: Shoes for kids and children aged approximately 3 to 8 years.",
+      "Category 2: Shoes for boys, girls and youth aged approximately 9 years and above.",
+      "It prescribes physical as well as chemical requirements for the complete shoe, ensuring that the final product worn by children and youth meets the specified quality parameters.",
+      "Focus on durability, grip and chemical safety",
+      "The physical requirements prescribed under the standard include bond strength, interlayer bond strength, whole-shoe flexing, slip resistance, attachment strength of straps, buckles, Velcro and eyelets, seam strength and sole abrasion resistance. It also specifies water-resistance requirements for the complete shoe."
+    ],
+    "feedId": "pib-en"
   },
   {
     "id": "99b848b37f",
@@ -273,7 +341,7 @@
       }
     ],
     "isPdf": false,
-    "fetchedAt": "2027-01-02T08:24:02.883Z",
+    "fetchedAt": "2027-01-02T09:28:22.894Z",
     "categoryLabel": "Govt Notification",
     "officialBodyEn": [
       "The Central Government has approved financial assistance of 7,611 crore rupees for drought-affected farmers in Maharashtra. Union Agriculture Minister Shivraj Singh Chouhan said this while addressing a press conference in Shirdi yesterday. He also announced that the government has prepared a special plan for 272 districts across 16 states to address the possible impact of El Niño. Speaking to the media in Shirdi, he said that farmers in Maharashtra were being encouraged to adopt farming practices that require less water and provide better yields. He further stated that the country recorded a…"
@@ -309,7 +377,7 @@
       }
     ],
     "isPdf": false,
-    "fetchedAt": "2027-01-02T08:24:08.365Z",
+    "fetchedAt": "2027-01-02T09:28:31.939Z",
     "categoryLabel": "Govt Notification",
     "officialBodyEn": [
       "Defence Research and Development Organisation (DRDO) celebrated its 69th Foundation Day on January 01, 2027, in its laboratories/estates across the country. Defence Secretary and Secretary (Department of Defence R&D), Shri Rajesh Kumar Singh and Chairman DRDO, Dr Jagannath Nayak paid floral tributes to the former President and the Missile Man of India, Dr APJ Abdul Kalam, and addressed the DRDO fraternity on the occasion.",
@@ -326,17 +394,93 @@
     "feedId": "pib-en"
   },
   {
-    "id": "78d85f1d9f",
-    "slug": "imd-issues-fresh-warning-of-another-spell-of-rain-and-snowfall-in-th-78d85f",
+    "id": "7d4a272897",
+    "slug": "english-rendering-of-pms-speech-during-distribution-of-appointment-l-7d4a27",
     "category": "notifications",
     "extraCategories": [],
-    "titleEn": "IMD issues fresh warning of another spell of rain and snowfall in the region",
-    "titleHi": "IMD issues fresh warning of another spell of rain and snowfall in the region — सरकारी अपडेट",
-    "originalTitle": "IMD issues fresh warning of another spell of rain and snowfall in the region",
+    "titleEn": "English rendering of PMs speech during distribution of appointment letters under 21st Rozgar Mela via video conferencing",
+    "titleHi": "English rendering of PMs speech during distribution of appointment letters under 21st Rozgar Mela via video conferencing — सरकारी अपडेट",
+    "originalTitle": "English rendering of PMs speech during distribution of appointment letters under 21st Rozgar Mela via video conferencing",
     "sourceLanguage": "en",
-    "summaryEn": "A fresh Western Disturbance is likely to affect the Western Himalayan Region and adjoining plains today, and will continue till Monday. The Western Disturbance is likely to bring another spell of rain and snowfall in the region. According to the India…",
-    "summaryHi": "भारत सरकार (Prasar Bharati — News On AIR (All India Radio)) ने एक आधिकारिक प्रेस विज्ञप्ति जारी की है: \"IMD issues fresh warning of another spell of rain and snowfall in the region — सरकारी अपडेट\"।",
-    "excerptEn": "A fresh Western Disturbance is likely to affect the Western Himalayan Region and adjoining plains today, and will continue till Monday. The Western Disturbance is likely to bring another spell of rain and snowfall in the region. According to the India Meteorological Department, dense fog conditions are likely to prevail over Delhi, Haryana, Chandigarh, Punjab, and Uttar Pradesh for the day.",
+    "summaryEn": "This is a very auspicious beginning to 2027, filled with youthful energy. First of all, I extend my very best wishes to all of you for 2027. Today, at this Rozgar Mela, more than 71,000 young people across the country, more than seventy-one thousand young…",
+    "summaryHi": "भारत सरकार (PIB • Prime Minister's Office) ने एक आधिकारिक प्रेस विज्ञप्ति जारी की है: \"English rendering of PMs speech during distribution of appointment letters under 21st Rozgar Mela via video conferencing — सरकारी…\"।",
+    "excerptEn": "This is a very auspicious beginning to 2027, filled with youthful energy. First of all, I extend my very best wishes to all of you for 2027. Today, at this Rozgar Mela, more than 71,000 young people across the country, more than seventy-one thousand young people, are receiving appointment letters for government jobs. And among these young people are more than 20,000 daughters who have achieved this success. I extend my heartfelt congratulations to all of you young friends. This period of the 21st century is important for the country, and it is also the most important period of your lives. Over the next 25–30 years, you will shape your own future and also build the future of the country. Today, along with a permanent government job, you are receiving a major responsibility. This responsibility is connected with the country's administrative system, the Constitution, and the lives of…",
+    "organization": "PIB • Prime Minister's Office",
+    "sourceName": "PIB (English, Official)",
+    "sourceUrl": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2358442&lang=1&reg=3",
+    "publishedAt": "2027-01-02",
+    "importantInfo": [
+      {
+        "labelEn": "Ministry / Department",
+        "labelHi": "मंत्रालय / विभाग",
+        "value": "Prime Minister's Office"
+      },
+      {
+        "labelEn": "Press Release ID",
+        "labelHi": "प्रेस विज्ञप्ति आईडी",
+        "value": "PRID 2358442"
+      }
+    ],
+    "isPdf": false,
+    "fetchedAt": "2027-01-02T09:28:31.939Z",
+    "categoryLabel": "Govt Notification",
+    "officialBodyEn": [
+      "This is a very auspicious beginning to 2027, filled with youthful energy. First of all, I extend my very best wishes to all of you for 2027. Today, at this Rozgar Mela, more than 71,000 young people across the country, more than seventy-one thousand young people, are receiving appointment letters for government jobs. And among these young people are more than 20,000 daughters who have achieved this success. I extend my heartfelt congratulations to all of you young friends.",
+      "This period of the 21st century is important for the country, and it is also the most important period of your lives. Over the next 25–30 years, you will shape your own future and also build the future of the country. Today, along with a permanent government job, you are receiving a major responsibility. This responsibility is connected with the country's administrative system, the Constitution, and the lives of crores of citizens. The government makes policies, prepares schemes, and allocates budgets, but the responsibility of ensuring that the benefits of those schemes and facilities reach the last person rests with young employees like you. For a person living in a remote village, you are the face of the government. That person considers you to be the government. That person judges the government through your behaviour and your work. Therefore, Nagrik Devo Bhava, this mantra must always be remembered by all of us, by me as well as by you. I am confident that all of you will fulfil your responsibilities with complete honesty, sensitivity, and dedication. And you will build a trust that will eventually become a powerful means of fulfilling the resolve of a Viksit Bharat.",
+      "Just as all of you have the responsibility of improving the lives of ordinary citizens, the government has also continuously worked to make your lives easier. Over the past decade, through numerous decisions, we have tried to ensure that young people do not have to face unnecessary difficulties in obtaining government jobs. Earlier, interviews were required even for minor recruitment positions. We abolished the interview system for Group C and Group B non-gazetted posts. To increase transparency in examinations, computer-based examinations were introduced. To ensure that young people do not have to wait for police verification before joining their appointments, a system of provisional joining was introduced. We also worked to shorten the UPSC recruitment cycle and reduce the time taken by SSC processes. Today, because of all these efforts, thousands of young people across the country are getting jobs through a simple, transparent, and time-bound process.",
+      "This Rozgar Mela is also a symbol of the spirit of everyone's efforts towards a Viksit Bharat. In our tradition, it is said, “Aikyam Balam Samajasya, Aikyam Balam Samajasya.” This means that the strength of society lies in united efforts. The same spirit is visible in this Rozgar Mela as well. Today, employees working in the private sector and employers providing employment are also part of this Rozgar Mela. Today, every young person receiving a job for the first time has received up to 15,000 rupees under the PM Viksit Bharat Rozgar Yojana.",
+      "It has been almost sixteen months since the PM Viksit Bharat Rozgar Yojana was launched. In such a short period, nearly fifty lakh new jobs have been created in the private sector because of this one scheme alone. The government has already provided more than 4,000 crore rupees to employers who have created new employment opportunities. And today, nearly 1,000 crore rupees are being transferred into the accounts of young people who have obtained their first jobs, while nearly 3,000 crore rupees are being transferred into the accounts of employers. I express my gratitude to all employers for providing new opportunities to young people. And I also extend my very best wishes to all the youth.",
+      "All of you are taking on this responsibility of national service at a time when India's development journey is moving forward with new momentum, and encouraging figures regarding this rapid growth are continuously emerging. I would like to discuss the latest figure with you because this figure demonstrates India's capability and reflects India's strength.",
+      "For the entire world, this third decade of the 21st century has been filled with countless challenges. At the beginning of this decade, we witnessed the terrible impact of the global coronavirus pandemic. Then we witnessed the Russia-Ukraine war, the war in West Asia, the weaponisation of trade, and crises involving food, fertilisers, and fuel. But amid these crises, India has charted a distinct path for itself in the world during this decade.",
+      "According to the latest figures, India has maintained its growth rate above 7 percent for the sixth consecutive year, for the sixth consecutive year. It has maintained growth above 7 percent. Since the country's Independence, India has never experienced such a sustained pace of rapid growth. This has happened for the first time. In other words, the past five to six years have been the years of fastest progress in independent India. Not only that, India has also grown at a rate of nearly 8 percent in 2026. Our exports are at new heights, and we have set a new record in food grain production. The country's agricultural growth rate is also at its highest level since Independence, that is, since 1947. History bears witness that countries which consistently maintain high growth rates are the ones that are able to become developed rapidly. And today's India is demonstrating exactly that. And today, in this rapidly growing India, all of you young people are about to become associated with the work of nation-building.",
+      "Today, another major achievement is being discussed across the world. Over the past 10–12 years, nearly 50 crore Indians have come out of poverty. This became possible because the country's money was invested in public welfare and nation-building. Facilities reached the poor, money reached their accounts directly, and new employment opportunities were created.",
+      "When the aspirations of 50 crore people move forward, demand increases in the country. When demand increases, production increases. When production increases, it creates further employment opportunities. Today, this very multiplier effect is going to become a major strength of a Viksit Bharat."
+    ],
+    "feedId": "pib-en"
+  },
+  {
+    "id": "346b42df4c",
+    "slug": "hm-amit-shah-launches-book-on-sardar-teja-singh-samundri-in-new-delh-346b42",
+    "category": "notifications",
+    "extraCategories": [],
+    "titleEn": "HM Amit Shah launches book on Sardar Teja Singh Samundri in New Delhi",
+    "titleHi": "HM Amit Shah launches book on Sardar Teja Singh Samundri in New Delhi — सरकारी अपडेट",
+    "originalTitle": "HM Amit Shah launches book on Sardar Teja Singh Samundri in New Delhi",
+    "sourceLanguage": "en",
+    "summaryEn": "Union Home Minister Amit Shah has said that Sardar Teja Singh Samundri has played a significant role in strengthening Hindu-Sikh unity. Launching a book on Sardar Teja Singh Samundri in New Delhi today, Mr Shah said that Punjab has a unique history of…",
+    "summaryHi": "भारत सरकार (Prasar Bharati — News On AIR (All India Radio)) ने एक आधिकारिक प्रेस विज्ञप्ति जारी की है: \"HM Amit Shah launches book on Sardar Teja Singh Samundri in New Delhi — सरकारी अपडेट\"।",
+    "excerptEn": "Union Home Minister Amit Shah has said that Sardar Teja Singh Samundri has played a significant role in strengthening Hindu-Sikh unity. Launching a book on Sardar Teja Singh Samundri in New Delhi today, Mr Shah said that Punjab has a unique history of sacrifice and service to the nation. He said that during some of the most difficult periods in the country’s history, the land of Punjab, under the guidance of the Sikh Gurus, upheld the spirit of…",
+    "organization": "Prasar Bharati — News On AIR (All India Radio)",
+    "sourceName": "News On AIR — Prasar Bharati (Official)",
+    "sourceUrl": "https://newsonair.gov.in/hm-amit-shah-launches-book-on-sardar-teja-singh-samundri-in-new-delhi/",
+    "publishedAt": "2027-01-02",
+    "importantInfo": [
+      {
+        "labelEn": "Broadcaster",
+        "labelHi": "प्रसारक",
+        "value": "All India Radio / Prasar Bharati — News On AIR"
+      }
+    ],
+    "isPdf": false,
+    "fetchedAt": "2027-01-02T09:28:22.949Z",
+    "categoryLabel": "Govt Notification",
+    "officialBodyEn": [
+      "Union Home Minister Amit Shah has said that Sardar Teja Singh Samundri has played a significant role in strengthening Hindu-Sikh unity. Launching a book on Sardar Teja Singh Samundri in New Delhi today, Mr Shah said that Punjab has a unique history of sacrifice and service to the nation. He said that during some of the most difficult periods in the country’s history, the land of Punjab, under the guidance of the Sikh Gurus, upheld the spirit of religion, patriotism and self-respect through a strong tradition of sacrifice."
+    ],
+    "feedId": "noa-regional"
+  },
+  {
+    "id": "6aca922685",
+    "slug": "imd-forecasts-rain-and-snowfall-over-jammu-kashmir-and-ladakh-during-6aca92",
+    "category": "notifications",
+    "extraCategories": [],
+    "titleEn": "IMD forecasts rain and snowfall over Jammu-Kashmir and Ladakh during next 2 to 3 days",
+    "titleHi": "IMD forecasts rain and snowfall over Jammu-Kashmir and Ladakh during next 2 to 3 days — सरकारी अपडेट",
+    "originalTitle": "IMD forecasts rain and snowfall over Jammu-Kashmir and Ladakh during next 2 to 3 days",
+    "sourceLanguage": "en",
+    "summaryEn": "The India Meteorological Department (IMD) has forecast rain and snowfall likely over Jammu-Kashmir and Ladakh during the next two to three days. Similar conditions are expected over Himachal Pradesh till tomorrow. The Met department said that places over…",
+    "summaryHi": "भारत सरकार (Prasar Bharati — News On AIR (All India Radio)) ने एक आधिकारिक प्रेस विज्ञप्ति जारी की है: \"IMD forecasts rain and snowfall over Jammu-Kashmir and Ladakh during next 2 to 3 days — सरकारी अपडेट\"।",
+    "excerptEn": "The India Meteorological Department (IMD) has forecast rain and snowfall likely over Jammu-Kashmir and Ladakh during the next two to three days. Similar conditions are expected over Himachal Pradesh till tomorrow. The Met department said that places over Northwest India will experience a gradual rise in minimum temperature by two to four degrees Celsius till Monday.",
     "organization": "Prasar Bharati — News On AIR (All India Radio)",
     "sourceName": "News On AIR — Prasar Bharati (Official)",
     "sourceUrl": "https://newsonair.gov.in/imd-issues-fresh-warning-of-another-spell-of-rain-and-snowfall-in-the-region/",
@@ -349,13 +493,14 @@
       }
     ],
     "isPdf": false,
-    "fetchedAt": "2027-01-02T08:24:02.829Z",
+    "fetchedAt": "2027-01-02T09:28:22.951Z",
     "categoryLabel": "Govt Notification",
     "officialBodyEn": [
-      "A fresh Western Disturbance is likely to affect the Western Himalayan Region and adjoining plains today, and will continue till Monday. The Western Disturbance is likely to bring another spell of rain and snowfall in the region.",
-      "According to the India Meteorological Department, dense fog conditions are likely to prevail over Delhi, Haryana, Chandigarh, Punjab, and Uttar Pradesh for the day.",
-      "Similar conditions are expected over Bihar, Odisha, Sub-Himalayan West Bengal, Assam, Meghalaya, Mizoram and Tripura during the next five to six days. Meanwhile, cold day conditions will continue to prevail over Himachal Pradesh and Jammu-Kashmir during the next two to three days.",
-      "The Weather Agency has also predicted a gradual rise in the minimum temperature likely over Northwest India by 2-4 degrees Celsius till Monday."
+      "The India Meteorological Department (IMD) has forecast rain and snowfall likely over Jammu-Kashmir and Ladakh during the next two to three days. Similar conditions are expected over Himachal Pradesh till tomorrow.",
+      "The Met department said that places over Northwest India will experience a gradual rise in minimum temperature by two to four degrees Celsius till Monday.",
+      "The Met department also predicted isolated to scattered rainfall likely over Andaman and Nicobar Islands during the next five to six days.",
+      "According to the India Meteorological Department, dense fog conditions are likely to prevail over Delhi, Haryana and Punjab till tomorrow. Similar conditions are expected over Bihar, Odisha, Assam, Meghalaya, Mizoram and Tripura during the next three to four days.",
+      "The IMD has advised fishermen not to venture into the Arabian Sea over the Comorin area adjoining the Gulf of Mannar, and the Maldives Islands and along and off the South Sri Lanka coast till Monday."
     ],
     "feedId": "noa-regional"
   },
@@ -383,7 +528,7 @@
       }
     ],
     "isPdf": false,
-    "fetchedAt": "2027-01-02T08:24:02.879Z",
+    "fetchedAt": "2027-01-02T09:28:22.891Z",
     "categoryLabel": "Govt Notification",
     "officialBodyEn": [
       "India has issued an advisory to its citizens in Israel to exercise utmost caution and follow the instructions of the Home Front Guard in view of the security situation following the joint aerial strikes by the US and Israel on Iran.",
@@ -405,7 +550,7 @@
     "sourceLanguage": "en",
     "summaryEn": "India has made significant strides in advancing financial inclusion, expanding access to formal banking, digital payments, credit, insurance and pension services. The RBI’s Financial Inclusion Index rose to 70.0 in March 2026, while bank account ownership…",
     "summaryHi": "भारत सरकार (PIB • PIB Backgrounder) ने एक आधिकारिक प्रेस विज्ञप्ति जारी की है: \"India’s Expanding Financial Inclusion Landscape — सरकारी अपडेट\"।",
-    "excerptEn": "India has made significant strides in advancing financial inclusion, expanding access to formal banking, digital payments, credit, insurance and pension services. The RBI’s Financial Inclusion Index rose to 70.0 in March 2026, while bank account ownership reached 89% in 2024. Initiatives such as PMJDY, the JAM Trinity and UPI have strengthened banking access and digital financial infrastructure. Social security schemes and affordable credit programmes have extended financial protection and livelihood opportunities to diverse sections of society. The Nationwide Financial Inclusion Saturation Campaign further seeks to deepen grassroots outreach and ensure wider access to financial services. Financial inclusion is the process of ensuring access to financial services and timely, adequate credit where needed at an affordable cost. Primarily, this caters tovulnerable groups such as the weaker…",
+    "excerptEn": "India has made significant strides in advancing financial inclusion, expanding access to formal banking, digital payments, credit, insurance and pension services. The RBI’s Financial Inclusion Index rose to 70.0 in March 2026, while bank account ownership reached 89% in 2024. Initiatives such as PMJDY, the JAM Trinity and UPI have strengthened banking access and digital financial infrastructure. Social security schemes and affordable credit programmes have extended financial protection and livelihood opportunities to diverse sections of society. The Nationwide Financial Inclusion Saturation Campaign further seeks to deepen grassroots outreach and ensure wider access to financial services. Widening Financial Access Through Digital & Institutional Reach Financial inclusion is the process of ensuring access to financial services and timely, adequate credit where needed at an affordable…",
     "organization": "PIB • PIB Backgrounder",
     "sourceName": "PIB (English, Official)",
     "sourceUrl": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2358425&lang=1&reg=3",
@@ -423,13 +568,13 @@
       }
     ],
     "isPdf": false,
-    "fetchedAt": "2027-01-02T08:24:08.365Z",
+    "fetchedAt": "2027-01-02T09:28:31.939Z",
     "categoryLabel": "Govt Notification",
     "officialBodyEn": [
       "India has made significant strides in advancing financial inclusion, expanding access to formal banking, digital payments, credit, insurance and pension services. The RBI’s Financial Inclusion Index rose to 70.0 in March 2026, while bank account ownership reached 89% in 2024. Initiatives such as PMJDY, the JAM Trinity and UPI have strengthened banking access and digital financial infrastructure. Social security schemes and affordable credit programmes have extended financial protection and livelihood opportunities to diverse sections of society. The Nationwide Financial Inclusion Saturation Campaign further seeks to deepen grassroots outreach and ensure wider access to financial services.",
+      "Widening Financial Access Through Digital & Institutional Reach",
       "Financial inclusion is the process of ensuring access to financial services and timely, adequate credit where needed at an affordable cost. Primarily, this caters tovulnerable groups such as the weaker sections and low-income groups.",
-      "Economic growth is truly meaningful when it translates into opportunities and prosperity for every citizen, leaving no one behind. Financial inclusion is central to this vision, promoting universal access to affordable financial services, including banking, savings, credit, payments and insurance. Through the expansion of Digital Public Infrastructure (DPI) and citizen-centric reforms, India is steadily broadening access to financial services and investment opportunities. This is making growth more inclusive, accessible and equitable.",
-      "A range of indicators reflects India’s substantial progress in expanding financial access, strengthening infrastructure and deepening participation:",
+      "Economic growth is truly meaningful when it translates into opportunities and prosperity for every citizen, leaving no one behind. Financial inclusion is central to this vision, promoting universal access to affordable financial services, including banking, savings, credit, payments and insurance. Through the expansion of Digital Public Infrastructure (DPI) and citizen-centric reforms, India is steadily broadening access to financial services and investment opportunities. This is making growth more inclusive, accessible and equitable.A range of indicators reflects India’s substantial progress in expanding financial access, strengthening infrastructure and deepening participation:",
       "India has achieved near-universal banking coverage, with 99.92% of inhabited villages (6,00,868 out of 6,01,328) now served by a banking outlet within a radius of 5 km.",
       "The RBI’s Financial Inclusion Index (FI-Index) measures financial inclusion across three parameters: Access, Usage and Quality, covering banking, investments, insurance, postal and pension services. The index rose from 43.4 in March 2017 to 70.0 in March 2026. The increase reflects continued progress across all three parameters, driven primarily by improved usage of financial services.",
       "The World Bank’s Global Findex Database is a global source of data on financial inclusion, measuring how adults (aged 15 years and above) access and use financial services. The Global Findex 2025 reports that account ownership in India reached 89% in 2024, up from 35.2% in 2011.",
@@ -468,7 +613,7 @@
       }
     ],
     "isPdf": false,
-    "fetchedAt": "2027-01-02T08:24:08.365Z",
+    "fetchedAt": "2027-01-02T09:28:31.939Z",
     "categoryLabel": "Govt Notification",
     "officialBodyEn": [
       "With the growing importance of online services in everyday life, strengthening online safety requires wider participation and sustained efforts. Emphasising the need to mobilise resources for this purpose, Union Minister for Electronics and Information Technology Shri Ashwini Vaishnaw highlighted the proposed Online Safety Fund as a mechanism to support initiatives aimed at creating a safer digital ecosystem.",
@@ -485,17 +630,17 @@
     "feedId": "pib-en"
   },
   {
-    "id": "5ae97df527",
-    "slug": "over-120-civilians-evacuated-in-ongoing-relief-and-rescue-operation-5ae97d",
+    "id": "8c1ccbc97a",
+    "slug": "over-80-lost-their-lives-in-series-of-devastating-avalanches-in-j-k-8c1ccb",
     "category": "notifications",
     "extraCategories": [],
-    "titleEn": "Over 120 civilians evacuated in ongoing relief and rescue operation in J&K’s Gurez Valley",
-    "titleHi": "Over 120 civilians evacuated in ongoing relief and rescue operation in J&K’s Gurez Valley — सरकारी अपडेट",
-    "originalTitle": "Over 120 civilians evacuated in ongoing relief and rescue operation in J&K’s Gurez Valley",
+    "titleEn": "Over 80 lost their lives in series of devastating avalanches in J&K’s Gurez and Tulail",
+    "titleHi": "Over 80 lost their lives in series of devastating avalanches in J&K’s Gurez and Tulail — सरकारी अपडेट",
+    "originalTitle": "Over 80 lost their lives in series of devastating avalanches in J&K’s Gurez and Tulail",
     "sourceLanguage": "en",
-    "summaryEn": "Rescue and relief operations have been intensified in Gurez Valley of north Kashmir’s Bandipora district following a series of avalanches, with the Indian Army, Indian Air Force and National Disaster Response Force (NDRF) jointly engaged in the operation. The…",
-    "summaryHi": "भारत सरकार (Prasar Bharati — News On AIR (All India Radio)) ने एक आधिकारिक प्रेस विज्ञप्ति जारी की है: \"Over 120 civilians evacuated in ongoing relief and rescue operation in J&K’s Gurez Valley — सरकारी अपडेट\"।",
-    "excerptEn": "Rescue and relief operations have been intensified in Gurez Valley of north Kashmir’s Bandipora district following a series of avalanches, with the Indian Army, Indian Air Force and National Disaster Response Force (NDRF) jointly engaged in the operation. The Indian Army has intensified rescue and relief operations in avalanche-hit Gurez, deploying helicopters and specialised rescue teams. A total of 120 civilians were evacuated on Friday…",
+    "summaryEn": "More than 80 people have lost their lives in a series of devastating avalanches in different areas of Gurez and Tulail in north Kashmir’s Bandipora district, while around 10 people are still reported missing. So far, 107 people have been safely rescued during…",
+    "summaryHi": "भारत सरकार (Prasar Bharati — News On AIR (All India Radio)) ने एक आधिकारिक प्रेस विज्ञप्ति जारी की है: \"Over 80 lost their lives in series of devastating avalanches in J&K’s Gurez and Tulail — सरकारी अपडेट\"।",
+    "excerptEn": "More than 80 people have lost their lives in a series of devastating avalanches in different areas of Gurez and Tulail in north Kashmir’s Bandipora district, while around 10 people are still reported missing. So far, 107 people have been safely rescued during massive search and rescue operations, which are continuing with the participation of the Army, Air Force, NDRF, SDRF and Jammu and Kashmir Police.",
     "organization": "Prasar Bharati — News On AIR (All India Radio)",
     "sourceName": "News On AIR — Prasar Bharati (Official)",
     "sourceUrl": "https://newsonair.gov.in/over-120-civilians-evacuated-in-ongoing-relief-and-rescue-operation-in-jks-gurez-valley/",
@@ -508,13 +653,16 @@
       }
     ],
     "isPdf": false,
-    "fetchedAt": "2027-01-02T08:24:02.830Z",
+    "fetchedAt": "2027-01-02T09:28:22.950Z",
     "categoryLabel": "Govt Notification",
     "officialBodyEn": [
-      "Rescue and relief operations have been intensified in Gurez Valley of north Kashmir’s Bandipora district following a series of avalanches, with the Indian Army, Indian Air Force and National Disaster Response Force (NDRF) jointly engaged in the operation.",
-      "The Indian Army has intensified rescue and relief operations in avalanche-hit Gurez, deploying helicopters and specialised rescue teams. A total of 120 civilians were evacuated on Friday, including 70 from Gurez, 41 from Niru and nine from GG Sheikh. Evacuees from GG Sheikh were shifted to 92 Base Hospital for medical assistance.",
-      "Mobile communication services have also been restored at Niru, while rescue, evacuation and restoration efforts continue in other affected areas.",
-      "The Army, Air Force and civil administration are continuing coordinated efforts to evacuate civilians from the affected areas, while rescue and relief operations remain underway."
+      "More than 80 people have lost their lives in a series of devastating avalanches in different areas of Gurez and Tulail in north Kashmir’s Bandipora district, while around 10 people are still reported missing.",
+      "So far, 107 people have been safely rescued during massive search and rescue operations, which are continuing with the participation of the Army, Air Force, NDRF, SDRF and Jammu and Kashmir Police.",
+      "Meanwhile, Lieutenant Governor Manoj Sinha, Union Minister of State for Home Nityanand Rai and Chief Minister Omar Abdullah today chaired a high-level meeting at Lok Bhavan to review the ongoing search, rescue and relief operations following the deadly Gurez avalanche. More from our Correspondent: (V/C)",
+      "Rescue and relief operations continue in the avalanche-hit areas of Gurez and Tulail, in Bandipora district, with multiple agencies working in coordination to locate the missing persons and provide assistance to affected families.",
+      "The administration is closely monitoring the situation, while specialised rescue teams continue their efforts amid challenging weather and difficult terrain.",
+      "Meanwhile, the Meteorological Centre Srinagar has forecast fresh spells of rain and snowfall across Jammu and Kashmir over the coming days, starting from afternoon today.",
+      "Authorities have advised people, particularly those living in avalanche-prone and higher-altitude areas, to remain cautious and follow official weather and disaster management advisories. Khursheed Yousuf, Akashvani News, Srinagar."
     ],
     "feedId": "noa-regional"
   },
@@ -542,7 +690,7 @@
       }
     ],
     "isPdf": false,
-    "fetchedAt": "2027-01-02T08:24:02.878Z",
+    "fetchedAt": "2027-01-02T09:28:22.890Z",
     "categoryLabel": "Govt Notification",
     "officialBodyEn": [
       "Prime Minister Narendra Modi has expressed deep concern over the recent developments in West Asia. He said the safety and security of Indian citizens across the region, including Indian seafarers, remain the government’s highest priority. In a social media post, Mr Modi stated that the renewed attacks have once again put the peace and stability of the entire region at risk, with wider implications for global energy security and trade. Prime Minister urged all sides to exercise restraint, prevent further escalation and prioritise the protection of civilians. Mr Modi reiterated that India…"
@@ -550,17 +698,17 @@
     "feedId": "noa-national"
   },
   {
-    "id": "6477bcc367",
-    "slug": "president-droupadi-murmu-to-lay-foundation-stones-for-several-develo-6477bc",
+    "id": "26465087b9",
+    "slug": "president-droupadi-murmu-calls-for-inclusive-development-with-specia-264650",
     "category": "notifications",
     "extraCategories": [],
-    "titleEn": "President Droupadi Murmu to lay foundation stones for several development projects today in Odisha’s Mayurbhanj",
-    "titleHi": "President Droupadi Murmu to lay foundation stones for several development projects today in Odisha’s Mayurbhanj — सरकारी अपडेट",
-    "originalTitle": "President Droupadi Murmu to lay foundation stones for several development projects today in Odisha’s Mayurbhanj",
+    "titleEn": "President Droupadi Murmu calls for inclusive development with special focus on tribal & rural communities",
+    "titleHi": "President Droupadi Murmu calls for inclusive development with special focus on tribal & rural communities — सरकारी अपडेट",
+    "originalTitle": "President Droupadi Murmu calls for inclusive development with special focus on tribal & rural communities",
     "sourceLanguage": "en",
-    "summaryEn": "President Droupadi Murmu will undertake a series of engagements in her hometown, Rairangpur, in Mayurbhanj district today, on the final day of her Odisha visit. Her programme will focus on interaction with schoolchildren, healthcare initiatives and…",
-    "summaryHi": "भारत सरकार (Prasar Bharati — News On AIR (All India Radio)) ने एक आधिकारिक प्रेस विज्ञप्ति जारी की है: \"President Droupadi Murmu to lay foundation stones for several development projects today in Odisha’s Mayurbhanj — सरकारी अपडेट\"।",
-    "excerptEn": "President Droupadi Murmu will undertake a series of engagements in her hometown, Rairangpur, in Mayurbhanj district today, on the final day of her Odisha visit. Her programme will focus on interaction with schoolchildren, healthcare initiatives and development of tribal communities. The President will also virtually lay the foundation stones for several development projects and visit a multi-skill development centre.",
+    "summaryEn": "President Droupadi Murmu today called for inclusive development with special focus on tribal and rural communities. She was speaking at a public function at Kacheri Ground in Rairangpur, Mayurbhanj district on the last day of her visit to her home state…",
+    "summaryHi": "भारत सरकार (Prasar Bharati — News On AIR (All India Radio)) ने एक आधिकारिक प्रेस विज्ञप्ति जारी की है: \"President Droupadi Murmu calls for inclusive development with special focus on tribal & rural communities — सरकारी अपडेट\"।",
+    "excerptEn": "President Droupadi Murmu today called for inclusive development with special focus on tribal and rural communities. She was speaking at a public function at Kacheri Ground in Rairangpur, Mayurbhanj district on the last day of her visit to her home state, Odisha. The President laid the foundation stones for several important development projects covering education, healthcare, culture and community welfare. The initiatives aim to strengthen…",
     "organization": "Prasar Bharati — News On AIR (All India Radio)",
     "sourceName": "News On AIR — Prasar Bharati (Official)",
     "sourceUrl": "https://newsonair.gov.in/president-droupadi-murmu-to-lay-foundation-stones-for-several-development-projects-today-in-odishas-mayurbhanj/",
@@ -573,16 +721,62 @@
       }
     ],
     "isPdf": false,
-    "fetchedAt": "2027-01-02T08:24:02.882Z",
+    "fetchedAt": "2027-01-02T09:28:22.890Z",
     "categoryLabel": "Govt Notification",
     "officialBodyEn": [
-      "President Droupadi Murmu will undertake a series of engagements in her hometown, Rairangpur, in Mayurbhanj district today, on the final day of her Odisha visit.",
-      "Her programme will focus on interaction with schoolchildren, healthcare initiatives and development of tribal communities. The President will also virtually lay the foundation stones for several development projects and visit a multi-skill development centre.",
-      "From the classroom to the healthcare frontline, and from skill development to grassroots infrastructure, President Droupadi Murmu’s final day in Mayurbhanj brings a strong message of inclusive development.",
-      "The President will begin her engagements with students and teachers of Mahuldiha Government Upper Primary School, followed by an interaction with beneficiaries and medical personnel of the Defence Mega Health Camp at Rairangpur Sub-Divisional Hospital.",
-      "At Kacheri Ground, she will participate in a public function and virtually lay foundation stones for various development projects. Her programme will conclude with a visit to the Multi-Skill Development Centre and Gorumahisani Iron College, highlighting the importance of education, vocational training and opportunities for the youth."
+      "President Droupadi Murmu today called for inclusive development with special focus on tribal and rural communities. She was speaking at a public function at Kacheri Ground in Rairangpur, Mayurbhanj district on the last day of her visit to her home state, Odisha.",
+      "The President laid the foundation stones for several important development projects covering education, healthcare, culture and community welfare. The initiatives aim to strengthen grassroots infrastructure while preserving the region’s rich cultural heritage. V/C-Prakash Dash",
+      "Giving a fresh impetus to development in her home district, President Droupadi Murmu today virtually laid the foundation stones for a series of projects in Mayurbhanj.",
+      "The projects include the renovation and development of Maa Kichakeswari Temple at Khiching, development of 59 Jaher sites (sacred places of worship of the Santhal community), and construction of a Jawahar Navodaya Vidyalaya in Rairangpur.",
+      "Other initiatives include a Goshala, an ASECA building and the Satwa Shanti Ban Healing Centre. These projects are expected to strengthen educational opportunities, preserve tribal traditions and expand community facilities.",
+      "The President also highlighted the importance of education, skill development and better opportunities for young people, particularly in tribal areas. Her engagements in Rairangpur underline the need to combine modern development with the preservation of the region’s rich cultural heritage."
     ],
     "feedId": "noa-national"
+  },
+  {
+    "id": "330c6a88f1",
+    "slug": "prime-minister-distributes-over-71-000-appointment-letters-to-newly-330c6a",
+    "category": "notifications",
+    "extraCategories": [],
+    "titleEn": "Prime Minister distributes over 71,000 appointment letters to newly appointed youth at 21st Rozgar Mela",
+    "titleHi": "Prime Minister distributes over 71,000 appointment letters to newly appointed youth at 21st Rozgar Mela — सरकारी अपडेट",
+    "originalTitle": "Prime Minister distributes over 71,000 appointment letters to newly appointed youth at 21st Rozgar Mela",
+    "sourceLanguage": "en",
+    "summaryEn": "Prime Minister Shri Narendra Modi distributed over 71,000 appointment letters to newly appointed youth in various Government Departments and Organisations at the 21st Rozgar Mela through video conferencing today. The Prime Minister also disbursed incentives…",
+    "summaryHi": "भारत सरकार (PIB • Prime Minister's Office) ने एक आधिकारिक प्रेस विज्ञप्ति जारी की है: \"Prime Minister distributes over 71,000 appointment letters to newly appointed youth at 21st Rozgar Mela — सरकारी अपडेट\"।",
+    "excerptEn": "Prime Minister Shri Narendra Modi distributed over 71,000 appointment letters to newly appointed youth in various Government Departments and Organisations at the 21st Rozgar Mela through video conferencing today. The Prime Minister also disbursed incentives worth around ₹3,900 crore under the Pradhan Mantri Viksit Bharat Rozgar Yojana (PM-VBRY). Addressing the gathering, the Prime Minister described the Rozgar Mela as an auspicious beginning to 2027, extended New Year greetings and congratulated the newly appointed youth. He highlighted that over 20,000 women were among the youth receiving appointment letters. Highlighting the significance of the present phase of the 21st century for both the country and its youth, the Prime Minister said that over the next 25–30 years, the youth would not only shape their own future but also shape the future of the nation. He remarked that along with…",
+    "organization": "PIB • Prime Minister's Office",
+    "sourceName": "PIB (English, Official)",
+    "sourceUrl": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2358473&lang=1&reg=3",
+    "publishedAt": "2027-01-02",
+    "importantInfo": [
+      {
+        "labelEn": "Ministry / Department",
+        "labelHi": "मंत्रालय / विभाग",
+        "value": "Prime Minister's Office"
+      },
+      {
+        "labelEn": "Press Release ID",
+        "labelHi": "प्रेस विज्ञप्ति आईडी",
+        "value": "PRID 2358473"
+      }
+    ],
+    "isPdf": false,
+    "fetchedAt": "2027-01-02T09:28:31.939Z",
+    "categoryLabel": "Govt Notification",
+    "officialBodyEn": [
+      "Prime Minister Shri Narendra Modi distributed over 71,000 appointment letters to newly appointed youth in various Government Departments and Organisations at the 21st Rozgar Mela through video conferencing today. The Prime Minister also disbursed incentives worth around ₹3,900 crore under the Pradhan Mantri Viksit Bharat Rozgar Yojana (PM-VBRY).",
+      "Addressing the gathering, the Prime Minister described the Rozgar Mela as an auspicious beginning to 2027, extended New Year greetings and congratulated the newly appointed youth. He highlighted that over 20,000 women were among the youth receiving appointment letters.",
+      "Highlighting the significance of the present phase of the 21st century for both the country and its youth, the Prime Minister said that over the next 25–30 years, the youth would not only shape their own future but also shape the future of the nation. He remarked that along with permanent government employment, they were being entrusted with a significant responsibility associated with the country's administrative system, the Constitution and the lives of crores of citizens.",
+      "Shri Modi said that while the Government formulates policies, designs schemes and allocates budgets, the responsibility of ensuring that their benefits reach the last person lies with government employees. He noted that for a person living in a remote village, government employees represented the face of the Government, and that citizens perceived the Government through their conduct and work.",
+      "PM Modi highlighted the sustained efforts undertaken by the Government over the past decade to ensure that youth did not face unnecessary difficulties in securing government employment. He noted that interviews had been discontinued for Group C and non-gazetted Group B posts, while computer-based examinations had been introduced to enhance transparency in recruitment.",
+      "Shri Modi further said that the provision of provisional joining had enabled youth to join service without waiting for the completion of police verification.He also highlighted efforts to shorten the recruitment cycles of the Union Public Service Commission (UPSC) and the Staff Selection Commission (SSC). As a result of these initiatives, thousands of youth across the country were securing employment through a simple, transparent and time-bound process, he added.",
+      "Describing the Rozgar Mela as a symbol of the spirit of Sabka Prayas towards building a Viksit Bharat, the Prime Minister cited the Sanskrit saying, “Aikyam Balam Samajasya”, meaning that the strength of society lies in collective efforts. He noted that employees and employers from the private sector were also participating in today’s Rozgar Mela.",
+      "The Prime Minister highlighted that youth securing employment for the first time had received incentives of up to ₹15,000 under PM-VBRY.He said that in just around 16 months since its launch, the scheme alone had led to the creation of nearly 50 lakh new employment opportunities in the private sector.",
+      "The Prime Minister informed that the Government had so far disbursed more than ₹4,000 crore to employers for creating new employment opportunities. He further said that around ₹1,000 crore was being transferred today to the bank accounts of first-time employees and approximately ₹3,000 crore to the accounts of employers. He expressed gratitude to employers for creating new opportunities for youth and extended his best wishes to all the beneficiaries.",
+      "The Prime Minister remarked that the youth were joining the task of nation-building at a time when India’s development journey was progressing with renewed momentum. He said that the latest economic data reflected India’s strength and capabilities."
+    ],
+    "feedId": "pib-en"
   },
   {
     "id": "0b670464eb",
@@ -613,7 +807,7 @@
       }
     ],
     "isPdf": false,
-    "fetchedAt": "2027-01-02T08:24:08.365Z",
+    "fetchedAt": "2027-01-02T09:28:31.939Z",
     "categoryLabel": "Govt Notification",
     "officialBodyEn": [
       "The Prime Minister, Shri Narendra Modi has expressed deep concern over the recent developments in West Asia, noting that renewed attacks have once again put the peace and stability of the entire region at risk, with wider implications for global energy security and trade.",
@@ -656,7 +850,7 @@
       }
     ],
     "isPdf": false,
-    "fetchedAt": "2027-01-02T08:24:08.366Z",
+    "fetchedAt": "2027-01-02T09:28:31.939Z",
     "categoryLabel": "Govt Notification",
     "officialBodyEn": [
       "The Prime Minister, Shri Narendra Modi has remembered Mannathu Padmanabhan Ji with profound respect on his birth anniversary, recalling his pivotal role in the history of Keralam’s social transformation.",
@@ -701,7 +895,7 @@
       }
     ],
     "isPdf": false,
-    "fetchedAt": "2027-01-02T08:24:08.366Z",
+    "fetchedAt": "2027-01-02T09:28:31.939Z",
     "categoryLabel": "Govt Notification",
     "officialBodyEn": [
       "The growing incidence of cyber fraud has highlighted the need for stronger technological safeguards in the digital ecosystem. As online platforms increasingly use sophisticated algorithms to understand user behaviour and deliver personalised content, their technological capabilities can also play an important role in identifying unusual patterns that may indicate fraudulent activity.",
@@ -715,38 +909,6 @@
       "Tamper-Resistant Content Records: Attach tamper-resistant data to content created or edited on online communication services, recording its origin and timing, and preserve such data to support traceability.",
       "Deepfake Identification and Traceability: Use prominent labels, permanent metadata and technical provenance mechanisms to distinguish synthetically generated information from authentic content."
     ],
-    "feedId": "pib-en"
-  },
-  {
-    "id": "e61eea3285",
-    "slug": "text-of-pms-speech-during-distribution-of-appointment-letters-under-e61eea",
-    "category": "notifications",
-    "extraCategories": [],
-    "titleEn": "Text of PMs speech during distribution of appointment letters under 21st Rozgar Mela via video conferencing",
-    "titleHi": "Text of PMs speech during distribution of appointment letters under 21st Rozgar Mela via video conferencing — सरकारी अपडेट",
-    "originalTitle": "Text of PMs speech during distribution of appointment letters under 21st Rozgar Mela via video conferencing",
-    "sourceLanguage": "en",
-    "summaryEn": "Government of India (PIB • Prime Minister's Office) has issued an official release: \"Text of PMs speech during distribution of appointment letters under 21st Rozgar Mela via video conferencing\".",
-    "summaryHi": "भारत सरकार (PIB • Prime Minister's Office) ने एक आधिकारिक प्रेस विज्ञप्ति जारी की है: \"Text of PMs speech during distribution of appointment letters under 21st Rozgar Mela via video conferencing — सरकारी अपडेट\"।",
-    "organization": "PIB • Prime Minister's Office",
-    "sourceName": "PIB (English, Official)",
-    "sourceUrl": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2358442&lang=1&reg=3",
-    "publishedAt": "2027-01-02",
-    "importantInfo": [
-      {
-        "labelEn": "Ministry / Department",
-        "labelHi": "मंत्रालय / विभाग",
-        "value": "Prime Minister's Office"
-      },
-      {
-        "labelEn": "Press Release ID",
-        "labelHi": "प्रेस विज्ञप्ति आईडी",
-        "value": "PRID 2358442"
-      }
-    ],
-    "isPdf": false,
-    "fetchedAt": "2027-01-02T08:24:08.365Z",
-    "categoryLabel": "Govt Notification",
     "feedId": "pib-en"
   },
   {
@@ -778,7 +940,7 @@
       }
     ],
     "isPdf": false,
-    "fetchedAt": "2027-01-02T08:24:08.365Z",
+    "fetchedAt": "2027-01-02T09:28:31.939Z",
     "categoryLabel": "Govt Notification",
     "officialBodyEn": [
       "Artificial Intelligence and semiconductors are shaping the future of national power, economic competitiveness and technological sovereignty. These technologies recorded significant milestones in 2026, reflecting the country’s growing technological capabilities and global ambitions. From the India-AI Impact Summit and indigenous foundation models to wider AI adoption across governance and public services, the year saw progress across the AI value chain. Semicon 2.0, fresh investment commitments and milestones in domestic chip manufacturing marked a pivotal phase for the semiconductor sector.",
@@ -793,6 +955,42 @@
       "The Mission comprises seven pillars covering the entire AI value chain. These include Compute Capacity, Innovation Centre, Datasets Platform, Application Development Initiative, FutureSkills, Startup Financing and Safe & Trusted AI. These pillars aim to strengthen India's AI capabilities and promote inclusive AI development. Click to Read: Transforming India With AI"
     ],
     "feedId": "pib-en"
+  },
+  {
+    "id": "de99f88b56",
+    "slug": "union-minister-ashwini-vaishnaw-says-technology-can-help-identify-un-de99f8",
+    "category": "notifications",
+    "extraCategories": [],
+    "titleEn": "Union Minister Ashwini Vaishnaw says technology can help identify unusual online behaviour and prevent cyber fraud",
+    "titleHi": "Union Minister Ashwini Vaishnaw says technology can help identify unusual online behaviour and prevent cyber fraud — सरकारी अपडेट",
+    "originalTitle": "Union Minister Ashwini Vaishnaw says technology can help identify unusual online behaviour and prevent cyber fraud",
+    "sourceLanguage": "en",
+    "summaryEn": "Electronics and IT Minister Ashwini Vaishnaw has said that technology can help identify unusual online behaviour and prevent cyber fraud. The Minister said this during an interview with a private news channel. Mr Vaishnaw said that the growing incidence of…",
+    "summaryHi": "भारत सरकार (Prasar Bharati — News On AIR (All India Radio)) ने एक आधिकारिक प्रेस विज्ञप्ति जारी की है: \"Union Minister Ashwini Vaishnaw says technology can help identify unusual online behaviour and prevent cyber fraud — सरकारी अपडेट\"।",
+    "excerptEn": "Electronics and IT Minister Ashwini Vaishnaw has said that technology can help identify unusual online behaviour and prevent cyber fraud. The Minister said this during an interview with a private news channel. Mr Vaishnaw said that the growing incidence of cyber fraud has highlighted the need for stronger technological safeguards in the digital ecosystem.",
+    "organization": "Prasar Bharati — News On AIR (All India Radio)",
+    "sourceName": "News On AIR — Prasar Bharati (Official)",
+    "sourceUrl": "https://newsonair.gov.in/union-minister-ashwini-vaishnaw-says-technology-can-help-identify-unusual-online-behaviour-and-prevent-cyber-fraud/",
+    "publishedAt": "2027-01-02",
+    "importantInfo": [
+      {
+        "labelEn": "Broadcaster",
+        "labelHi": "प्रसारक",
+        "value": "All India Radio / Prasar Bharati — News On AIR"
+      }
+    ],
+    "isPdf": false,
+    "fetchedAt": "2027-01-02T09:28:22.889Z",
+    "categoryLabel": "Govt Notification",
+    "officialBodyEn": [
+      "Electronics and IT Minister Ashwini Vaishnaw has said that technology can help identify unusual online behaviour and prevent cyber fraud.",
+      "The Minister said this during an interview with a private news channel. Mr Vaishnaw said that the growing incidence of cyber fraud has highlighted the need for stronger technological safeguards in the digital ecosystem.",
+      "He added that as online platforms increasingly use sophisticated algorithms to understand user behaviour and deliver personalised content, their technological capabilities can also play an important role in identifying unusual patterns that may indicate fraudulent activity.",
+      "The Minister emphasised that while big tech companies are focusing their investments and attention on expanding their reach and increasing profits, they must give equal or greater importance to the safety of citizens.",
+      "In an interview with another private news channel, Mr Vaishnaw highlighted the proposed Online Safety Fund as a mechanism to support initiatives aimed at creating a safer digital ecosystem. He noted that with the growing importance of online services in everyday life, strengthening online safety requires wider participation and sustained efforts.",
+      "Mr Vaishnaw said that the government is proposing a fund mechanism to encourage contributions towards online safety. He said that corporate and other organisations willing to support online safety initiatives through their Corporate Social Responsibility funds will be able to contribute through the proposed mechanism. The Minister clarified that the government will also make its contribution to the Online Safety Fund."
+    ],
+    "feedId": "noa-national"
   },
   {
     "id": "6e245d9198",
@@ -818,7 +1016,7 @@
       }
     ],
     "isPdf": false,
-    "fetchedAt": "2027-01-02T08:24:02.884Z",
+    "fetchedAt": "2027-01-02T09:28:22.895Z",
     "categoryLabel": "Govt Notification",
     "officialBodyEn": [
       "Union Electronics and Information Technology Minister Ashwini Vaishnaw has stressed the need to establish mechanisms to ensure the safety and privacy of citizens in the digital world.",
@@ -856,7 +1054,7 @@
       }
     ],
     "isPdf": false,
-    "fetchedAt": "2027-01-02T08:24:02.828Z",
+    "fetchedAt": "2027-01-02T09:28:22.951Z",
     "categoryLabel": "Govt Notification",
     "officialBodyEn": [
       "The Uttar Pradesh government has constituted a five-member high-level committee to investigate the controversy surrounding question papers of the TGT-PGT recruitment examinations.",
@@ -891,7 +1089,7 @@
       }
     ],
     "isPdf": false,
-    "fetchedAt": "2027-01-02T08:24:02.881Z",
+    "fetchedAt": "2027-01-02T09:28:22.893Z",
     "categoryLabel": "Govt Notification",
     "officialBodyEn": [
       "Vice President CP Radhakrishnan paid tribute to social reformer Mannathu Padmanabhan on his birth anniversary today. In a social media post, the Vice President said that he played a significant role in shaping the social and educational landscape of Keralam.",
@@ -902,6 +1100,96 @@
       "Mr Modi said that generations have benefited from Padmanabhan’s contributions and remembered him with profound respect."
     ],
     "feedId": "noa-national"
+  },
+  {
+    "id": "58b6bf17f5",
+    "slug": "vice-president-inaugurates-nari-shakti-varsh-2027-and-state-wide-dru-58b6bf",
+    "category": "notifications",
+    "extraCategories": [],
+    "titleEn": "Vice-President inaugurates ‘Nari Shakti Varsh 2027’ and State-wide Drug De-Addiction Campaign in Madhya Pradesh",
+    "titleHi": "Vice-President inaugurates ‘Nari Shakti Varsh 2027’ and State-wide Drug De-Addiction Campaign in Madhya Pradesh — सरकारी अपडेट",
+    "originalTitle": "Vice-President inaugurates ‘Nari Shakti Varsh 2027’ and State-wide Drug De-Addiction Campaign in Madhya Pradesh",
+    "sourceLanguage": "en",
+    "summaryEn": "The Vice-President of India, Shri C. P. Radhakrishnan, today inaugurated ‘Nari Shakti Varsh 2027’ (Year of Women Empowerment) and the State-wide Drug De-Addiction Campaign at Garrison Ground, Jabalpur, Madhya Pradesh, in the presence of Governor Shri…",
+    "summaryHi": "भारत सरकार (PIB • Vice President's Secretariat) ने एक आधिकारिक प्रेस विज्ञप्ति जारी की है: \"Vice-President inaugurates ‘Nari Shakti Varsh 2027’ and State-wide Drug De-Addiction Campaign in Madhya Pradesh — सरकारी अपडेट\"।",
+    "excerptEn": "The Vice-President of India, Shri C. P. Radhakrishnan, today inaugurated ‘Nari Shakti Varsh 2027’ (Year of Women Empowerment) and the State-wide Drug De-Addiction Campaign at Garrison Ground, Jabalpur, Madhya Pradesh, in the presence of Governor Shri Mangubhai Patel and Chief Minister Dr. Mohan Yadav. On the occasion, ₹1,808 crore was transferred to the accounts of over 1.23 crore beneficiaries under the Ladli Behna Yojana as the January 2027 instalment. Vice-President Shri C. P. Radhakrishnan, today inaugurated ‘Nari Shakti Varsh 2027’ (Year of Women Empowerment) and the State-wide Drug De-Addiction Campaign in Jabalpur, Madhya Pradesh, in the presence of Governor Shri Mangubhai Patel and Chief Minister Dr. Mohan Yadav. On the occasion, ₹1,808 crore was transferred to the accounts of over 1.23 crore beneficiaries under the Ladli Behna Yojana as the January 2027 instalment. Highlighting…",
+    "organization": "PIB • Vice President's Secretariat",
+    "sourceName": "PIB (English, Official)",
+    "sourceUrl": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2358477&lang=1&reg=3",
+    "publishedAt": "2027-01-02",
+    "importantInfo": [
+      {
+        "labelEn": "Ministry / Department",
+        "labelHi": "मंत्रालय / विभाग",
+        "value": "Vice President's Secretariat"
+      },
+      {
+        "labelEn": "Press Release ID",
+        "labelHi": "प्रेस विज्ञप्ति आईडी",
+        "value": "PRID 2358477"
+      }
+    ],
+    "isPdf": false,
+    "fetchedAt": "2027-01-02T09:28:31.939Z",
+    "categoryLabel": "Govt Notification",
+    "officialBodyEn": [
+      "The Vice-President of India, Shri C. P. Radhakrishnan, today inaugurated ‘Nari Shakti Varsh 2027’ (Year of Women Empowerment) and the State-wide Drug De-Addiction Campaign at Garrison Ground, Jabalpur, Madhya Pradesh, in the presence of Governor Shri Mangubhai Patel and Chief Minister Dr. Mohan Yadav. On the occasion, ₹1,808 crore was transferred to the accounts of over 1.23 crore beneficiaries under the Ladli Behna Yojana as the January 2027 instalment.",
+      "Vice-President Shri C. P. Radhakrishnan, today inaugurated ‘Nari Shakti Varsh 2027’ (Year of Women Empowerment) and the State-wide Drug De-Addiction Campaign in Jabalpur, Madhya Pradesh, in the presence of Governor Shri Mangubhai Patel and Chief Minister Dr. Mohan Yadav. On the occasion, ₹1,808 crore was transferred to the accounts of over 1.23 crore beneficiaries under the Ladli Behna Yojana as the January 2027 instalment. Highlighting the importance of women’s dignity, security, education, health and economic independence, the Vice-President called for collective efforts to strengthen Nari Shakti and advance women-led development. He also urged citizens, particularly the youth, to actively join the movement towards a Nasha Mukt Bharat by 2029, emphasising that a developed India must also be a healthy and drug-free India.",
+      "Congratulating the Madhya Pradesh Government, led by Chief Minister Dr. Mohan Yadav, for dedicating 2027 to women’s empowerment, the Vice-President said the initiative reflected the State’s commitment to the dignity, security, education, health, economic independence and leadership of women.",
+      "Highlighting women’s growing role in nation-building, the Vice-President said that initiatives such as Lakhpati Didi and Namo Drone Didi are advancing women-led development and strengthening their economic independence, leadership and contribution to the vision of Viksit Bharat @2047.",
+      "Recalling the passage of the historic legislation on women’s reservation in Parliament, he said, “Women’s empowerment is not a new idea for our civilisation. It is deeply rooted in our history and traditions.” Referring to Rani Durgavati, he observed that women were not merely participants in history but its creators.",
+      "Appreciating the Ladli Behna Yojana, the Vice-President noted that more than 1.23 crore women were benefiting from the scheme in the state. He said that such initiatives represented much more than financial assistance, providing women with confidence, financial security and greater independence.",
+      "Launching the State-wide drug de-addiction campaign, the Vice-President called for collective efforts to realise the goal of a drug-free Madhya Pradesh by 2029, in line with the national resolve to build a Nasha Mukt Bharat.",
+      "Describing drug addiction as a serious social challenge, he said, “Drug addiction is not merely an individual problem. It affects families, damages health, disrupts education, undermines productivity and threatens the future of our youth.” He called for addressing the menace with firmness and urged citizens, particularly young people, to actively participate in the campaign.",
+      "Concluding his address, the Vice-President called upon citizens to make 2027 a landmark year for social transformation, saying, “Let 2027 become the year when every woman feels more secure, respected and economically independent, and every young person finds opportunities to pursue a healthy and productive life.”",
+      "The event was attended by the Governor of Madhya Pradesh, Shri Mangubhai Patel; Chief Minister Dr. Mohan Yadav; Deputy Chief Minister Shri Jagdish Devda; State Ministers, Members of Parliament, Members of the Legislative Assembly, other public representatives and senior officials."
+    ],
+    "feedId": "pib-en"
+  },
+  {
+    "id": "7858cd866c",
+    "slug": "vice-president-launches-arogya-vasundhara-in-jabalpur-calls-for-stre-7858cd",
+    "category": "notifications",
+    "extraCategories": [],
+    "titleEn": "Vice-President launches ‘Arogya Vasundhara’ in Jabalpur, calls for strengthening women’s healthcare and early cancer detection.",
+    "titleHi": "Vice-President launches ‘Arogya Vasundhara’ in Jabalpur, calls for strengthening women’s healthcare and early cancer detection. — सरकारी अपडेट",
+    "originalTitle": "Vice-President launches ‘Arogya Vasundhara’ in Jabalpur, calls for strengthening women’s healthcare and early cancer detection.",
+    "sourceLanguage": "en",
+    "summaryEn": "The Vice-President of India, Shri C. P. Radhakrishnan, today unveiled the statue of Late Justice Raj Krishna Tankha and launched Mission ‘Arogya Vasundhara’ in Jabalpur, Madhya Pradesh. Vice-President Shri C. P. Radhakrishnan, today unveiled the statue of…",
+    "summaryHi": "भारत सरकार (PIB • Vice President's Secretariat) ने एक आधिकारिक प्रेस विज्ञप्ति जारी की है: \"Vice-President launches ‘Arogya Vasundhara’ in Jabalpur, calls for strengthening women’s healthcare and early cancer detection. …\"।",
+    "excerptEn": "The Vice-President of India, Shri C. P. Radhakrishnan, today unveiled the statue of Late Justice Raj Krishna Tankha and launched Mission ‘Arogya Vasundhara’ in Jabalpur, Madhya Pradesh. Vice-President Shri C. P. Radhakrishnan, today unveiled the statue of Late Justice Raj Krishna Tankha, former Judge of the High Court of Madhya Pradesh, in Jabalpur, Madhya Pradesh. Paying tribute to his distinguished contributions to the legal profession and public service, the Vice-President described his life as an enduring example of legal scholarship, professional excellence and integrity. Vice-President Shri C. P. Radhakrishnan launched Mission ‘Arogya Vasundhara’ in Jabalpur, Madhya Pradesh, today. The initiative, organised by the Raj Krishna Tankha Foundation, is dedicated to women’s health, cancer prevention and early detection. Emphasising the importance of women’s health, the Vice-President…",
+    "organization": "PIB • Vice President's Secretariat",
+    "sourceName": "PIB (English, Official)",
+    "sourceUrl": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2358472&lang=1&reg=3",
+    "publishedAt": "2027-01-02",
+    "importantInfo": [
+      {
+        "labelEn": "Ministry / Department",
+        "labelHi": "मंत्रालय / विभाग",
+        "value": "Vice President's Secretariat"
+      },
+      {
+        "labelEn": "Press Release ID",
+        "labelHi": "प्रेस विज्ञप्ति आईडी",
+        "value": "PRID 2358472"
+      }
+    ],
+    "isPdf": false,
+    "fetchedAt": "2027-01-02T09:28:31.939Z",
+    "categoryLabel": "Govt Notification",
+    "officialBodyEn": [
+      "The Vice-President of India, Shri C. P. Radhakrishnan, today unveiled the statue of Late Justice Raj Krishna Tankha and launched Mission ‘Arogya Vasundhara’ in Jabalpur, Madhya Pradesh.",
+      "Vice-President Shri C. P. Radhakrishnan, today unveiled the statue of Late Justice Raj Krishna Tankha, former Judge of the High Court of Madhya Pradesh, in Jabalpur, Madhya Pradesh. Paying tribute to his distinguished contributions to the legal profession and public service, the Vice-President described his life as an enduring example of legal scholarship, professional excellence and integrity.",
+      "Vice-President Shri C. P. Radhakrishnan launched Mission ‘Arogya Vasundhara’ in Jabalpur, Madhya Pradesh, today. The initiative, organised by the Raj Krishna Tankha Foundation, is dedicated to women’s health, cancer prevention and early detection. Emphasising the importance of women’s health, the Vice-President said, “When we safeguard the health of women, we safeguard the health of families, communities and future generations.”",
+      "Addressing the gathering, the Vice-President described Mission Arogya Vasundhara as an important initiative dedicated to women’s health, cancer prevention and early detection. Congratulating the Raj Krishna Tankha Foundation for the initiative, he said that accessible preventive healthcare, particularly for women and people in rural and tribal regions, was essential for building a healthy and developed India.",
+      "Emphasising the importance of women’s health, the Vice-President said, “When we safeguard the health of women, we safeguard the health of families, communities and future generations.” He further observed that women’s empowerment must extend beyond education and economic opportunities to include their right to good health.",
+      "Referring to the national vision of Viksit Bharat @2047, Shri C. P. Radhakrishnan said that a healthy society was fundamental to a strong, prosperous and developed nation. He called for making quality healthcare, cancer screening and early diagnosis accessible to people in remote rural and tribal areas.",
+      "Highlighting the Government’s focus on preventive healthcare under the leadership of Prime Minister Shri Narendra Modi, the Vice-President referred to Ayushman Arogya Mandirs, the National Programme for Prevention and Control of Non-Communicable Diseases and Ayushman Bharat. He also highlighted the nationwide HPV vaccination programme for young girls to prevent cervical cancer and appreciated the historic milestone of administering over 1 Crore HPV Vaccine Doses.",
+      "Unveiling the statue of Late Justice Raj Krishna Tankha, the Vice-President paid tribute to his contribution to the legal profession and public service. Describing him as an example of legal scholarship, professional excellence and integrity, he observed, “The true measure of a life is not in its length, but in the lasting impact it leaves on society.”",
+      "Speaking on access to justice, the Vice-President appreciated the efforts of the National Legal Services Authority and Madhya Pradesh State Legal Services Authority in providing free legal aid, promoting legal awareness and facilitating dispute resolution for weaker and marginalised sections. Referring to Prime Minister’s vision of ‘Sulabh Nyay’, he said that justice must be accessible to every citizen irrespective of financial or social status.",
+      "The Vice-President also appreciated the Madhya Pradesh Government’s initiatives to strengthen cancer care and expand specialised treatment facilities for economically weaker sections."
+    ],
+    "feedId": "pib-en"
   },
   {
     "id": "d10a69fcc4",
@@ -932,7 +1220,7 @@
       }
     ],
     "isPdf": false,
-    "fetchedAt": "2027-01-02T08:24:08.366Z",
+    "fetchedAt": "2027-01-02T09:28:31.939Z",
     "categoryLabel": "Govt Notification",
     "officialBodyEn": [
       "The first World Girmitiya Games, to be held from 3 to 5 January 2027, are a homecoming through sport. Athletes from 12 countries, including Fiji, Mauritius, South Africa, Guyana, are coming to Kolkata, the city from which most Girmitiyas once sailed. The Pravasi Bharatiya Divas Convention, the flagship event of the Ministry of External Affairs to connect India with its overseas diaspora, follows in the city from 7 to 9 January. The Girmitiyas were Indians taken overseas from 1834, under colonial rule, as indentured labour: bound by contract for a fixed period, mostly on plantations. The name comes from that agreement, known as “girmit”. The first ships left Calcutta for Mauritius; others sailed to the Caribbean, Africa and Fiji. These Indians faced great hardship, on the voyage and in the years of labour that followed, yet kept their language, faith and festivals and built new lives. Their descendants are also called Girmitiyas.",
@@ -947,6 +1235,51 @@
       "On 2 November 1834, the ship Atlas reached Mauritius with the first 36 Indians brought there under indenture. The system then expanded to Africa, the Caribbean and Fiji. Indians were also sent to Malaya and Burma, now Malaysia and Myanmar, under similar arrangements. In all, more than 11.9 lakh Indians were sent to work in different parts of the world under the indenture system, between 1834 and 1920."
     ],
     "feedId": "pib-en"
+  },
+  {
+    "id": "f110923735",
+    "slug": "asamany-nlain-gtividhiyon-ki-phchan-krne-aur-saibr-dhokhadhd-i-rokne-f11092",
+    "category": "notifications",
+    "extraCategories": [],
+    "titleEn": "असामान्य ऑनलाइन गतिविधियों की पहचान करने और साइबर धोखाधड़ी रोकने में तकनीक सहायक हो सकती है: श्री अश्विनी वैष्णव",
+    "titleHi": "असामान्य ऑनलाइन गतिविधियों की पहचान करने और साइबर धोखाधड़ी रोकने में तकनीक सहायक हो सकती है: श्री अश्विनी वैष्णव",
+    "originalTitle": "असामान्य ऑनलाइन गतिविधियों की पहचान करने और साइबर धोखाधड़ी रोकने में तकनीक सहायक हो सकती है: श्री अश्विनी वैष्णव",
+    "sourceLanguage": "hi",
+    "summaryEn": "Government of India (PIB • इलेक्ट्रानिक्स एवं आईटी मंत्रालय) has issued an official release: \"असामान्य ऑनलाइन गतिविधियों की पहचान करने और साइबर धोखाधड़ी रोकने में तकनीक सहायक हो सकती है: श्री अश्विनी वैष्णव\".",
+    "summaryHi": "साइबर धोखाधड़ी की बढ़ती घटनाओं ने डिजिटल इकोसिस्टम में मजबूत तकनीकी सुरक्षा उपायों की जरूरत को उजागर किया है। चूंकि ऑनलाइन प्लेटफॉर्म उपयोगकर्ताओं के व्यवहार को समझने और उन्हें उनकी पसंद के हिसाब से कंटेंट दिखाने के लिए जटिल एल्गोरिदम का इस्तेमाल कर रहे हैं…",
+    "excerptHi": "साइबर धोखाधड़ी की बढ़ती घटनाओं ने डिजिटल इकोसिस्टम में मजबूत तकनीकी सुरक्षा उपायों की जरूरत को उजागर किया है। चूंकि ऑनलाइन प्लेटफॉर्म उपयोगकर्ताओं के व्यवहार को समझने और उन्हें उनकी पसंद के हिसाब से कंटेंट दिखाने के लिए जटिल एल्गोरिदम का इस्तेमाल कर रहे हैं, इसलिए उनकी तकनीकी क्षमताएं ऐसे असामान्य पैटर्न की पहचान करने में भी अहम भूमिका निभा सकती हैं, जो धोखाधड़ी की ओर इशारा करते हों। इस विषय पर जोर देते हुए, केंद्रीय मंत्री अश्विनी वैष्णव ने इंडिया टीवी को दिए एक इंटरव्यू में कहा, \"अगर प्लेटफॉर्म एल्गोरिदम पर इतना निवेश कर रहे हैं, तो वे साइबर धोखाधड़ी को रोकने के लिए निवेश क्यों नहीं करते? क्या प्लेटफॉर्म यह अंदाजा नहीं लगा सकते कि कहीं 'डिजिटल अरेस्ट' जैसी घटना तो नहीं हो रही? इसमें कुछ असामान्य व्यवहार शामिल हो सकता है।\" उन्होंने आगे कहा, \"अगर प्लेटफॉर्म यह जानते हैं कि किस समय कौन सा कंटेंट दिखाना है, तो उन्हें असामान्य व्यवहार की पहचान करके उस पर कार्रवाई भी करनी चाहिए। इसका मतलब…",
+    "organization": "PIB • इलेक्ट्रानिक्स एवं आईटी मंत्रालय",
+    "sourceName": "PIB (हिन्दी, Official)",
+    "sourceUrl": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2358474&lang=2&reg=48",
+    "publishedAt": "2027-01-02",
+    "importantInfo": [
+      {
+        "labelEn": "Ministry / Department",
+        "labelHi": "मंत्रालय / विभाग",
+        "value": "इलेक्ट्रानिक्स एवं आईटी मंत्रालय"
+      },
+      {
+        "labelEn": "Press Release ID",
+        "labelHi": "प्रेस विज्ञप्ति आईडी",
+        "value": "PRID 2358474"
+      }
+    ],
+    "isPdf": false,
+    "fetchedAt": "2027-01-02T09:28:31.723Z",
+    "categoryLabel": "Govt Notification",
+    "officialBodyHi": [
+      "साइबर धोखाधड़ी की बढ़ती घटनाओं ने डिजिटल इकोसिस्टम में मजबूत तकनीकी सुरक्षा उपायों की जरूरत को उजागर किया है। चूंकि ऑनलाइन प्लेटफॉर्म उपयोगकर्ताओं के व्यवहार को समझने और उन्हें उनकी पसंद के हिसाब से कंटेंट दिखाने के लिए जटिल एल्गोरिदम का इस्तेमाल कर रहे हैं, इसलिए उनकी तकनीकी क्षमताएं ऐसे असामान्य पैटर्न की पहचान करने में भी अहम भूमिका निभा सकती हैं, जो धोखाधड़ी की ओर इशारा करते हों।",
+      "इस विषय पर जोर देते हुए, केंद्रीय मंत्री अश्विनी वैष्णव ने इंडिया टीवी को दिए एक इंटरव्यू में कहा, \"अगर प्लेटफॉर्म एल्गोरिदम पर इतना निवेश कर रहे हैं, तो वे साइबर धोखाधड़ी को रोकने के लिए निवेश क्यों नहीं करते? क्या प्लेटफॉर्म यह अंदाजा नहीं लगा सकते कि कहीं 'डिजिटल अरेस्ट' जैसी घटना तो नहीं हो रही? इसमें कुछ असामान्य व्यवहार शामिल हो सकता है।\" उन्होंने आगे कहा, \"अगर प्लेटफॉर्म यह जानते हैं कि किस समय कौन सा कंटेंट दिखाना है, तो उन्हें असामान्य व्यवहार की पहचान करके उस पर कार्रवाई भी करनी चाहिए। इसका मतलब यह नहीं है कि हर किसी पर मैन्युअल रूप से नजर रखी जाए, बल्कि इसका मतलब तकनीक का इस्तेमाल करना है। अपराध से जुड़े मामलों में सामान्य और असामान्य व्यवहार की पहचान करने के लिए तकनीक का उपयोग किया जा सकता है।\"",
+      "उन्होंने इस बात पर भी जोर दिया, \"बड़ी टेक कंपनियां अपना निवेश और ध्यान अपनी पहुंच बढ़ाने और मुनाफा कमाने पर लगा रही हैं। उन्हें नागरिकों की सुरक्षा को भी उतना ही, या उससे भी ज्यादा महत्व देना चाहिए।\"",
+      "इलेक्ट्रॉनिक्स और सूचना प्रौद्योगिकी मंत्रालय द्वारा 24 दिसंबर 2026 को जारी 'भारत में ऑनलाइन सुरक्षा' पर परामर्श पत्र, उपयोगकर्ताओं की सुरक्षा के प्रति ऑनलाइन सेवा प्रदाताओं की जिम्मेदारी को और मजबूत करने का प्रयास करता है। प्रस्तावित ढांचा एक अधिक जवाबदेह और नागरिक-केंद्रित डिजिटल इकोसिस्टम को बढ़ावा देना चाहता है, जिसमें तकनीकी क्षमताओं का उपयोग जोखिमों की पहचान करने और उन्हें कम करने के लिए किया जाए, साथ ही उपयोगकर्ताओं को ऑनलाइन नुकसान के नए रूपों से बचाया जा सके।",
+      "ऑनलाइन सुरक्षा को मजबूत करने के लिए प्रस्तावित उपाय:",
+      "हानिकारक बॉट गतिविधियों का पता लगाना: बॉट से जुड़ी ऐसी अस्वाभाविक गतिविधियों की पहचान करने, उन्हें रोकने और उनके प्रभाव को कम करने के लिए तकनीकी साधनों का उपयोग करना, जो उपयोगकर्ताओं को नुकसान पहुँचा सकती हैं।",
+      "उम्र का अनुमान और उम्र की पुष्टि: उपयोगकर्ताओं की उम्र का पता लगाने और उन्हें उनकी उम्र के हिसाब से ऑनलाइन सेवाओं तक पहुँच देने के लिए तकनीकी उपाय लागू करना, खासकर बच्चों के लिए।",
+      "पैरेंटल कंट्रोल और सुरक्षित डिज़ाइन: डिजिटल माहौल में बच्चों की सुरक्षा के लिए उम्र के हिसाब से कंटेंट पर प्रतिबंध, पैरेंटल कंट्रोल और सुरक्षा पर केंद्रित डिज़ाइन सुविधाओं को शामिल करना।",
+      "छेड़छाड़-रोधी कंटेंट रिकॉर्ड: ऑनलाइन संचार सेवाओं पर बनाए या संपादित किए गए कंटेंट के साथ ऐसा डेटा जोड़ना जिससे छेड़छाड़ न की जा सके। इसमें कंटेंट के स्रोत और समय का रिकॉर्ड हो, ताकि ज़रूरत पड़ने पर उसका पता लगाया जा सके।",
+      "डीपफेक की पहचान और पता लगाने की क्षमता: कृत्रिम रूप से बनाई गई जानकारी और असली कंटेंट के बीच अंतर करने के लिए स्पष्ट लेबल, स्थायी मेटाडेटा और तकनीकी स्रोत-पहचान प्रणालियों का उपयोग करना।"
+    ],
+    "feedId": "pib-hi"
   },
   {
     "id": "9ab32c9fa4",
@@ -977,7 +1310,7 @@
       }
     ],
     "isPdf": false,
-    "fetchedAt": "2027-01-02T08:24:09.939Z",
+    "fetchedAt": "2027-01-02T09:28:31.723Z",
     "categoryLabel": "Govt Notification",
     "officialBodyHi": [
       "रोजमर्रा की जिंदगी में डिजिटल सेवाओं के बढ़ते दखल ने ऑनलाइन सुरक्षा को एक अहम विषय बना दिया है। चूंकि लोग बातचीत, जानकारी और रोजमर्रा के अन्य कामों के लिए डिजिटल प्लेटफॉर्म पर ज्यादा निर्भर हो रहे हैं, इसलिए ऑनलाइन होने वाले नुकसान और हानिकारक जानकारी पर कहीं ज्यादा ध्यान देने की जरूरत है।",
@@ -1018,7 +1351,7 @@
       }
     ],
     "isPdf": false,
-    "fetchedAt": "2027-01-02T08:24:09.939Z",
+    "fetchedAt": "2027-01-02T09:28:31.723Z",
     "categoryLabel": "Govt Notification",
     "officialBodyHi": [
       "प्रधानमंत्री श्री नरेन्‍द्र मोदी ने पश्चिम एशिया में हाल के घटनाक्रमों पर गहरी चिंता जताई है। उन्होंने कहा कि नए हमलों ने एक बार फिर पूरे क्षेत्र की शांति और स्थिरता को खतरे में डाल दिया है, जिसका वैश्विक ऊर्जा सुरक्षा और व्यापार पर भी व्यापक असर पड़ सकता है।",
@@ -1061,7 +1394,7 @@
       }
     ],
     "isPdf": false,
-    "fetchedAt": "2027-01-02T08:24:09.939Z",
+    "fetchedAt": "2027-01-02T09:28:31.723Z",
     "categoryLabel": "Govt Notification",
     "officialBodyHi": [
       "प्रधानमंत्री श्री नरेन्द्र मोदी ने मन्नथु पद्मनाभन जी की जयंती पर उनका सादर स्मरण करते हुए केरलम् के सामाजिक परिवर्तन के इतिहास में उनकी महत्वपूर्ण भूमिका को याद किया।",
@@ -1106,7 +1439,7 @@
       }
     ],
     "isPdf": false,
-    "fetchedAt": "2027-01-02T08:24:09.939Z",
+    "fetchedAt": "2027-01-02T09:28:31.723Z",
     "categoryLabel": "Govt Notification",
     "officialBodyHi": [
       "आर्टिफिशियल इंटेलिजेंस और सेमीकंडक्टर, राष्ट्रीय शक्ति, आर्थिक प्रतिस्पर्धात्मकता और तकनीकी संप्रभुता के भविष्य को आकार दे रहे हैं। 2026 में इन तकनीकों ने कई महत्वपूर्ण उपलब्धियां हासिल कीं, जो राष्ट्र की बढ़ती तकनीकी क्षमताओं और वैश्विक महत्वाकांक्षाओं को दर्शाती हैं। 'इंडिया-एआई इम्पैक्ट समिट' और स्वदेशी फाउंडेशन मॉडल से लेकर शासन और सार्वजनिक सेवाओं में एआई के व्यापक इस्तेमाल तक, इस साल एआई वैल्यू चेन के हर स्तर पर प्रगति देखने को मिली। 'सेमीकॉन 2.0', नए निवेश के वादे और घरेलू चिप निर्माण में हासिल की गई उपलब्धियों ने सेमीकंडक्टर क्षेत्र के लिए एक अहम दौर की शुरुआत की।",
@@ -1151,7 +1484,7 @@
       }
     ],
     "isPdf": false,
-    "fetchedAt": "2027-01-02T08:24:09.939Z",
+    "fetchedAt": "2027-01-02T09:28:31.723Z",
     "categoryLabel": "Govt Notification",
     "officialBodyHi": [
       "3 से 5 जनवरी 2027 तक आयोजित होने वाले पहले विश्व गिरमिटिया गेम्स, खेलों के माध्यम से अपनी जड़ों की ओर लौटने का एक प्रयास हैं। फिजी, मॉरीशस, दक्षिण अफ्रीका और गुयाना सहित 12 देशों के खिलाड़ी कोलकाता आ रहे हैं, वही शहर जहाँ से कभी ज़्यादातर गिरमिटिया लोग समुद्री जहाज़ों से रवाना हुए थे। इसके बाद, 7 से 9 जनवरी तक इसी शहर में प्रवासी भारतीय दिवस सम्मेलन का आयोजन होगा, जो भारत को विदेशों में बसे अपने प्रवासियों से जोड़ने के लिए विदेश मंत्रालय का एक प्रमुख कार्यक्रम है। गिरमिटिया उन भारतीयों को कहा जाता था, जिन्हें औपनिवेशिक शासन के दौरान 1834 से विदेशों में मज़दूरी करने के लिए ले जाया गया था। ये लोग एक निश्चित समय के लिए अनुबंध से बंधे होते थे और ज़्यादातर बागानों में काम करते थे। गिरमिटिया नाम इसी अनुबंध से आया है, जिसे 'गिरमिट' कहा जाता था। कलकत्ता से पहला जहाज़ मॉरीशस के लिए रवाना हुआ था, इसके अलावा कई जहाज़ कैरिबियन, अफ्रीका और फिजी भी गए। इन भारतीयों को समुद्री यात्रा के दौरान और उसके बाद के वर्षों में कड़ी मेहनत करते हुए बहुत कठिनाइयों का सामना करना पड़ा, फिर भी उन्होंने अपनी भाषा, आस्था और त्योहारों को जीवित रखा और एक नया जीवन बसाया। उनकी आने वाली पीढ़ियों को भी गिरमिटिया ही कहा जाता है।",
@@ -1196,7 +1529,7 @@
       }
     ],
     "isPdf": false,
-    "fetchedAt": "2027-01-02T08:24:09.939Z",
+    "fetchedAt": "2027-01-02T09:28:31.723Z",
     "categoryLabel": "Govt Notification",
     "officialBodyHi": [
       "युवा ऊर्जा से भरी हुई 2027 की ये बहुत शुभ शुरुआत है। सबसे पहले आप सभी को 2027 की बहुत-बहुत शुभकामनाएं। आज इस रोजगार मेले में देश के 71,000 से अधिक युवाओं को, Seventy One Thousand से अधिक युवाओं को सरकारी नौकरी के नियुक्ति पत्र मिल रहे हैं, और इन नौजवान साथियों में 20,000 से ज्यादा बेटियां हैं, जिन्होंने ये उपलब्धि हासिल की की है। मैं आप सभी युवा साथियों को बहुत-बहुत बधाई देता हूँ।",
@@ -1241,7 +1574,7 @@
       }
     ],
     "isPdf": false,
-    "fetchedAt": "2027-01-02T08:24:09.939Z",
+    "fetchedAt": "2027-01-02T09:28:31.723Z",
     "categoryLabel": "Govt Notification",
     "officialBodyHi": [
       "दैनिक जीवन में ऑनलाइन सेवाओं के बढ़ते महत्व को देखते हुए, ऑनलाइन सुरक्षा को सुदृढ़ करने के लिए व्यापक भागीदारी और निरंतर प्रयासों की आवश्यकता है। इस उद्देश्य से संसाधन जुटाने की आवश्यकता पर जोर देते हुए, केंद्रीय इलेक्ट्रॉनिक्स और सूचना प्रौद्योगिकी मंत्री श्री अश्विनी वैष्णव ने ऑनलाइन सुरक्षा कोष के प्रस्ताव को रेखांकित किया। यह कोष सुरक्षित डिजिटल परिवेश के निर्माण के उद्देश्य से की जाने वाली पहलों को समर्थन प्रदान करने के लिए एक व्यवस्था के रूप में प्रस्तावित है।",
@@ -2467,7 +2800,7 @@
     "publishedAt": "2027-01-01",
     "importantInfo": [],
     "isPdf": true,
-    "fetchedAt": "2027-01-02T08:24:01.654Z",
+    "fetchedAt": "2027-01-02T09:28:20.868Z",
     "categoryLabel": "Admit Card",
     "feedId": "nta-notices",
     "pdfFactsChecked": true
@@ -2496,7 +2829,7 @@
       }
     ],
     "isPdf": false,
-    "fetchedAt": "2027-01-02T08:24:02.831Z",
+    "fetchedAt": "2027-01-02T09:28:22.952Z",
     "categoryLabel": "Job",
     "officialBodyEn": [
       "Nagaland will organise a state-level programme in connection with the Central government’s 21st Rozgar Mela in Dimapur tomorrow. Minister for PHED and Cooperation, Jacob Zhimomi will distribute appointment letters to newly recruited candidates at the event. Incentives under PM Viksit Bharat Rozgar Yojana will also be disbursed to first-time employees and employers in the private sector."
@@ -2544,153 +2877,6 @@
     "feedId": "pib-hi"
   },
   {
-    "id": "a78a28e424",
-    "slug": "dae-curtain-raiser-for-india-international-science-festival-2026-hig-a78a28",
-    "category": "notifications",
-    "extraCategories": [],
-    "titleEn": "DAE curtain raiser for India International Science Festival 2026 highlights contributions of atomic energy to nation-building",
-    "titleHi": "DAE curtain raiser for India International Science Festival 2026 highlights contributions of atomic energy to nation-building — सरकारी अपडेट",
-    "originalTitle": "DAE curtain raiser for India International Science Festival 2026 highlights contributions of atomic energy to nation-building",
-    "sourceLanguage": "en",
-    "summaryEn": "The Department of Atomic Energy (DAE) organised the curtain raiser programme for the India International Science Festival (IISF) 2026 at Bhabha Auditorium in the iconic Old Yacht Club (OYC) Building of its Secretariat in Mumbai, on December 30, 2026. The…",
-    "summaryHi": "भारत सरकार (PIB • Department of Atomic Energy) ने एक आधिकारिक प्रेस विज्ञप्ति जारी की है: \"DAE curtain raiser for India International Science Festival 2026 highlights contributions of atomic energy to nation-building …\"।",
-    "excerptEn": "The Department of Atomic Energy (DAE) organised the curtain raiser programme for the India International Science Festival (IISF) 2026 at Bhabha Auditorium in the iconic Old Yacht Club (OYC) Building of its Secretariat in Mumbai, on December 30, 2026. The programme brought together distinguished representatives from the scientific and academic community, government organisations, and research institutions to highlight the significance of IISF and the Department's participation in the forthcoming festival. IISF 2026, with the theme “Bharat ka Vigyan, Vishwa ka Bhavishya”, will be held in Pune, Maharashtra, from January 11 to 14, 2027. The festival seeks to bring together India's scientific institutions, researchers, innovators, industry, students and the public on a common platform to celebrate the country's scientific achievements and explore emerging opportunities in science, technology…",
-    "organization": "PIB • Department of Atomic Energy",
-    "sourceName": "PIB (English, Official)",
-    "sourceUrl": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2358384&lang=1&reg=3",
-    "publishedAt": "2027-01-01",
-    "importantInfo": [
-      {
-        "labelEn": "Ministry / Department",
-        "labelHi": "मंत्रालय / विभाग",
-        "value": "Department of Atomic Energy"
-      },
-      {
-        "labelEn": "Press Release ID",
-        "labelHi": "प्रेस विज्ञप्ति आईडी",
-        "value": "PRID 2358384"
-      }
-    ],
-    "isPdf": false,
-    "fetchedAt": "2027-01-02T08:24:08.366Z",
-    "categoryLabel": "Govt Notification",
-    "officialBodyEn": [
-      "The Department of Atomic Energy (DAE) organised the curtain raiser programme for the India International Science Festival (IISF) 2026 at Bhabha Auditorium in the iconic Old Yacht Club (OYC) Building of its Secretariat in Mumbai, on December 30, 2026. The programme brought together distinguished representatives from the scientific and academic community, government organisations, and research institutions to highlight the significance of IISF and the Department's participation in the forthcoming festival.",
-      "IISF 2026, with the theme “Bharat ka Vigyan, Vishwa ka Bhavishya”, will be held in Pune, Maharashtra, from January 11 to 14, 2027. The festival seeks to bring together India's scientific institutions, researchers, innovators, industry, students and the public on a common platform to celebrate the country's scientific achievements and explore emerging opportunities in science, technology and innovation.",
-      "Dr. Ajit Kumar Mohanty, Secretary, DAE & Chairman, AEC, extended his best wishes for the successful conduct of IISF 2026 and expressed confidence that the festival would inspire students, young researchers and innovators to explore new frontiers of science and contribute to nation-building.",
-      "The programme commenced with the screening of a short film showcasing the DAE's scientific and technological capabilities and their applications across key sectors, including nuclear energy, healthcare, agriculture, food preservation and industry.",
-      "In his welcome address, Shri Sampathkumar Raghunathan, Head, Information Management and Coordination Division, Nuclear Controls and Planning Wing (NCPW), DAE, welcomed the dignitaries and participants. Drawing references from revered Indian scriptures, he highlighted the timeless significance accorded to knowledge, inquiry and the pursuit of science in Indian civilisation.",
-      "In his introductory remarks, Shri Rajeev Keswani, Head, Nuclear Controls and Planning Wing, DAE, highlighted the recently enacted Sustainable Harnessing and Advancement of Nuclear Energy for Transforming India (SHANTI) Act and its provisions for facilitating the wider application of nuclear energy in both power and non-power sectors. He observed that the forthcoming IISF provides an opportune platform to communicate the expanding role of nuclear science and technology in addressing national developmental priorities and societal needs.",
-      "Presenting the roadmap of IISF 2026, Prof. Thomas Pucadyil, Director, BRIC–National Centre for Cell Science (NCCS), Pune, outlined the festival's programme and the institutional ecosystem supporting its organisation. He highlighted Pune's strengths as an educational, research and information technology hub, making it an appropriate destination for hosting a national science festival of this scale. He also elaborated on the collective participation of research and academic institutions in the city.",
-      "Dr. Dhananjay Tiwary, Scientist-H and Managing Director, Biotechnology Industry Research Assistance Council (BIRAC), Department of Biotechnology, provided an overview of IISF 2026, elaborating on its programme, planned activities and the broader vision behind the festival. He highlighted the festival as a platform for connecting scientific research with innovation, industry and public engagement.",
-      "Speaking on the festival's theme, Prof. Aniruddha Bhalchandra Pandit, Vice Chancellor, Institute of Chemical Technology (ICT), Mumbai, emphasised the importance of cultivating a spirit of questioning and scientific curiosity among the youth of the country. He underscored that encouraging the habit of asking questions and seeking evidence-based answers is fundamental to developing scientific temper and nurturing the next generation of innovators.",
-      "Addressing the gathering as the Chief Guest, Prof. Shiv Abhilash Bhardwaj, Former Chairman, Atomic Energy Regulatory Board (AERB), described India's journey in atomic energy as a remarkable triumph of science and technology. He highlighted how the country's sustained efforts in developing indigenous nuclear capabilities have nurtured innovation, technological self-reliance and national development, while continuing to open new avenues for societal applications."
-    ],
-    "feedId": "pib-en"
-  },
-  {
-    "id": "92aceb447a",
-    "slug": "imd-forecasts-dense-fog-over-north-india-cold-day-conditions-to-pers-92aceb",
-    "category": "notifications",
-    "extraCategories": [],
-    "titleEn": "IMD forecasts dense fog over north India; cold day conditions to persist in Himachal, J&K",
-    "titleHi": "IMD forecasts dense fog over north India; cold day conditions to persist in Himachal, J&K — सरकारी अपडेट",
-    "originalTitle": "IMD forecasts dense fog over north India; cold day conditions to persist in Himachal, J&K",
-    "sourceLanguage": "en",
-    "summaryEn": "The India Meteorological Department (IMD) has forecast dense fog conditions over Delhi, Haryana, Chandigarh, Punjab, and Uttar Pradesh tomorrow. Similar conditions are expected over Bihar, Odisha, and parts of North East India during the next two days.…",
-    "summaryHi": "भारत सरकार (Prasar Bharati — News On AIR (All India Radio)) ने एक आधिकारिक प्रेस विज्ञप्ति जारी की है: \"IMD forecasts dense fog over north India; cold day conditions to persist in Himachal, J&K — सरकारी अपडेट\"।",
-    "excerptEn": "The India Meteorological Department (IMD) has forecast dense fog conditions over Delhi, Haryana, Chandigarh, Punjab, and Uttar Pradesh tomorrow. Similar conditions are expected over Bihar, Odisha, and parts of North East India during the next two days. Meanwhile, cold day conditions will continue to prevail over Himachal Pradesh and Jammu-Kashmir during the next two to three days. The Weather Agency has also forecast a gradual fall in the…",
-    "organization": "Prasar Bharati — News On AIR (All India Radio)",
-    "sourceName": "News On AIR — Prasar Bharati (Official)",
-    "sourceUrl": "https://newsonair.gov.in/imd-forecasts-dense-fog-over-north-india-cold-day-conditions-to-persist-in-himachal-jk/",
-    "publishedAt": "2027-01-01",
-    "importantInfo": [
-      {
-        "labelEn": "Broadcaster",
-        "labelHi": "प्रसारक",
-        "value": "All India Radio / Prasar Bharati — News On AIR"
-      }
-    ],
-    "isPdf": false,
-    "fetchedAt": "2027-01-02T08:24:02.885Z",
-    "categoryLabel": "Govt Notification",
-    "officialBodyEn": [
-      "The India Meteorological Department (IMD) has forecast dense fog conditions over Delhi, Haryana, Chandigarh, Punjab, and Uttar Pradesh tomorrow. Similar conditions are expected over Bihar, Odisha, and parts of North East India during the next two days. Meanwhile, cold day conditions will continue to prevail over Himachal Pradesh and Jammu-Kashmir during the next two to three days. The Weather Agency has also forecast a gradual fall in the minimum temperature by 2 to 3 degrees Celsius over Maharashtra during the next two days."
-    ],
-    "feedId": "noa-national"
-  },
-  {
-    "id": "e170342d27",
-    "slug": "indian-air-force-continues-sustained-hadr-operations-in-gurez-and-ka-e17034",
-    "category": "notifications",
-    "extraCategories": [],
-    "titleEn": "INDIAN AIR FORCE CONTINUES SUSTAINED HADR OPERATIONS IN GUREZ AND KARGIL SECTORS",
-    "titleHi": "INDIAN AIR FORCE CONTINUES SUSTAINED HADR OPERATIONS IN GUREZ AND KARGIL SECTORS — सरकारी अपडेट",
-    "originalTitle": "INDIAN AIR FORCE CONTINUES SUSTAINED HADR OPERATIONS IN GUREZ AND KARGIL SECTORS",
-    "sourceLanguage": "en",
-    "summaryEn": "The Indian Air Force (IAF) continues sustained Humanitarian Assistance and Disaster Relief (HADR) operations across the snowbound valleys of Gurez, Zojila–Minimarg and Kargil, providing critical assistance to communities affected by heavy snowfall and…",
-    "summaryHi": "भारत सरकार (PIB • Ministry of Defence) ने एक आधिकारिक प्रेस विज्ञप्ति जारी की है: \"INDIAN AIR FORCE CONTINUES SUSTAINED HADR OPERATIONS IN GUREZ AND KARGIL SECTORS — सरकारी अपडेट\"।",
-    "excerptEn": "The Indian Air Force (IAF) continues sustained Humanitarian Assistance and Disaster Relief (HADR) operations across the snowbound valleys of Gurez, Zojila–Minimarg and Kargil, providing critical assistance to communities affected by heavy snowfall and avalanches. Braving severe winter conditions and challenging mountainous terrain, IAF helicopters, including Chinook, Mi-171V, Advanced Light Helicopter (ALH), Cheetah and Chetak, are undertaking rescue and evacuation missions, besides airlifting essential relief material, food supplies and medical assistance to remote and inaccessible areas. Night operations, undertaken in challenging weather conditions, have further augmented the HADR effort, enhancing the IAF's ability to reach affected areas and sustain relief operations. Aerial support is also facilitating the induction of people, equipment and technical experts for restoration of…",
-    "organization": "PIB • Ministry of Defence",
-    "sourceName": "PIB (English, Official)",
-    "sourceUrl": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2358371&lang=1&reg=3",
-    "publishedAt": "2027-01-01",
-    "importantInfo": [
-      {
-        "labelEn": "Ministry / Department",
-        "labelHi": "मंत्रालय / विभाग",
-        "value": "Ministry of Defence"
-      },
-      {
-        "labelEn": "Press Release ID",
-        "labelHi": "प्रेस विज्ञप्ति आईडी",
-        "value": "PRID 2358371"
-      }
-    ],
-    "isPdf": false,
-    "fetchedAt": "2027-01-02T08:24:08.366Z",
-    "categoryLabel": "Govt Notification",
-    "officialBodyEn": [
-      "The Indian Air Force (IAF) continues sustained Humanitarian Assistance and Disaster Relief (HADR) operations across the snowbound valleys of Gurez, Zojila–Minimarg and Kargil, providing critical assistance to communities affected by heavy snowfall and avalanches.",
-      "Braving severe winter conditions and challenging mountainous terrain, IAF helicopters, including Chinook, Mi-171V, Advanced Light Helicopter (ALH), Cheetah and Chetak, are undertaking rescue and evacuation missions, besides airlifting essential relief material, food supplies and medical assistance to remote and inaccessible areas. Night operations, undertaken in challenging weather conditions, have further augmented the HADR effort, enhancing the IAF's ability to reach affected areas and sustain relief operations. Aerial support is also facilitating the induction of people, equipment and technical experts for restoration of critical road and electricity infrastructure.",
-      "In a significant development, following sustained runway snow and ice clearance efforts in coordination with the Border Roads Organisation (BRO) and the civil administration, the IAF Task Force has successfully recommenced fixed-wing operations at Kargil. Multiple AN-32 sorties have inducted essential relief material and food supplies and facilitated the evacuation of stranded civilians from the Dras–Kargil region.",
-      "So far, the IAF has successfully rescued 1,160 people and airlifted 11,100 kg of essential relief material to the affected regions. Operations are being undertaken in close coordination with the civil administration and other agencies to provide timely assistance and facilitate restoration of essential services.",
-      "The Indian Air Force remains committed to sustaining HADR operations for as long as required, reaching affected communities in the most remote and inaccessible areas despite challenging operational and weather conditions."
-    ],
-    "feedId": "pib-en"
-  },
-  {
-    "id": "cf1c2940f5",
-    "slug": "ips-officer-puneet-rastogi-takes-charge-as-tripura-dgp-cf1c29",
-    "category": "notifications",
-    "extraCategories": [],
-    "titleEn": "IPS officer Puneet Rastogi takes charge as Tripura DGP",
-    "titleHi": "IPS officer Puneet Rastogi takes charge as Tripura DGP — सरकारी अपडेट",
-    "originalTitle": "IPS officer Puneet Rastogi takes charge as Tripura DGP",
-    "sourceLanguage": "en",
-    "summaryEn": "IPS officer Puneet Rastogi formally assumed charge as the new Director General of Police (DGP) of Tripura this afternoon. He arrived in Agartala by air from Delhi and was accorded a ceremonial guard of honour before taking charge at the Police Headquarters.…",
-    "summaryHi": "भारत सरकार (Prasar Bharati — News On AIR (All India Radio)) ने एक आधिकारिक प्रेस विज्ञप्ति जारी की है: \"IPS officer Puneet Rastogi takes charge as Tripura DGP — सरकारी अपडेट\"।",
-    "excerptEn": "IPS officer Puneet Rastogi formally assumed charge as the new Director General of Police (DGP) of Tripura this afternoon. He arrived in Agartala by air from Delhi and was accorded a ceremonial guard of honour before taking charge at the Police Headquarters. IPS officer G.S. Rao had been serving as the officiating DGP since the untimely death of IPS officer Anurag on July 20. After assuming office, Mr. Rastogi said that he was returning to…",
-    "organization": "Prasar Bharati — News On AIR (All India Radio)",
-    "sourceName": "News On AIR — Prasar Bharati (Official)",
-    "sourceUrl": "https://newsonair.gov.in/ips-officer-puneet-rastogi-takes-charge-as-tripura-dgp/",
-    "publishedAt": "2027-01-01",
-    "importantInfo": [
-      {
-        "labelEn": "Broadcaster",
-        "labelHi": "प्रसारक",
-        "value": "All India Radio / Prasar Bharati — News On AIR"
-      }
-    ],
-    "isPdf": false,
-    "fetchedAt": "2027-01-02T08:24:02.835Z",
-    "categoryLabel": "Govt Notification",
-    "officialBodyEn": [
-      "IPS officer Puneet Rastogi formally assumed charge as the new Director General of Police (DGP) of Tripura this afternoon. He arrived in Agartala by air from Delhi and was accorded a ceremonial guard of honour before taking charge at the Police Headquarters. IPS officer G.S. Rao had been serving as the officiating DGP since the untimely death of IPS officer Anurag on July 20. After assuming office, Mr. Rastogi said that he was returning to Tripura after a gap of four and a half years. Having served in the state for 17 years, he said he was familiar with its people and various aspects of…"
-    ],
-    "feedId": "noa-regional"
-  },
-  {
     "id": "6946f8718b",
     "slug": "kolkata-to-host-pravasi-bharatiya-divas-with-focus-on-girmitiya-comm-6946f8",
     "category": "notifications",
@@ -2714,7 +2900,7 @@
       }
     ],
     "isPdf": false,
-    "fetchedAt": "2027-01-02T08:24:02.885Z",
+    "fetchedAt": "2027-01-02T09:28:22.896Z",
     "categoryLabel": "Govt Notification",
     "officialBodyEn": [
       "Prime Minister Narendra Modi will inaugurate the 19th Pravasi Bharatiya Divas Convention in Kolkata on the 8th of this month. For the first time, the convention is being organised in Kolkata, with a special focus on the Girmitiya community. Addressing a media briefing in New Delhi today, External Affairs Ministry spokesperson Randhir Jaiswal said that the three-day convention will be organised by the Ministry of External Affairs in partnership with the Government of West Bengal from January 7 to 9, this year. The theme of this year’s convention is ‘Return to Roots: Reigniting Diaspora Connect…"
@@ -2745,7 +2931,7 @@
       }
     ],
     "isPdf": false,
-    "fetchedAt": "2027-01-02T08:24:02.834Z",
+    "fetchedAt": "2027-01-02T09:28:22.954Z",
     "categoryLabel": "Govt Notification",
     "officialBodyEn": [
       "Maharashtra government has launched a special campaign to ensure that every eligible citizen belonging to the Denotified and Nomadic Tribes (DNT/NT) communities receives caste certificates, necessary documents and benefits under various government schemes. Special camps will be organised across Maharashtra on January 6, 7 and 8. Minister for Other Backward Bahujan Welfare Atul Save has appealed to eligible citizens to participate in the campaign and avail themselves of the benefits. As per the target set by Chief Minister Devendra Fadnavis, the administration must ensure that no eligible…"
@@ -2776,7 +2962,7 @@
       }
     ],
     "isPdf": false,
-    "fetchedAt": "2027-01-02T08:24:02.834Z",
+    "fetchedAt": "2027-01-02T09:28:22.954Z",
     "categoryLabel": "Govt Notification",
     "officialBodyEn": [
       "Manipur Police has highlighted its major achievements during 2026 with the release of its annual report. According to the report, security forces recovered a total of 2,246 firearms, 34,570 rounds of ammunition and 1,719 explosives from various locations across the state during the year. As part of the government’s efforts to restore peace and normalcy in the state, three homecoming ceremonies were organised during the year. A total of 241 cadres belonging to different insurgent groups laid down their arms and joined the mainstream. During these ceremonies, 170 firearms and explosives were…"
@@ -2807,94 +2993,12 @@
       }
     ],
     "isPdf": false,
-    "fetchedAt": "2027-01-02T08:24:02.832Z",
+    "fetchedAt": "2027-01-02T09:28:22.953Z",
     "categoryLabel": "Govt Notification",
     "officialBodyEn": [
       "President Droupadi Murmu, who is on a five-day visit to Odisha, celebrated New Year today in her native Rairangpur in Mayurbhanj district today, with a series of programmes highlighting tribal heritage, healthcare, sports and regional development. In a major boost to railway connectivity, she inaugurated the redeveloped Badampahar and Rairangpur railway stations under the Amrit Bharat Station Scheme. The President also flagged off the new daily express train connecting Badampahar with Puri and travelled on its inaugural journey to Rairangpur. “From paying tribute to the nation’s bravehearts…"
     ],
     "feedId": "noa-regional"
-  },
-  {
-    "id": "ef2cfcabd9",
-    "slug": "president-of-india-graces-various-programmes-at-rairangpur-odisha-on-ef2cfc",
-    "category": "notifications",
-    "extraCategories": [],
-    "titleEn": "PRESIDENT OF INDIA GRACES VARIOUS PROGRAMMES AT RAIRANGPUR, ODISHA ON THE OCCASION OF NEW YEAR",
-    "titleHi": "PRESIDENT OF INDIA GRACES VARIOUS PROGRAMMES AT RAIRANGPUR, ODISHA ON THE OCCASION OF NEW YEAR — सरकारी अपडेट",
-    "originalTitle": "PRESIDENT OF INDIA GRACES VARIOUS PROGRAMMES AT RAIRANGPUR, ODISHA ON THE OCCASION OF NEW YEAR",
-    "sourceLanguage": "en",
-    "summaryEn": "The President of India, Smt. Droupadi Murmu is in her hometown Rairangpur, Odisha today (January 1, 2027). The President commenced her day by exchanging New Year greetings with Governor of Odisha and other dignitaries. Later, she visited the newly opened…",
-    "summaryHi": "भारत सरकार (PIB • President's Secretariat) ने एक आधिकारिक प्रेस विज्ञप्ति जारी की है: \"PRESIDENT OF INDIA GRACES VARIOUS PROGRAMMES AT RAIRANGPUR, ODISHA ON THE OCCASION OF NEW YEAR — सरकारी अपडेट\"।",
-    "excerptEn": "The President of India, Smt. Droupadi Murmu is in her hometown Rairangpur, Odisha today (January 1, 2027). The President commenced her day by exchanging New Year greetings with Governor of Odisha and other dignitaries. Later, she visited the newly opened Ex-servicemen CSD Canteen at Rairangpur and met Veer Naaris. Subsequently, the President visited the Sports Complex at Rairangpur and interacted with sportspersons. The President witnessed the exchange of an MoU between the Department of Health and Family Welfare, Government of Odisha and M/s P. D. Hinduja Hospital and Medical Research Centre and flagged off the Mobile Health Unit. She also interacted with a group of Jaher Than Pramukhs (Headmen of the Santhal Pooja Sthals).",
-    "organization": "PIB • President's Secretariat",
-    "sourceName": "PIB (English, Official)",
-    "sourceUrl": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2358386&lang=1&reg=3",
-    "publishedAt": "2027-01-01",
-    "importantInfo": [
-      {
-        "labelEn": "Ministry / Department",
-        "labelHi": "मंत्रालय / विभाग",
-        "value": "President's Secretariat"
-      },
-      {
-        "labelEn": "Press Release ID",
-        "labelHi": "प्रेस विज्ञप्ति आईडी",
-        "value": "PRID 2358386"
-      }
-    ],
-    "isPdf": false,
-    "fetchedAt": "2027-01-02T08:24:08.366Z",
-    "categoryLabel": "Govt Notification",
-    "officialBodyEn": [
-      "The President of India, Smt. Droupadi Murmu is in her hometown Rairangpur, Odisha today (January 1, 2027).",
-      "The President commenced her day by exchanging New Year greetings with Governor of Odisha and other dignitaries. Later, she visited the newly opened Ex-servicemen CSD Canteen at Rairangpur and met Veer Naaris.",
-      "Subsequently, the President visited the Sports Complex at Rairangpur and interacted with sportspersons.",
-      "The President witnessed the exchange of an MoU between the Department of Health and Family Welfare, Government of Odisha and M/s P. D. Hinduja Hospital and Medical Research Centre and flagged off the Mobile Health Unit. She also interacted with a group of Jaher Than Pramukhs (Headmen of the Santhal Pooja Sthals).",
-      "Later, the President inaugurated the Badampahar Amrit Bharat Railway Station and flagged off a new daily Express Train between Badampahar and Puri. At Rairangpur, she also inaugurated Rairangpur Amrit Bharat Railway Station and interacted with a group of persons affected by Sickle Cell Amemia in the district of Mayurbhanj."
-    ],
-    "feedId": "pib-en"
-  },
-  {
-    "id": "c2571072ea",
-    "slug": "prime-minister-condoles-the-demise-of-noted-gujarat-industrialist-sh-c25710",
-    "category": "notifications",
-    "extraCategories": [],
-    "titleEn": "Prime Minister condoles the demise of noted Gujarat industrialist Shri Anilbhai Bakari",
-    "titleHi": "Prime Minister condoles the demise of noted Gujarat industrialist Shri Anilbhai Bakari — सरकारी अपडेट",
-    "originalTitle": "Prime Minister condoles the demise of noted Gujarat industrialist Shri Anilbhai Bakari",
-    "sourceLanguage": "en",
-    "summaryEn": "The Prime Minister, Shri Narendra Modi, expressed deep grief over the demise of noted Gujarat industrialist Shri Anilbhai Bakari. The Prime Minister said that his life was an inspiring example of entrepreneurship and value-based business practices. He noted…",
-    "summaryHi": "भारत सरकार (PIB • Prime Minister's Office) ने एक आधिकारिक प्रेस विज्ञप्ति जारी की है: \"Prime Minister condoles the demise of noted Gujarat industrialist Shri Anilbhai Bakari — सरकारी अपडेट\"।",
-    "excerptEn": "The Prime Minister, Shri Narendra Modi, expressed deep grief over the demise of noted Gujarat industrialist Shri Anilbhai Bakari. The Prime Minister said that his life was an inspiring example of entrepreneurship and value-based business practices. He noted that his contributions to the development of Ahmedabad would always be remembered. Shri Modi extended his heartfelt condolences to the bereaved family and prayed for eternal peace for the departed soul and strength for the family to bear this loss. “ગુજરાતના વરિષ્ઠ ઉદ્યોગપતિ શ્રી અનિલભાઈ બકેરીના અવસાનના સમાચારથી ખૂબ દુઃખ થયું.",
-    "organization": "PIB • Prime Minister's Office",
-    "sourceName": "PIB (English, Official)",
-    "sourceUrl": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2358388&lang=1&reg=3",
-    "publishedAt": "2027-01-01",
-    "importantInfo": [
-      {
-        "labelEn": "Ministry / Department",
-        "labelHi": "मंत्रालय / विभाग",
-        "value": "Prime Minister's Office"
-      },
-      {
-        "labelEn": "Press Release ID",
-        "labelHi": "प्रेस विज्ञप्ति आईडी",
-        "value": "PRID 2358388"
-      }
-    ],
-    "isPdf": false,
-    "fetchedAt": "2027-01-02T08:24:08.366Z",
-    "categoryLabel": "Govt Notification",
-    "officialBodyEn": [
-      "The Prime Minister, Shri Narendra Modi, expressed deep grief over the demise of noted Gujarat industrialist Shri Anilbhai Bakari.",
-      "The Prime Minister said that his life was an inspiring example of entrepreneurship and value-based business practices. He noted that his contributions to the development of Ahmedabad would always be remembered.",
-      "Shri Modi extended his heartfelt condolences to the bereaved family and prayed for eternal peace for the departed soul and strength for the family to bear this loss.",
-      "“ગુજરાતના વરિષ્ઠ ઉદ્યોગપતિ શ્રી અનિલભાઈ બકેરીના અવસાનના સમાચારથી ખૂબ દુઃખ થયું.",
-      "તેમનું જીવન ઉદ્યોગસાહસિકતા અને મૂલ્યનિષ્ઠ વ્યવસાયનું પ્રેરણાદાયી ઉદાહરણ છે. અમદાવાદના વિકાસમાં તેમનું યોગદાન હંમેશાં સ્મરણીય રહેશે.",
-      "સદ્ગતના આત્માને શાંતિ મળે અને પરિવારજનોને આ દુઃખ સહન કરવાની શક્તિ મળે તેવી પ્રાર્થના.",
-      "ગુજરાતના વરિષ્ઠ ઉદ્યોગપતિ શ્રી અનિલભાઈ બકેરીના અવસાનના સમાચારથી ખૂબ દુઃખ થયું. તેમનું જીવન ઉદ્યોગસાહસિકતા અને મૂલ્યનિષ્ઠ વ્યવસાયનું પ્રેરણાદાયી ઉદાહરણ છે. અમદાવાદના વિકાસમાં તેમનું યોગદાન હંમેશાં સ્મરણીય રહેશે. સદ્ગતના આત્માને શાંતિ મળે અને પરિવારજનોને આ દુઃખ સહન કરવાની શક્તિ મળે તેવી પ્રાર્થના. ભાવભીની શ્રદ્ધાંજલિ. ૐ શાંતિ 🙏"
-    ],
-    "feedId": "pib-en"
   },
   {
     "id": "dd41955eca",
@@ -2920,12 +3024,57 @@
       }
     ],
     "isPdf": false,
-    "fetchedAt": "2027-01-02T08:24:02.833Z",
+    "fetchedAt": "2027-01-02T09:28:22.953Z",
     "categoryLabel": "Govt Notification",
     "officialBodyEn": [
       "Rescue and relief operations have been intensified in Gurez Valley of north Kashmir’s Bandipora district following a series of avalanches, with the Indian Army, Indian Air Force and National Disaster Response Force (NDRF) jointly engaged in the operation. More from our Correspondent: The Indian Army, in coordination with the Indian Air Force and NDRF, has inducted specialised avalanche rescue and medical teams into the affected areas. Communication services in Tulail Valley near Angaikot have also been restored after remaining disrupted for 71 hours. In another tragic incident, an avalanche…"
     ],
     "feedId": "noa-regional"
+  },
+  {
+    "id": "f6f85ce51a",
+    "slug": "sajag-dashboard-launched-to-strengthen-monitoring-and-analysis-of-co-f6f85c",
+    "category": "notifications",
+    "extraCategories": [],
+    "titleEn": "SAJAG Dashboard launched to strengthen monitoring and analysis of consumer grievances through National Consumer Helpline",
+    "titleHi": "SAJAG Dashboard launched to strengthen monitoring and analysis of consumer grievances through National Consumer Helpline — सरकारी अपडेट",
+    "originalTitle": "SAJAG Dashboard launched to strengthen monitoring and analysis of consumer grievances through National Consumer Helpline",
+    "sourceLanguage": "en",
+    "summaryEn": "A key feature of the dashboard is its statistical alert model, which flags any unusual rise in grievances against a particular company, within a sector or from a city. This will enable the Department to identify emerging consumer issues and facilitate early…",
+    "summaryHi": "भारत सरकार (PIB • Ministry of Consumer Affairs, Food & Public Distribution) ने एक आधिकारिक प्रेस विज्ञप्ति जारी की है: \"SAJAG Dashboard launched to strengthen monitoring and analysis of consumer grievances through National Consumer Helpline — सरकारी…\"।",
+    "excerptEn": "A key feature of the dashboard is its statistical alert model, which flags any unusual rise in grievances against a particular company, within a sector or from a city. This will enable the Department to identify emerging consumer issues and facilitate early intervention. Insights generated through data analytics will be shared with the Central Consumer Protection Authority (CCPA) for class action and with the concerned regulators for necessary action. Consumers across the country can register their grievances through the toll-free number 1915, which is available in 17 languages: Hindi, English, Kashmiri, Punjabi, Nepali, Gujarati, Marathi, Kannada, Telugu, Tamil, Malayalam, Maithili, Santhali, Bengali, Odia, Assamese and Manipuri. Callers can interact directly with human agents who assist them in registering grievances. This provides consumers with an opportunity to explain their…",
+    "organization": "PIB • Ministry of Consumer Affairs, Food & Public Distribution",
+    "sourceName": "PIB (English, Official)",
+    "sourceUrl": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2358155&lang=1&reg=3",
+    "publishedAt": "2027-01-01",
+    "importantInfo": [
+      {
+        "labelEn": "Ministry / Department",
+        "labelHi": "मंत्रालय / विभाग",
+        "value": "Ministry of Consumer Affairs, Food & Public Distribution"
+      },
+      {
+        "labelEn": "Press Release ID",
+        "labelHi": "प्रेस विज्ञप्ति आईडी",
+        "value": "PRID 2358155"
+      }
+    ],
+    "isPdf": false,
+    "fetchedAt": "2027-01-02T09:28:31.939Z",
+    "categoryLabel": "Govt Notification",
+    "officialBodyEn": [
+      "A key feature of the dashboard is its statistical alert model, which flags any unusual rise in grievances against a particular company, within a sector or from a city. This will enable the Department to identify emerging consumer issues and facilitate early intervention. Insights generated through data analytics will be shared with the Central Consumer Protection Authority (CCPA) for class action and with the concerned regulators for necessary action.",
+      "Consumers across the country can register their grievances through the toll-free number 1915, which is available in 17 languages: Hindi, English, Kashmiri, Punjabi, Nepali, Gujarati, Marathi, Kannada, Telugu, Tamil, Malayalam, Maithili, Santhali, Bengali, Odia, Assamese and Manipuri.",
+      "Callers can interact directly with human agents who assist them in registering grievances. This provides consumers with an opportunity to explain their concerns in a language of their choice and ensures a more accessible and personalised grievance registration process.",
+      "With the growing use of digital services, NCH has also expanded its digital grievance registration channels. Around 64% of grievances were received through digital modes in 2026 (as of 30 November 2026), indicating increasing consumer adoption of digital platforms.",
+      "The number of companies participating in the programme has increased more than eightfold, from 263 in 2017 to over 2,200 in 2026 (as of 30 November 2026), reflecting growing participation by companies in consumer grievance redressal.",
+      "SAJAG Dashboard launched on National Consumer Day 2026 to strengthen monitoring and analysis of consumer grievances.",
+      "Refunds of over ₹165 crore facilitated through NCH between 25 April 2025 and 30 November 2026.",
+      "Average monthly grievances increased nearly sixfold, from around 37,000 in 2017 to 2.18 lakh in 2026 (as of 30 November 2026).",
+      "64% of grievances received through digital modes in 2026 (as of 30 November 2026).",
+      "Over 2,200 convergence partner companies as of 30 November 2026, compared to 263 in 2017."
+    ],
+    "feedId": "pib-en"
   },
   {
     "id": "67addb564f",
@@ -2951,52 +3100,12 @@
       }
     ],
     "isPdf": false,
-    "fetchedAt": "2027-01-02T08:24:02.832Z",
+    "fetchedAt": "2027-01-02T09:28:22.952Z",
     "categoryLabel": "Govt Notification",
     "officialBodyEn": [
       "Tripura government has constituted a seven-member high-level committee today to examine the possibility of implementing the Uniform Civil Code (UCC) in the state. Retired Supreme Court Justice Ranjana Prakash Desai has been appointed as the chairperson of the committee. According to Law Department Deputy Secretary, Shankha Shubhra Datta the committee will conduct a detailed examination of the constitutional, legal, social, cultural and administrative aspects of implementing the Uniform Civil Code in Tripura and submit its recommendations to the state government. The other members of the…"
     ],
     "feedId": "noa-regional"
-  },
-  {
-    "id": "e5a094587a",
-    "slug": "under-21st-rozgar-mela-pm-to-distribute-over-71-000-appointment-lett-e5a094",
-    "category": "notifications",
-    "extraCategories": [],
-    "titleEn": "Under 21st Rozgar Mela, PM to distribute over 71,000 appointment letters to the newly appointed youth on 2nd January",
-    "titleHi": "Under 21st Rozgar Mela, PM to distribute over 71,000 appointment letters to the newly appointed youth on 2nd January — सरकारी अपडेट",
-    "originalTitle": "Under 21st Rozgar Mela, PM to distribute over 71,000 appointment letters to the newly appointed youth on 2nd January",
-    "sourceLanguage": "en",
-    "summaryEn": "Prime Minister Shri Narendra Modi will distribute more than 71,000 appointment letters to newly appointed youth in various Government Departments and Organisations under the 21st Rozgar Mela on 2nd January 2027 at 11 AM via video conferencing. Prime Minister…",
-    "summaryHi": "भारत सरकार (PIB • Prime Minister's Office) ने एक आधिकारिक प्रेस विज्ञप्ति जारी की है: \"Under 21st Rozgar Mela, PM to distribute over 71,000 appointment letters to the newly appointed youth on 2nd January — सरकारी…\"।",
-    "excerptEn": "Prime Minister Shri Narendra Modi will distribute more than 71,000 appointment letters to newly appointed youth in various Government Departments and Organisations under the 21st Rozgar Mela on 2nd January 2027 at 11 AM via video conferencing. Prime Minister will also disburse incentives amounting to around ₹3,900 crore under the Pradhan Mantri Viksit Bharat Rozgar Yojana (PM-VBRY). He will also address the gathering on the occasion. The newly recruited candidates will join various Ministries and Departments of the Government of India, including the Department of Posts, Ministry of Railways, Ministry of Home Affairs, Department of School Education & Literacy, Department of Financial Services and Ministry of Defence, among others. With the 21st Rozgar Mela, around 13.45 lakh appointment letters will have been distributed so far. During the programme, Prime Minister will also disburse…",
-    "organization": "PIB • Prime Minister's Office",
-    "sourceName": "PIB (English, Official)",
-    "sourceUrl": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2358103&lang=1&reg=3",
-    "publishedAt": "2027-01-01",
-    "importantInfo": [
-      {
-        "labelEn": "Ministry / Department",
-        "labelHi": "मंत्रालय / विभाग",
-        "value": "Prime Minister's Office"
-      },
-      {
-        "labelEn": "Press Release ID",
-        "labelHi": "प्रेस विज्ञप्ति आईडी",
-        "value": "PRID 2358103"
-      }
-    ],
-    "isPdf": false,
-    "fetchedAt": "2027-01-02T08:24:08.365Z",
-    "categoryLabel": "Govt Notification",
-    "officialBodyEn": [
-      "Prime Minister Shri Narendra Modi will distribute more than 71,000 appointment letters to newly appointed youth in various Government Departments and Organisations under the 21st Rozgar Mela on 2nd January 2027 at 11 AM via video conferencing. Prime Minister will also disburse incentives amounting to around ₹3,900 crore under the Pradhan Mantri Viksit Bharat Rozgar Yojana (PM-VBRY). He will also address the gathering on the occasion.",
-      "The newly recruited candidates will join various Ministries and Departments of the Government of India, including the Department of Posts, Ministry of Railways, Ministry of Home Affairs, Department of School Education & Literacy, Department of Financial Services and Ministry of Defence, among others. With the 21st Rozgar Mela, around 13.45 lakh appointment letters will have been distributed so far.",
-      "During the programme, Prime Minister will also disburse incentives worth around ₹3,900 crore under PM-VBRY to more than 16.6 lakh first-time employees and more than 1 lakh employers for supporting the creation of 47 lakh additional jobs in the private sector.",
-      "PM-VBRY, the Government’s flagship Employment Linked Incentive Scheme, with a total outlay of around 1 lakh crore, aims to incentivise the creation of more than 3.5 crore jobs over a period of two years. The scheme incentivises both employees entering the formal workforce for the first time and employers generating additional employment opportunities. Since the implementation of the scheme, incentives amounting to over ₹1,200 crore have been disbursed to around 20 lakh first-time employees, while over ₹4,000 crore has been disbursed to around 1.1 lakh beneficiary establishments in the private sector.",
-      "Rozgar Mela and PM-VBRY reflect the Prime Minister’s vision of according the highest priority to employment generation. Together, these initiatives underscore the Government’s commitment to expanding employment opportunities across the public and private sectors, enhancing employability, promoting formalisation of the workforce and strengthening social security."
-    ],
-    "feedId": "pib-en"
   },
   {
     "id": "121c8e03e0",
@@ -3040,88 +3149,39 @@
     "feedId": "pib-hi"
   },
   {
-    "id": "ade6d667ac",
-    "slug": "aeeeepiephe-ne-labhansh-bhugtan-ke-lnbit-mamlon-ka-niptara-kiya-do-m-ade6d6",
+    "id": "85a590e9ec",
+    "slug": "kuno-rashtriy-udyan-men-nv-vrsh-ke-phle-din-panch-chita-shavkon-ka-j-85a590",
     "category": "notifications",
     "extraCategories": [],
-    "titleEn": "आईईपीएफए ने लाभांश भुगतान के लंबित मामलों का निपटारा किया; दो महीने में 188 करोड़ रुपये का वितरण",
-    "titleHi": "आईईपीएफए ने लाभांश भुगतान के लंबित मामलों का निपटारा किया; दो महीने में 188 करोड़ रुपये का वितरण",
-    "originalTitle": "आईईपीएफए ने लाभांश भुगतान के लंबित मामलों का निपटारा किया; दो महीने में 188 करोड़ रुपये का वितरण",
+    "titleEn": "कुनो राष्ट्रीय उद्यान में नव वर्ष के पहले दिन पांच चीता शावकों का जन्म; भारत में चीतों की संख्या बढ़कर 68 हुई",
+    "titleHi": "कुनो राष्ट्रीय उद्यान में नव वर्ष के पहले दिन पांच चीता शावकों का जन्म; भारत में चीतों की संख्या बढ़कर 68 हुई",
+    "originalTitle": "कुनो राष्ट्रीय उद्यान में नव वर्ष के पहले दिन पांच चीता शावकों का जन्म; भारत में चीतों की संख्या बढ़कर 68 हुई",
     "sourceLanguage": "hi",
-    "summaryEn": "Government of India (PIB • कॉरपोरेट कार्य मंत्रालय) has issued an official release: \"आईईपीएफए ने लाभांश भुगतान के लंबित मामलों का निपटारा किया; दो महीने में 188 करोड़ रुपये का वितरण\".",
-    "summaryHi": "कॉरपोरेट कार्य मंत्रालय के अंतर्गत निवेशक शिक्षा और संरक्षण निधि प्राधिकरण (आईईपीएफए) ने एक विशेष समर्पित बैंकिंग माध्यम से लाभांश भुगतान के लगभग 79,500 दावों के चिह्नित लंबित मामलों का पूरा निपटारा सफलतापूर्वक कर दिया है। वैध निवेशक दावों का समय पर निपटारा…",
-    "excerptHi": "कॉरपोरेट कार्य मंत्रालय के अंतर्गत निवेशक शिक्षा और संरक्षण निधि प्राधिकरण (आईईपीएफए) ने एक विशेष समर्पित बैंकिंग माध्यम से लाभांश भुगतान के लगभग 79,500 दावों के चिह्नित लंबित मामलों का पूरा निपटारा सफलतापूर्वक कर दिया है। वैध निवेशक दावों का समय पर निपटारा सुनिश्चित करने और निवेशकों का विश्वास मजबूत करने की दिशा में यह एक महत्वपूर्ण कदम है। आईईपीएफए की स्थापना के बाद पिछले पूरे दशक में कुल लगभग 133 करोड़ रुपए का लाभांश वितरित किया गया था। इसकी तुलना में प्राधिकरण ने लगभग दो महीने में ही करीब 188 करोड़ रुपए वितरित किए हैं, जो पिछले पूरे दशक में किए गए वितरण से लगभग 41 प्रतिशत अधिक है। यह आईईपीएफए की कार्यकुशलता और निवेशकों को समय पर सेवाएँ उपलब्ध कराने की क्षमता में उल्लेखनीय सुधार का प्रतीक है। कुछ मामले बैंकों द्वारा वापस किए गए हैं, जिनका मुख्य कारण दावेदारों के बैंक खातों का गलत विवरण या विवरण में बदलाव होना है। इन मामलों में शीघ्र भुगतान सुनिश्चित करने के लिए आईईपीएफए संबंधित…",
-    "organization": "PIB • कॉरपोरेट कार्य मंत्रालय",
+    "summaryEn": "Government of India (PIB • पर्यावरण, वन एवं जलवायु परिवर्तन मंत्रालय) has issued an official release: \"कुनो राष्ट्रीय उद्यान में नव वर्ष के पहले दिन पांच चीता शावकों का जन्म; भारत में चीतों की संख्या बढ़कर 68 हुई\".",
+    "summaryHi": "केंद्रीय पर्यावरण, वन और जलवायु परिवर्तन मंत्री श्री भूपेंद्र यादव ने आज मध्य प्रदेश के कुनो राष्ट्रीय उद्यान में सात वर्षीय मादा चीते वीरा के पांच शावकों के जन्म की घोषणा की। यह अच्छी खबर नव वर्ष 2027 के पहले दिन आई है। वीरा ने दूसरी बार शावकों को जन्म दिया…",
+    "excerptHi": "केंद्रीय पर्यावरण, वन और जलवायु परिवर्तन मंत्री श्री भूपेंद्र यादव ने आज मध्य प्रदेश के कुनो राष्ट्रीय उद्यान में सात वर्षीय मादा चीते वीरा के पांच शावकों के जन्म की घोषणा की। यह अच्छी खबर नव वर्ष 2027 के पहले दिन आई है। वीरा ने दूसरी बार शावकों को जन्म दिया है और यह चीता परियोजना के लिए एक और उत्साहजनक महत्वपूर्ण उपलब्धि है। A wonderful New Year gift from Kuno! 🐆 A big congratulations to our beloved female cheetah Veera, aged 7 years, on giving birth to her second litter of five cubs on the very first day of 2027. What a beautiful beginning to the New Year! This is yet another encouraging milestone for Project Cheetah and a wonderful testament to the growing success of cheetah reintroduction efforts in India. With the birth of these five cubs, the total cheetah population in India has now reached 68, including 49 Indian-born cheetahs. Heartiest congratulations to the entire Kuno team…",
+    "organization": "PIB • पर्यावरण, वन एवं जलवायु परिवर्तन मंत्रालय",
     "sourceName": "PIB (हिन्दी, Official)",
-    "sourceUrl": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2358344&lang=2&reg=48",
+    "sourceUrl": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2358309&lang=2&reg=48",
     "publishedAt": "2027-01-01",
     "importantInfo": [
       {
         "labelEn": "Ministry / Department",
         "labelHi": "मंत्रालय / विभाग",
-        "value": "कॉरपोरेट कार्य मंत्रालय"
+        "value": "पर्यावरण, वन एवं जलवायु परिवर्तन मंत्रालय"
       },
       {
         "labelEn": "Press Release ID",
         "labelHi": "प्रेस विज्ञप्ति आईडी",
-        "value": "PRID 2358344"
+        "value": "PRID 2358309"
       }
     ],
     "isPdf": false,
-    "fetchedAt": "2027-01-02T07:19:20.648Z",
+    "fetchedAt": "2027-01-02T09:28:31.723Z",
     "categoryLabel": "Govt Notification",
     "officialBodyHi": [
-      "कॉरपोरेट कार्य मंत्रालय के अंतर्गत निवेशक शिक्षा और संरक्षण निधि प्राधिकरण (आईईपीएफए) ने एक विशेष समर्पित बैंकिंग माध्यम से लाभांश भुगतान के लगभग 79,500 दावों के चिह्नित लंबित मामलों का पूरा निपटारा सफलतापूर्वक कर दिया है। वैध निवेशक दावों का समय पर निपटारा सुनिश्चित करने और निवेशकों का विश्वास मजबूत करने की दिशा में यह एक महत्वपूर्ण कदम है।",
-      "आईईपीएफए की स्थापना के बाद पिछले पूरे दशक में कुल लगभग 133 करोड़ रुपए का लाभांश वितरित किया गया था। इसकी तुलना में प्राधिकरण ने लगभग दो महीने में ही करीब 188 करोड़ रुपए वितरित किए हैं, जो पिछले पूरे दशक में किए गए वितरण से लगभग 41 प्रतिशत अधिक है। यह आईईपीएफए की कार्यकुशलता और निवेशकों को समय पर सेवाएँ उपलब्ध कराने की क्षमता में उल्लेखनीय सुधार का प्रतीक है। कुछ मामले बैंकों द्वारा वापस किए गए हैं, जिनका मुख्य कारण दावेदारों के बैंक खातों का गलत विवरण या विवरण में बदलाव होना है।",
-      "इन मामलों में शीघ्र भुगतान सुनिश्चित करने के लिए आईईपीएफए संबंधित कंपनियों और दावेदारों के साथ व्यवस्थित रूप से संपर्क कर रहा है, ताकि बैंक खातों के विवरण में आवश्यक सुधार कराए जा सकें।",
-      "यह उपलब्धि आईईपीएफए की टीम के समर्पित प्रयासों तथा वेतन एवं लेखा कार्यालय (पीएओ), सार्वजनिक वित्तीय प्रबंधन प्रणाली (पीएफएमएस) और प्राधिकृत बैंक द्वारा दिए गए सहयोग एवं संस्थागत समर्थन से संभव हुई है। यह पहल दर्शाती है कि प्रशासनिक स्तर पर केंद्रित ध्यान, प्रक्रियाओं में नवाचार और संस्थानों के बीच समन्वय से सार्वजनिक सेवाओं की आपूर्ति में उल्लेखनीय सुधार किया जा सकता है तथा लंबे समय से लंबित मामलों का समाधान संभव है।",
-      "मंत्रालय इस सुधार को बनाए रखने और आईईपीएफए के संस्थागत एवं प्रौद्योगिकी संबंधी ढाँचे को और मजबूत करने के लिए प्रतिबद्ध है, ताकि निवेशकों के वैध दावों का कुशलतापूर्वक, पारदर्शी तरीके से और समय पर निपटारा सुनिश्चित किया जा सके। मंत्रालय उत्तरदायी और नागरिक-केंद्रित सेवा वितरण के माध्यम से निवेशकों का विश्वास और मजबूत करने पर निरंतर ध्यान दे रहा है।",
-      "निवेशक शिक्षा और संरक्षण निधि प्राधिकरण (आईईपीएफए) की स्थापना कॉरपोरेट कार्य मंत्रालय के अंतर्गत कंपनी अधिनियम, 2013 की धारा 125 के तहत की गई थी। इसे पात्र दावेदारों को दावा न की गई पात्र शेयरधारिता, लाभांश और अन्य राशियों की वापसी की सुविधा प्रदान करने की जिम्मेदारी सौंपी गई है। आईईपीएफए निवेशकों में जागरूकता और शिक्षा को बढ़ावा देने के लिए भी पहल करता है, ताकि वे सोच-समझकर वित्तीय निर्णय ले सकें और निवेशकों के हितों की रक्षा हो सके।"
-    ],
-    "feedId": "pib-hi"
-  },
-  {
-    "id": "087e7630ac",
-    "slug": "kendriy-khel-mntri-d-mnsukh-mndaviya-aur-meghaly-ke-mukhymntri-konra-087e76",
-    "category": "notifications",
-    "extraCategories": [],
-    "titleEn": "केंद्रीय खेल मंत्री डॉ. मनसुख मंडाविया और मेघालय के मुख्यमंत्री कोनराड के. संगमा ने आगामी राष्ट्रीय खेलों की तैयारियों की समीक्षा की",
-    "titleHi": "केंद्रीय खेल मंत्री डॉ. मनसुख मंडाविया और मेघालय के मुख्यमंत्री कोनराड के. संगमा ने आगामी राष्ट्रीय खेलों की तैयारियों की समीक्षा की",
-    "originalTitle": "केंद्रीय खेल मंत्री डॉ. मनसुख मंडाविया और मेघालय के मुख्यमंत्री कोनराड के. संगमा ने आगामी राष्ट्रीय खेलों की तैयारियों की समीक्षा की",
-    "sourceLanguage": "hi",
-    "summaryEn": "Government of India (PIB • युवा कार्यक्रम एवं खेल मंत्रालय) has issued an official release: \"केंद्रीय खेल मंत्री डॉ. मनसुख मंडाविया और मेघालय के मुख्यमंत्री कोनराड के. संगमा ने आगामी राष्ट्रीय खेलों की तैयारियों की समीक्षा…\".",
-    "summaryHi": "युवा कार्यक्रम एवं खेल मंत्री डॉ. मनसुख मंडाविया ने आगामी राष्ट्रीय खेलों की तैयारियों की समीक्षा की। इस बैठक में मेघालय के मुख्यमंत्री श्री कोनराड के. संगमा भी वर्चुअल माध्यम से शामिल हुए। समीक्षा बैठक के दौरान केंद्रीय खेल मंत्री ने खेलों के सुचारू एवं सफल…",
-    "excerptHi": "युवा कार्यक्रम एवं खेल मंत्री डॉ. मनसुख मंडाविया ने आगामी राष्ट्रीय खेलों की तैयारियों की समीक्षा की। इस बैठक में मेघालय के मुख्यमंत्री श्री कोनराड के. संगमा भी वर्चुअल माध्यम से शामिल हुए। समीक्षा बैठक के दौरान केंद्रीय खेल मंत्री ने खेलों के सुचारू एवं सफल आयोजन को सुनिश्चित करने के लिए सभी संबंधित विभागों और हितधारकों के बीच बेहतर तालमेल की आवश्यकता पर बल दिया। साथ ही उन्होंने अवसंरचना, खेल स्थलों एवं रसद व्यवस्थाओं को समय पर पूरा करने की भी बात कही। इस बैठक में भारतीय ओलंपिक संघ के अध्यक्ष गगन नारंग, आईओए के मुख्य कार्यकारी अधिकारी रघुराम अय्यर, खेल विभाग के सचिव हरि रंजन राव, मेघालय के खेल सचिव, युवा कार्यक्रम एवं खेल मंत्रालय के वरिष्ठ अधिकारी और विभिन्न राष्ट्रीय खेल महासंघों के प्रतिनिधियों सहित अन्य लोग शामिल हुए। डॉ. मांडविया ने कहा कि राष्ट्रीय खेल केवल एक खेल प्रतियोगिता से कहीं बढ़कर हैं क्योंकि ये देश की बेहतरीन खेल प्रतिभाओं की पहचान करने और उन्हें निखारने के लिए एक…",
-    "organization": "PIB • युवा कार्यक्रम एवं खेल मंत्रालय",
-    "sourceName": "PIB (हिन्दी, Official)",
-    "sourceUrl": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2358376&lang=2&reg=48",
-    "publishedAt": "2027-01-01",
-    "importantInfo": [
-      {
-        "labelEn": "Ministry / Department",
-        "labelHi": "मंत्रालय / विभाग",
-        "value": "युवा कार्यक्रम एवं खेल मंत्रालय"
-      },
-      {
-        "labelEn": "Press Release ID",
-        "labelHi": "प्रेस विज्ञप्ति आईडी",
-        "value": "PRID 2358376"
-      }
-    ],
-    "isPdf": false,
-    "fetchedAt": "2027-01-02T08:24:09.940Z",
-    "categoryLabel": "Govt Notification",
-    "officialBodyHi": [
-      "युवा कार्यक्रम एवं खेल मंत्री डॉ. मनसुख मंडाविया ने आगामी राष्ट्रीय खेलों की तैयारियों की समीक्षा की। इस बैठक में मेघालय के मुख्यमंत्री श्री कोनराड के. संगमा भी वर्चुअल माध्यम से शामिल हुए।",
-      "समीक्षा बैठक के दौरान केंद्रीय खेल मंत्री ने खेलों के सुचारू एवं सफल आयोजन को सुनिश्चित करने के लिए सभी संबंधित विभागों और हितधारकों के बीच बेहतर तालमेल की आवश्यकता पर बल दिया। साथ ही उन्होंने अवसंरचना, खेल स्थलों एवं रसद व्यवस्थाओं को समय पर पूरा करने की भी बात कही।",
-      "इस बैठक में भारतीय ओलंपिक संघ के अध्यक्ष गगन नारंग, आईओए के मुख्य कार्यकारी अधिकारी रघुराम अय्यर, खेल विभाग के सचिव हरि रंजन राव, मेघालय के खेल सचिव, युवा कार्यक्रम एवं खेल मंत्रालय के वरिष्ठ अधिकारी और विभिन्न राष्ट्रीय खेल महासंघों के प्रतिनिधियों सहित अन्य लोग शामिल हुए।",
-      "डॉ. मांडविया ने कहा कि राष्ट्रीय खेल केवल एक खेल प्रतियोगिता से कहीं बढ़कर हैं क्योंकि ये देश की बेहतरीन खेल प्रतिभाओं की पहचान करने और उन्हें निखारने के लिए एक महत्वपूर्ण मंच प्रदान करते हैं।",
-      "डॉ. मांडविया ने कहा, \"मेघालय में खेलों में हिस्सा लेने वाले खिलाड़ी आगे चलकर 2036 के ओलंपिक खेलों में भारत का प्रतिनिधित्व कर सकते हैं और देश की खेल संबंधी आकांक्षाओं के ध्वजवाहक के रूप में उभर सकते हैं।\"",
-      "इस संदर्भ में, केंद्रीय मंत्री ने एथलीटों को बेहतरीन प्रतिस्पर्धा, अंतरराष्ट्रीय स्तर का अनुभव और अपनी प्रतिभा का प्रदर्शन करने के लिए सही मंच उपलब्ध कराने के महत्व पर बल दिया।",
-      "उन्होंने आगे कहा, \"राष्ट्रीय खेलों में एक उच्च-स्तरीय प्रतिस्पर्धी माहौल होना चाहिए जो एथलीटों को अपना सर्वश्रेष्ठ प्रदर्शन करने में मदद करे और उन्हें अंतरराष्ट्रीय स्तर की बड़ी प्रतियोगिताओं के लिए तैयार करे।\"",
-      "केंद्रीय मंत्री ने जोर देकर कहा कि राष्ट्रीय खेलों का तकनीकी संचालन एनं खेल का मानक अंतरराष्ट्रीय स्तर के अनुरूप होना चाहिए।",
-      "उन्होंने आगे कहा, \"राष्ट्रीय खेलों में देश के शीर्ष एथलीटों की भागीदारी होनी चाहिए ताकि प्रतिस्पर्धा के उच्च मानक बने रहें।\"",
-      "डॉ. मांडविया ने खेलो इंडिया यूथ गेम्स के सफल आयोजन का उदाहरण देते हुए प्रमुख खेल आयोजनों के सफल संचालन में सुव्यवस्थित योजना, विभिन्न विभागों के बीच प्रभावी समन्वय और संस्थागत स्तर पर मजबूत सहयोग के महत्व को रेखांकित किया।"
+      "केंद्रीय पर्यावरण, वन और जलवायु परिवर्तन मंत्री श्री भूपेंद्र यादव ने आज मध्य प्रदेश के कुनो राष्ट्रीय उद्यान में सात वर्षीय मादा चीते वीरा के पांच शावकों के जन्म की घोषणा की। यह अच्छी खबर नव वर्ष 2027 के पहले दिन आई है। वीरा ने दूसरी बार शावकों को जन्म दिया है और यह चीता परियोजना के लिए एक और उत्साहजनक महत्वपूर्ण उपलब्धि है।",
+      "A wonderful New Year gift from Kuno! 🐆 A big congratulations to our beloved female cheetah Veera, aged 7 years, on giving birth to her second litter of five cubs on the very first day of 2027. What a beautiful beginning to the New Year! This is yet another encouraging milestone for Project Cheetah and a wonderful testament to the growing success of cheetah reintroduction efforts in India. With the birth of these five cubs, the total cheetah population in India has now reached 68, including 49 Indian-born cheetahs. Heartiest congratulations to the entire Kuno team, veterinarians, field staff and all those working tirelessly for the conservation of these magnificent animals. May the New Year bring good health, safe growth and a bright future to Veera and her five little cubs! A truly special New Year gift from Nature! 🌿🐆"
     ],
     "feedId": "pib-hi"
   },
@@ -3154,7 +3214,7 @@
       }
     ],
     "isPdf": false,
-    "fetchedAt": "2027-01-02T08:24:09.940Z",
+    "fetchedAt": "2027-01-02T09:28:31.724Z",
     "categoryLabel": "Govt Notification",
     "officialBodyHi": [
       "नए साल की शुरुआत एक समावेशी और सशक्त समाज के प्रति नए संकल्प के साथ करते हुए केंद्रीय सामाजिक न्याय और अधिकारिता मंत्री डॉ. वीरेंद्र कुमार ने आज पंजाब के लुधियाना स्थित गुरु नानक भवन में एक ‘सामाजिक अधिकारिता शिविर’ का उद्घाटन किया। भारत सरकार के सामाजिक न्याय एवं अधिकारिता मंत्रालय की 'राष्ट्रीय वयोश्री योजना' (आरवीवाई) और 'दिव्यांगजनों के लिए सहायता' (एडीआईपी) योजना के तहत आयोजित इस कार्यक्रम का उद्देश्य वरिष्ठ नागरिकों और दिव्यांगजनों को उनकी जरूरत के हिसाब से सहायक उपकरण उपलब्ध कराना है, ताकि वे अधिक स्वतंत्र, गरिमापूर्ण और परिपूर्ण जीवन यापन कर सकें।",
@@ -3198,7 +3258,7 @@
       }
     ],
     "isPdf": false,
-    "fetchedAt": "2027-01-02T08:24:09.940Z",
+    "fetchedAt": "2027-01-02T09:28:31.724Z",
     "categoryLabel": "Govt Notification",
     "officialBodyHi": [
       "भारतीय वायु सेना (आईएएफ) गुरेज़, ज़ोजिला–मिनिमर्ग और कारगिल की बर्फ से ढकी घाटियों में लगातार मानवीय सहायता एवं आपदा राहत (एचएडीआर) अभियान चलाते हुए भारी बर्फबारी और हिमस्खलन से प्रभावित समुदायों को महत्वपूर्ण सहायता उपलब्ध करा रही है।",
@@ -3238,7 +3298,7 @@
       }
     ],
     "isPdf": false,
-    "fetchedAt": "2027-01-02T08:24:09.939Z",
+    "fetchedAt": "2027-01-02T09:28:31.724Z",
     "categoryLabel": "Govt Notification",
     "officialBodyHi": [
       "प्रधानमंत्री श्री नरेन्द्र मोदी ने गुजरात के प्रख्यात उद्योगपति श्री अनिलभाई बकेरी के निधन पर गहरा शोक व्यक्त किया।",
@@ -3280,7 +3340,7 @@
       }
     ],
     "isPdf": false,
-    "fetchedAt": "2027-01-02T08:24:09.940Z",
+    "fetchedAt": "2027-01-02T09:28:31.724Z",
     "categoryLabel": "Govt Notification",
     "officialBodyHi": [
       "परमाणु ऊर्जा विभाग (डीएई) ने 30 दिसंबर, 2026 को मुंबई में अपने सचिवालय की प्रतिष्ठित ओल्ड यॉट क्लब (ओवाईसी) इमारत स्थित भाभा सभागार में भारत अंतरराष्ट्रीय विज्ञान महोत्सव (आईआईएसएफ) 2026 के लिए कर्टेन रेज़र कार्यक्रम आयोजित किया। इस कार्यक्रम में वैज्ञानिक एवं शैक्षणिक समुदाय, सरकारी संगठनों और अनुसंधान संस्थानों के प्रतिष्ठित प्रतिनिधियों ने भाग लिया। इसका उद्देश्य आईआईएसएफ के महत्व और आगामी महोत्सव में विभाग की भागीदारी को रेखांकित करना था।",
@@ -3325,7 +3385,7 @@
       }
     ],
     "isPdf": false,
-    "fetchedAt": "2027-01-02T08:24:09.940Z",
+    "fetchedAt": "2027-01-02T09:28:31.724Z",
     "categoryLabel": "Govt Notification",
     "officialBodyHi": [
       "भारत की राष्ट्रपति, श्रीमती द्रौपदी मुर्मु आज, 1 जनवरी 2027 कोअपने गृह नगर राइरंगपुर, ओड़िशा में हैं।",
@@ -3365,7 +3425,7 @@
       }
     ],
     "isPdf": false,
-    "fetchedAt": "2027-01-02T08:24:09.940Z",
+    "fetchedAt": "2027-01-02T09:28:31.724Z",
     "categoryLabel": "Govt Notification",
     "officialBodyHi": [
       "वर्ष 2026 भारत की ग्रामीण पेयजल यात्रा में एक निर्णायक चरण रहा। इस दौरान, विभाग ने जल जीवन मिशन (जेजेएम) के तहत पेयजल सेवाओं के दीर्घकालिक स्थायित्व को सुदृढ़ करने के लिए कई महत्वपूर्ण नीतिगत, संस्थागत और तकनीकी सुधार किए। 2019 के बाद से घरों में नल से पानी की आपूर्ति के बड़े विस्तार को आगे बढ़ाते हुए, इस मिशन ने भरोसेमंद सेवा वितरण, सामुदायिक स्वामित्व, जल स्रोतों का स्थायित्व और जवाबदेह ग्रामीण जल प्रशासन की दिशा में एक व्यापक बदलाव किया है।",
@@ -5615,7 +5675,7 @@
     "publishedAt": "2026-12-31",
     "importantInfo": [],
     "isPdf": true,
-    "fetchedAt": "2027-01-02T08:24:01.655Z",
+    "fetchedAt": "2027-01-02T09:28:20.869Z",
     "categoryLabel": "Exam",
     "feedId": "nta-notices",
     "pdfFacts": {
@@ -5668,7 +5728,7 @@
     "publishedAt": "2026-12-31",
     "importantInfo": [],
     "isPdf": true,
-    "fetchedAt": "2027-01-02T08:24:01.655Z",
+    "fetchedAt": "2027-01-02T09:28:20.868Z",
     "categoryLabel": "Exam",
     "feedId": "nta-notices",
     "pdfFactsChecked": true
@@ -5691,7 +5751,7 @@
     "publishedAt": "2026-12-31",
     "importantInfo": [],
     "isPdf": true,
-    "fetchedAt": "2027-01-02T08:24:01.655Z",
+    "fetchedAt": "2027-01-02T09:28:20.868Z",
     "categoryLabel": "Exam",
     "feedId": "nta-notices",
     "pdfFactsChecked": true
@@ -5714,7 +5774,7 @@
     "publishedAt": "2026-12-31",
     "importantInfo": [],
     "isPdf": true,
-    "fetchedAt": "2027-01-02T08:24:01.655Z",
+    "fetchedAt": "2027-01-02T09:28:20.868Z",
     "categoryLabel": "Exam",
     "feedId": "nta-notices",
     "pdfFacts": {
@@ -5757,7 +5817,7 @@
     "publishedAt": "2026-12-31",
     "importantInfo": [],
     "isPdf": false,
-    "fetchedAt": "2027-01-02T08:24:01.392Z",
+    "fetchedAt": "2027-01-02T09:28:20.957Z",
     "categoryLabel": "Job",
     "feedId": "ibps-official"
   },
@@ -5779,7 +5839,7 @@
     "publishedAt": "2026-12-31",
     "importantInfo": [],
     "isPdf": false,
-    "fetchedAt": "2027-01-02T08:24:01.391Z",
+    "fetchedAt": "2027-01-02T09:28:20.957Z",
     "categoryLabel": "Job",
     "feedId": "ibps-official"
   },
@@ -8104,7 +8164,7 @@
     "publishedAt": "2026-12-30",
     "importantInfo": [],
     "isPdf": true,
-    "fetchedAt": "2027-01-02T08:24:01.655Z",
+    "fetchedAt": "2027-01-02T09:28:20.869Z",
     "categoryLabel": "Exam",
     "feedId": "nta-notices",
     "pdfFactsChecked": true
@@ -12615,7 +12675,7 @@
     "publishedAt": "2026-12-29",
     "importantInfo": [],
     "isPdf": false,
-    "fetchedAt": "2027-01-02T08:24:01.392Z",
+    "fetchedAt": "2027-01-02T09:28:20.957Z",
     "categoryLabel": "Job",
     "feedId": "ibps-official",
     "pdfFacts": {
@@ -14873,7 +14933,7 @@
     "publishedAt": "2026-12-28",
     "importantInfo": [],
     "isPdf": true,
-    "fetchedAt": "2027-01-02T08:24:01.656Z",
+    "fetchedAt": "2027-01-02T09:28:20.869Z",
     "categoryLabel": "Admit Card",
     "feedId": "nta-notices",
     "pdfFactsChecked": true
@@ -14896,7 +14956,7 @@
     "publishedAt": "2026-12-28",
     "importantInfo": [],
     "isPdf": true,
-    "fetchedAt": "2027-01-02T08:24:01.656Z",
+    "fetchedAt": "2027-01-02T09:28:20.870Z",
     "categoryLabel": "Exam",
     "feedId": "nta-notices",
     "pdfFacts": {
@@ -15720,7 +15780,7 @@
     "publishedAt": "2026-12-27",
     "importantInfo": [],
     "isPdf": true,
-    "fetchedAt": "2027-01-02T08:24:01.656Z",
+    "fetchedAt": "2027-01-02T09:28:20.870Z",
     "categoryLabel": "Admit Card",
     "feedId": "nta-notices",
     "pdfFacts": {
@@ -15759,7 +15819,7 @@
     "publishedAt": "2026-12-27",
     "importantInfo": [],
     "isPdf": true,
-    "fetchedAt": "2027-01-02T08:24:01.656Z",
+    "fetchedAt": "2027-01-02T09:28:20.875Z",
     "categoryLabel": "Exam",
     "feedId": "nta-notices",
     "pdfFactsChecked": true
@@ -16636,7 +16696,7 @@
     "publishedAt": "2026-12-26",
     "importantInfo": [],
     "isPdf": false,
-    "fetchedAt": "2027-01-02T08:24:01.392Z",
+    "fetchedAt": "2027-01-02T09:28:20.957Z",
     "categoryLabel": "Job",
     "feedId": "ibps-official",
     "pdfFacts": {
@@ -17085,7 +17145,7 @@
     "publishedAt": "2026-12-25",
     "importantInfo": [],
     "isPdf": true,
-    "fetchedAt": "2027-01-02T08:24:01.656Z",
+    "fetchedAt": "2027-01-02T09:28:20.875Z",
     "categoryLabel": "Exam",
     "feedId": "nta-notices",
     "pdfFacts": {
@@ -19091,7 +19151,7 @@
     "publishedAt": "2026-12-24",
     "importantInfo": [],
     "isPdf": true,
-    "fetchedAt": "2027-01-02T08:24:01.656Z",
+    "fetchedAt": "2027-01-02T09:28:20.875Z",
     "categoryLabel": "Exam",
     "feedId": "nta-notices",
     "pdfFactsChecked": true
@@ -19114,7 +19174,7 @@
     "publishedAt": "2026-12-24",
     "importantInfo": [],
     "isPdf": false,
-    "fetchedAt": "2027-01-02T08:24:01.392Z",
+    "fetchedAt": "2027-01-02T09:28:20.957Z",
     "categoryLabel": "Job",
     "feedId": "ibps-official"
   },
@@ -19136,7 +19196,7 @@
     "publishedAt": "2026-12-24",
     "importantInfo": [],
     "isPdf": false,
-    "fetchedAt": "2027-01-02T08:24:01.392Z",
+    "fetchedAt": "2027-01-02T09:28:20.957Z",
     "categoryLabel": "Job",
     "feedId": "ibps-official"
   },
@@ -21767,7 +21827,7 @@
     "publishedAt": "2026-12-23",
     "importantInfo": [],
     "isPdf": true,
-    "fetchedAt": "2027-01-02T08:24:01.657Z",
+    "fetchedAt": "2027-01-02T09:28:20.875Z",
     "categoryLabel": "Exam",
     "feedId": "nta-notices",
     "pdfFactsChecked": true
@@ -23718,7 +23778,7 @@
     "publishedAt": "2026-12-22",
     "importantInfo": [],
     "isPdf": true,
-    "fetchedAt": "2027-01-02T08:24:01.657Z",
+    "fetchedAt": "2027-01-02T09:28:20.875Z",
     "categoryLabel": "Exam",
     "feedId": "nta-notices",
     "pdfFactsChecked": true
@@ -25486,7 +25546,7 @@
     "publishedAt": "2026-12-21",
     "importantInfo": [],
     "isPdf": true,
-    "fetchedAt": "2027-01-02T08:24:01.657Z",
+    "fetchedAt": "2027-01-02T09:28:20.875Z",
     "categoryLabel": "Exam",
     "feedId": "nta-notices",
     "pdfFactsChecked": true
@@ -25509,7 +25569,7 @@
     "publishedAt": "2026-12-21",
     "importantInfo": [],
     "isPdf": true,
-    "fetchedAt": "2027-01-02T08:24:01.657Z",
+    "fetchedAt": "2027-01-02T09:28:20.875Z",
     "categoryLabel": "Exam",
     "feedId": "nta-notices",
     "pdfFactsChecked": true
@@ -25532,7 +25592,7 @@
     "publishedAt": "2026-12-21",
     "importantInfo": [],
     "isPdf": true,
-    "fetchedAt": "2027-01-02T08:24:01.657Z",
+    "fetchedAt": "2027-01-02T09:28:20.875Z",
     "categoryLabel": "Exam",
     "feedId": "nta-notices",
     "pdfFacts": {
@@ -25612,7 +25672,7 @@
     "publishedAt": "2026-12-20",
     "importantInfo": [],
     "isPdf": true,
-    "fetchedAt": "2027-01-02T08:24:01.657Z",
+    "fetchedAt": "2027-01-02T09:28:20.875Z",
     "categoryLabel": "Exam",
     "feedId": "nta-notices",
     "pdfFactsChecked": true
@@ -25635,7 +25695,7 @@
     "publishedAt": "2026-12-20",
     "importantInfo": [],
     "isPdf": true,
-    "fetchedAt": "2027-01-02T08:24:01.657Z",
+    "fetchedAt": "2027-01-02T09:28:20.875Z",
     "categoryLabel": "Exam",
     "feedId": "nta-notices",
     "pdfFactsChecked": true
@@ -27022,7 +27082,7 @@
     "publishedAt": "2026-12-19",
     "importantInfo": [],
     "isPdf": true,
-    "fetchedAt": "2027-01-02T08:24:01.657Z",
+    "fetchedAt": "2027-01-02T09:28:20.875Z",
     "categoryLabel": "Exam",
     "feedId": "nta-notices",
     "pdfFacts": {
@@ -29045,7 +29105,7 @@
       }
     ],
     "isPdf": false,
-    "fetchedAt": "2027-01-02T08:24:03.883Z",
+    "fetchedAt": "2027-01-02T09:28:23.947Z",
     "categoryLabel": "Result",
     "feedId": "upsc-results"
   },
@@ -29082,7 +29142,7 @@
       }
     ],
     "isPdf": false,
-    "fetchedAt": "2027-01-02T08:24:03.882Z",
+    "fetchedAt": "2027-01-02T09:28:23.946Z",
     "categoryLabel": "Result",
     "feedId": "upsc-results"
   },
@@ -29119,7 +29179,7 @@
       }
     ],
     "isPdf": false,
-    "fetchedAt": "2027-01-02T08:24:03.883Z",
+    "fetchedAt": "2027-01-02T09:28:23.947Z",
     "categoryLabel": "Result",
     "feedId": "upsc-results"
   },
@@ -29156,7 +29216,7 @@
       }
     ],
     "isPdf": false,
-    "fetchedAt": "2027-01-02T08:24:03.883Z",
+    "fetchedAt": "2027-01-02T09:28:23.947Z",
     "categoryLabel": "Result",
     "feedId": "upsc-results"
   },
@@ -29193,7 +29253,7 @@
       }
     ],
     "isPdf": false,
-    "fetchedAt": "2027-01-02T08:24:03.882Z",
+    "fetchedAt": "2027-01-02T09:28:23.946Z",
     "categoryLabel": "Result",
     "feedId": "upsc-results"
   },
@@ -29230,7 +29290,7 @@
       }
     ],
     "isPdf": false,
-    "fetchedAt": "2027-01-02T08:24:03.883Z",
+    "fetchedAt": "2027-01-02T09:28:23.947Z",
     "categoryLabel": "Result",
     "feedId": "upsc-results"
   },
@@ -29267,7 +29327,7 @@
       }
     ],
     "isPdf": false,
-    "fetchedAt": "2027-01-02T08:24:03.883Z",
+    "fetchedAt": "2027-01-02T09:28:23.947Z",
     "categoryLabel": "Result",
     "feedId": "upsc-results"
   },
@@ -29304,7 +29364,7 @@
       }
     ],
     "isPdf": false,
-    "fetchedAt": "2027-01-02T08:24:03.883Z",
+    "fetchedAt": "2027-01-02T09:28:23.946Z",
     "categoryLabel": "Result",
     "feedId": "upsc-results"
   },
@@ -29341,7 +29401,7 @@
       }
     ],
     "isPdf": false,
-    "fetchedAt": "2027-01-02T08:24:03.883Z",
+    "fetchedAt": "2027-01-02T09:28:23.946Z",
     "categoryLabel": "Result",
     "feedId": "upsc-results"
   },
@@ -29378,7 +29438,7 @@
       }
     ],
     "isPdf": false,
-    "fetchedAt": "2027-01-02T08:24:03.882Z",
+    "fetchedAt": "2027-01-02T09:28:23.946Z",
     "categoryLabel": "Result",
     "feedId": "upsc-results"
   },
@@ -32020,7 +32080,7 @@
     "publishedAt": "2026-12-16",
     "importantInfo": [],
     "isPdf": true,
-    "fetchedAt": "2027-01-02T08:24:01.657Z",
+    "fetchedAt": "2027-01-02T09:28:20.875Z",
     "categoryLabel": "Exam",
     "feedId": "nta-notices",
     "pdfFactsChecked": true
@@ -33971,7 +34031,7 @@
     "publishedAt": "2026-12-14",
     "importantInfo": [],
     "isPdf": true,
-    "fetchedAt": "2027-01-02T08:24:01.658Z",
+    "fetchedAt": "2027-01-02T09:28:20.876Z",
     "categoryLabel": "Exam",
     "feedId": "nta-notices",
     "pdfFacts": {
@@ -35768,7 +35828,7 @@
     "publishedAt": "2026-12-11",
     "importantInfo": [],
     "isPdf": true,
-    "fetchedAt": "2027-01-02T08:24:01.658Z",
+    "fetchedAt": "2027-01-02T09:28:20.876Z",
     "categoryLabel": "Admit Card",
     "feedId": "nta-notices",
     "pdfFactsChecked": true
@@ -36419,7 +36479,7 @@
     "publishedAt": "2026-12-10",
     "importantInfo": [],
     "isPdf": true,
-    "fetchedAt": "2027-01-02T08:24:01.658Z",
+    "fetchedAt": "2027-01-02T09:28:20.876Z",
     "categoryLabel": "Exam",
     "feedId": "nta-notices",
     "pdfFactsChecked": true
@@ -37454,7 +37514,7 @@
     "publishedAt": "2026-12-09",
     "importantInfo": [],
     "isPdf": true,
-    "fetchedAt": "2027-01-02T08:24:01.658Z",
+    "fetchedAt": "2027-01-02T09:28:20.876Z",
     "categoryLabel": "Exam",
     "feedId": "nta-notices",
     "pdfFactsChecked": true
@@ -37477,7 +37537,7 @@
     "publishedAt": "2026-12-09",
     "importantInfo": [],
     "isPdf": false,
-    "fetchedAt": "2027-01-02T08:24:01.393Z",
+    "fetchedAt": "2027-01-02T09:28:20.957Z",
     "categoryLabel": "Job",
     "feedId": "ibps-official"
   },
@@ -38299,7 +38359,7 @@
     "publishedAt": "2026-12-08",
     "importantInfo": [],
     "isPdf": true,
-    "fetchedAt": "2027-01-02T08:24:01.658Z",
+    "fetchedAt": "2027-01-02T09:28:20.876Z",
     "categoryLabel": "Admit Card",
     "feedId": "nta-notices",
     "pdfFactsChecked": true
@@ -38322,7 +38382,7 @@
     "publishedAt": "2026-12-08",
     "importantInfo": [],
     "isPdf": true,
-    "fetchedAt": "2027-01-02T08:24:01.658Z",
+    "fetchedAt": "2027-01-02T09:28:20.876Z",
     "categoryLabel": "Admit Card",
     "feedId": "nta-notices",
     "pdfFactsChecked": true
@@ -38345,7 +38405,7 @@
     "publishedAt": "2026-12-08",
     "importantInfo": [],
     "isPdf": true,
-    "fetchedAt": "2027-01-02T08:24:01.658Z",
+    "fetchedAt": "2027-01-02T09:28:20.876Z",
     "categoryLabel": "Exam",
     "feedId": "nta-notices",
     "pdfFactsChecked": true
@@ -39260,7 +39320,7 @@
       }
     ],
     "isPdf": true,
-    "fetchedAt": "2027-01-02T08:24:03.053Z",
+    "fetchedAt": "2027-01-02T09:28:23.699Z",
     "categoryLabel": "Govt Notification",
     "feedId": "ctet-official",
     "pdfFacts": {
@@ -39935,7 +39995,7 @@
     "publishedAt": "2026-12-05",
     "importantInfo": [],
     "isPdf": true,
-    "fetchedAt": "2027-01-02T08:24:01.659Z",
+    "fetchedAt": "2027-01-02T09:28:20.876Z",
     "categoryLabel": "Exam",
     "feedId": "nta-notices",
     "pdfFactsChecked": true
@@ -39958,7 +40018,7 @@
     "publishedAt": "2026-12-05",
     "importantInfo": [],
     "isPdf": true,
-    "fetchedAt": "2027-01-02T08:24:01.658Z",
+    "fetchedAt": "2027-01-02T09:28:20.876Z",
     "categoryLabel": "Exam",
     "feedId": "nta-notices",
     "pdfFacts": {
@@ -39995,7 +40055,7 @@
     "publishedAt": "2026-12-05",
     "importantInfo": [],
     "isPdf": false,
-    "fetchedAt": "2027-01-02T08:24:01.393Z",
+    "fetchedAt": "2027-01-02T09:28:20.957Z",
     "categoryLabel": "Job",
     "feedId": "ibps-official"
   },
@@ -43048,7 +43108,7 @@
     "publishedAt": "2026-12-02",
     "importantInfo": [],
     "isPdf": true,
-    "fetchedAt": "2027-01-02T08:24:01.659Z",
+    "fetchedAt": "2027-01-02T09:28:20.876Z",
     "categoryLabel": "Exam",
     "feedId": "nta-notices",
     "pdfFactsChecked": true
@@ -43071,7 +43131,7 @@
     "publishedAt": "2026-12-02",
     "importantInfo": [],
     "isPdf": true,
-    "fetchedAt": "2027-01-02T08:24:01.659Z",
+    "fetchedAt": "2027-01-02T09:28:20.876Z",
     "categoryLabel": "Exam",
     "feedId": "nta-notices",
     "pdfFactsChecked": true
@@ -43094,7 +43154,7 @@
     "publishedAt": "2026-12-02",
     "importantInfo": [],
     "isPdf": true,
-    "fetchedAt": "2027-01-02T08:24:01.659Z",
+    "fetchedAt": "2027-01-02T09:28:20.876Z",
     "categoryLabel": "Exam",
     "feedId": "nta-notices",
     "pdfFactsChecked": true
@@ -44772,7 +44832,7 @@
     "publishedAt": "2026-12-01",
     "importantInfo": [],
     "isPdf": true,
-    "fetchedAt": "2027-01-02T08:24:01.659Z",
+    "fetchedAt": "2027-01-02T09:28:20.876Z",
     "categoryLabel": "Admit Card",
     "feedId": "nta-notices",
     "pdfFactsChecked": true
@@ -44795,7 +44855,7 @@
     "publishedAt": "2026-12-01",
     "importantInfo": [],
     "isPdf": true,
-    "fetchedAt": "2027-01-02T08:24:01.659Z",
+    "fetchedAt": "2027-01-02T09:28:20.876Z",
     "categoryLabel": "Exam",
     "feedId": "nta-notices",
     "pdfFactsChecked": true
@@ -45755,58 +45815,9 @@
     "publishedAt": "2026-11-30",
     "importantInfo": [],
     "isPdf": true,
-    "fetchedAt": "2027-01-02T08:24:01.659Z",
+    "fetchedAt": "2027-01-02T09:28:20.876Z",
     "categoryLabel": "Admit Card",
     "feedId": "nta-notices",
-    "pdfFactsChecked": true
-  },
-  {
-    "id": "b6e2b24fe4",
-    "slug": "inviting-online-applications-for-empanelment-of-scribes-for-conduct-b6e2b2",
-    "category": "exams",
-    "extraCategories": [],
-    "titleEn": "Inviting Online Applications for Empanelment of Scribes for Conduct of NTA Examinations in Computer-Based Test (CBT) Mode and Pen Paper Test (PPT) mode - reg.",
-    "titleHi": "Inviting ऑनलाइन आवेदन for Empanelment of Scribes for Conduct of NTA Examinations in Computer-Based Test (CBT) Mode and Pen Paper Test (PPT) mode - reg.",
-    "originalTitle": "Inviting Online Applications for Empanelment of Scribes for Conduct of NTA Examinations in Computer-Based Test (CBT) Mode and Pen Paper Test (PPT) mode - reg.",
-    "sourceLanguage": "en",
-    "summaryEn": "National Testing Agency (NTA) has published an official examination notice: \"Inviting Online Applications for Empanelment of Scribes for Conduct of NTA Examinations in Computer-Based Test (CBT) Mode and Pen…\".",
-    "summaryHi": "National Testing Agency (NTA) ने परीक्षा संबंधी आधिकारिक सूचना जारी की है: \"Inviting ऑनलाइन आवेदन for Empanelment of Scribes for Conduct of NTA Examinations in Computer-Based Test (CBT) Mode and Pen Paper…\"।",
-    "organization": "National Testing Agency (NTA)",
-    "sourceName": "NTA (Official)",
-    "sourceUrl": "https://nta.ac.in/Download/Notice/Notice_20261130194711.pdf",
-    "noticeUrl": "https://nta.ac.in/Download/Notice/Notice_20261130194711.pdf",
-    "publishedAt": "2026-11-30",
-    "importantInfo": [],
-    "isPdf": true,
-    "fetchedAt": "2027-01-02T08:24:01.659Z",
-    "categoryLabel": "Exam",
-    "feedId": "nta-notices",
-    "pdfFacts": {
-      "overview": [
-        "city will keep a reserve pool of Scribes drawn from this empanelled pool, and engagement orders will be issued examination-wise to Scribes allotted to candidates who ask for a Scribe provided by NTA.",
-        "'examination cycle' means the complete cycle of activities for a specific examination or session, beginning with the issue of engagement orders and ending with settlement of payments and issue of Certificates of Service.",
-        "'engagement period' means, for a specific examination, the period from receipt of the engagement order (including any orientation or meeting with the candidate) until completion of duty at the test centre, together with any period for which the Scribe must remain available under Section 5."
-      ],
-      "eligibility": [
-        "4.1 Educational qualification: must have passed at least Matriculation / Class X from a recognised Board.",
-        "A Scribe will be allotted only to examinations whose minimum qualification is higher than the Scribe's highest qualification, counting any course the Scribe has started (see Matching of Scribe qualification below).",
-        "Scribe should not be more than the minimum qualification prescribed for the examination, and should always be matriculate or above.",
-        "As a stricter condition of its own, NTA has decided that the Scribe's highest qualification must be less than the minimum qualification for the examination, and at least Class X, as shown below.",
-        "Minimum qualification for the examination Scribe's highest qualification (below the minimum) Examples of examinations Class XII Class X passed only (including those now studying in Class XI) JEE (Main), NEET (UG), CUET (UG) Graduation Class X or Class XII passed only CUET (PG) Master's degree or equivalent"
-      ],
-      "dates": [],
-      "fee": [],
-      "documents": [
-        "Document Verification, Vetting and Conflict of Interest Verification of every applicant, prior to issue of any engagement order, shall include all of the following.",
-        "Government photo identity document (Passport / PAN / Voter ID / Driving Licence / Aadhaar; for students, the institution ID card) and a recent passport-size photograph.",
-        "Recent passport-size photograph and signature.",
-        "Bank account details for payment (cancelled cheque or first page of the bank passbook)."
-      ],
-      "process": [
-        "Application Procedure Eligible applicants should apply online through the NTA Scribe Empanelment Portal [URL to be notified], uploading a scanned copy of:"
-      ],
-      "contacts": []
-    },
     "pdfFactsChecked": true
   },
   {
@@ -51569,7 +51580,7 @@
       "SBI Junior Associates Clerk (Regular): Passed / Appearing Bachelor Degree in Any Stream in Any Recognized University in India."
     ],
     "isPdf": false,
-    "fetchedAt": "2026-12-31T23:51:27.104Z",
+    "fetchedAt": "2027-01-02T07:53:51.760Z",
     "categoryLabel": "Result",
     "pdfFacts": {
       "overview": [
@@ -70312,7 +70323,7 @@
       }
     ],
     "isPdf": true,
-    "fetchedAt": "2027-01-02T08:24:02.521Z",
+    "fetchedAt": "2027-01-02T09:28:22.557Z",
     "categoryLabel": "Govt Notification",
     "feedId": "dsssb-teaching",
     "pdfFactsChecked": true
@@ -71627,7 +71638,7 @@
       }
     ],
     "isPdf": true,
-    "fetchedAt": "2027-01-02T08:24:03.053Z",
+    "fetchedAt": "2027-01-02T09:28:23.700Z",
     "categoryLabel": "Exam",
     "feedId": "ctet-official",
     "pdfFacts": {
@@ -74382,7 +74393,7 @@
       }
     ],
     "isPdf": true,
-    "fetchedAt": "2027-01-02T08:24:03.053Z",
+    "fetchedAt": "2027-01-02T09:28:23.700Z",
     "categoryLabel": "Govt Notification",
     "feedId": "ctet-official",
     "pdfFacts": {
@@ -78892,7 +78903,7 @@
       }
     ],
     "isPdf": true,
-    "fetchedAt": "2027-01-02T08:24:03.053Z",
+    "fetchedAt": "2027-01-02T09:28:23.700Z",
     "categoryLabel": "Job",
     "feedId": "ctet-official",
     "pdfFacts": {
@@ -93538,7 +93549,7 @@
       }
     ],
     "isPdf": true,
-    "fetchedAt": "2027-01-02T08:24:03.053Z",
+    "fetchedAt": "2027-01-02T09:28:23.700Z",
     "categoryLabel": "Govt Notification",
     "feedId": "ctet-official",
     "pdfFacts": {
@@ -93843,7 +93854,7 @@
       }
     ],
     "isPdf": true,
-    "fetchedAt": "2027-01-02T08:24:02.523Z",
+    "fetchedAt": "2027-01-02T09:28:22.557Z",
     "categoryLabel": "Govt Notification",
     "feedId": "dsssb-teaching",
     "pdfFactsChecked": true
@@ -93879,7 +93890,7 @@
       }
     ],
     "isPdf": true,
-    "fetchedAt": "2027-01-02T08:24:03.054Z",
+    "fetchedAt": "2027-01-02T09:28:23.700Z",
     "categoryLabel": "Govt Notification",
     "feedId": "ctet-official",
     "pdfFacts": {
@@ -93934,7 +93945,7 @@
       }
     ],
     "isPdf": true,
-    "fetchedAt": "2027-01-02T08:24:03.053Z",
+    "fetchedAt": "2027-01-02T09:28:23.700Z",
     "categoryLabel": "Govt Notification",
     "feedId": "ctet-official",
     "pdfFacts": {
@@ -95248,7 +95259,7 @@
       }
     ],
     "isPdf": true,
-    "fetchedAt": "2027-01-02T08:24:03.054Z",
+    "fetchedAt": "2027-01-02T09:28:23.700Z",
     "categoryLabel": "Govt Notification",
     "feedId": "ctet-official",
     "pdfFacts": {
@@ -95296,7 +95307,7 @@
       }
     ],
     "isPdf": true,
-    "fetchedAt": "2027-01-02T08:24:03.054Z",
+    "fetchedAt": "2027-01-02T09:28:23.700Z",
     "categoryLabel": "Result",
     "feedId": "ctet-official",
     "pdfFacts": {
@@ -95398,7 +95409,7 @@
       }
     ],
     "isPdf": true,
-    "fetchedAt": "2027-01-02T08:24:03.054Z",
+    "fetchedAt": "2027-01-02T09:28:23.700Z",
     "categoryLabel": "Govt Notification",
     "feedId": "ctet-official",
     "pdfFacts": {
@@ -95961,7 +95972,7 @@
       }
     ],
     "isPdf": true,
-    "fetchedAt": "2027-01-02T08:24:04.612Z",
+    "fetchedAt": "2027-01-02T09:28:24.272Z",
     "categoryLabel": "Job",
     "feedId": "dsssb-teaching",
     "pdfFacts": {
@@ -97575,7 +97586,7 @@
       }
     ],
     "isPdf": false,
-    "fetchedAt": "2027-01-02T08:24:03.056Z",
+    "fetchedAt": "2027-01-02T09:28:23.701Z",
     "categoryLabel": "Admit Card",
     "feedId": "ctet-official"
   },
@@ -97609,7 +97620,7 @@
       }
     ],
     "isPdf": false,
-    "fetchedAt": "2027-01-02T08:24:03.056Z",
+    "fetchedAt": "2027-01-02T09:28:23.701Z",
     "categoryLabel": "Admit Card",
     "feedId": "ctet-official"
   },
@@ -97630,7 +97641,7 @@
     "noticeUrl": "https://www.ibps.in/wp-content/uploads/1.ADVERTISEMENT_FOR_PROFESSOR_AND_DM-AI_APPLICATION_DEVELOPER.pdf",
     "importantInfo": [],
     "isPdf": true,
-    "fetchedAt": "2027-01-02T08:24:01.390Z",
+    "fetchedAt": "2027-01-02T09:28:20.956Z",
     "categoryLabel": "Job",
     "feedId": "ibps-official",
     "pdfFacts": {
@@ -97682,7 +97693,7 @@
     "noticeUrl": "https://www.ibps.in/index.php/specialist-officers",
     "importantInfo": [],
     "isPdf": false,
-    "fetchedAt": "2027-01-02T08:24:01.393Z",
+    "fetchedAt": "2027-01-02T09:28:20.957Z",
     "categoryLabel": "Job",
     "feedId": "ibps-official"
   },
@@ -97703,7 +97714,7 @@
     "noticeUrl": "https://www.ibps.in/index.php/clerical-cadre/",
     "importantInfo": [],
     "isPdf": false,
-    "fetchedAt": "2027-01-02T08:24:01.389Z",
+    "fetchedAt": "2027-01-02T09:28:20.956Z",
     "categoryLabel": "Job",
     "feedId": "ibps-official"
   },
@@ -97724,7 +97735,7 @@
     "applyUrl": "https://ibpsreg.ibps.in/ippblmay26/",
     "importantInfo": [],
     "isPdf": false,
-    "fetchedAt": "2027-01-02T08:24:01.393Z",
+    "fetchedAt": "2027-01-02T09:28:20.957Z",
     "categoryLabel": "Job",
     "feedId": "ibps-official"
   },
@@ -97745,7 +97756,7 @@
     "applyUrl": "https://ibpsreg.ibps.in/nabrdamdec26/",
     "importantInfo": [],
     "isPdf": false,
-    "fetchedAt": "2027-01-02T08:24:01.392Z",
+    "fetchedAt": "2027-01-02T09:28:20.957Z",
     "categoryLabel": "Job",
     "feedId": "ibps-official"
   },
@@ -97766,7 +97777,7 @@
     "noticeUrl": "https://www.ibps.in/index.php/services",
     "importantInfo": [],
     "isPdf": false,
-    "fetchedAt": "2027-01-02T08:24:01.393Z",
+    "fetchedAt": "2027-01-02T09:28:20.957Z",
     "categoryLabel": "Job",
     "feedId": "ibps-official"
   },
@@ -97787,7 +97798,7 @@
     "applyUrl": "https://ibpsreg.ibps.in/rcflocedec26/",
     "importantInfo": [],
     "isPdf": false,
-    "fetchedAt": "2027-01-02T08:24:01.392Z",
+    "fetchedAt": "2027-01-02T09:28:20.957Z",
     "categoryLabel": "Job",
     "feedId": "ibps-official"
   },
@@ -97808,7 +97819,7 @@
     "applyUrl": "https://ibpsreg.ibps.in/rcflvapdec26/",
     "importantInfo": [],
     "isPdf": false,
-    "fetchedAt": "2027-01-02T08:24:01.393Z",
+    "fetchedAt": "2027-01-02T09:28:20.957Z",
     "categoryLabel": "Job",
     "feedId": "ibps-official"
   },
@@ -98199,7 +98210,7 @@
       }
     ],
     "isPdf": false,
-    "fetchedAt": "2027-01-02T08:24:03.705Z",
+    "fetchedAt": "2027-01-02T09:28:23.868Z",
     "categoryLabel": "Job",
     "feedId": "upsc-exams",
     "pdfFacts": {
@@ -98254,7 +98265,7 @@
       }
     ],
     "isPdf": false,
-    "fetchedAt": "2027-01-02T08:24:03.705Z",
+    "fetchedAt": "2027-01-02T09:28:23.868Z",
     "categoryLabel": "Job",
     "feedId": "upsc-exams",
     "pdfFacts": {
@@ -98312,7 +98323,7 @@
       }
     ],
     "isPdf": false,
-    "fetchedAt": "2027-01-02T08:24:03.706Z",
+    "fetchedAt": "2027-01-02T09:28:23.868Z",
     "categoryLabel": "Job",
     "feedId": "upsc-exams",
     "pdfFacts": {
@@ -98372,7 +98383,7 @@
       }
     ],
     "isPdf": false,
-    "fetchedAt": "2027-01-02T08:24:03.705Z",
+    "fetchedAt": "2027-01-02T09:28:23.868Z",
     "categoryLabel": "Job",
     "feedId": "upsc-exams",
     "pdfFacts": {
@@ -98432,7 +98443,7 @@
       }
     ],
     "isPdf": false,
-    "fetchedAt": "2027-01-02T08:24:03.706Z",
+    "fetchedAt": "2027-01-02T09:28:23.868Z",
     "categoryLabel": "Job",
     "feedId": "upsc-exams",
     "pdfFacts": {
@@ -98487,7 +98498,7 @@
       }
     ],
     "isPdf": false,
-    "fetchedAt": "2027-01-02T08:24:03.706Z",
+    "fetchedAt": "2027-01-02T09:28:23.868Z",
     "categoryLabel": "Job",
     "feedId": "upsc-exams",
     "pdfFacts": {
@@ -98547,7 +98558,7 @@
       }
     ],
     "isPdf": false,
-    "fetchedAt": "2027-01-02T08:24:03.706Z",
+    "fetchedAt": "2027-01-02T09:28:23.868Z",
     "categoryLabel": "Job",
     "feedId": "upsc-exams",
     "pdfFacts": {
@@ -98605,7 +98616,7 @@
       }
     ],
     "isPdf": false,
-    "fetchedAt": "2027-01-02T08:24:03.705Z",
+    "fetchedAt": "2027-01-02T09:28:23.868Z",
     "categoryLabel": "Job",
     "feedId": "upsc-exams",
     "pdfFacts": {
@@ -98665,7 +98676,7 @@
       }
     ],
     "isPdf": false,
-    "fetchedAt": "2027-01-02T08:24:03.705Z",
+    "fetchedAt": "2027-01-02T09:28:23.868Z",
     "categoryLabel": "Job",
     "feedId": "upsc-exams",
     "pdfFacts": {
@@ -98709,7 +98720,7 @@
     "noticeUrl": "https://www.ibps.in/index.php/rural-bank-xiv/",
     "importantInfo": [],
     "isPdf": false,
-    "fetchedAt": "2027-01-02T08:24:01.391Z",
+    "fetchedAt": "2027-01-02T09:28:20.956Z",
     "categoryLabel": "Result",
     "feedId": "ibps-official"
   },
@@ -98736,7 +98747,7 @@
       }
     ],
     "isPdf": false,
-    "fetchedAt": "2027-01-02T08:24:06.217Z",
+    "fetchedAt": "2027-01-02T09:28:24.204Z",
     "categoryLabel": "Result",
     "feedId": "sbi-results"
   },
@@ -98763,7 +98774,7 @@
       }
     ],
     "isPdf": false,
-    "fetchedAt": "2027-01-02T08:24:06.219Z",
+    "fetchedAt": "2027-01-02T09:28:24.209Z",
     "categoryLabel": "Result",
     "feedId": "sbi-results"
   },
@@ -98790,7 +98801,7 @@
       }
     ],
     "isPdf": false,
-    "fetchedAt": "2027-01-02T08:24:06.214Z",
+    "fetchedAt": "2027-01-02T09:28:24.202Z",
     "categoryLabel": "Result",
     "feedId": "sbi-results"
   },
@@ -98817,7 +98828,7 @@
       }
     ],
     "isPdf": false,
-    "fetchedAt": "2027-01-02T08:24:06.220Z",
+    "fetchedAt": "2027-01-02T09:28:24.210Z",
     "categoryLabel": "Result",
     "feedId": "sbi-results"
   },
@@ -98844,7 +98855,7 @@
       }
     ],
     "isPdf": false,
-    "fetchedAt": "2027-01-02T08:24:06.213Z",
+    "fetchedAt": "2027-01-02T09:28:24.201Z",
     "categoryLabel": "Result",
     "feedId": "sbi-results"
   },
@@ -98871,7 +98882,7 @@
       }
     ],
     "isPdf": false,
-    "fetchedAt": "2027-01-02T08:24:06.212Z",
+    "fetchedAt": "2027-01-02T09:28:24.200Z",
     "categoryLabel": "Result",
     "feedId": "sbi-results"
   },
@@ -98898,7 +98909,7 @@
       }
     ],
     "isPdf": false,
-    "fetchedAt": "2027-01-02T08:24:06.216Z",
+    "fetchedAt": "2027-01-02T09:28:24.204Z",
     "categoryLabel": "Result",
     "feedId": "sbi-results"
   },
@@ -98925,7 +98936,7 @@
       }
     ],
     "isPdf": false,
-    "fetchedAt": "2027-01-02T08:24:06.213Z",
+    "fetchedAt": "2027-01-02T09:28:24.201Z",
     "categoryLabel": "Result",
     "feedId": "sbi-results"
   },
@@ -98952,7 +98963,7 @@
       }
     ],
     "isPdf": false,
-    "fetchedAt": "2027-01-02T08:24:06.213Z",
+    "fetchedAt": "2027-01-02T09:28:24.200Z",
     "categoryLabel": "Result",
     "feedId": "sbi-results"
   },
@@ -98979,7 +98990,7 @@
       }
     ],
     "isPdf": false,
-    "fetchedAt": "2027-01-02T08:24:06.215Z",
+    "fetchedAt": "2027-01-02T09:28:24.203Z",
     "categoryLabel": "Result",
     "feedId": "sbi-results"
   },
@@ -99006,7 +99017,7 @@
       }
     ],
     "isPdf": false,
-    "fetchedAt": "2027-01-02T08:24:06.212Z",
+    "fetchedAt": "2027-01-02T09:28:24.200Z",
     "categoryLabel": "Result",
     "feedId": "sbi-results"
   },
@@ -99033,7 +99044,7 @@
       }
     ],
     "isPdf": false,
-    "fetchedAt": "2027-01-02T08:24:06.214Z",
+    "fetchedAt": "2027-01-02T09:28:24.202Z",
     "categoryLabel": "Result",
     "feedId": "sbi-results"
   },
@@ -99060,7 +99071,7 @@
       }
     ],
     "isPdf": false,
-    "fetchedAt": "2027-01-02T08:24:06.211Z",
+    "fetchedAt": "2027-01-02T09:28:24.199Z",
     "categoryLabel": "Result",
     "feedId": "sbi-results"
   },
@@ -99087,7 +99098,7 @@
       }
     ],
     "isPdf": false,
-    "fetchedAt": "2027-01-02T08:24:06.212Z",
+    "fetchedAt": "2027-01-02T09:28:24.199Z",
     "categoryLabel": "Result",
     "feedId": "sbi-results"
   },
@@ -99114,7 +99125,7 @@
       }
     ],
     "isPdf": false,
-    "fetchedAt": "2027-01-02T08:24:06.219Z",
+    "fetchedAt": "2027-01-02T09:28:24.210Z",
     "categoryLabel": "Result",
     "feedId": "sbi-results"
   },
@@ -99141,7 +99152,7 @@
       }
     ],
     "isPdf": false,
-    "fetchedAt": "2027-01-02T08:24:06.218Z",
+    "fetchedAt": "2027-01-02T09:28:24.204Z",
     "categoryLabel": "Result",
     "feedId": "sbi-results"
   }
